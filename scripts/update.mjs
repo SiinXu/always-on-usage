@@ -166,15 +166,22 @@ async function deploy(){
     log("deploy: building from",q("git rev-parse --short HEAD"),"= origin/"+BR)}
   sh("node scripts/mk_worker.mjs");
   const {CLOUDFLARE_API_TOKEN:tok,CLOUDFLARE_ACCOUNT_ID:acc}=process.env;
-  if(!tok||!acc){log("AGENT STEP: no CLOUDFLARE_API_TOKEN/CLOUDFLARE_ACCOUNT_ID in env. Call the Cloudflare MCP tool `execute` with {\"code\":\"$file:/workspace/cf_deploy_v6.js\"}, then re-run with `-- verify commit`.");return false}
-  const worker=fs.readFileSync("/tmp/w.mjs","utf8");const fd=new FormData();
-  fd.append("metadata",new Blob([JSON.stringify({main_module:"worker.js",compatibility_date:"2026-09-01",compatibility_flags:["nodejs_compat"]})],{type:"application/json"}));
-  fd.append("worker.js",new Blob([worker],{type:"application/javascript+module"}),"worker.js");
-  const r=await fetch(`https://api.cloudflare.com/client/v4/accounts/${acc}/workers/scripts/always-on-usage`,{method:"PUT",headers:{authorization:"Bearer "+tok},body:fd}).then(r=>r.json());
-  log("deploy:",r.success?"ok":JSON.stringify(r.errors));return r.success;
+  // 2026-11-29: Static Assets upload needs an API token (the upload JWT goes in the Authorization header, which the Cloudflare MCP
+  // `execute` tool cannot set). Without secrets here, deploy through CI: `gh workflow run update.yml -R SiinXu/always-on-usage`.
+  if(!tok||!acc){log("AGENT STEP: no CLOUDFLARE_API_TOKEN/CLOUDFLARE_ACCOUNT_ID in env. Push to master and run `gh workflow run update.yml -R SiinXu/always-on-usage`, then `npm run update -- verify`.");return false}
+  const W=await import("./mk_worker.mjs");const {deployAssets}=await import("./deploy_assets.mjs");
+  await deployAssets({tok,acc,script:W.SCRIPT,host:W.HOST,worker:fs.readFileSync("/tmp/w.mjs","utf8"),meta:W.META,assetConfig:W.ASSET_CONFIG,manifest:W.MANIFEST,smokePaths:SMOKE});
+  log("deploy: ok");return true;
 }
-async function verify(){const ing=J("content-inbox/ingest.json",{});for(let i=0;i<6;i++){try{const h=await get("https://usage.incidental.site/data/updated.json?v="+Date.now(),"text");
-  if(!ing.last_ingest||h.includes(ing.last_ingest)){log("verify: live updated.json shows last_ingest",ing.last_ingest);return true}}catch(e){}await new Promise(r=>setTimeout(r,10000))}log("verify: live updated.json does not show",ing.last_ingest,"yet");return false}
+// 2026-11-29: verify FAILS the run (exit 1) unless every core URL answers 200 and the live updated.json carries this build's last_ingest.
+// Before, a 500 site still passed CI because verify only logged. (/data/updated.json is the real path; /updated.json was never served.)
+const SMOKE=["/","/stories/","/cases/","/data/updated.json"];
+async function verify(){const ing=J("content-inbox/ingest.json",{});let last="";
+  for(let i=0;i<8;i++){const bad=[];
+    for(const p of SMOKE){try{const r=await fetch("https://usage.incidental.site"+p+"?v="+Date.now(),{redirect:"manual",signal:AbortSignal.timeout(20000)});const t=await r.text();if(r.status!==200)bad.push(p+" "+r.status);else if(p==="/data/updated.json"&&ing.last_ingest&&!t.includes(ing.last_ingest))bad.push("updated.json last_ingest != "+ing.last_ingest+" (live: "+t.slice(0,160)+")")}catch(e){bad.push(p+" "+e.message)}}
+    if(!bad.length){log("verify: OK, core URLs 200 and live updated.json shows last_ingest",ing.last_ingest);return true}
+    last=bad.join("; ");log("verify: not yet ("+last+"), retry",i+1);await new Promise(r=>setTimeout(r,15000))}
+  throw new Error("verify FAILED: "+last)}
 function commit(){sync()}
 
 if(run("collect"))await collect();
@@ -183,5 +190,5 @@ if(run("extract"))try{sh("python3 scripts/extract_sources.py")}catch(e){log("ext
 if(run("sync"))sync();
 if(run("build"))build();
 let deployed=false;if(run("deploy")&&!flag("no-deploy"))deployed=await deploy();
-if(run("verify")&&(deployed||stages.includes("verify")))await verify();
+if(run("verify")&&(deployed||stages.includes("verify")))await verify();  // throws -> non-zero exit
 if(run("commit"))commit();
