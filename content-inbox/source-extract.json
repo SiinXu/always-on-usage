@@ -10463,5 +10463,139 @@
   ],
   "kind": "github",
   "fetched_at": "2026-11-28"
+ },
+ "https://github.com/cpheinrich/dot-message": {
+  "text": "Let your OpenAI Dot send iMessages from your own Mac.",
+  "media": [],
+  "outline": [
+   "Start again: \"$HOME/.local/bin/dot-imessage\" start. A temporary macOS packet filter blocks non-loopback TCP connections to the BlueBubbles port. Setup skips …",
+   "Stop: press Ctrl-C in the guarded Terminal. If cleanup is interrupted, stop BlueBubbles first, then run \"$HOME/.local/bin/dot-imessage\" cleanup to release on…",
+   "Remove: run ./uninstall from the repo. This leaves BlueBubbles, its settings, and Messages intact. Revoke the app's permissions in System Settings if you no …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/cpheinrich/dot-imessage": {
+  "text": "Let your OpenAI Dot send iMessages from your own Mac.",
+  "media": [],
+  "outline": [
+   "Start again: \"$HOME/.local/bin/dot-imessage\" start. A temporary macOS packet filter blocks non-loopback TCP connections to the BlueBubbles port. Setup skips …",
+   "Stop: press Ctrl-C in the guarded Terminal. If cleanup is interrupted, stop BlueBubbles first, then run \"$HOME/.local/bin/dot-imessage\" cleanup to release on…",
+   "Remove: run ./uninstall from the repo. This leaves BlueBubbles, its settings, and Messages intact. Revoke the app's permissions in System Settings if you no …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/Ariel-Fam/coding-textbooks": {
+  "text": "A black-and-white Next.js download hub for the fourteen-book Full-Stack Developer Textbook Series. White background, black UI details, each book's own accent colour used sparingly on its card. Styled exclusively with Tailwind CSS (v4). App Router, TypeScript, no `src` folder.",
+  "media": [],
+  "outline": [
+   "app/ — layout (header + footer), home page (hero, search, category",
+   "lib/books.ts — the 14 books: title, description, pages, chapters,",
+   "public/books/ — the 14 textbook PDFs (logo-stamped versions)",
+   "public/covers/ — generated cover image for each book",
+   "public/logo.jpg — Launch Narrative Software logo, shown small in the"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/uuuuuuu33/muse-china-shopping": {
+  "text": "让 Muse 接入中国大陆电商平台（淘宝、京东、拼多多）的开源方案：通过什么值得买「海纳」MCP Server 做商品搜索、好价查询、跨平台比价、参数与口碑分析。",
+  "media": [],
+  "outline": [
+   "申请 API Key：去海纳开放平台申请 API Key。登录是手机号加短信验证码，审核通过后在 API Key 管理页拿到测试 Key，并为该 Key 开通 MCP 能力（至少一项，全部 8 项均可开通）。测试额度免费，开发 Key 每天 1000 次调用。",
+   "下载本仓库：克隆仓库，或下载 ZIP 后解压。不要把自己的 Key 写进仓库里的任何文件。",
+   "安装连接器：把仓库里的 connectors/custom.zhidemai-haina/ 整个文件夹复制到 ~/workspace/custom-connectors/，安装后应为 ~/workspace/custom-connectors/custom.zhidemai-haina/CONNECTOR.md、…",
+   "安装 Skill：把仓库根目录的 SKILL.md 和 skill.yaml 复制到 ~/workspace/custom-skills/china-shopping-assistant/，安装后应为 ~/workspace/custom-skills/china-shopping-assistant/SKILL…",
+   "保存凭证：不要把 Key 写进代码、文档或聊天记录。让 Muse 通过安全凭证流程保存它：credentials.request_api_access，参数为 provider zhidemai-haina、api_hosts gw-openapi.zhidemai.com、auth_scheme api_key…",
+   "验证连接（见下节）。",
+   "日系宽松男士外套 200 元内：商品检索返回 10 条结果，好价检索返回京东 123 元、拼多多 88 元（百亿补贴）。",
+   "Master8 1.0mm 吉他拨片：商品检索找到 10 条，10.5 元起；但基础信息和 SKU 两个实体工具返回空，小众商品存在覆盖缺口。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/alfredang/musedemo": {
+  "text": "[](https://dev.meta.ai/docs/protocols/responses) [](https://www.python.org/) [](#run-locally)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/alfredang/musedemo/HEAD/screenshot.png"
+   }
+  ],
+  "outline": [
+   "server.py serves public/ and forwards chat turns to https://api.meta.ai/v1/responses.",
+   "The scenario prompts and the coach rubric live in scenarios.json on the server, so the page",
+   "Each request sends the persona as instructions and the conversation as input",
+   "Muse Wonder reasons at max by default, which is slow for chat. .env sets",
+   "Because it needs a server to hold the key, the app is not hosted on GitHub Pages: run it locally.",
+   "All scenarios are fictional and for manager-development practice.",
+   "Do not enter real employee, applicant, client or confidential company data.",
+   "AI feedback is developmental, not an employment assessment."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/Gaurav-B-R/ember-invoice-scanner": {
+  "text": "Upload an invoice PDF or photo, or just let it arrive in Gmail. Meta's **Muse Ember** (`muse-ember-1.0`) reads the vendor, dates, line items, taxes and total, and suggests a ledger account for every line from your chart of accounts. You check it next to the original, fix anything, approve, and export a CSV for the books.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Gaurav-B-R/ember-invoice-scanner/HEAD/docs/scan-flow.png"
+   }
+  ],
+  "outline": [
+   "Intake (pdf_intake.py): checks the file is a readable PDF or photo (JPEG, PNG, WebP, TIFF, AVIF) within the limits. Photos become PDF pages here, turned upri…",
+   "One Muse Ember call (extractor.py): the PDF goes inline as base64 to POST https://api.meta.ai/v1/chat/completions, with a strict JSON schema. Account codes a…",
+   "Split (service.py, only when a file holds several documents, e.g. a stack of bills scanned together): the PDF is cut at those pages and each part becomes its…",
+   "Local checks (validate.py, free): lines + tax = total, qty × price = amount, readable and plausible dates, due date after invoice date, duplicate invoice num…",
+   "Review: the original sits beside an editable form. Errors block approval unless you choose \"Approve anyway\". Changing the document type moves it into or out …",
+   "Approve: the coding is saved as history, which steers future suggestions for that vendor. The app shows how often suggestions were kept.",
+   "Export: Export CSV writes one row per line, plus one row per tax posted to the tax account.",
+   "Turn on 2-Step Verification for the Google account, if it isn't on already."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/sufiplugins/iris-grokbot-relay": {
+  "text": "Talk to your own **Grok Bot** from your Even G2 glasses through IRIS, and read its reply on the lens.",
+  "media": [],
+  "outline": [
+   "RELAY_TOKEN= the random string you just made",
+   "CURSOR_API_KEY= the Cursor API key of the account that owns your bot (Cursor dashboard, API keys)",
+   "GROKBOT_NAMES= your bot's name, spelled exactly as it appears in the Grok Bot app (more than one: Scout,Writer)",
+   "One question at a time per bot. If your bot is still working on an earlier message, a new one is refused with \"still working on an earlier message\" and you c…",
+   "Replies arrive message by message. A Grok Bot sends whole messages, not word by word, so each message appears as the bot sends it.",
+   "The bot keeps its own conversation. IRIS's own context lines are included with your words, but earlier turns are not re-sent: your bot already remembers them.",
+   "Names matter. The Grok Bot service looks bots up by name and creates a new empty one for an unknown name. That is why the relay only talks to the names in GR…",
+   "Keep it running. If you close Terminal or the Mac sleeps, IRIS says it could not reach your agent. Run npm start again."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/ChihiroNishioka/GrokTalk": {
+  "text": "Turn a 3COINS video transceiver into a voice interface for GrokBot on Mac mini.",
+  "media": [],
+  "outline": [
+   "Python 3.10以降",
+   "tshark。analyze を使う場合のみ必要です。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
+ },
+ "https://github.com/Budy-App/Budy_Grok_Bot_Connector": {
+  "text": "Ask about your Budy shop's sales, inventory, invoices, shift cash and user counts. Budy checks your current permissions on every call. Reports use the shop's currency, trading dates and synced records.",
+  "media": [],
+  "outline": [
+   "Open Connect apps in Grok Bot and select Budy POS when it is available",
+   "Select Connect and sign in. If you use a Budy password, enter your shop's",
+   "Select the shops you want to connect and review the requested permissions.",
+   "Attach Budy POS to your task with @ and ask for the",
+   "How were sales at Shop name yesterday?",
+   "Which products are low in stock at Shop name?",
+   "How did the cash drawers at Shop name reconcile yesterday?"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-29"
  }
 }
