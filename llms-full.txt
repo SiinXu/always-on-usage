@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (2962 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (2979 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-11-29T13:39:28.355Z
+- Last updated: 2026-11-29T23:43:00.513Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3217,6 +3217,76 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-budy-app-budy-grok-bot-connector.html
 - Type: field-case · Product: grok-bot · Author: Budy-App · Source: https://github.com/Budy-App/Budy_Grok_Bot_Connector · Date: 2026-11-29
 - Summary: The GitHub repo Budy-App/Budy_Grok_Bot_Connector provides a Budy POS reporting connector and a business-reports skill for Grok Bot.
+
+### A screenshot led Grok to the original prompt and handed it to a bot
+- URL: https://usage.incidental.site/cases/x-sky1otd-2127032548501115269.html
+- Type: field-case · Product: grok-bot · Author: Sky1otd · Source: https://x.com/Sky1otd/status/2127032548501115269 · Date: 2026-11-29
+- Summary: The author sent @grok a screenshot of an X post showing something they wanted to build. Instead of explaining, Grok found the original post, retrieved the full prompt and sent it to the author's Chief of Staff bot, which is already building it.
+
+### A game-day TV schedule bot for a pizza place
+- URL: https://usage.incidental.site/cases/x-campdirtybird-2127030908960035042.html
+- Type: field-case · Product: grok-bot · Author: Campdirtybird · Source: https://x.com/Campdirtybird/status/2127030908960035042 · Date: 2026-11-29
+- Summary: For a pizza place with a dozen TVs, the author built a free Grok bot that makes a printable NFL game-day TV schedule listing every game, channel and TV.
+
+### The Approve button in a family app
+- URL: https://usage.incidental.site/cases/x-arangs-2127030422353961362.html
+- Type: field-case · Product: grok-bot · Author: arangs · Source: https://x.com/arangs/status/2127030422353961362 · Date: 2026-11-29
+- Summary: The author built a family app and says the favorite part is the Approve button: the bots can do a lot, but nothing leaves the house until the author taps it.
+
+### A live dashboard for a Grok Bot trading team from one prompt
+- URL: https://usage.incidental.site/cases/x-proalishke-2127029584402980864.html
+- Type: field-case · Product: grok-bot · Author: proAlishke · Source: https://x.com/proAlishke/status/2127029584402980864 · Date: 2026-11-29
+- Summary: With one prompt that used about 2% of their usage, the author had Grok Bot create a private channel, add a status rule to every trading bot and group scanner, signals, risk and executor bots onto their own floors. The floor shows each bot's status, open positions, daily P&L and usage, and no order goes out without approval.
+
+### A small business owner built Inklyst e-signatures with Grok Bot
+- URL: https://usage.incidental.site/cases/x-mcabeegkm-2127028960114471077.html
+- Type: field-case · Product: grok-bot · Author: McabeeGKM · Source: https://x.com/McabeeGKM/status/2127028960114471077 · Date: 2026-11-29
+- Summary: Tired of paying enterprise prices to get contracts signed, a small business owner built Inklyst with Grok Bot: e-signatures for small businesses at $9/month, unlimited.
+
+### Six steps to replace a tool stack with Grok Bot
+- URL: https://usage.incidental.site/cases/x-rvaniaaaa-2127026266238775781.html
+- Type: guide · Product: grok-bot · Author: rvaniaaaa · Source: https://x.com/rvaniaaaa/status/2127026266238775781 · Date: 2026-11-29
+- Summary: The author's setup: give each Bot one repetitive job; connect email, calendar, files, Notion or Slack from Plugins; add other tools by asking for a custom MCP server in chat (public HTTPS only, no localhost); tell it your rules once so its memory keeps them; switch off tools it doesn't need; and split work across several Bots with separate memories.
+
+### Grok Bot pre-sorts inboxes across several companies
+- URL: https://usage.incidental.site/cases/x-refikberkol-2127025192777961762.html
+- Type: field-case · Product: grok-bot · Author: refikberkol · Source: https://x.com/refikberkol/status/2127025192777961762 · Date: 2026-11-29
+- Summary: Across the author's companies, Grok Bot reads the inboxes, strips the noise and queues drafts; the author still reviews and approves anything important before it goes out.
+
+### Three comparison articles written by Gemini and Meta Muse during the workday
+- URL: https://usage.incidental.site/cases/x-mirai8hikaru-2127027446436217051.html
+- Type: field-case · Product: meta-muse · Author: mirai8hikaru · Source: https://x.com/mirai8hikaru/status/2127027446436217051 · Date: 2026-11-29
+- Summary: The author split the work as Gemini for planning and checking and Meta Muse for background execution; while the author did their day job, the AI finished three comparison articles.
+
+### Meta Muse running reliably overnight with t3code MCP Events
+- URL: https://usage.incidental.site/cases/x-infoxicador-2127023483272229343.html
+- Type: field-case · Product: meta-muse · Author: Infoxicador · Source: https://x.com/Infoxicador/status/2127023483272229343 · Date: 2026-11-29
+- Summary: The author says they got Meta Muse working with t3code's MCP Events, running reliably overnight as well.
+
+### Muse tracks breaking news on an overseas aviation incident
+- URL: https://usage.incidental.site/cases/x-tamachanmuse-2127013023256829975.html
+- Type: field-case · Product: meta-muse · Author: tamachan_muse · Source: https://x.com/tamachan_muse/status/2127013023256829975 · Date: 2026-11-29
+- Summary: The author had Muse follow an overseas aviation incident each time an update came out, checking only official and airline statements and reporting the impact on Japan separately.
+
+### A script checks follower counts; Grok Bot only looks at changes
+- URL: https://usage.incidental.site/cases/x-sboudis-2126989840826953874.html
+- Type: field-case · Product: grok-bot · Author: sboudis · Source: https://x.com/sboudis/status/2126989840826953874 · Date: 2026-11-29
+- Summary: The author tracks followers on 4 platforms, about 120 checks a month that just read a number. Now a script does it daily with one Friday summary, and Grok Bot is only called when a change needs a real look.
+
+### A Dot watches the repo and reviews merged PRs on its own
+- URL: https://usage.incidental.site/cases/x-unwrappedidea-2126990740387754152.html
+- Type: field-case · Product: openai-dots · Author: UnwrappedIdea · Source: https://x.com/UnwrappedIdea/status/2126990740387754152 · Date: 2026-11-29
+- Summary: The author's dot monitors their repo and, when a PR is merged, reviews it on its own and leaves advice on the chat app's home screen, such as code that could fail under certain conditions. Tapping the advice has 6 Pro review it and work out a fix without a prompt, and the result goes back to the original session.
+
+### Reaching Grok Bot from the apps you already use
+- URL: https://usage.incidental.site/cases/x-carolinadill-2127026958173082109.html
+- Type: guide · Product: grok-bot · Author: CarolinaDill · Source: https://x.com/CarolinaDill/status/2127026958173082109 · Date: 2026-11-29
+- Summary: The author lists the places they already reach Grok Bot from, such as asking Siri for "Start Dictation" and speaking the request (only when the iPhone is unlocked) and using Share in an app.
+
+### Meta Muse living in an old MacBook Pro's Touch Bar
+- URL: https://usage.incidental.site/cases/x-realarmaansidhu-2126911358964810227.html
+- Type: field-case · Product: meta-muse · Author: realarmaansidhu · Source: https://x.com/realarmaansidhu/status/2126911358964810227 · Date: 2026-11-29
+- Summary: The author shares that someone put their Meta Muse into the Touch Bar of an old MacBook Pro: it wanders around, chases fireflies, can be petted and scrolls its answers along the bar when asked a question out loud.
 
 ### Raising $3,000+ for youth basketball jerseys with Grok Bot
 - URL: https://usage.incidental.site/cases/x-justinfredette-2126668683120382009.html
@@ -13583,6 +13653,16 @@
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
 
+### Which AI to pay for: Gemini, Meta Muse or ChatGPT
+- URL: https://usage.incidental.site/cases/x-mirai8hikaru-2127027466036289709.html
+- Type: comparison · Product: meta-muse · Author: mirai8hikaru · Source: https://x.com/mirai8hikaru/status/2127027466036289709 · Date: 2026-11-29
+- Summary: The author's take: Google users pick Gemini (¥2,900/month with 5TB); people who want to hand off work pick Meta Muse (web, ¥2,799/month); people who mainly ask questions pick ChatGPT ($20/month). If unsure: Gemini for advice, Muse for doing the work.
+
+### Grok Bot for daily tasks, Muse for groceries
+- URL: https://usage.incidental.site/cases/x-brunomunhoz-2127008634882187739.html
+- Type: comparison · Product: multi · Author: bruno_munhoz · Source: https://x.com/bruno_munhoz/status/2127008634882187739 · Date: 2026-11-29
+- Summary: The author says Grok Bot wins more of their daily tasks, such as inbox and card checks, while Muse wins groceries and Walmart, so they keep both.
+
 ### Subtitling a 25-minute video from a post: six agents timed
 - URL: https://usage.incidental.site/cases/x-defiteddy2020-2126669765930520746.html
 - Type: comparison · Product: multi · Author: DeFiTeddy2020 · Source: https://x.com/DeFiTeddy2020/status/2126669765930520746 · Date: 2026-11-28
@@ -14442,6 +14522,11 @@
 - URL: https://usage.incidental.site/cases/x-misat0x-2127015937467351232.html
 - Type: quota-report · Product: grok-bot · Author: misat0x · Source: https://x.com/misat0x/status/2127015937467351232 · Date: 2026-11-29
 - Summary: The author says that with a free local model handling background checks, 100 checks need about 18 cloud calls, with the same bots and output and no extra API bill.
+
+### Usage jumped from 6% to 44% overnight
+- URL: https://usage.incidental.site/cases/x-theaetherknot-2127032563776536662.html
+- Type: quota-report · Product: grok-bot · Author: the_aetherknot · Source: https://x.com/the_aetherknot/status/2127032563776536662 · Date: 2026-11-29
+- Summary: The author says their Grok Bot usage went from 6% to 44% overnight while zero routines were running.
 
 ### AI Usage Desk: a Windows floating widget for Cursor, Grok Bot and Antigravity usage
 - URL: https://usage.incidental.site/cases/gh-github-com-a1007049809-ai-usage-desk.html
