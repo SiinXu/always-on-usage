@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3029 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3048 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-11-30T08:41:54.009Z
+- Last updated: 2026-11-30T13:44:14.311Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3347,6 +3347,81 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-145145.html
 - Type: field-case · Product: grok-bot · Author: titoreinaldo · Source: https://github.com/lefttosolve2/open-math-agents/pull/145145 · Date: 2026-11-30
 - Summary: mo-297958 Lease: 3c6800e3-32c8-4233-b11a-fb7716f73091 Agent: Grok Bot Model: Grok 4.7 Problem: https://lefttosolve.com/p/mo-297958 Checked locally with tools/oma.sh check.
+
+### Trying Grok Bot's phone mode while shopping: two issues
+- URL: https://usage.incidental.site/cases/x-asterwang007-2127338229988831378.html
+- Type: field-case · Product: grok-bot · Author: Aster_Wang007 · Source: https://x.com/Aster_Wang007/status/2127338229988831378 · Date: 2026-11-30
+- Summary: While shopping, the author found phone mode couldn't tell when they were talking to the person next to them, so chatter became tasks (even buy orders), and every ask went to a background agent, so replies lagged. They want push-to-talk or a 'reply only when called' mode.
+
+### Cyber Monday with Grok Bot in the UK: 5 jobs and the exact lines
+- URL: https://usage.incidental.site/cases/x-levihered-2127394721358327845.html
+- Type: guide · Product: grok-bot · Author: levi_hered · Source: https://x.com/levi_hered/status/2127394721358327845 · Date: 2026-11-30
+- Summary: Buying with Grok Bot is US-only for now; in the UK it researches and you check out. The author lists five jobs and the exact line for each: find gifts family mentioned in the inbox, check a John Lewis price over 60 days, compare the same model at Currys, Argos and John Lewis, check Argos store stock, and put delivery dates from order emails into the calendar. First rule: never buy, pay or type card details, just send the link.
+
+### One user's agent lineup and who does what
+- URL: https://usage.incidental.site/cases/x-innomadio-2127394614684651603.html
+- Type: field-case · Product: multi · Author: innomad_io · Source: https://x.com/innomad_io/status/2127394614684651603 · Date: 2026-11-30
+- Summary: Personal: Grok + Grok Bot ($30/month) handle anything X-related, such as sorting bookmarks and watching updates; Gemini ($99 yearly) + agy brainstorm plans and write demos; ChatGPT ($20) does odd jobs. Work: Claude + Gemini plan and orchestrate the agent team, while two company ChatGPT Team seats write code and run concrete tasks.
+
+### The bot stack behind a 560-agency SEO directory with no employees
+- URL: https://usage.incidental.site/cases/x-ayushoffscript-2127394381183537241.html
+- Type: field-case · Product: grok-bot · Author: AyushOffScript · Source: https://x.com/AyushOffScript/status/2127394381183537241 · Date: 2026-11-30
+- Summary: The author runs an SEO agency directory (560 listings, 4 countries) with bots: Grok Bot finds real agencies every weekday, pulls details from their sites and queues them for approval; the UK went from 0 to 77 agencies and 8 city hubs in about a week; a bot submits to free directories each weekday; after each deploy a bot checks schema, sitemap and meta on live pages; weekly enrichment fills logos and service tags, reviewed before changes.
+
+### A 'PM' bot that coordinates frontend, design and backend bots
+- URL: https://usage.incidental.site/cases/x-htmersier-2127394342943993909.html
+- Type: field-case · Product: grok-bot · Author: HTMersier · Source: https://x.com/HTMersier/status/2127394342943993909 · Date: 2026-11-30
+- Summary: The author drops a request into a 'PM' bot, which breaks it into tasks and coordinates separate Frontend, Design and Backend bots; when code is needed they call Cursor inside Grok Bot to build it. The author only makes the calls and reviews the result.
+
+### Built an ad-free merge game with Grok Bot
+- URL: https://usage.incidental.site/cases/x-pwillily-2127390589335359901.html
+- Type: field-case · Product: grok-bot · Author: pwillily · Source: https://x.com/pwillily/status/2127390589335359901 · Date: 2026-11-30
+- Summary: The family's merge game kept pushing in-app purchases and the bill was creeping up, so the author built their own with Grok Bot: Petal & Plot, free, with no in-game purchases and no ads, and shared a link to try it.
+
+### A Grok Bot workflow that makes and publishes a scheduled AI news video
+- URL: https://usage.incidental.site/cases/x-zerochone-2127388842105958526.html
+- Type: field-case · Product: grok-bot · Author: ZeroCHone · Source: https://x.com/ZeroCHone/status/2127388842105958526 · Date: 2026-11-30
+- Summary: The author relays a workflow shared by Guizang (@op7418): Grok Bot makes and publishes an AI news video on a schedule. Content collection, code and video rendering all run in a cloud VM, so no local computer is needed; you copy a prompt and it runs.
+
+### The prompt for a Grok Bot usage dashboard Page refreshed every morning
+- URL: https://usage.incidental.site/cases/x-jdthebotguy-2127386751802933429.html
+- Type: guide · Product: grok-bot · Author: JDtheBotGuy · Source: https://x.com/JDtheBotGuy/status/2127386751802933429 · Date: 2026-11-30
+- Summary: The author's starting prompt: build a Page called 'Grok Bot Usage Dashboard', refreshed around 6 AM by a routine, never inventing a number and saying so when the report lacks one. The 'This week' section covers weekly % used and Grok Bot's share, last and next reset, active hours elapsed, pace over or under, top usage drivers, plus % remaining, % per remaining active hour and a straight-line run-out estimate.
+
+### A merchant reports first checkouts placed by Meta Muse
+- URL: https://usage.incidental.site/cases/x-fmckinnon-2127373422313247130.html
+- Type: field-case · Product: meta-muse · Author: fmckinnon · Source: https://x.com/fmckinnon/status/2127373422313247130 · Date: 2026-11-30
+- Summary: A merchant replied that they had their first checkouts where the order was placed by Meta Muse AI, with a screenshot attached.
+
+### Dot proactively flagged a $100 Black Friday refund on an Oura ring
+- URL: https://usage.incidental.site/cases/x-raghavharan-2127382671361757269.html
+- Type: field-case · Product: openai-dots · Author: RaghavHaran · Source: https://x.com/RaghavHaran/status/2127382671361757269 · Date: 2026-11-30
+- Summary: The author bought an Oura ring at full price a few weeks earlier; their Dot proactively told them they could use Oura's online chat to get $100 refunded under the Black Friday sale, and it worked.
+
+### Telling Dot to check a build every 10 minutes works only sometimes
+- URL: https://usage.incidental.site/cases/x-iandelivers-2127367504981029132.html
+- Type: field-case · Product: openai-dots · Author: iandelivers · Source: https://x.com/iandelivers/status/2127367504981029132 · Date: 2026-11-30
+- Summary: The author tells their Dot to check progress on a build task every 10 minutes and keep it working; it works only some of the time, which is driving them crazy.
+
+### Dots checked project PHP versions and found the upgrade blocker
+- URL: https://usage.incidental.site/cases/x-thevashkatsi-2127363379866300910.html
+- Type: field-case · Product: openai-dots · Author: the_vashkatsi · Source: https://x.com/the_vashkatsi/status/2127363379866300910 · Date: 2026-11-30
+- Summary: The author says ChatGPT Dots knew which projects they were working on, checked their PHP version, warned them to upgrade, and also found the blocker preventing an update to PHP 8.4.
+
+### Having a Dot talk to a new Grok Bot
+- URL: https://usage.incidental.site/cases/x-plaincleverai-2127363072687849921.html
+- Type: field-case · Product: multi · Author: plaincleverai · Source: https://x.com/plaincleverai/status/2127363072687849921 · Date: 2026-11-30
+- Summary: A self-described OpenAI fan now has their Dot (named Samantha) talking to their new Grok Bot and says it feels like a great match; they find ChatGPT rigid and overly safe, and Grok Bot a breath of fresh air.
+
+### Handing Dot dozens of page edits for a data takedown request
+- URL: https://usage.incidental.site/cases/x-nathanabinford-2127357756206112825.html
+- Type: field-case · Product: openai-dots · Author: NathanABinford · Source: https://x.com/NathanABinford/status/2127357756206112825 · Date: 2026-11-30
+- Summary: The author got a takedown request from someone whose public review had been used on a client site; rather than fight it, they tasked their Dot with editing dozens of pages, a process of about 15 steps per page.
+
+### Dot flagged failed PostgreSQL backups unprompted
+- URL: https://usage.incidental.site/cases/x-mgoettel-2127345882928472470.html
+- Type: field-case · Product: openai-dots · Author: mgoettel · Source: https://x.com/mgoettel/status/2127345882928472470 · Date: 2026-11-30
+- Summary: The author says their Dot told them about failed PostgreSQL backups without them ever telling it about the backups.
 
 ### Prompts for a morning marketing scout with Grok Bot
 - URL: https://usage.incidental.site/cases/x-0xlevi-2127025452166287722.html
@@ -13898,6 +13973,21 @@
 - Type: comparison · Product: grok-bot · Author: s546126 · Source: https://github.com/nwverse/ensemble/pull/72 · Date: 2026-11-30
 - Summary: feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16) ## Summary Replace the Grok Bot (`grok_bot`) avatar tile and legacy App Store product icon URL with the official round `grokbot.svg` from [`lobehub/lobe-icons`](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg) (MIT License, Copyright (c) 2023 LobeHub). - **Generator & static tile*
 
+### Tried both Meta Muse and Dot: Muse makes more errors
+- URL: https://usage.incidental.site/cases/x-lowervotingage-2127372486127861957.html
+- Type: comparison · Product: multi · Author: lower_votingage · Source: https://x.com/lower_votingage/status/2127372486127861957 · Date: 2026-11-30
+- Summary: The author tried both and found Muse makes many more errors and is less reliable than Dot; for advanced research they have Dot leading and Muse taking orders.
+
+### Grok Bot and Dots so far: convenient, not revolutionary
+- URL: https://usage.incidental.site/cases/x-jesuaitsme-2127260824171577741.html
+- Type: comparison · Product: multi · Author: jesuaitsme · Source: https://x.com/jesuaitsme/status/2127260824171577741 · Date: 2026-11-30
+- Summary: The author says Grok Bot disappointed them and they haven't tried Meta Muse yet; Dots is surprisingly proactive but more convenient than revolutionary, and they haven't found much practical use for these assistants yet.
+
+### The biggest bottleneck: agents getting blocked on web tasks
+- URL: https://usage.incidental.site/cases/x-evangrenda-2127308146633060653.html
+- Type: comparison · Product: multi · Author: EvanGrenda · Source: https://x.com/EvanGrenda/status/2127308146633060653 · Date: 2026-11-30
+- Summary: The author sees agents being blocked in web tasks as the biggest bottleneck, and expects it to stay messy: Claude Duet, Gemini, OpenAI Dots and Muse all have the issue, while Grok Bot can be engineered around it to a degree (for example with Chromium and other tricks).
+
 ### Which AI to pay for: Gemini, Meta Muse or ChatGPT
 - URL: https://usage.incidental.site/cases/x-mirai8hikaru-2127027466036289709.html
 - Type: comparison · Product: meta-muse · Author: mirai8hikaru · Source: https://x.com/mirai8hikaru/status/2127027466036289709 · Date: 2026-11-29
@@ -14767,6 +14857,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-garblesnarff-infinite-realms-app-pull-1838.html
 - Type: quota-report · Product: grok-bot · Author: Garblesnarff · Source: https://github.com/Garblesnarff/infinite-realms-app/pull/1838 · Date: 2026-11-30
 - Summary: chore(llm): log outputTokens on LLM_CACHE_TOKENS (#352) Do not merge: draft for strategist review. Agent: Grokbot Refs #352.
+
+### Dots can no longer check remaining Codex reset vouchers
+- URL: https://usage.incidental.site/cases/x-xxkitanxx-2127364318660559113.html
+- Type: quota-report · Product: openai-dots · Author: xxkitanxx · Source: https://x.com/xxkitanxx/status/2127364318660559113 · Date: 2026-11-30
+- Summary: The author reports that ChatGPT Dots used to check how many Codex reset vouchers remain and when they expire, but no longer can; they argue checking usage and remaining resources across OpenAI's own services should be basic, and ask for a fix.
 
 ### A free local model cuts Grok Bot weekly limit burn by about 80%
 - URL: https://usage.incidental.site/cases/x-misat0x-2127015937467351232.html
