@@ -5,7 +5,7 @@
 //   npm run update -- apply       -> only merge content-inbox/queue/translated.json into content-inbox/ingest.json
 //   flags: --no-deploy --no-push --since=YYYY-MM-DD
 // Never fabricates: every published item must carry the original URL + author and a 10-locale title/summary
-// written from that source. Items without translations stay in pending.json until the runner translates them.
+// written from that source. Items without translations stay in pending.json until the deterministic translator (scripts/translate_pending.py, Argos + rules, no LLM) or a manually written translated.json fills them in.
 import fs from "fs";import path from "path";import {execSync} from "child_process";
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),"..");
 const P=(...a)=>path.join(ROOT,...a);
@@ -114,7 +114,7 @@ async function collect(){
   }
   pending.items.push(...found);pending.updated=new Date().toISOString();W("content-inbox/queue/pending.json",pending);
   log("collect:",JSON.stringify(stat),"→",found.length,"new,",pending.items.length,"pending total");
-  if(pending.items.length)log("NEXT (agent/LLM step): for each pending item worth publishing, write title+summary in 10 locales to content-inbox/queue/translated.json (see UPDATE.md); put rejects in content-inbox/queue/rejected.json");
+  if(pending.items.length)log("NEXT: run `python3 scripts/translate_pending.py` (deterministic, no LLM) to fill queue/translated.json; rejects go to queue/rejected.json");
 }
 
 function validate(x){const e=[];
@@ -185,6 +185,9 @@ async function verify(){const ing=J("content-inbox/ingest.json",{});let last="";
 function commit(){sync()}
 
 if(run("collect"))await collect();
+if(run("translate")){
+  try{sh("python3 scripts/translate_pending.py")}catch(e){log("translate failed:",e.message);throw e}
+}
 if(run("apply"))apply();
 if(run("extract"))try{sh("python3 scripts/extract_sources.py")}catch(e){log("extract skip:",e.message)}
 if(run("sync"))sync();
