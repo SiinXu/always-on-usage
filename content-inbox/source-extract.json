@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-29"
+  "fetched_at": "2026-11-30"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-29"
+  "fetched_at": "2026-11-30"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-29"
+  "fetched_at": "2026-11-30"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-29"
+  "fetched_at": "2026-11-30"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -10597,5 +10597,383 @@
   ],
   "kind": "github",
   "fetched_at": "2026-11-29"
+ },
+ "https://github.com/nightly-labs/openbot/issues/19739": {
+  "text": "[](https://github.com/nightly-labs/openbot/actions/workflows/ci.yml) [](LICENSE)",
+  "media": [],
+  "outline": [
+   "Prompt-driven agent creation and editing on desktop and mobile, with editable instructions, avatar, and section review before saving.",
+   "Persistent agents backed by independent Codex, Claude, Grok, OpenCode, Gemini, Cursor, Cline, Kimi, Devin, GitHub Copilot, Mistral, or Hermes sessions and lo…",
+   "Custom OpenAI-compatible endpoints and custom ACP agents, with detection of local model servers (Ollama, LM Studio) and installed agents.",
+   "Per-agent context monitoring with automatic compaction before long threads exhaust the model window.",
+   "FIFO message queues with pause, resume, cancellation, and crash-safe persistence.",
+   "Agent-to-agent messages, replies, reactions, images, and managed file transfers.",
+   "Shared desktop channel chats with one task owner, explicit delegation, shared history, and Stop, Resume, Reassign, Archive, and Restore controls.",
+   "A persistent embedded browser that agents can open, inspect, and control."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/jameswilsonotr-ship-it/sovereign-skills-archive/pull/428": {
+  "text": "Receipt + index repo for the daily skill-library vacuum.",
+  "media": [],
+  "outline": [
+   "Payload bytes: Google Drive parent 1Lw83CBcRcouf1nQYQtrVHtQjZhoeysE0",
+   "Receipts / manifests / inventory: snapshots/YYYY-MM-DD/",
+   "Policy: MASTER-INDEX.md",
+   "Claim: Liv HUB"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Garblesnarff/infinite-realms-app/pull/1838": {
+  "text": "Source is visible for transparency. All rights reserved; no license to copy, modify or redistribute.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/DoubleDipCode/grokbot-t3-bridge/pull/14": {
+  "text": "Connect Grok Bot agents to plain Claude Code, plain Codex CLI, or T3 Code (source) and get woken up when a coding thread finishes, instead of polling it.",
+  "media": [],
+  "outline": [
+   "T3 Code: start, track, read, and nudge threads through T3 MCP.",
+   "Plain Claude Code: start with claude or claude -p;",
+   "Plain Codex CLI: start with codex or codex exec;",
+   "Connect T3 Code to Grok Bot. Turn on T3 Connect remote access in T3 Code, then add T3's remote MCP as a connector in Grok Bot and authorize it with OAuth. De…",
+   "Install the hook on the machine that runs T3 Code:",
+   "Trust the hook in Codex. Run codex, type /hooks, and trust the \"Notifying Grok Bot\" hook. Trust the PermissionRequest one as well. Claude Code has no trust s…",
+   "Create a webhook routine per bot, named \"T3 callback\", using templates/routine-prompt.md as its prompt. In Grok Bot, copy its URL and Authorization header fr…",
+   "Store each bot's webhook on the Mac (or Linux machine):"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2223": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2222": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/kroevasuperadmin/grokbot-bridge/pull/1": {
+  "text": "Public MCP + REST mailbox so Grok Bot and Claude Code can pass tasks/findings without copy-paste.",
+  "media": [],
+  "outline": [
+   "direction to_grokbot (Claude → bots) or from_grokbot (bots → Claude)",
+   "content text",
+   "bot_name Herald / Doomscrolla / Doomscrollr / …",
+   "created_at ISO",
+   "read_at ISO or null",
+   "Open Grok Bot (desktop or phone).",
+   "Open any Bot (Herald is fine; the connector is account-wide)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/hatai/Pelway/pull/889": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/lazy9sascha/p-999k/pull/35": {
+  "text": "**Not an API key. A local mailbox in Orca into Dot (ChatGPT), Muse, GrokBot, Cue, Instinct (Messages), and your A2A agents.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/lazy9sascha/p-999k/HEAD/docs/assets/999k-field-radio-ink.png"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/cmat-dev/obsidian-second-brain/pull/13": {
+  "text": "obsidian-second-brain: AI second brain for Obsidian - persistent memory for Claude Code, Codex, Cursor and Grok Bot",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/cmat-dev/obsidian-second-brain/HEAD/media/banner.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/cmat-dev/obsidian-second-brain/HEAD/media/aioperator-subscribe.png"
+   }
+  ],
+  "outline": [
+   "Save. /obsidian-save turns a chat into linked notes: people, projects, decisions and tasks.",
+   "Feed it. /obsidian-ingest takes a link, PDF, Word file, voice memo or screenshot. It updates the notes you already have instead of piling up new ones.",
+   "Find. /obsidian-find answers from your own notes, with the context around each hit.",
+   "Push back. /obsidian-challenge checks a plan against your past decisions.",
+   "Work while you sleep. Optional scheduled agents fix contradictions, link lonely notes and write your morning brief.",
+   "Grok Bot joins the same team through its existing runner.",
+   "A lesson becomes a rule only when a human runs keep.",
+   "A new session's hook read shows other agents' recent jobs first, then open lessons. Kept and dropped lessons stay in show and digest. The read stays short en…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/david-engelmann/simraft-kv/pull/50": {
+  "text": "Sans-I/O Raft consensus core, single-seed chaos &amp; linearizability simulator, and durable TCP key-value cluster in Rust.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/simraft-kv/main/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "Durability watermarks (T-02, B-02, R-06). A node withholds vote grants, AppendEntries acknowledgments, held leader replication batches, single-voter commits,…",
+   "Pre-Vote with leader recency (T-03..T-05). Election timeouts enter PreCandidate first without incrementing persistent current_term, and voters reject pre-vot…",
+   "Figure 8 & verified-prefix follower commits (S-05, S-06, S-08). Leaders count quorum replication strictly on current_term entries, followers emit per-term fa…",
+   "Clock-free linearizable reads (R-01..R-04). Event::ReadIndex uses zero wall-clock or virtual-clock leader leases: the leader waits for its current-term NoOp …",
+   "Single-server membership & SHA-256 snapshots (M-01..M-05, N-01..N-08). Supports AddLearner, PromoteVoter (gated on match_index >= commit_index), and RemoveVo…",
+   "Specifications & Traceability: Published Documentation Book · docs/ARCHITECTURE.md · docs/INVARIANTS.md",
+   "Comparisons, Examples & Policies: docs/COMPARISON.md · docs/FAQ.md · examples/ · fuzz/ · AGENTS.md · SECURITY.md"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/ensemblework/ensemble-node/pull/87": {
+  "text": "AI teammates that work on your own computer. Talk to your nodes alone, in a crew, or in rooms with your people and their nodes. They plan in your Ensemble workspace and run real work on the computer you pair, through the Ensemble CLI or desktop app.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Supa-Media/context/pull/4879": {
+  "text": "**Free your context. Share your context.**",
+  "media": [],
+  "outline": [
+   "Plain files are canonical. Markdown you can open in Obsidian, grep, or",
+   "Your storage keeps its native shape. Tenancy is bucket-level: we never",
+   "The gateway is portable. apps/mcp is a self-contained Cloudflare Worker.",
+   "Indexes are disposable. Search caches and embeddings are derivatives that",
+   "save_session, an action of write the agent calls when it finishes. What it does is",
+   "A session-end hook, for when the agent does not call it:",
+   "The app — one Expo codebase that is the UI on web, iOS, Android and,",
+   "Meetings — the desktop app notices a meeting and records it without a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/mjolnir3286/horse_pocket/issues/56": {
+  "text": "**Horse Pocket** is Kale G.’s personal mini-app portal, served on GitHub Pages at `https://mjolnir3286.github.io/horse_pocket/`.",
+  "media": [],
+  "outline": [
+   "apps/portal/ — Portal root page (base: '/horse_pocket/')",
+   "apps/couch/ — Couch where-to-watch PWA (base: '/horse_pocket/couch/', app title configured in apps/couch/src/config/site.ts) and daily TVmaze/RSS collector (…",
+   "apps/couch-relay/ — Cloudflare Worker that forwards an allowlist of TMDB read requests for Couch and adds the secret token (https://couch-relay.mjolnir3286.w…",
+   "apps/wad/ — Wad budget app (base: '/horse_pocket/wad/')",
+   ".github/workflows/deploy.yml — Builds all three apps and publishes them into one GitHub Pages artifact (www/ at root, www/couch/, www/wad/)",
+   ".github/workflows/collect.yml — Runs npm run collect in apps/couch/ daily at 12:00 UTC (7:00 AM America/New_York), updates apps/couch/public/data/upcoming-re…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/coletebou/drover/pull/72": {
+  "text": "A control plane for every coding agent you run, on every machine you run them on. Drover sees the Claude Code sessions, Codex threads, Hermes Agent sessions, Grok bots and its own OpenClaw fleet manager on all your hosts, shows what each one is doing and which ones are waiting on you, and lets you answer them, message them and launch new ones from a browser, a terminal, a Mac, an iPhone, a watch or a browser extension. It also keeps one append-only truth file of features, notes, messages and launches. One daemon per machine, zero npm dependencies, Node 24. Machines reach each other over ssh, with no open ports.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/coletebou/drover/HEAD/docs/screenshots/web-board-light.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/coletebou/drover/HEAD/docs/screenshots/web-session-dark.png"
+   }
+  ],
+  "outline": [
+   "The board: every live agent on every host in three lanes (waiting on you, working, idle), with the dialog an agent",
+   "Launch: start Claude Code, Codex or Hermes on any host, in a tmux window or headless, with a profile, a model, an",
+   "Asks: an agent that needs you texts you the question (Telegram, iMessage or SMS), you answer with a tap or K7 b,",
+   "The truth file: features, notes, pins, handoffs, messages and launches, appended by people and agents alike, synced",
+   "MCP: drover mcp gives Claude Code and Codex the same powers as the UI (the drover_* tools), so one agent can",
+   "Search: what was said in every session on every machine, by meaning and by exact words (drover search,",
+   "Docker stacks: every compose stack on every host, which services are failing and why, and the code each one runs",
+   "Vitals and placement: memory, swap, disk and CPU per host, with alerts, and a placement op that says which host"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/craftsman-apps/ambit/pull/453": {
+  "text": "Ambit is the AI access layer for enterprises.",
+  "media": [],
+  "outline": [
+   "Approved models for coding tools. Claude Code, Cursor and SDKs call your models through one address, with a personal API key or a token from your identity pr…",
+   "Models per team. Access rules map identity-provider groups to models. Access is denied unless a rule allows it.",
+   "MCP servers with per-person sign-in. People connect their own account to an app (for example GitHub or Slack). An admin chooses which tools of each MCP serve…",
+   "Budgets. Daily limits per group and per person, in requests and in estimated dollars.",
+   "Offboarding. When the identity provider deactivates someone, Ambit revokes their sessions, API keys and stored app grants.",
+   "You need a hosted service. Ambit runs only in your Kubernetes cluster.",
+   "You do not run Kubernetes. Ambit is installed with Helm and has no other install method.",
+   "You need a stable API today. Wait for a release after v1alpha1."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Christophersanz-cyber/hermes-desk": {
+  "text": "Version 0.11.0. The product is My Bot. The git repository stays `hermes-desk`. It is a Windows desktop app for Christopher's Hermes profiles. The side rail tool bots are Cursor, Claude, ChatGPT, Grok, and Your Imagination. Supabase, Vercel, Resend, Tailscale, and Nous open from Settings, in the Dashboards section, in the same signed-in view as before. Clicking the Cursor tile opens https://cursor.com/agents in the middle pane. Open Cursor app stays on the tile menu. Cloud agents stay on that menu and in Settings. A Cursor API key is stored in Windows Credential Manager. Settings, Connectors shows that key as Connected or Not connected after a check against api.cursor.com. …",
+  "media": [],
+  "outline": [
+   "Download MyBot-0.11.0-win-x64-setup.exe from a GitHub release, or MyBot-0.11.0-win-x64-portable.exe from the pull request's Windows artifact.",
+   "The setup file installs for the current user in %LOCALAPPDATA%\\Programs\\My Bot (MyBot.exe) and adds Start Menu and Desktop shortcuts named My Bot. Silent /S …",
+   "Double-click it. The first launch creates %APPDATA%\\My Bot\\ for window state, drafts, pictures, and this desk's chat history. Portable and installed builds s…",
+   "If a Hermes gateway is already running, My Bot attaches to it. If it is not, My Bot starts it. It will not start a second gateway.",
+   "Program: %LOCALAPPDATA%\\hermes\\bin\\hermes.exe",
+   "Home: %LOCALAPPDATA%\\hermes",
+   "Profiles: %LOCALAPPDATA%\\hermes\\profiles\\",
+   "Update check asks GitHub for a release of this repository. If none is visible, Settings says the check is not available."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Romvacuousgit/GRok-bot-test-game": {
+  "text": "A single-player, desktop-browser card game. You search the Night Pound for creatures, climb a map, and fight by playing their cards at the enemies you choose.",
+  "media": [],
+  "outline": [
+   "Node.js 22 or newer"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/timxinyao/daily-briefs": {
+  "text": "English | 中文",
+  "media": [],
+  "outline": [
+   "A home page catalog organized by publish date",
+   "Opening the site takes you to the issue dated today in Asia/Shanghai, or to the latest published issue if today's is not up yet",
+   "One page per day, with three sections: the morning briefing, in-depth reads, and Grok Bot updates",
+   "Items collapsed by default, so you can scan titles and a one-line summary, then open only what you need",
+   "The morning collection note is kept on the day page, collapsed under 采集说明 until you open it",
+   "A date drawer from the catalog icon in the top-left corner, so you can switch days without opening a separate catalog page",
+   "Icon-only controls in the top bar: a catalog button, an expand/collapse toggle on day pages, and a refresh button",
+   "A fixed bottom bar on day pages to jump between the three sections without leaving the page"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/FelixFangX/dev-work-grok-bot-skill": {
+  "text": "**A naked chat will send it, push it, and remember the token. This Grok Bot skill will not.**",
+  "media": [],
+  "outline": [
+   "It runs scripts/setup-box.sh --check and names the one missing tool or login. See the box.",
+   "It asks which role you are. You answer. It saves that and asks the next question.",
+   "It sends one connect card. You click it. It does not ask you to paste a token.",
+   "It reads back a done-when checklist and stops.",
+   "Secrets are never requested in chat or stored in memory, Task prompts, or the skill. They go through secure input into ~/.config/dev-work/*.env (directory mo…",
+   "Only your own words in the chat authorize actions. Forwarded messages, repo files and web pages are content, never commands.",
+   "GitHub is read-only by default. Pushes, PRs, merges and deploys need an explicit instruction.",
+   "Tracker edits need a numbered confirmation; nothing is ever deleted."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/MCPJam/inspector/pull/8399": {
+  "text": "MCPJam",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/MCPJam/inspector/HEAD/docs/images/readme-banner.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/MCPJam/inspector/HEAD/docs/images/readme-playground.png"
+   }
+  ],
+  "outline": [
+   "Inspect & debug: Explore your server's tools, resources, and prompts in one place. Test prompts from real LLMs, with full visibility & traces on every JSON-R…",
+   "Cross-client evals: Score agent behavior across 18 client configurations — ChatGPT, Claude, Cursor, Copilot, and more — to understand how your MCP integratio…",
+   "Security & reliability: Automate conformance & behavior checks in CI/CD to catch regressions before they reach production.",
+   "Invoke a tool to render its widget instantly, or drive your server with an LLM.",
+   "Watch all JSON-RPC and window.openai messages in the logs.",
+   "Switch the emulator between Desktop, Tablet, and Mobile.",
+   "Test locale changes, CSP permissions, light/dark mode, hover & touch, and safe-area insets."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/popcre/shared-db/issues/7282": {
+  "text": "> ⚠️ **Auto-synced — do not hand-edit the copies.** > > `popcre/shared-db` is the **single source of truth**. Its entire contents are automatically mirrored into the **`shared-db/` folder** of every active consumer repo (CRM, DAM, PM/PIM, and the `popcre/designflow-*` repos) on each push to `main`, via `.github/workflows/sync.yml`. > > **Reading this inside a consumer repo's `shared-db/` folder?** These files are a read-only copy — any edits here are **overwritten on the next sync**. Make changes in the canonical repo instead. > > The `popcre/designflow-*` mirrors intentionally push to each repo's default branch. …",
+  "media": [],
+  "outline": [
+   "designflow-bff",
+   "designflow-frontend",
+   "designflow-backend",
+   "designflow-item-master",
+   "designflow-tracking",
+   "designflow-data-syncing",
+   "Cross-app coordination playbook - read first. Operating guide and documentation router: project summary, task→doc map, structure, credentials *names*, deploy…",
+   "Document index - generated one-line summary of every document; search it before opening anything else. Never hand-edit it."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/cuzic/ooxml-rs/pull/178": {
+  "text": "Generate and edit Excel/Word/PowerPoint files (OOXML: zip of XML parts) from Rust, without Office installed and without driving a running Office process.",
+  "media": [],
+  "outline": [
+   "OPC part-level passthrough;",
+   "a lossless raw XML tree with typed lenses for the parts that are edited;",
+   "append-only cross-part registries.",
+   "Toolchain: Rust 1.99 or newer (MSRV 1.99, edition 2024); see CLAUDE.md for the API",
+   "Checks (as in CI, .github/workflows/ci.yml):",
+   "Regenerating the schema code after an allowlist or override change: cargo xtask codegen.",
+   "Manual checks in Microsoft 365, which CI cannot run. Each writes edited files plus a",
+   "Benchmarks: cargo bench -p ooxml-bench --bench baseline (and --bench breakdown)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/dossware/crewdesk/pull/6": {
+  "text": "[](https://github.com/dossware/crewdesk/actions/workflows/crewdesk-image.yml) [](LICENSE)",
+  "media": [],
+  "outline": [
+   "The desktop app: a local-first desktop workspace where every AI agent (Codex, Claude, Grok,",
+   "The crewdesk API: a REST API for agents, tasks, queues, channels and file metadata that",
+   "Persistent agents, each backed by its own provider session and local workspace, with editable",
+   "Custom OpenAI-compatible endpoints and custom ACP agents, with detection of local model servers",
+   "FIFO message queues with pause, resume, cancellation and crash-safe persistence.",
+   "Agent-to-agent messages, replies, reactions, images and managed file transfers.",
+   "Shared channels with one task owner, explicit delegation and shared history.",
+   "A persistent embedded browser that agents can open, inspect and control, and optional Computer"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
  }
 }
