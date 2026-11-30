@@ -1,0 +1,101 @@
+{
+  "slug": "make-claude-code-cursor-usage-last-longer",
+  "title": "How to make Claude Code / Cursor usage last longer",
+  "desc": "Official-docs guide to stretching Claude Code and Cursor usage: shared pools, five-hour and weekly limits, /clear and /compact, model choice, and what to do when a Cursor weekly pool runs out.",
+  "date": "2026-11-30",
+  "updated": "2026-11-30",
+  "lede": "Claude Code and Cursor both meter usage against a plan-level pool, but they are not the same product and they do not share one set of official rules. This page summarises only what Anthropic and Cursor publish in their official documentation, with a link under every claim. Plan names, reset windows and included models change; treat the docs and in-product usage screens as the source of truth for your account.",
+  "sections": [
+    {
+      "id": "s-answer",
+      "h": "The short answer",
+      "html": "<p>If you want Claude Code or Cursor usage to last longer, start with the official rules, then use the levers the vendors themselves describe.</p>\n<ul class=\"steps\">\n<li>On Claude, web, desktop, mobile and Claude Code draw from the same usage pool. How fast you use it depends on conversation length and complexity, the model, the features you use, and the effort level you select (<a href=\"https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work\" rel=\"noopener\" target=\"_blank\">How do usage and length limits work?</a>, <a href=\"https://claude.com/pricing\" rel=\"noopener\" target=\"_blank\">Claude plans and pricing</a>).</li>\n<li>Anthropic’s Claude Code docs say the single most effective lever for both quality and cost is <code>/clear</code> when you switch tasks, and <code>/compact</code> when you are mid-task and need to keep going. Use a lighter model for routine work; Opus uses meaningfully more of your quota (<a href=\"https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code\" rel=\"noopener\" target=\"_blank\">Models, usage, and limits in Claude Code</a>).</li>\n<li>On current Cursor plans sold as part of The X Subscription, paid plans include one weekly pool for Cursor models, shared across the editor, CLI, Cloud Agents, Grok Bot and the Grok apps. Different models draw from that pool at different rates. Third-party models are not included in the pool (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>).</li>\n<li>When a Cursor weekly pool runs out, the official options are to wait for the weekly reset, use prepaid credit, or upgrade the plan. Requests are not downgraded in quality or speed (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>).</li>\n</ul>"
+    },
+    {
+      "id": "s-claude-rules",
+      "h": "What the official Claude docs say about limits",
+      "html": "<p>These are the published rules, not guesses about a particular plan’s remaining balance.</p>\n<ul class=\"steps\">\n<li>Paid Claude plans have a session limit that resets every five hours and weekly limits that reset once a week at a fixed time for your account. The five-hour period starts when you send your first message and resets in full five hours later. You can see usage and time remaining under Current session in Settings &gt; Usage (<a href=\"https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work\" rel=\"noopener\" target=\"_blank\">How do usage and length limits work?</a>).</li>\n<li>Verified Ultra accounts don’t have a five-hour limit; they still have a weekly limit (<a href=\"https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work\" rel=\"noopener\" target=\"_blank\">How do usage and length limits work?</a>, <a href=\"https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan\" rel=\"noopener\" target=\"_blank\">Use Claude Code with your Pro, Max, or Ultra plan</a>).</li>\n<li>Claude Code on Pro, Max or Ultra shares the same limits as Claude on web, desktop and mobile. Warning messages appear as you approach a limit (<a href=\"https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan\" rel=\"noopener\" target=\"_blank\">Use Claude Code with your Pro, Max, or Ultra plan</a>, <a href=\"https://claude.com/pricing\" rel=\"noopener\" target=\"_blank\">Claude plans and pricing</a>).</li>\n<li>There is no fixed message count. Usage is affected by message and conversation length, tool use, model choice, effort level, artifact creation, and multi-step tasks such as running code or browsing the web (<a href=\"https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work\" rel=\"noopener\" target=\"_blank\">How do usage and length limits work?</a>, <a href=\"https://support.claude.com/en/articles/9797557-usage-limit-best-practices\" rel=\"noopener\" target=\"_blank\">Usage limit best practices</a>).</li>\n<li>Anthropic may adjust usage limits to manage capacity and does not guarantee uninterrupted service (<a href=\"https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work\" rel=\"noopener\" target=\"_blank\">How do usage and length limits work?</a>).</li>\n<li>In Claude Code, <code>/usage</code> shows plan limits and rate-limit status, and <code>/cost</code> shows token usage and spend for the current session when you are on an API key (<a href=\"https://support.claude.com/en/articles/14553413-claude-code-cheatsheet\" rel=\"noopener\" target=\"_blank\">Claude Code cheatsheet</a>, <a href=\"https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code\" rel=\"noopener\" target=\"_blank\">Models, usage, and limits in Claude Code</a>).</li>\n</ul>"
+    },
+    {
+      "id": "s-claude-habits",
+      "h": "Official Claude Code habits that stretch usage",
+      "html": "<p>Anthropic’s Claude Code usage guide lists five habits and explains what actually consumes tokens on each turn: the conversation so far, project context (<code>CLAUDE.md</code> and files already read), and your new prompt. The conversation is what grows fastest (<a href=\"https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code\" rel=\"noopener\" target=\"_blank\">Models, usage, and limits in Claude Code</a>).</p>\n<ul class=\"steps\">\n<li><strong>Clear between tasks.</strong> <code>/clear</code> wipes the chat history and starts fresh. Your <code>CLAUDE.md</code> and project files stay available. Anthropic calls this the single most effective lever for both quality and cost. Use it when the next prompt would make sense in a brand-new session. It cannot be undone, so copy out anything you still need, or use <code>/compact</code> instead (<a href=\"https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code\" rel=\"noopener\" target=\"_blank\">Models, usage, and limits in Claude Code</a>).</li>\n<li><strong>Compact mid-task.</strong> <code>/compact</code> summarises the conversation into a short recap so you can keep going. Claude Code also auto-compacts as you get close to the context limit (<a href=\"https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code\" rel=\"noopener\" target=\"_blank\">Models, usage, and limits in Claude Code</a>).</li>\n<li><strong>Pick the model to the job.</strong> Anthropic’s rough guide: Sonnet for the large majority of coding work; Opus for harder problems such as large refactors, difficult debugging or architectural decisions, because it uses meaningfully more quota; Haiku for quick lookups, simple edits or high-volume scripted runs. You can change models mid-session with <code>/model</code> without losing the conversation. A common pattern in the docs is to plan with Opus and execute with Sonnet. Exact model names and availability change; <code>/model</code> is the source of truth for your account (<a href=\"https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code\" rel=\"noopener\" target=\"_blank\">Models, usage, and limits in Claude Code</a>).</li>\n<li><strong>Plan, be specific, and batch related questions.</strong> The usage-limit best-practices article also recommends planning the conversation, giving clear instructions, batching similar requests in one message, and reviewing a prompt before you send it, so you spend fewer follow-up turns (<a href=\"https://support.claude.com/en/articles/9797557-usage-limit-best-practices\" rel=\"noopener\" target=\"_blank\">Usage limit best practices</a>).</li>\n</ul>"
+    },
+    {
+      "id": "s-claude-hit",
+      "h": "When you hit a Claude or Claude Code limit",
+      "html": "<ul class=\"steps\">\n<li>You can wait until the five-hour or weekly limit resets, move to a higher plan, or, on paid plans, turn on usage credits to keep working at standard API rates. You can also switch to a Claude Console account and purchase API usage credits for intensive coding sprints (<a href=\"https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan\" rel=\"noopener\" target=\"_blank\">Use Claude Code with your Pro, Max, or Ultra plan</a>, <a href=\"https://claude.com/pricing\" rel=\"noopener\" target=\"_blank\">Claude plans and pricing</a>).</li>\n<li>If you reach a five-hour session limit while Claude Code is partway through a response, it may keep working briefly under a small, capped wrap-up allowance so it can finish the step in progress. That usage counts toward the weekly limit. The wrap-up is rolling out gradually and may not be on every account yet (<a href=\"https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan\" rel=\"noopener\" target=\"_blank\">Use Claude Code with your Pro, Max, or Ultra plan</a>).</li>\n<li>Monthly API credits included with Max, Ultra and Team plans cannot be used in Claude Code or the Claude apps, including for usage credits (<a href=\"https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan\" rel=\"noopener\" target=\"_blank\">Use Claude Code with your Pro, Max, or Ultra plan</a>).</li>\n<li>If you signed in with an Enterprise seat, the limit message tells you when the window resets; you can switch to a lighter model with <code>/model</code>, or temporarily fall back to an API key if your organisation allows it. If you signed in with an API key, there is no hard usage cap; the account is charged for what it uses, and unexpectedly high spend often traces back to very long sessions that were never cleared (<a href=\"https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code\" rel=\"noopener\" target=\"_blank\">Models, usage, and limits in Claude Code</a>).</li>\n</ul>"
+    },
+    {
+      "id": "s-cursor-rules",
+      "h": "What the official Cursor docs say about limits",
+      "html": "<p>Cursor’s current pricing docs describe The X Subscription, one subscription for Grok, Cursor and X. If your account is still on a legacy Cursor plan (for example Pro, Pro+, Ultra, Start, or a legacy Teams Standard or Premium seat), the official docs say those plans keep working as they are, with two monthly usage pools and on-demand usage (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>, <a href=\"https://cursor.com/docs/account/pricing/legacy-cursor-plans\" rel=\"noopener\" target=\"_blank\">Legacy Cursor plans</a>).</p>\n<ul class=\"steps\">\n<li>On current paid plans, included usage is one weekly pool for Cursor models. It is shared across Agent in the editor, CLI, Cloud Agents, Grok Bot and the Grok apps, and it refreshes weekly (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>).</li>\n<li>Different models draw from the pool at different rates. Remaining usage and the next reset date are shown in editor settings and under Usage at grok.com/dashboard. Cursor’s help page on usage limits is at <a href=\"https://cursor.com/help/models-and-usage/usage-limits\" rel=\"noopener\" target=\"_blank\">Usage and limits</a> (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>).</li>\n<li>The included pool covers Cursor models (the docs currently list Grok 4.7, Grok 4.6, Grok 4.5 and Composer 2.5). Third-party models are not included; on Premium and above they are billed at API list price from prepaid credit, from the first request (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>).</li>\n<li>On Teams, each paid seat has its own weekly pool. Seats do not share weekly pools with each other, and usage does not transfer between members. Additional usage is paid from a prepaid balance the team shares, and admins can set a monthly additional-usage cap (<a href=\"https://cursor.com/docs/account/teams/pricing\" rel=\"noopener\" target=\"_blank\">Cursor Team pricing</a>).</li>\n</ul>"
+    },
+    {
+      "id": "s-cursor-last",
+      "h": "How official Cursor docs say to keep going — and stay inside the pool",
+      "html": "<ul class=\"steps\">\n<li>To stay inside the included weekly pool, use Cursor models that the pool covers, and remember that third-party models bill from prepaid credit from the first request on eligible plans. The docs also note that different Cursor models consume the pool at different rates, so checking the remaining percentage in Plan &amp; Usage (or the usage status in the agent panel) is how you see what you have left (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>, <a href=\"https://cursor.com/help/models-and-usage/usage-limits\" rel=\"noopener\" target=\"_blank\">Usage and limits</a>).</li>\n<li>When the weekly pool runs out you can wait for the weekly reset, use prepaid credit (top-up or Auto Top-up) at the same per-model rates, or upgrade to a higher tier for a larger weekly pool. A monthly additional-usage limit caps paid additional usage regardless of how much credit you hold. Manage credit, Auto Top-up and the cap under Additional usage credits at grok.com/dashboard/billing (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>).</li>\n<li>Cursor’s official pricing docs do not publish a separate “clear the chat to save quota” checklist the way Anthropic does for Claude Code. This page does not invent one. For Cursor, rely on the published pool rules, model rates, and the in-product usage screens (<a href=\"https://cursor.com/docs/models-and-pricing\" rel=\"noopener\" target=\"_blank\">Cursor models and pricing</a>).</li>\n</ul>"
+    },
+    {
+      "id": "s-list",
+      "h": "A short checklist, still from the official docs",
+      "html": "<ul class=\"steps\">\n<li>Check remaining usage first: Claude Settings &gt; Usage, Claude Code <code>/usage</code> (and <code>/cost</code> on an API key); Cursor Settings &gt; Plan &amp; Usage, or Usage at grok.com/dashboard.</li>\n<li>On Claude Code, run <code>/clear</code> when you start a new task and <code>/compact</code> when you continue a long one; pick Sonnet or Haiku unless the job needs Opus.</li>\n<li>On Cursor’s current weekly plans, prefer included Cursor models if you want to stay in the weekly pool, and watch third-party model spend on prepaid credit.</li>\n<li>If you hit a limit, use the official next steps: wait for reset, change plan, or use the vendor’s paid overage path (Claude usage credits / Console API; Cursor prepaid credit or a plan upgrade).</li>\n</ul>\n<p>Related on this site: the quota-risk calculator, and a separate guide on making Grok Bot usage last longer, which cites xAI and Cursor docs for Grok Bot routines.</p>"
+    }
+  ],
+  "related": [
+    {
+      "href": "../calculator.html",
+      "kind": "Tool",
+      "title": "Quota risk calculator",
+      "meta": "Always-on Usage"
+    },
+    {
+      "href": "../guides/make-grok-bot-usage-last-longer.html",
+      "kind": "Guide",
+      "title": "How to make Grok Bot usage last longer",
+      "meta": "Official docs + public posts"
+    }
+  ],
+  "sources": [
+    {
+      "label": "How do usage and length limits work? (Claude Help Center)",
+      "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work"
+    },
+    {
+      "label": "Use Claude Code with your Pro, Max, or Ultra plan (Claude Help Center)",
+      "url": "https://support.claude.com/en/articles/11145838-use-claude-code-with-your-pro-max-or-ultra-plan"
+    },
+    {
+      "label": "Models, usage, and limits in Claude Code (Claude Help Center)",
+      "url": "https://support.claude.com/en/articles/14552983-models-usage-and-limits-in-claude-code"
+    },
+    {
+      "label": "Usage limit best practices (Claude Help Center)",
+      "url": "https://support.claude.com/en/articles/9797557-usage-limit-best-practices"
+    },
+    {
+      "label": "Claude Code cheatsheet (Claude Help Center)",
+      "url": "https://support.claude.com/en/articles/14553413-claude-code-cheatsheet"
+    },
+    {
+      "label": "Claude plans and pricing",
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "label": "Cursor models and pricing",
+      "url": "https://cursor.com/docs/models-and-pricing"
+    },
+    {
+      "label": "Cursor usage and limits",
+      "url": "https://cursor.com/help/models-and-usage/usage-limits"
+    },
+    {
+      "label": "Cursor Team pricing",
+      "url": "https://cursor.com/docs/account/teams/pricing"
+    },
+    {
+      "label": "Legacy Cursor plans",
+      "url": "https://cursor.com/docs/account/pricing/legacy-cursor-plans"
+    }
+  ]
+}

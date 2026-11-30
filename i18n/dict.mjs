@@ -265,3 +265,10 @@ Object.assign(D,{
 Object.assign(D,{
 "从这些公开案例接着看，点开即可复制或订阅。":["從這些公開案例接著看，點開即可複製或訂閱。","Continue with these public cases — open one to copy or subscribe.","これらの公開事例を続けてどうぞ。開くとコピーや購読ができます。","이 공개 사례부터 이어서 보세요. 열면 복사하거나 구독할 수 있습니다.","Teruskan dengan kes awam ini — buka untuk salin atau langgan.","Tiếp tục với các case công khai này — mở ra để sao chép hoặc đăng ký.","Poursuivez avec ces cas publics — ouvrez-en un pour copier ou vous abonner.","Sigue con estos casos públicos: ábrelo para copiar o suscribirte.","Weiter mit diesen öffentlichen Fällen — öffnen zum Kopieren oder Abonnieren."]
 });
+
+Object.assign(D,{
+"如何让 Claude Code / Cursor 额度用得更久":["如何讓 Claude Code / Cursor 額度用得更久","How to make Claude Code / Cursor usage last longer","Claude Code / Cursor の使用量を長持ちさせる方法","Claude Code / Cursor 사용량을 더 오래 쓰는 방법","Cara menjadikan penggunaan Claude Code / Cursor lebih tahan lama","Cách dùng hạn mức Claude Code / Cursor được lâu hơn","Comment faire durer l’usage de Claude Code et de Cursor plus longtemps","Cómo hacer que el uso de Claude Code / Cursor dure más","So lässt sich die Nutzung von Claude Code und Cursor strecken"],
+"如何让 Grok Bot 的用量撑得更久":["如何讓 Grok Bot 的用量撐得更久","How to make Grok Bot usage last longer","Grok Bot の使用量を長持ちさせる方法","Grok Bot 사용량을 더 오래 쓰는 방법","Cara menjadikan penggunaan Grok Bot tahan lebih lama","Cách để mức sử dụng Grok Bot dùng được lâu hơn","Comment faire durer plus longtemps votre usage de Grok Bot","Cómo hacer que el uso de Grok Bot dure más","So hält Ihr Grok-Bot-Kontingent länger"],
+"。另见官方文档整理：":["。另見官方文件整理：",". Also see these official-docs guides: ","。公式ドキュメントのまとめも参照：",". 공식 문서 정리도 참고하세요: ",". Lihat juga rumusan dokumentasi rasmi ini: ",". Xem thêm các hướng dẫn từ tài liệu chính thức: ",". Voir aussi ces synthèses de documentation officielle : ",". Véase también estas síntesis de documentación oficial: ",". Siehe auch diese Zusammenfassungen der offiziellen Dokumentation: "],
+" 与 ":[" 與 "," and "," と "," 및 "," dan "," và "," et "," y "," und "]
+});
