@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (2979 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3004 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-11-29T23:43:00.513Z
+- Last updated: 2026-11-30T04:27:15.834Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,96 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### Why do you always forget? Dissociate memories, Skill and working papers.
+- URL: https://usage.incidental.site/cases/devto-5147887.html
+- Type: field-case · Product: grok-bot · Author: yingjin_wang_a6680dfa024d · Source: https://dev.to/yingjin_wang_a6680dfa024d/grok-bot-wei-shi-yao-zong-wang-ji-ba-ji-yi-skill-he-gong-zuo-wen-jian-fen-qing-chu-32cp · Date: 2026-11-30
+- Summary: Why do you always forget? The memory, the Skill, and the working paper make clear what the B2 memory, the Skill and the working paper do, and why it "forgets." Who is this?
+
+### [Bug]: Agent created on Windows runs as Mac agent
+- URL: https://usage.incidental.site/cases/gh-github-com-nightly-labs-openbot-issues-19739.html
+- Type: field-case · Product: grok-bot · Author: openbotgit[bot] · Source: https://github.com/nightly-labs/openbot/issues/19739 · Date: 2026-11-30
+- Summary: [Bug]: Agent created on Windows runs as Mac agent ### Platform macOS ### Installation source Other ### OpenBot version 0.81.2 ### Operating system and hardware macOS 26.7.3 (arm64) ### Agent runs on Desktop app ### Seen in Desktop app ### Providers Cursor ### Provider CLI version 2026.11.22-e9042b2 ### Model default[] ### Reasoning effort medium ### Area Agents and providers ### Severity Works, bu
+
+### Add receipt for 2026-11-29 Grok Bot paper skills pack
+- URL: https://usage.incidental.site/cases/gh-github-com-jameswilsonotr-ship-it-sovereign-skills-archive-p.html
+- Type: field-case · Product: grok-bot · Author: jameswilsonotr-ship-it · Source: https://github.com/jameswilsonotr-ship-it/sovereign-skills-archive/pull/428 · Date: 2026-11-30
+- Summary: Add receipt for 2026-11-29 Grok Bot paper skills pack Receipt-only update for the Grok Bot paper skills pack added to the private skills vault on 2026-11-29. - Adds `snapshots/2026-11-29/GROKBOT_PACK_RECEIPT.md` (Drive folder id `15vbJTHG3ksKSlFd0wpqnvLPSSJcLnTeG`, 34 files, pack manifest sha256 `ab9fdfcd7e008862546758e16e399c2b2d968237dbd0abe6f7f9d4a4b3fa565a`, vault merge commit `e4e421c1bca69b9
+
+### Rename marker files to .t3-callback and .t3-status (old names still work)
+- URL: https://usage.incidental.site/cases/gh-github-com-doubledipcode-grokbot-t3-bridge-pull-14.html
+- Type: field-case · Product: grok-bot · Author: DoubleDipCode · Source: https://github.com/DoubleDipCode/grokbot-t3-bridge/pull/14 · Date: 2026-11-30
+- Summary: Rename marker files to .t3-callback and .t3-status (old names still work) Neutral marker names instead of "grokbot" (BOA-7050). - `.grokbot` → `.t3-callback`, `.grokbot-status` → `.t3-status`.
+
+### Isolate Deployment CLI Silo test overrides by async flow (#2155 Slice K)
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-pull-2223.html
+- Type: field-case · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2223 · Date: 2026-11-30
+- Summary: Isolate Deployment CLI Silo test overrides by async flow (#2155 Slice K) ## Summary - Scope `SiloCommands.ClientFactory`, `SiloCommands.DockerFactory`, and `SiloDataRootExclusivity` mount-reader test overrides to `AsyncLocal<T>` execution contexts so sibling async test flows cannot bleed into each other, while preserving existing defaults when cleared (`src/HVO.SkyMonitor.Deployment.Cli/SiloComman
+
+### test(deployment): harden Silo fixture and refusal coverage (#2155 Slice E)
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-pull-2222.html
+- Type: guide · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2222 · Date: 2026-11-30
+- Summary: test(deployment): harden Silo fixture and refusal coverage (#2155 Slice E) ## Summary Implements `#2155` Slice E (`#381` Slice 2 L1–L4 follow-ups) across `HVO.SkyMonitor.Deployment.Cli.Tests`: - **Distinctive mount identity (`SiloHarness.cs`):** Uses distinct synthetic mount identifiers in the Silo test harness to prevent accidental mount-equality masking. - **Bundle-independent refusal coverage (
+
+### Add CI check and commit-msg hook against AI attribution
+- URL: https://usage.incidental.site/cases/gh-github-com-kroevasuperadmin-grokbot-bridge-pull-1.html
+- Type: field-case · Product: grok-bot · Author: devin-ai-integration[bot] · Source: https://github.com/kroevasuperadmin/grokbot-bridge/pull/1 · Date: 2026-11-30
+- Summary: Add CI check and commit-msg hook against AI attribution ## Summary Blocks AI attribution in commits going forward. History is not rewritten.
+
+### Dependabot on actions.lock on the working scripts of the active accompaniment.
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-pull-889.html
+- Type: field-case · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/pull/889 · Date: 2026-11-30
+- Summary: Dependabot on actions.lock on the working scripts of the active accompaniment. ## Dependabot `.github/workflows/actions.lock` GitHub Dependabot onboard workflow step-level action Dependabot PR lockfile entry onboard workflow action onboard reusable workflow caller `gh actions-lock` Closes #847 ## - `docs/resear
+
+### docs: lead README with local mailbox contrast over API wrappers
+- URL: https://usage.incidental.site/cases/gh-github-com-lazy9sascha-p-999k-pull-35.html
+- Type: field-case · Product: grok-bot · Author: lazy9sascha · Source: https://github.com/lazy9sascha/p-999k/pull/35 · Date: 2026-11-30
+- Summary: docs: lead README with local mailbox contrast over API wrappers ## Summary - Sharpen the `README.md` opening to lead with P-999K's real differentiator: a local SQLite mailbox into the agents you already run (Dot, Muse, GrokBot, Cue, Instinct, and A2A agents) rather than a stateless API wrapper. ## Verification - `cargo test --locked --test release_consistency` (4/4 passed)
+
+### Crew: add Google Antigravity as a fifth agent
+- URL: https://usage.incidental.site/cases/gh-github-com-cmat-dev-obsidian-second-brain-pull-13.html
+- Type: guide · Product: grok-bot · Author: cmat-dev · Source: https://github.com/cmat-dev/obsidian-second-brain/pull/13 · Date: 2026-11-30
+- Summary: Crew: add Google Antigravity as a fifth agent Adds `antigravity` as a Crew agent, alongside claude, codex, cursor and grokbot. ## How it maps to Antigravity Every detail below comes from Google's docs ([Hooks](https://antigravity.google/docs/hooks/), [Rules](https://antigravity.google/docs/rules/), [Customization discovery](https://antigravity.google/docs/customization-discovery/)): | | Antigravit
+
+### docs: document the optional serve --tick-ms flag in the README quickstart
+- URL: https://usage.incidental.site/cases/gh-github-com-david-engelmann-simraft-kv-pull-50.html
+- Type: field-case · Product: grok-bot · Author: david-engelmann · Source: https://github.com/david-engelmann/simraft-kv/pull/50 · Date: 2026-11-30
+- Summary: docs: document the optional serve --tick-ms flag in the README quickstart Documents the optional `simraft-node serve --tick-ms` flag (default 50) in the README's three-node localhost quickstart, and adds the real output of the client calls. README.md only, 10 added lines.
+
+### UI redesign into production: testing's PRs #80–#86, with #79 kept
+- URL: https://usage.incidental.site/cases/gh-github-com-ensemblework-ensemble-node-pull-87.html
+- Type: field-case · Product: grok-bot · Author: Akash82228 · Source: https://github.com/ensemblework/ensemble-node/pull/87 · Date: 2026-11-30
+- Summary: UI redesign into production: testing's PRs #80–#86, with #79 kept Brings the Node UI redesign from `testing` (PRs #80–#86, `f6ad56e`..`3fb8fc4`) into production `main`, with one small fix and the docs that go with it. ## How it merged `testing` was branched from `main` after #79 (`386907c` is the merge base), so `git merge --no-ff origin/testing` had **no conflicts**.
+
+### Let an owner purge a note's earlier versions, or take a phrase out of it and its
+- URL: https://usage.incidental.site/cases/gh-github-com-supa-media-context-pull-4879.html
+- Type: field-case · Product: grok-bot · Author: lilseyi · Source: https://github.com/Supa-Media/context/pull/4879 · Date: 2026-11-30
+- Summary: Let an owner purge a note's earlier versions, or take a phrase out of it and its history <!-- claude-projects-attribution: {"github_login":"lilseyi"} --> _Requested by **Dev** · [project thread](https://claude.ai/code/project/chan_01K1s77YQdwQQjwo6bB43U6x?thread=cmsg_01K1s77YQdwQQjwo6bB43U6xV9s1DdU28wAe9PKgk9KnKQ)_ Follows: none ## Why A team note quoted someone's personal details. The words were
+
+### feat(search): index OpenClaw sessions and Grok bot status reports
+- URL: https://usage.incidental.site/cases/gh-github-com-coletebou-drover-pull-72.html
+- Type: field-case · Product: grok-bot · Author: coletebou · Source: https://github.com/coletebou/drover/pull/72 · Date: 2026-11-30
+- Summary: feat(search): index OpenClaw sessions and Grok bot status reports ## Summary OpenClaw agents keep their sessions in SQLite, so nothing they said showed up in `drover search`. This adds a search kind, `openclaw`, and indexes Grok bot status check-ins.
+
+### Use the new tagline: the enterprise control proxy for AI agents
+- URL: https://usage.incidental.site/cases/gh-github-com-craftsman-apps-ambit-pull-453.html
+- Type: field-case · Product: grok-bot · Author: pueding · Source: https://github.com/craftsman-apps/ambit/pull/453 · Date: 2026-11-30
+- Summary: Use the new tagline: the enterprise control proxy for AI agents Replaces the old tagline (AI access layer) in the README, docs home, website, social image, Helm chart, npm, Homebrew, Scoop and winget descriptions. Adds a README first paragraph that was checked against docs/agents.md and docs/front-door.md.
+
+### Review finding: popcre/shared-db#7280 CPT→HTS link: sandbox reissue + production
+- URL: https://usage.incidental.site/cases/gh-github-com-popcre-shared-db-issues-7282.html
+- Type: field-case · Product: meta-muse · Author: github-actions[bot] · Source: https://github.com/popcre/shared-db/issues/7282 · Date: 2026-11-30
+- Summary: Review finding: popcre/shared-db#7280 CPT→HTS link: sandbox reissue + production backend grants (#7272) PR: https://github.com/popcre/shared-db/pull/7280 Head SHA: `984eec8525baa8fb582b714569ed9b18e0ded035` Reviewer: muse-meta ## Findings Findings: - `supabase/migrations/20261225152606_hts_rag_cpt_hts_link_prod_backend_grants.sql:31-38` — `CREATE POLICY backend_all ... FOR ALL` permits DELETE at t
+
+### [fix] C3a follow-up: content-write seqs + per-seed style walks (PR #175 round 5
+- URL: https://usage.incidental.site/cases/gh-github-com-cuzic-ooxml-rs-pull-178.html
+- Type: field-case · Product: meta-muse · Author: cuzic · Source: https://github.com/cuzic/ooxml-rs/pull/178 · Date: 2026-11-30
+- Summary: [fix] C3a follow-up: content-write seqs + per-seed style walks (PR #175 round 5 M1) Follow-up to #175: fixes round 5 M1 (`docs/reviews/pr175-round5.md`, on main). ## Problem `finish_calc`'s contract read `written` seqs and `cached` as "last write".
+
+### Bump the compatible-updates group with 74 updates
+- URL: https://usage.incidental.site/cases/gh-github-com-dossware-crewdesk-pull-6.html
+- Type: field-case · Product: meta-muse · Author: dependabot[bot] · Source: https://github.com/dossware/crewdesk/pull/6 · Date: 2026-11-30
+- Summary: Bump the compatible-updates group with 74 updates Bumps the compatible-updates group with 74 updates: | Package | From | To | | --- | --- | --- | | [@anthropic-ai/claude-agent-sdk](https://github.com/anthropics/claude-agent-sdk-typescript) | `0.3.309` | `0.3.332` | | [@modelcontextprotocol/sdk](https://github.com/modelcontextprotocol/typescript-sdk) | `1.32.1` | `1.32.2` | | [@muse-code/sdk](https
+
 ### Prompts for a morning marketing scout with Grok Bot
 - URL: https://usage.incidental.site/cases/x-0xlevi-2127025452166287722.html
 - Type: guide · Product: grok-bot · Author: 0xLevi_ · Source: https://x.com/0xLevi_/status/2127025452166287722 · Date: 2026-11-29
@@ -3287,6 +3377,21 @@
 - URL: https://usage.incidental.site/cases/x-realarmaansidhu-2126911358964810227.html
 - Type: field-case · Product: meta-muse · Author: realarmaansidhu · Source: https://x.com/realarmaansidhu/status/2126911358964810227 · Date: 2026-11-29
 - Summary: The author shares that someone put their Meta Muse into the Touch Bar of an old MacBook Pro: it wanders around, chases fireflies, can be petted and scrolls its answers along the bar when asked a question out loud.
+
+### Open-source contribution guide and app scaffold
+- URL: https://usage.incidental.site/cases/gh-github-com-mjolnir3286-horse-pocket-issues-56.html
+- Type: guide · Product: grok-bot · Author: mjolnir3286 · Source: https://github.com/mjolnir3286/horse_pocket/issues/56 · Date: 2026-11-29
+- Summary: Open-source contribution guide and app scaffold Grok Bot: Request from Kale. ## What Prepare Horse Pocket for outside contributors: a clear contribution guide, a documented starter template based on the shared scaffold, and review rules so Kale keeps final say on what ships.
+
+### Romvacuousgit/GRok-bot-test-game
+- URL: https://usage.incidental.site/cases/gh-github-com-romvacuousgit-grok-bot-test-game.html
+- Type: field-case · Product: grok-bot · Author: Romvacuousgit · Source: https://github.com/Romvacuousgit/GRok-bot-test-game · Date: 2026-11-29
+- Summary: Romvacuousgit/GRok-bot-test-game 4 grok bot
+
+### Cover Muse readiness and the eval execution helpers in the Python SDK (PS-1 step
+- URL: https://usage.incidental.site/cases/gh-github-com-mcpjam-inspector-pull-8399.html
+- Type: field-case · Product: meta-muse · Author: chelojimenez · Source: https://github.com/MCPJam/inspector/pull/8399 · Date: 2026-11-29
+- Summary: Cover Muse readiness and the eval execution helpers in the Python SDK (PS-1 step 18b) ## Task, spec and plan - **Kestral task:** [PS-1](https://app.kestral.ai/workspace/yhNILB2/task/1fOPMhVh) - **Spec:** [Engineering spec v0.3](https://app.kestral.ai/workspace/yhNILB2/documents/1fToYpdq) (approved 2026-11-29); scope from the Muse readiness and eval reporting reference pages. - **Plan:** [Plan v0.4
 
 ### Raising $3,000+ for youth basketball jerseys with Grok Bot
 - URL: https://usage.incidental.site/cases/x-justinfredette-2126668683120382009.html
@@ -3447,6 +3552,11 @@
 - URL: https://usage.incidental.site/cases/x-deepstarts-2126640428393156905.html
 - Type: guide · Product: grok-bot · Author: DeepStarts · Source: https://x.com/DeepStarts/status/2126640428393156905 · Date: 2026-11-28
 - Summary: The post lists steps: create an account and start your first Bot; give it one job, such as a Sales Bot that finds leads, researches them, writes outreach and updates your CRM; then connect your tools.
+
+### timxinyao/daily-briefs
+- URL: https://usage.incidental.site/cases/gh-github-com-timxinyao-daily-briefs.html
+- Type: field-case · Product: grok-bot · Author: timxinyao · Source: https://github.com/timxinyao/daily-briefs · Date: 2026-11-28
+- Summary: Timxinyao/daily-briefs QQ:DailyAI , , QQB2QQ .
 
 ### Tip: always turn repeat tasks into a routine
 - URL: https://usage.incidental.site/cases/x-mattarark-2126300679803421147.html
@@ -4162,6 +4272,11 @@
 - URL: https://usage.incidental.site/cases/x-copenhagen0x-2124943076829343952.html
 - Type: guide · Product: grok-bot · Author: Copenhagen0x · Source: https://x.com/Copenhagen0x/status/2124943076829343952 · Date: 2026-11-23
 - Summary: Citing Walmart's new agent checkout with spending caps, the author explains Grok Bot's four per-tool settings for connected apps: Always allow, Auto-review, Needs approval and Blocked. His sorting: reading on Always allow, drafts on Auto-review, emailing customers, deleting and paying on Needs approval, unneeded tools Blocked. He also writes limits into the ask ("Don't buy. Show me the total first") and shares a Black Friday gift prompt.
+
+### Christophersanz-cyber/hermes-desk
+- URL: https://usage.incidental.site/cases/gh-github-com-christophersanz-cyber-hermes-desk.html
+- Type: field-case · Product: grok-bot · Author: Christophersanz-cyber · Source: https://github.com/Christophersanz-cyber/hermes-desk · Date: 2026-11-23
+- Summary: Christophersanz-cyber/hermes-desk Grok Bot-style Windows desktop app with Hermes Agent as its brain
 
 ### A free MCP server giving Grok Bot and Muse live Amazon prices
 - URL: https://usage.incidental.site/cases/x-damirbilalov-2124595160797601937.html
@@ -8937,6 +9052,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-amranhudda-fitscout.html
 - Type: field-case · Product: meta-muse · Author: AmranHudda · Source: https://github.com/AmranHudda/fitscout · Date: 2026-10-13
 - Summary: An agent-heavy resale scout that learns taste from photos, retunes searches daily, judges listings by their photos and pushes finds to the phone, using a Meta Muse MCP connector.
+
+### FelixFangX/dev-work-grok-bot-skill
+- URL: https://usage.incidental.site/cases/gh-github-com-felixfangx-dev-work-grok-bot-skill.html
+- Type: field-case · Product: grok-bot · Author: FelixFangX · Source: https://github.com/FelixFangX/dev-work-grok-bot-skill · Date: 2026-10-13
+- Summary: FelixFangX/dev-work-grok-bot-skill Turn a Grok Bot into a safe work assistant for your product. agent-skills ai-agents developer-tools developer-workflow github grok-bot lark linear mcp
 
 ### Dotcord: real-time handoffs between Dots, Grok Bot and Claude in Discord
 - URL: https://usage.incidental.site/cases/x-reidhslaughter-2109645099479036095.html
@@ -14517,6 +14637,11 @@
 - URL: https://usage.incidental.site/cases/ray-fernando-s-clippy-cto-47.html
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
+
+### chore(llm): log outputTokens on LLM_CACHE_TOKENS (#352)
+- URL: https://usage.incidental.site/cases/gh-github-com-garblesnarff-infinite-realms-app-pull-1838.html
+- Type: quota-report · Product: grok-bot · Author: Garblesnarff · Source: https://github.com/Garblesnarff/infinite-realms-app/pull/1838 · Date: 2026-11-30
+- Summary: chore(llm): log outputTokens on LLM_CACHE_TOKENS (#352) Do not merge: draft for strategist review. Agent: Grokbot Refs #352.
 
 ### A free local model cuts Grok Bot weekly limit burn by about 80%
 - URL: https://usage.incidental.site/cases/x-misat0x-2127015937467351232.html
