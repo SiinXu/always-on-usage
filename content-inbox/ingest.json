@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-11-30T04:27:15.834Z",
+ "last_ingest": "2026-11-30T08:41:54.009Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -88828,6 +88828,1406 @@
     }
    },
    "added_at": "2026-11-30T04:27:15.834Z"
+  },
+  {
+   "id": "gh:github.com/akhfasarrofi/openbot-crew/issues/6",
+   "url": "https://github.com/akhfasarrofi/openbot-crew/issues/6",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "akhfasarrofi",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Content crew multi-host: adapter per host, YouTube Shorts, modul opsional\n## Problem Statement\n\nContent crew (`content/`) awalnya dibuat untuk satu owner di satu host (OpenBot), dan sumber agent-nya berasal dari SOUL milik OpenClaw. Calon owner lain memakai host yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing-masing host punya cara sendiri untuk memasang agent, menjadwalkan workflow, menyetujui gate, dan menyimpan secret. Saat ini:\n\n- Pemetaan host hanya lengkap untuk OpenBot. Hermes dan OpenClaw tertulis \"belum diuji\", sedangkan GrokBot dan Muse tidak disebut sama sekali. Untuk OpenClaw, pemetaan yang ada keliru: instruksi agent ditempatkan di `SOUL.md`, padahal dokumentasi OpenClaw menaruh aturan operasional di `AGENTS.md`.\n- YouTube belum menjadi platform, meskipun Shorts memakai MP4 9:16 yang sama dengan TikTok.\n- Peran storyboard writer, video scripter, dan report generator sudah ada sebagai mode di dalam agent, tetapi owner tidak bisa melihat di mana letaknya.\n- Pipeline video mengasumsikan gaya owner pertama (suara ElevenLabs, maskot, referensi Pinterest lewat browser OpenBot), sehingga template belum cocok untuk owner umum.\n- Istilah tidak konsisten: \"owner\" dan \"creator\" dipakai untuk orang yang sama.\n\n## Solution\n\nOwner mana pun bisa memberikan repo ini ke agent di host pilihannya, menjawab wawancara setup dalam bahasa Indonesia (platform, modul opsional, jadwal), lalu mendapat crew yang berjalan otomatis sesuai jadwal di host itu. Owner menyetujui gate lewat cara yang didukung host-nya.\n\nCrew tetap satu sumber kebenaran (ADR 0001). Setiap host mendapat satu adapter tipis yang menjelaskan cara memasang agent, menerjemahkan jadwal dari profil, menjalankan gate, menyimpan secret, dan memasang skill, beserta status jujur (\"teruji\" atau \"belum diuji\") dan daftar batasan yang diketahui.\n\n## User Stories\n\n1. Sebagai owner di Op",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "内容组多主机:每个主机适配器,YouTube Shorts,modul opsional",
+     "summary": "内容组多主机:每个主机的适配器,YouTube Shorts,modul opsional □问题声明 内容组(`content/')awalnya dibuat untuk satu owner di satu host(OpenBot), dan sumber agent-nya berasal dari SOUL milk OpenClaw. 卡伦老板Lain Memakai 主持人 Yang Berbeda (Hermes, OpenClaw, GrokBot, Muse), Dan Masing-masing 主持人 punya cara sendiri untuk memasang 代理, menjadwalkan 工作流程, 男子"
+    },
+    "zh-TW": {
+     "title": "內容組多主機:每個主機適配器,YouTube Shorts,modul opsional",
+     "summary": "內容組多主機:每個主機的適配器,YouTube Shorts,modul opsional □問題聲明 內容組(`content/')awalnya dibuat untuk satu owner di satu host(OpenBot), dan sumber agent-nya berasal dari SOUL milk OpenClaw. 卡倫老闆Lain Memakai 主持人 Yang Berbeda (Hermes, OpenClaw, GrokBot, Muse), Dan Masing-masing 主持人 punya cara sendiri untuk memasang 代理, menjadwalkan 工作流程, 男子"
+    },
+    "en": {
+     "title": "Content crew multi-host: adapter per host, YouTube Shorts, modul opsional",
+     "summary": "Content crew multi-host: adapter per host, YouTube Shorts, modul opsional ## Problem Statement Content crew (`content/`) awalnya dibuat untuk satu owner di satu host (OpenBot), dan sumber agent-nya berasal dari SOUL milik OpenClaw. Calon owner lain memakai host yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing-masing host punya cara sendiri untuk memasang agent, menjadwalkan workflow, men"
+    },
+    "ja": {
+     "title": "コンテンツクルーのマルチホスト:ホスト、YouTubeのショート、モーダルオプショナルごとのアダプター",
+     "summary": "コンテンツクルーのマルチホスト: ホスト、YouTubeのショートカット、モーダル opsional ## 問題記述 コンテンツクルー(`content/`) awalnya dibuat untuk satuの所有者di satuのホスト(OpenBot)、 dan sumber Agent-nya berasal dari SOUL milik OpenClaw。 Calon オーナーの lain memakai ホスト yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing-masing ホスト punya cara sendiri untuk memasang エージェント, menjadwalkan ワークフロー, 男性"
+    },
+    "ko": {
+     "title": "콘텐츠 승무원 멀티 호스트 : 호스트 당 어댑터, YouTube Shorts, modul opsional",
+     "summary": "콘텐츠 승무원 멀티 호스트 : 호스트 당 어댑터, YouTube Shorts, modul opsional ## 문제 문 내용 승무원 (`content/`) awalnya dibuat untuk satu 소유자 디 satu 호스트 (OpenBot), dan sumber 에이전트-nya berasal dari SOUL milik OpenClaw. Calon 소유자 lain memakai 호스트 양 berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing-masing 호스트 punya cara sendiri untuk memasang 에이전트, menjadwalkan 워크플로우, 남자"
+    },
+    "ms": {
+     "title": "Konsumen kru kontenis multi-host: adaptor per host, YouTube Shorts, modul opsional",
+     "summary": "Awak konten ours multi-host: adaptor per host, YouTube Shorts, modul opsional ## Masalah Statement Content kru (`content/`) awalnya dibuat untuk satu pemilik di satu tuan rumah (OpenBot), dan sumber agent-nya berasal dari SOUL milik OpenClaw. Calon pemilik lain memakai tuan rumah yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dann masing-masing tuan rumah punya kara sendiri untuk memasang agen, menjadwalkan alur kerja, laki-laki"
+    },
+    "vi": {
+     "title": "Đội nội dung đa chủ: thích nghi trên mỗi máy, YouTube Shorts, theo mô hình hoạt động",
+     "summary": "Đội đa chủ: thích nghi trên mỗi máy, YouTube Shorts, theo mô phỏng bộ nội dung chính sách ## nhóm nội dung chính sách vấn đề (`contenent/`) awalnya dibuat untu satu di satu host di satu (DoutBot), sumnber Agent-nysa berasal dari dari mil millik OpenClaw. Chủ quán Laon memakai chủ quán Yng bembeda (Hermes, OpenClaw, GrokBot, Mise), Dan masing-mang host pasya Caraii gửi untuk memaang, menjadwalkan work Muse, nam,"
+    },
+    "fr": {
+     "title": "L'équipe de contenu multi-hôte: adaptateur par hôte, YouTube Shorts, modul Opsional",
+     "summary": "L'équipe de contenu multi-hôte: adaptateur par hôte, YouTube Shorts, modul opsionnel ## Problem Statement L'équipe de contenu (`content/`) awalnya dibuat untuk satu propriétaire di satu host (OpenBot), dan sumber agent-nya berasal dari SOUL milik OpenClaw. Calon propriétaire lain memakai host yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing-masing host punya cara sendiri untuk memasang agent, menjadwalkan workflow, hommes"
+    },
+    "es": {
+     "title": "Equipo de contenidos multi-host: adaptador por host, YouTube Shorts, modul opsional",
+     "summary": "Multi-host de la tripulación del contenido: adaptador por host, YouTube Shorts, modul opsional ## Problema Declaración Contenido tripulación (`content/`) awalnya dibuat untuk satu owner di satu host (OpenBot), dan sumber agent-nya berasal dari SOUL milik OpenClaw. Calon owner lain memakai host yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing host punya cara sendiri untuk memasang agent, menjadwalkan workflow, menjadwalkan"
+    },
+    "de": {
+     "title": "Content Crew Multi-Host: Adapter per Host, YouTube Shorts, Modul Opsional",
+     "summary": "Content Crew Multi-Host: Adapter per Host, YouTube Shorts, modul opsional ## Problem Statement Content Crew (`content/`) awalnya dibuat untuk satu owner di satu host (OpenBot), dan sumber agent-nya berasal dari SOUL milik OpenClaw. Calon Besitzer lain memakai host yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing-massing host punya cara sendiri untuk memasang agent, menjadwalkan workflow, men"
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/frikkern/barkpark/issues/30136",
+   "url": "https://github.com/FRIKKern/barkpark/issues/30136",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "barkpark-bridge-frikkern[bot]",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "pilot barkbot: The oracle's cancel probe writes its replying state with the oracle version\n<!-- barkpark:acceptance:start -->\n### Acceptance criteria\n- [x] A state written by scripts/oracle/cancel.mjs carries version 'GrokBot <n>' like every swept state\n<!-- barkpark:acceptance:end -->\n\nTask: task-f32ac9563776da01",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "飞行员树皮机器人 : 甲骨文的取消探测器用甲骨文写下它的解答状态",
+     "summary": "驾驶员 Badebot: 甲骨文的取消探测器用甲骨文版本写出它的回复状态 <!--- 树park: 接受: start- > QQ 接受标准 - [x] 由脚本/甲骨文/cancel.mjs 所写的状态包含“ GrokBot <n>” 版本, 类似每个覆盖状态 <! - - 树皮公园: 接受: 结束 - > 任务:f32ac9563776da01"
+    },
+    "zh-TW": {
+     "title": "飛行員樹皮機器人 : 甲骨文的取消探測器用甲骨文寫下它的解答狀態",
+     "summary": "駕駛員 Badebot: 甲骨文的取消探測器用甲骨文版本寫出它的回覆狀態 <!--- 樹park: 接受: start- > QQ 接受標準 - [x] 由腳本/甲骨文/cancel.mjs 所寫的狀態包含“ GrokBot <n>” 版本, 類似每個覆蓋狀態 <! - - 樹皮公園: 接受: 結束 - > 任務:f32ac9563776da01"
+    },
+    "en": {
+     "title": "pilot barkbot: The oracle's cancel probe writes its replying state with the orac",
+     "summary": "pilot barkbot: The oracle's cancel probe writes its replying state with the oracle version <!-- barkpark:acceptance:start --> ### Acceptance criteria - [x] A state written by scripts/oracle/cancel.mjs carries version 'GrokBot <n>' like every swept state <!-- barkpark:acceptance:end --> Task: task-f32ac9563776da01"
+    },
+    "ja": {
+     "title": "パイロットバークボット: オラクルのキャンセルプローブは、オラックで応答状態を記述します",
+     "summary": "パイロット barkbot: Oracle のキャンセルプローブは、Oracle バージョン <!--- の barkpark:acceptance:start --> で応答状態を書きます ## 受諾基準 - [x] スクリプト/oracle/cancel.mjs によって書かれた状態は、すべての掃引状態のようなバージョンの 'GrokBot <n>' を運ぶ <!--- 樹皮:受容:終了 --> タスク-f32ac9563776da01"
+    },
+    "ko": {
+     "title": "파일럿 barkbot : oracle의 취소 프로브는 orac과의 응답 상태를 씁니다.",
+     "summary": "파일럿 barkbot : 오라클의 취소 프로브는 오라클 버전 <!-- barkpark:acceptance:start -->에 대한 응답 상태를 씁니다. ### Acceptance 기준 - [x] scripts/oracle/cancel.mjs에 의해 작성된 상태는 각 swept 국가 <!-- barkpark:acceptance:end --> 같이 버전 'GrokBot <n>를 나릅니다 작업: 작업-f32ac9563776da01"
+    },
+    "ms": {
+     "title": "Pilot Lockbot: Penulisan oracle's membatalkan probe menulis keadaan balasan dengan orac",
+     "summary": "Pilot scoutbot: The oracle's batal probe menulis keadaan balasannya dengan versi oracle <!-- scoutpark:acceptance:start --> Kriteria penerimaan ### [x] Sebuah keadaan ditulis oleh skrip/oracle/cancel.mjs membawa versi 'GrokBot <n>' seperti setiap negara tersapu <!-- barkpark:acceptance:end --> Tugas: tugas-f32ac9563776da01"
+    },
+    "vi": {
+     "title": "Máy bay điều khiển: Các nhà tiên tri hủy bỏ thăm dò viết của nó trả lời trạng thái của nó với các orac",
+     "summary": "Máy thăm dò của nhà tiên tri đã viết trạng thái trả lời của nó với phiên bản của nhà tiên tri <!-- vỏ cây: sự chấp nhận: khởi động --> ## những tiêu chuẩn chấp nhận - [x] Một trạng thái được viết bởi kịch bản / oracle/cancel.mjs có phiên bản 'GrokBot <n>' giống như mọi trạng thái bị quét <! --- harplocance: reend --> Tác vụ: nhiệm vụ-F32ac9563776da01"
+    },
+    "fr": {
+     "title": "bot d'écorce pilote: La sonde d'annulation de l'oracle écrit son état de réponse avec l'orac",
+     "summary": "bot d'écorce pilote: La sonde d'annulation de l'oracle écrit son état de réponse avec la version de l'oracle <!-- écorcepark:acceptance:start --> ### Critères d'acceptation - [x] Un état écrit par scripts/oracle/cancel.mjs porte la version 'GrokBot <n>' comme chaque état balayé <!-- aboipark:acceptance:end --> Tâche: tâche-f32ac9563776da01"
+    },
+    "es": {
+     "title": "piloto Barkbot: La sonda de cancelación del oráculo escribe su estado de respuesta con el orac",
+     "summary": "piloto barkbot: La sonda de cancelación del oráculo escribe su estado de respuesta con la versión del oráculo. ### Criterios de aceptación - [x] Un estado escrito por scripts/oracle/cancel.mjs lleva la versión 'GrokBot  didnilo' como cada estado barrido hecho!-- barkpark:acceptance:end -- Tareas: task-f32ac9563776da01"
+    },
+    "de": {
+     "title": "Lotsenbarkbot: Die Cancellation-Sonde des Orakels schreibt ihren Antwortzustand mit dem Orac",
+     "summary": "Pilot-Barkbot: Die Cancellation-Sonde des Orakels schreibt ihren Antwortzustand mit der Orakelversion <!-- barkpark:acceptance:start --> ### Akzeptanzkriterien - [x] Ein von scripts/oracle/cancel.mjs geschriebener Zustand trägt die Version 'GrokBot <n>' wie jeder gefegte Zustand <!-- barkpark:acceptance:end --> Aufgabe: task-f32ac9563776da01"
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/nwverse/ensemble/pull/72",
+   "url": "https://github.com/nwverse/ensemble/pull/72",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "s546126",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16)\n## Summary\n\nReplace the Grok Bot (`grok_bot`) avatar tile and legacy App Store product icon URL with the official round `grokbot.svg` from [`lobehub/lobe-icons`](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg) (MIT License, Copyright (c) 2023 LobeHub).\n\n- **Generator & static tile**: Updated `scripts/avatar-tiles.py` (with a zero-dependency pure-Python 8×8 supersampled even-odd rasterizer and `--only grok_bot` support), `internal/names/tiles/grok_bot.png` (128×128, `#191919` background, `#FFFFFF` official circular mark), `tiles.json`, `names.go`, and `tiles.go` (`TileSpec.Mark`).\n- **Avatar resolution**: Removed the legacy `is1-ssl.mzstatic.com` App Store URL in `internal/names/avatar.go`; added `ProductAvatar(provider)` returning the embedded PNG data URL for data-URI-capable surfaces (`internal/core/space.go`, `internal/extension/extension.go`) while UI pages serve `Ref: \"tile/grok_bot\"` offline via `ui.image` and Inbox rows remain strictly `https://`.\n- **Attribution & version**: Added LobeHub MIT attribution in `README.md`, `docs/persona-install.md`, `scripts/avatar-tiles.py`, `internal/names/tiles.go`, and `internal/names/avatar.go`; bumped `persona-extension.json` to `0.7.15`.\n\n## Verification\n\n- Deterministic regeneration: `python3 -I scripts/avatar-tiles.py --only grok_bot` produces identical SHA-256 (`85721760ae3f5bf4826b66af0c2f3de6e4f80f79006c60342a8c181b765fc0b1`, 1,916 bytes).\n- Visual comparison in headless Chromium across light (`#FFFFFF`, `#F5F5F7`) and dark (`#1C1C1E`, `#0B0B0D`) surfaces at 28/32/40/64 px circular and 40 px rounded-square sizes against native SVG rendering.\n- `make check` (`gofmt`, `go vet ./...`, `go test -race -count=1 ./...`) — all packages pass.\n- `scripts/persona-test.sh` — manifest, packag",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Feat(grok):将QQB2+Q图标替换为官方圆Lobe图标标志(0.7.16)",
+     "summary": "Feat(grok):用官方圆形Lobe图标标识(0.7.16)替换QQB2⟧图标 □摘要 将QQB2⟧(`grok bot')的avatar瓷砖和遗留的App Store产品图标URL替换为来自[`lobehub/lobe-icons ' (https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg)(MIT许可,版权(c)2023 LobeHub)。 - ** 发电机和静态瓦片*"
+    },
+    "zh-TW": {
+     "title": "Feat(grok):將QQB2+Q圖標替換爲官方圓Lobe圖標標誌(0.7.16)",
+     "summary": "Feat(grok):用官方圓形Lobe圖標標識(0.7.16)替換QQB2⟧圖標 □摘要 將QQB2⟧(`grok bot')的avatar瓷磚和遺留的App Store產品圖標URL替換爲來自[`lobehub/lobe-icons ' (https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg)(MIT許可,版權(c)2023 LobeHub)。 - ** 發電機和靜態瓦片*"
+    },
+    "en": {
+     "title": "feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16)",
+     "summary": "feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16) ## Summary Replace the Grok Bot (`grok_bot`) avatar tile and legacy App Store product icon URL with the official round `grokbot.svg` from [`lobehub/lobe-icons`](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg) (MIT License, Copyright (c) 2023 LobeHub). - **Generator & static tile*"
+    },
+    "ja": {
+     "title": "feat(grok):  officialB2 iconのアイコンを正ラウンドロブアイコンロゴ(0.7.16)に置き換える",
+     "summary": "feat(grok):  officialB2 iconアイコンを正式ラウンドロブアイコンロゴ(0.7.16)に置き換えてください。 ##サマリー  officialB2`(`grok bot`)アバタータイルとレガシーApp Store製品アイコンURLを[`lobehub/lobe-icons`]から[`lobehub/lobe-icons`](https://github.com/lobehub/lobe-icons/lobe-icons/lobe-icons/lobe-icons/blob/master/pack/master/package/b/ - **発電機及び静的なタイル*"
+    },
+    "ko": {
+     "title": "feat(grok): 공식 라운드 로브 아이콘 로고 (0.7.16)로 BB22 아이콘을 대체",
+     "summary": "feat(grok): BB2B 아이콘을 공식 라운드 로브 아이콘 로고 (0.7.16) ## 요약 BB2B (`grok bot`) avatar 타일과 레거시 앱 스토어 제품 아이콘 URL을 공식 라운드로 바꾸십시오. grokbot.svg`에서 [`lobehub/lobe-icons`](https://github.com/lobehub/lobe-icons/blobmaster/packs/vg/binsvg). - **Generator 및 정적 타일 *"
+    },
+    "ms": {
+     "title": "feat(glok): ganti ikon Grok Bot dengan putaran resmi logo Lobe Ikons (0.7.16)",
+     "summary": "feat(glok): ganti Grok Bot ikon dengan logo ikon produk resmi Lobe Ikon (0.7.16) ## Ringkasan Gantikan Grok Bot (`grok bot`) avatar tile dan legacy App Storage dengan URL ikon produk resmi dengan putaran resmi `grokbot.svg` dari [`lobe/lobe-icons`](https://github.com/lobe-icons/blob/master/packages/statisticsvg/gicons/grokbots/gvMI) (TMI) Lisensi Hak Cipta, 20c (Hub). -**Generator & static tile*"
+    },
+    "vi": {
+     "title": "kỳ công (grok): thay thế biểu tượng  2B2 với biểu tượng hình tròn Lobe chính thức (0.7.16)",
+     "summary": "kỳ công (grok): Thay thế biểu tượng vòng Lobe biểu tượng chính thức của biểu tượng Lobe (0.7.16) # tóm tắt thay thế hình ảnh b2 [hgrok bot] và di sản App Store với địa chỉ biểu tượng sản xuất chính thức vòng tròn « crokbots.svg » từ [hghehub/lo-cons] (htps  tithth. com/mb/lobebebecons/master/masters/vos/vs/s/ks/ks/ks/s/gros/s/kbots. - **Girator & tĩnh ô cửa*"
+    },
+    "fr": {
+     "title": "feat(grok): remplacez l'icône de l'icône B2 avec le logo officiel rond de lobe Icônes (0.7.16)",
+     "summary": "feat(grok): remplacez l`icône \"B2\" par le logo officiel \"grokbot.svg` de [`lobehub/lobe-icons`] (https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg) (licence MIT, Copyright (c) 2023 LobeHub). - **Générateur et carrelage statique*"
+    },
+    "es": {
+     "title": "feat(grok): reemplazar Grok Bot icono con el logotipo oficial de Lobe Icons (0.7.16)",
+     "summary": "feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16) ## Summary Replace the Grok Bot (`grok bot`) avatar tile and legacy App Store product icon URL with the official round `grokbot.svg` from [`lobehub/lobegrogstatic](https://github.com/lobehubpack - **Generador de azulejos estáticos*"
+    },
+    "de": {
+     "title": "feat(grok): Ersetzen Sie das Grok Bot-Symbol durch das offizielle Lobe Icons-Logo (0.7.16)",
+     "summary": "feat(grok): Ersetzen Sie das Grok Bot-Symbol durch das offizielle runde Lobe-Icons-Logo (0.7.16) ## Zusammenfassung Ersetzen Sie das Grok Bot (`grok bot`) Avatar-Kachel und die ältere App Store-Produkt-Symbol-URL durch die offizielle runde `grokbot.svg` von [`lobehub/lobe-icons`](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg) (MIT License, Copyright (c) 2023 LobeHub). - **Generator & statische Kachel*"
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/etanhey/golems/pull/1422",
+   "url": "https://github.com/EtanHey/golems/pull/1422",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "EtanHey",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Grokbot asks go through the orc thread or inbox, with no webhook pointer\n## What changed\n\nThe orchestrator bot now runs a poller on the orc thread and the orc inbox, and it wakes within about two minutes. It wakes only on a line that starts with orc's fleet heading addressed to it. So the /grokbot relay route changes:\n\n- A lead posts the full ask to orc. Orc writes it in the orc thread or the orc inbox as one line that starts with the fleet heading addressed to the orchestrator bot. The skill describes that heading in words (three hashes, the word orc, the arrow, the bot's handle from the registry with an at sign, a dash, the time, then a one-line ask). Only orc writes that line. Naming the bot in prose does not wake it.\n- No golems file may contain a line that starts with that heading, not even in an example, eval or test, because a copy pasted into the inbox would wake the bot. The handle stays in the private registry.\n- No webhook pointer is needed, and orc no longer sends one.\n- These rules stay: only orc sends, asks are read-only, one ask per item, no repeat sends, ACTED means the orchestrator bot answers in the thread, and secrets are passed by file reference only.\n- The \"UNPROVEN pointer step\" note is gone. It now says the poller route is proven once the registry records the first answered relay.\n- `workflows/create.md` drops the pointer receipt and the transport references from the route metadata.\n- Evals: the cases that mentioned a pointer or HTTP 200 now describe the posted-ask route. Three cases are new: `no-pointer-needed`, `secret-by-reference` and `heading-wakes-not-prose`.\n\n## Proof\n\nContract test, run fail-first: `node --test scripts/tests/grokbot-contract.test.mjs`\n- On the old skill text: 4 of 8 tests fail.\n- After review round 1: the new secrets test fails on 9379ca79.\n- The heading test (format described in words; no line",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Grokbot 请求通过半兽人线程或收件箱,没有网点指针",
+     "summary": "Grokbot 问要通过兽人线程或收件箱, 没有网路指针 □ 管弦乐机器人现在在半兽人线和半兽人收件箱上运行一个传粉器,大约两分钟内就醒了. 它只在一条线上醒来,这条线从半兽人的舰队向它前进开始."
+    },
+    "zh-TW": {
+     "title": "Grokbot 請求通過半獸人線程或收件箱,沒有網點指針",
+     "summary": "Grokbot 問要通過獸人線程或收件箱, 沒有網路指針 □ 管絃樂機器人現在在半獸人線和半獸人收件箱上運行一個傳粉器,大約兩分鐘內就醒了. 它只在一條線上醒來,這條線從半獸人的艦隊向它前進開始."
+    },
+    "en": {
+     "title": "Grokbot asks go through the orc thread or inbox, with no webhook pointer",
+     "summary": "Grokbot asks go through the orc thread or inbox, with no webhook pointer ## What changed The orchestrator bot now runs a poller on the orc thread and the orc inbox, and it wakes within about two minutes. It wakes only on a line that starts with orc's fleet heading addressed to it."
+    },
+    "ja": {
+     "title": "Grokbot は webhook のポインター無しの orc の糸か箱を通って、頼みます",
+     "summary": "Grokbot は webhook のポインター ## 無しで orc の糸か箱を通って、頼みます オーケストラ・ボットは、オルク・スレッドとオルク・インボックスにポラーを実行し、約2分以内に目を覚ます。 オルクのフリートヘディングから始まるラインのみをウェイクします。"
+    },
+    "ko": {
+     "title": "Grokbot은 orc 스레드 또는 inbox를 통해, 웹훅 포인터없이",
+     "summary": "Grokbot은 orc 스레드 또는 inbox를 통해, 웹 후크 포인터 # # 어떤 변경 오케스트라 봇은 이제 오케스트라 스레드와 오케스트라의 화가를 실행하고 약 2 분 안에 일어나고 있습니다. Orc의 함대가 그것에 연결 한 줄에만 깨어납니다."
+    },
+    "ms": {
+     "title": "Grokbot meminta melalui thread orc atau inbox, tanpa penunjuk webhook",
+     "summary": "Grokbot meminta melalui thread orc atau inbox, tanpa penunjuk webhook ## Apa yang berubah Robot orkestra sekarang menjalankan penyerbuk pada benang Orc dan kotak masuk Orc, dan itu bangun dalam waktu sekitar dua menit. Ini bangun hanya pada garis yang dimulai dengan armada Orc menuju ke sana."
+    },
+    "vi": {
+     "title": "Grokbot yêu cầu đi qua các chỉ orc hoặc inbox, không có con trỏ web",
+     "summary": "Grokbot yêu cầu đi qua các chỉ orc hoặc inbox, không có con trỏ web Con robot dàn nhạc bây giờ chạy một cuộc thăm dò ý kiến trên chỉ con Orc và hộp mực, và nó thức dậy trong vòng hai phút. Nó chỉ thức dậy trên đường dây bắt đầu với hạm đội của Orc đang hướng tới nó."
+    },
+    "fr": {
+     "title": "Grokbot demande à passer par le fil orc ou la boîte de réception, sans pointeur webhook",
+     "summary": "Grokbot demande à passer par le fil orc ou la boîte de réception, sans pointeur webhook ## Ce qui a changé Le robot orchestre dirige maintenant un pollinisateur sur le fil orc et la boîte de réception orc, et il se réveille en deux minutes environ. Il ne se réveille que sur une ligne qui commence par le cap de la flotte d'Orc qui lui est adressé."
+    },
+    "es": {
+     "title": "Grokbot pide pasar por el hilo orc o la bandeja de entrada, sin puntero webhook",
+     "summary": "Grokbot pide pasar por el hilo orc o la bandeja de entrada, sin puntero webhook ## Lo que cambió El orquestador bot ahora dirige un poler en el hilo de orc y la bandeja de entrada de orc, y se despierta en unos dos minutos. Sólo despierta en una línea que comienza con la flota de Orc dirigiéndose a ella."
+    },
+    "de": {
+     "title": "Grokbot fragt gehen Sie durch den Orc-Thread oder Posteingang, ohne Webhook-Zeiger",
+     "summary": "Grokbot fragt gehen Sie durch den Orc-Thread oder Posteingang, ohne Webhook-Zeiger Der Orchestrator-Bot führt nun einen Poller auf dem Orc-Thread und dem Orc-Posteingang aus und wacht innerhalb von etwa zwei Minuten auf. Es erwacht nur auf einer Linie, die mit Orks Flottenkurs anfängt."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/yaoshengmarketing-prog/slothub/pull/157",
+   "url": "https://github.com/yaoshengmarketing-prog/slothub/pull/157",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "yaoshengmarketing-prog",
+   "date": "2026-11-30",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "新增 BIG WIN 等老虎機畫面字樣指南\n﻿## 變更\n- 新增 `/guide/slot-win-words-explained/`：先回答 BIG、MEGA、SUPER、ULTRA WIN 沒有通用倍數，再用官方資料說明各遊戲門檻不同。\n- 加入「畫面寫 WIN 其實可能虧錢」：投注 100、派彩 40、淨損 60 的易懂算式。\n- 連到既有最高倍數、Multiplier 與 Paytable 指南；沒有娛樂城或第三方 Demo 連結。\n- 官方原文與網址保存於 `provider-data/win-words-20261130.json`。\n\n## 排序方式\n本 PR 不改首頁或遊戲庫排序。配套首頁 PR #156 依內部台灣佇列的遊戲大廳覆蓋數、點擊總數與 slug 固定順序排序，數字不顯示在頁面。\n\n## Guide 官方證據\n- PG SOFT《Candy Superwin》Game Information：https://www.pgsoft.com/uploads/Games/Pdf/Candy_Superwin_Gameinformation_EN.pdf — 原文說 Big Win x20–x35、Mega Win x35–x50、Super Mega Win x50 以上。\n- Quickspin《Fire Tale》Game Sheet：https://clientarea.quickspin.com/wp-content/uploads/2025/08/Fire_Tale_Game_Sheet.pdf — 官方表格標示 Big Win 15x、Super Win 40x、Mega Win 70x。\n- 兩份來源都未定義 ULTRA WIN；文章因此不指定 ULTRA WIN 倍數。\n\n## 驗證\n- `npm run verify:all`：通過。\n- `npm run build`：通過。\n- `npm run verify:tw-queue -- --diff`：0 筆禁字。\n\n## 首頁前後截圖\n首頁視覺變更在配套 PR #156。手機與桌機前後截圖存於 `C:\\Users\\User\\.codex\\tmp\\grokbot-today2\\shots\\`：\n- `homepage-before-mobile.png` / `homepage-after-mobile.png`\n- `homepage-before-desktop.png` / `homepage-after-desktop.png`",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "新增 BIG WIN 等老虎機畫面字樣指南",
+     "summary": "新增 BIG WIN 等老虎機畫面字樣指南 ﻿## 變更 - 新增 `/guide/slot-win-words-explained/`：先回答 BIG、MEGA、SUPER、ULTRA WIN 沒有通用倍數，再用官方資料說明各遊戲門檻不同。 - 加入「畫面寫 WIN 其實可能虧錢」：投注 100、派彩 40、淨損 60 的易懂算式。"
+    },
+    "zh-TW": {
+     "title": "新增 BIG WIN 等老虎機畫面字樣指南",
+     "summary": "新增 BIG WIN 等老虎機畫面字樣指南 ﻿## 變更 - 新增 `/guide/slot-win-words-explained/`：先回答 BIG、MEGA、SUPER、ULTRA WIN 沒有通用倍數，再用官方資料說明各遊戲門檻不同。 - 加入「畫面寫 WIN 其實可能虧錢」：投注 100、派彩 40、淨損 60 的易懂算式。"
+    },
+    "en": {
+     "title": "Add a new BIG Win and other Tiger Machine font guide",
+     "summary": "Add a new BIG WIN, etc., ## Change - Add a new `/guide/slot-win-words-explained/ ' : Answer BIG, MEGA, SUPER, ULTRA WIN without a common multiple, then use official data to illustrate the differences between the various games. - Add \"Win may actually be losing money\": 100, 40, 60, easy to understand."
+    },
+    "ja": {
+     "title": "新しいBIGウィンと他のタイガーマシンフォントガイドを追加",
+     "summary": "新規のBIG WINなど、# 変更 - 新しい `/guide/slot-win-words-explained/ ' : 回答BIG、メガ、スーパー、ULTRA WINを共通の複数なしに追加し、公式データをさまざまなゲームの違いを説明するために使用されます。 - 「Winは実際にお金を失うかもしれない」を追加:100、40、60、理解しやすい。"
+    },
+    "ko": {
+     "title": "새로운 BIG Win 및 기타 Tiger 기계 폰트 가이드 추가",
+     "summary": "새로운 BIG WIN 등을 추가, ## 변경 - 새로운 `/guide/slot-win-words-explained/ '를 추가하십시오: BIG, MEGA, SUPER, ULTRA WIN를 일반적인 여러없이 추가하고, 다양한 게임의 차이를 설명하는 공식 데이터를 사용합니다. - \"Win은 실제로 돈을 잃을 수 있습니다\": 100, 40, 60, 이해하기 쉬운."
+    },
+    "ms": {
+     "title": "Tambah BIG Win baru dan panduan fon Tiger Machine lainnya",
+     "summary": "Penambahan BIG WIN baru, dll, ## Perubahan - Tambah `/guide/slot-win-words-explained/ ' : Jawaban BIG, MEGA, SUPER, ULTRA WIN tanpa kelipatan umum, kemudian menggunakan data resmi untuk menggambarkan perbedaan antara berbagai permainan. - Add \"Win mungkin benar-benar kehilangan uang\": 100, 40, 60, mudah dimengerti."
+    },
+    "vi": {
+     "title": "Thêm một hướng dẫn phông chữ lớn và khác cho máy tính Tiger",
+     "summary": "Thêm một WIN lớn mới, v.v... # Thay đổi - Thêm một từ mới « /guide/slot-excited / ': trả lời lớn, MEGA, SUPER, ULTRA WIN, sau đó sử dụng dữ liệu chính thức để minh họa sự khác biệt giữa các trò chơi khác nhau. - Thêm \"Win có thể thực sự đang mất tiền\": 100, 40, 60, dễ hiểu."
+    },
+    "fr": {
+     "title": "Ajouter un nouveau guide de police BIG Win et autre Tiger Machine",
+     "summary": "Ajouter un nouveau BIG WIN, etc., ## Change - Ajouter un nouveau `/guide/slot-win-words-explained/ ' : Réponse BIG, MEGA, SUPER, ULTRA WIN sans multiple commun, puis utiliser des données officielles pour illustrer les différences entre les différents jeux. - Ajouter \"Win peut réellement perdre de l'argent\": 100, 40, 60, facile à comprendre."
+    },
+    "es": {
+     "title": "Añadir un nuevo BIG Win y otra guía de fuentes de Tiger Machine",
+     "summary": "Añadir un nuevo BIG WIN, etc., ## Change - Añadir un nuevo `/guide/slot-win-words-explicado/ ' : Respuesta BIG, MEGA, SUPER, ULTRA WIN sin un múltiple común, luego utilizar datos oficiales para ilustrar las diferencias entre los diversos juegos. - Añadir \"Win puede estar perdiendo dinero\": 100, 40, 60, fácil de entender."
+    },
+    "de": {
+     "title": "Fügen Sie eine neue BIG Win und andere Tiger Machine Font Guide",
+     "summary": "Fügen Sie einen neuen BIG WIN hinzu, etc., ## Change - Fügen Sie einen neuen `/guide/slot-win-words-explained/' hinzu: Beantworten Sie BIG, MEGA, SUPER, ULTRA WIN ohne einen gemeinsamen Vielfachen und verwenden Sie dann offizielle Daten, um die Unterschiede zwischen den verschiedenen Spielen zu veranschaulichen. - Fügen Sie hinzu \"Win kann tatsächlich Geld verlieren\": 100, 40, 60, leicht zu verstehen."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/yaoshengmarketing-prog/slothub/pull/156",
+   "url": "https://github.com/yaoshengmarketing-prog/slothub/pull/156",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "yaoshengmarketing-prog",
+   "date": "2026-11-30",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "首頁新增台灣熱門老虎機遊戲牆\n﻿## 變更\n- 首頁新增「台灣熱門老虎機」區塊，建置時從 `queue.csv` 與已發布 Game 資料產生 24 張卡片，顯示圖片、繁體中文名稱及遊戲商。\n- 首頁搜尋提示改用榜單前兩款的中文名稱，隨資料更新。\n- 調整手機排版；390px viewport 實測沒有水平溢位。\n\n## 排序方式\n先依 `game_casino_count` 由高到低，再依 `lobby_clicks_sum` 由高到低，最後依 slug 固定同分順序。重複 slug 只取最強的一筆；只顯示已有 published 頁面的遊戲。這些內部數字不輸出到頁面，也不顯示大廳名稱或連到娛樂城。遊戲庫現有預設排序與 URL 狀態相連，本 PR 保留原行為。\n\n## Guide 證據\n本 PR 不新增 Guide；來源為 repo 內部台灣佇列 `queue.csv`。\n\n## 驗證\n- `npm run verify:all`：通過。\n- `npm run build`：通過。\n- `npm run verify:tw-queue -- --diff`：0 筆禁字。\n- 390px 實測：`innerWidth=390`、`scrollWidth=390`、24 張卡片。\n\n## 首頁截圖\n存於 `C:\\Users\\User\\.codex\\tmp\\grokbot-today2\\shots\\`：\n- `homepage-before-mobile.png` / `homepage-after-mobile.png`\n- `homepage-before-desktop.png` / `homepage-after-desktop.png`",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "首頁新增台灣熱門老虎機遊戲牆",
+     "summary": "首頁新增台灣熱門老虎機遊戲牆 ﻿## 變更 - 首頁新增「台灣熱門老虎機」區塊，建置時從 `queue.csv` 與已發布 Game 資料產生 24 張卡片，顯示圖片、繁體中文名稱及遊戲商。 - 首頁搜尋提示改用榜單前兩款的中文名稱，隨資料更新。"
+    },
+    "zh-TW": {
+     "title": "首頁新增臺灣熱門老虎機遊戲牆",
+     "summary": "首頁新增臺灣熱門老虎機遊戲牆 ﻿## 變更 - 首頁新增「臺灣熱門老虎機」區塊，建置時從 `queue.csv` 與已發布 Game 資料產生 24 張卡片，顯示圖片、繁體中文名稱及遊戲商。 - 首頁搜尋提示改用榜單前兩款的中文名稱，隨資料更新。"
+    },
+    "en": {
+     "title": "Add Taiwan Hot Tiger Game Wall to Home Page",
+     "summary": "On the home page, add the Taiwan Hot Tiger Game Wall### Change - add the \"Taiwan Hot Tiger\" section to the home page, generating 24 cards from `Queue.csv ' and posted Game data, showing images, Chinese-language names and gamers. - The home page search alert is changed to the Chinese name of the first two entries on the list, updated with the data."
+    },
+    "ja": {
+     "title": "台湾ホットタイガーゲームウォールをホームページに追加",
+     "summary": "このページでは、台湾ホットタイガーゲームウォール#####変更を追加 - \"台湾ホットタイガー\"セクションをホームページに追加し、`Queue.csv 'から24枚のカードを生成し、ゲームデータを投稿し、画像、中国語名、ゲーマーを表示します。 - - - このページの検索アラートは、リストの最初の2つのエントリの中国語名に変更され、データで更新されます。"
+    },
+    "ko": {
+     "title": "대만 핫 타이거 게임 벽을 홈 페이지에 추가",
+     "summary": "홈 페이지에서 대만 핫 타이거 게임 Wall### 변경을 추가하십시오 - \"Taiwan Hot Tiger\"섹션을 홈 페이지에 추가하여 \"Queue.csv\"에서 24 카드를 생성하고 게임 데이터를 게시하고 이미지, 중국어 언어 이름 및 게이머를 표시합니다. - - - 홈 페이지 검색 경고는 목록의 첫 번째 두 항목의 중국어 이름으로 변경, 데이터로 업데이트."
+    },
+    "ms": {
+     "title": "(Inggris) Mosed Taiwan Hot Tiger Game Wall to Home Page",
+     "summary": "Di halaman utama, tambahkan Hot Tiger Game Wall Taiwan#### Change - tambahkan αTaiwan Hot Tiger\" bagian ke halaman utama, menghasilkan 24 kartu dari `Queue.csv' dan memposting data Game, menampilkan gambar, nama-nama bahasa Cina dan gamer. - Tidak. Nama Tionghoa dari dua entri pertama dalam daftar, diperbarui dengan data."
+    },
+    "vi": {
+     "title": "Name",
+     "summary": "Trên trang chủ, thêm dữ liệu trò chơi điện tử Đài Loan.### Thay đổi - thêm mục \"Taiwan Hot Tiger\" vào trang chủ, tạo ra 24 quân bài từ 'Que.csv' và đăng dữ liệu trò chơi, hiển thị hình ảnh, tên và các trò chơi. - Cảnh báo tìm kiếm trang chủ được thay đổi thành tên Trung Quốc của hai mục đầu tiên trong danh sách, cập nhật với dữ liệu."
+    },
+    "fr": {
+     "title": "Ajouter Taiwan chaud Tigre jeu mur à la page d'accueil",
+     "summary": "Sur la page d'accueil, ajoutez le Taiwan Hot Tiger Game Wall### Changement - ajoutez la section \"Taiwan Hot Tiger\" à la page d'accueil, générant 24 cartes de `Queue.csv ' et posté des données de jeu, montrant des images, des noms en chinois et des joueurs. - Oui. L'alerte de recherche de page d'accueil est changée au nom chinois des deux premières entrées de la liste, mis à jour avec les données."
+    },
+    "es": {
+     "title": "Añadir Taiwan Hot Tiger Game Wall a página principal",
+     "summary": "En la página de inicio, agregue la parte de Taiwan Hot Tiger Game Wall## Cambio - agregue la sección \"Taiwan Hot Tiger\" a la página de inicio, generando 24 tarjetas de `Queue.csv ' y publicó datos del juego, mostrando imágenes, nombres de idioma chino y jugadores. - La alerta de búsqueda de página de inicio se cambia al nombre chino de las dos primeras entradas de la lista, actualizada con los datos."
+    },
+    "de": {
+     "title": "Hinzufügen Taiwan Hot Tiger Game Wall zur Startseite",
+     "summary": "Fügen Sie auf der Startseite die Taiwan Hot Tiger Game Wall ### Change hinzu - fügen Sie den Abschnitt \"Taiwan Hot Tiger\" zur Startseite hinzu, erzeugen Sie 24 Karten aus \"Queue.csv\" und posten Sie Spieldaten, die Bilder, chinesischsprachige Namen und Spieler zeigen. - Die Startseite Suchalarm wird auf den chinesischen Namen der ersten beiden Einträge auf der Liste geändert, mit den Daten aktualisiert."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/supa-media/context/pull/4895",
+   "url": "https://github.com/Supa-Media/context/pull/4895",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "lilseyi",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Grokbot - Capabilities - Check PR bodies, commits and briefs for public values\n## What changed\n\n`scripts/check-public-values.mjs` and `scripts/lib/publicValues.mjs` already scan tracked files for values that must never be public. They now also scan the words a pull request posts and the briefs handed to coding agents. These go through the same `scanText` and rules, with no second rule set.\n\n- **`scripts/lib/publicValues.mjs`**: `scanParts([{ where, text }])` gives each finding a `where`, such as `body line 3` or `commit 1a2b3c4 line 1`. `pullRequestParts({ title, body, commits })` builds those parts from the pull request's title, body and commits.\n- **`--pr`** reads the pull request's title, body and every commit message, live with `gh api graphql`, paging through `pullRequest.commits` (100 per page). `gh pr view --json commits` was dropped because it stops at a cap without saying so. The read fails closed unless it got exactly `totalCount` distinct commits, with no next page left unread and no count change between pages. A read error is reported by its reason only, never by gh's or the parser's text. In a merge group it reads the pull request named in `MERGE_GROUP_REF`. If it can't read them, it fails rather than passing unread. With no pull request, which is how precheck runs it before a push, it reads this branch's commit messages since `BASE_SHA` or the merge-base with main, plus `TEX_PR_BODY` if set.\n- **`--text <file|->`** (repeatable, `-` is stdin) checks any text before it goes anywhere. The script header says coding-agent briefs must be checked with it before launch, because briefs live outside the repo and CI can't see them. CLAUDE.md's \"This repository is public\" section has one line saying the same.\n- Each finding names only the rule and where (`file:line`, `body line 3`, `commit 1a2b3c4 line 1`), with no part of the value: no prefix,",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Grokbot - 能力 - 检查公关机构、承诺和公共价值简介",
+     "summary": "Grokbot - 能力 - 检查公关机构、承诺和公开价值简介 □ 改变了`scripts/check-public-values.mjs'和`scripts/lib/publicValues.mjs' 已经扫描了跟踪文件,以查找永远不能公开的价值观。 他们现在还扫描了一个拉动请求的帖子和交给编码员的书状。"
+    },
+    "zh-TW": {
+     "title": "Grokbot - 能力 - 檢查公關機構、承諾和公共價值簡介",
+     "summary": "Grokbot - 能力 - 檢查公關機構、承諾和公開價值簡介 □ 改變了`scripts/check-public-values.mjs'和`scripts/lib/publicValues.mjs' 已經掃描了跟蹤文件,以查找永遠不能公開的價值觀。 他們現在還掃描了一個拉動請求的帖子和交給編碼員的書狀。"
+    },
+    "en": {
+     "title": "Grokbot - Capabilities - Check PR bodies, commits and briefs for public values",
+     "summary": "Grokbot - Capabilities - Check PR bodies, commits and briefs for public values ## What changed `scripts/check-public-values.mjs` and `scripts/lib/publicValues.mjs` already scan tracked files for values that must never be public. They now also scan the words a pull request posts and the briefs handed to coding agents."
+    },
+    "ja": {
+     "title": "Grokbot - 機能 - パブリック値のPRボディ、コミット、および簡略化をチェックする",
+     "summary": "Grokbot - 機能 - パブリック値のPRボディ、コミット、および簡略化をチェック ## 変更したのは `scripts/check-public-values.mjs` と `scripts/lib/publicValues.mjs` は既に公開されていない値の追跡されたファイルをスキャンします。 プル投稿のリクエストと、エージェントのコーディングに手渡した簡略語をスキャンできるようになりました。"
+    },
+    "ko": {
+     "title": "Grokbot - Capabilities - PR body, 커밋 및 간결을 확인하십시오.",
+     "summary": "Grokbot - Capabilities - PR body, commits and amps for public values ## 'scripts/check-public-values.mjs`와 `scripts/lib/publicValues.mjs`는 이미 공개되지 않은 값에 대한 추적 된 파일을 검사합니다. 그들은 또한 낱말을 잡아당기기 요구 포스트 및 간략한 부호화 대리인에 덧붙입니다."
+    },
+    "ms": {
+     "title": "Fobia Grokbot - Kapabilitas - Periksa tubuh PR, berkomitmen dan singkat untuk nilai - nilai publik",
+     "summary": "Forevia Grokbot - Kapabilitas - Periksa tubuh PR, berkomitmen dan singkat untuk nilai-nilai publik ## Apa yang mengubah `scripts/check-public-values.mjs` dan `scripts/lib/publicValues.mjs` sudah memindai berkas yang dilacak untuk nilai-nilai yang tidak boleh menjadi publik. Kini, mereka juga memindai kata - kata sebuah pos permintaan tarikan dan surat singkat yang diserahkan kepada agen pengode."
+    },
+    "vi": {
+     "title": "Grokbot - Kiểm tra các cơ quan PR, thực hiện và tóm tắt cho các giá trị công cộng",
+     "summary": "Grokbot - Phụ tùng - Kiểm tra các cơ quan PR, thực hiện và tóm tắt cho các giá trị công cộng ## Cái gì đã thay đổi `scripts/ check- ill- p đồng.mjs` và`scripts/lib/ PublicValues.mjs` đã quét các tập tin cho các giá trị phải được công bố. Bây giờ họ cũng quét các từ một yêu cầu kéo và các bản tóm tắt được giao cho các đặc vụ mã hóa."
+    },
+    "fr": {
+     "title": "Grokbot - Capacités - Vérifiez les organismes de relations publiques, les commits et les briefs pour les valeurs publiques",
+     "summary": "Grokbot - Capacités - Vérifier les organismes de relations publiques, les commits et les briefs pour les valeurs publiques ## Ce qui a changé `scripts/check-public-values.mjs` et `scripts/lib/publicValues.mjs` scanne déjà les fichiers suivis pour des valeurs qui ne doivent jamais être publiques. Ils scannent également les mots d'une demande de tirage et les mémoires remis aux agents de codage."
+    },
+    "es": {
+     "title": "Grokbot - Capacidades - Revisar cuerpos de PR, compromisos y breves para valores públicos",
+     "summary": "Grokbot - Capacidades - Revisar cuerpos de PR, compromisos y escritos para valores públicos ## Lo que cambió `scripts/check-public-values.mjs` y `scripts/lib/publicValues.mjs` ya escaneado archivos rastreados para valores que nunca deben ser públicos. Ahora también escanean las palabras una solicitud de tirado puestos y los escritos entregados a agentes de codificación."
+    },
+    "de": {
+     "title": "Grokbot - Fähigkeiten - Überprüfen Sie PR-Gremien, Commits und Briefings für öffentliche Werte",
+     "summary": "Grokbot - Capabilities - Überprüfen Sie PR-Gremien, Commits und Briefs für öffentliche Werte ## Was sich geändert hat `scripts/check-public-values.mjs` und `scripts/lib/publicValues.mjs` scannen bereits verfolgte Dateien nach Werten, die niemals öffentlich sein dürfen. Sie scannen jetzt auch die Wörter eines Pull Request Posts und die Briefs, die an Codierungsagenten übergeben wurden."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/pulsatrixtechnologies/sagax/issues/5775",
+   "url": "https://github.com/pulsatrixtechnologies/sagax/issues/5775",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jencryzthers",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Guard red on main: RecordSheet uses DialogFrame without an allowlist entry (#5761, M-20261129-033)\n## What is red\n\nOn main (2694d098f1), `pnpm exec vitest run src/lib/modal-usage.guard.test.ts` fails:\n`modal usage guard (lot 8) > limits DialogFrame to the allowlist`, with\n`components/record-window/RecordSheet.tsx` not on the allowlist.\n\n## Why\n\n#5761 and #5763 (#5759) added the note sheet of the record windows, JC's request\n[M-20261129-033]: editing a note opens a sheet INSIDE the record window, not movable, well\nproportioned, with a real editor. `RecordSheet.tsx` draws that sheet's frame with\n`DialogFrame` (the frame every window of the app wears) and did not list it in the guard.\n\n## Which repair\n\nThe guard (lot 8, `docs/design/ux-reference-grokbot-cursor.md` principles 1 and 6, plan\n`2026-11-01-sagax-ux-no-modals`) closes `DialogFrame` to new uses unless the use is an\nexception decided by JC, listed on purpose. None of the shared surfaces can hold this sheet\nwith the same look and behaviour:\n\n- `ConfirmDialog` / `ConfirmDialogCard`: a confirmation, \"not a form\" (its own comment).\n- `BotPageModal`: portals to `document.body` with viewport sizes, over the app; the record\n  window is a card that a press outside it closes.\n- `DetailPanel`: the app's right-edge docked panel, not a sheet inside the record window.\n\nSo the fix is the allowlist entry with its written reason (M-20261129-033), and one line in\nthe record window section of the UX reference. The guard itself is not weakened, skipped or\ndeleted. No change to the sheet: the look and behaviour stay as shipped in #5761 and #5763.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "主机上的守护红色: RecordSheet 使用 DialogFrame 不包含允许列表条目(# 576)",
+     "summary": "主机上护卫红色: Record Sheet 使用 DialogFrame 没有许可列表条目 (# 5761, M-20261129-0333) □ 主机上何为红色 (2694d098f1) `pnpm exec vitest run src/lib/ mode-usage.guard. test.ts' 失败: ' 模式用法守护 (lot 8) > 将 DialogFrame 限制在许可列表中,在许可列表上没有‘组件/record-window/RecordSheet.tsx'. □为什么#5761和#5763(#5759)添加了reco的注释页."
+    },
+    "zh-TW": {
+     "title": "主機上的守護紅色: RecordSheet 使用 DialogFrame 不包含允許列表條目(# 576)",
+     "summary": "主機上護衛紅色: Record Sheet 使用 DialogFrame 沒有許可列表條目 (# 5761, M-20261129-0333) □ 主機上何爲紅色 (2694d098f1) `pnpm exec vitest run src/lib/ mode-usage.guard. test.ts' 失敗: ' 模式用法守護 (lot 8) > 將 DialogFrame 限制在許可列表中,在許可列表上沒有‘組件/record-window/RecordSheet.tsx'. □爲什麼#5761和#5763(#5759)添加了reco的註釋頁."
+    },
+    "en": {
+     "title": "Guard red on main: RecordSheet uses DialogFrame without an allowlist entry (#576",
+     "summary": "Guard red on main: RecordSheet uses DialogFrame without an allowlist entry (#5761, M-20261129-033) ## What is red On main (2694d098f1), `pnpm exec vitest run src/lib/modal-usage.guard.test.ts` fails: `modal usage guard (lot 8) > limits DialogFrame to the allowlist`, with `components/record-window/RecordSheet.tsx` not on the allowlist. ## Why #5761 and #5763 (#5759) added the note sheet of the reco"
+    },
+    "ja": {
+     "title": "メインで赤をガード:RecordSheetは許可リストエントリなしでDialogFrameを使用しています(#576)",
+     "summary": "主の監視赤: RecordSheet は、許可リストのエントリなしで DialogFrame を使用します (#5761, M-20261129-033) ## 何が赤メイン (2694d098f1), `pnpm exec の実行 src/lib/modal-usage.guard.test.ts` が失敗します: `modal 使用法ガード (ロット 8) > 限界 DialogFrame を allowlist` に, と `components/re-cord-windre-re-re-re-re-re-re-re-re-re-se.conf は許可しません。 ## なぜ #5761 と #5763 (#5759) リコのノートシートを追加しました"
+    },
+    "ko": {
+     "title": "메인에 가드 레드 : RecordSheet은 허용 목록 항목없이 DialogFrame을 사용합니다 (#576",
+     "summary": "Guard red on main: RecordSheet use DialogFrame without allowlist entry (#5761, M-20261129-033) ## 주요 (2694d098f1), `pnpm exec vitest run src/lib/modal-usage.guard.test.ts` faileds: `modal usage guard (lot 8) > limits DialogFrame to the allowlist`, with `components/record-window/RecordSheet.list. ## 왜 #5761 과 #5763 (#5759) reco의 메모장을 추가"
+    },
+    "ms": {
+     "title": "RecordSheet menggunakan DialogFrame tanpa entri daftar ijin (#576",
+     "summary": "Pemeliharaan merah utama: RecordSheet menggunakan DialogFrame tanpa entri yang diijinkan (#5761, M-20261129-033) ## Apa yang merah Pada utama (2694d098f1), `pnpm exec vitest jalankan src/lib/modal-usage.guard.test.ts` gagal: `modal usage guard (lot 8) > batas DialogFrame ke allowlist`, dengan `components/record-window/Recordet.xts` tidak pada daftar yang diperbolehkan. # Mengapa #5761 dan #5763 (#5759) ditambahkan lembar catatan reco"
+    },
+    "vi": {
+     "title": "Bảo vệ màu đỏ trên chính: Bộ thu âm sử dụng hộp thoạiFrame mà không có mục nhập danh sách (#576",
+     "summary": "Bảo vệ màu đỏ ở chính: iceSheet sử dụng DialogFrane mà không có mục nhập danh sách cho phép (#5761, M-261129-033) # Những gì là màu đỏ trên chính (2694d098f1), 'pnpm exct run src/mal- usal-usage.Et.t's not translate the keyword between brackets (e. g. ServerName, ServerAdmin, etc.) # Tại sao #5761 và #5763 (#5759) lại thêm tờ giấy ghi chú"
+    },
+    "fr": {
+     "title": "Garder rouge sur le principal: RecordSheet utilise DialogFrame sans entrée de licenselist (#576",
+     "summary": "Guard rouge sur main: RecordSheet utilise DialogFrame sans entrée licenselist (#5761, M-20261129-033) ## What is red On main (2694d098f1), `pnpm exec vitest run src/lib/modal-usage.guard.test.ts` échoue: `modal usage guard (lot 8) > limits DialogFrame sur la licenselist`, avec `components/record-window/RecordSheet.tsx` pas sur la licenselist. ## Pourquoi #5761 et #5763 (#5759) ont-ils ajouté la feuille de note de la reco"
+    },
+    "es": {
+     "title": "Guardia roja en la parte principal: RecordSheet utiliza DialogFrame sin entrada permitida (#576",
+     "summary": "Guard red on main: RecordSheet uses DialogFrame without an allowlist entry (#5761, M-20261129-033) ## What is red On main (2694d098f1), `pnpm exec vitest run src/lib/modal-usage.guard.test.ts` fails: `modal usage guard (lot 8) √≥ limits DialogFrame to the allowlist`, with ` ## Why #5761 and #5763 (#5759) added the note sheet of the reco"
+    },
+    "de": {
+     "title": "Guard rot am Main: RecordSheet nutzt DialogFrame ohne Allowlist-Eintrag (#576)",
+     "summary": "Guard rot auf Main: RecordSheet verwendet DialogFrame ohne Allowlist-Eintrag (#5761, M-20261129-033) ## Was ist rot Auf Main (2694d098f1), `pnpm exec vitest run src/lib/modal-usage.guard.test.ts` fehlschlägt: `modal useguard (Los 8) > beschränkt DialogFrame auf die Allowlist`, mit `components/record-window/RecordSheet.tsx` nicht auf der Allowlist. ## Warum #5761 und #5763 (#5759) das Notizblatt der reco hinzugefügt haben"
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/pulsatrixtechnologies/sagax/pull/5776",
+   "url": "https://github.com/pulsatrixtechnologies/sagax/pull/5776",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jencryzthers",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "test(guard): list the record window's note sheet as a DialogFrame exception (M-20261129-033)\nCloses #5775. Main was red on the modal usage guard after #5761 and #5763 (#5759, JC's request [M-20261129-033]).\n\n## What was red\n`pnpm exec vitest run src/lib/modal-usage.guard.test.ts` on main (2694d098f1):\n`modal usage guard (lot 8) > limits DialogFrame to the allowlist`, received\n`[\"components/record-window/RecordSheet.tsx\"]`. The note sheet of the record windows wears\n`DialogFrame` and was not listed.\n\n## Repair chosen: the allowlist entry, with its reason\nThe guard (lot 8; `docs/design/ux-reference-grokbot-cursor.md` principles 1 and 6; plan\n`2026-11-01-sagax-ux-no-modals`) closes `DialogFrame` to new uses unless the use is an\nexception decided by JC, listed on purpose. I first looked for a shared surface that could\nhold the sheet with the same look and behaviour (inside the record window, never over the app,\nfixed, never cut at 480 x 320, Escape and Cancel asking before dropping a change, focus\ntrapped, the record window kept open under it). None fits:\n- `ConfirmDialog` / `ConfirmDialogCard`: the one decision window, \"a confirmation, not a\n  form\" (its own comment); already used by the sheet for its discard question.\n- `BotPageModal`: portals to `document.body` with viewport sizes, so it draws over the app;\n  the record window is a card that a press outside it closes.\n- `DetailPanel`: the app's right-edge docked panel, not a sheet inside the record window.\n- `ExchangeSheet`: a full-column transcript with no frame.\n\nSo this PR:\n- adds `components/record-window/RecordSheet.tsx` to `DIALOG_FRAME_ALLOW` with its written\n  reason (a record window's note sheet, inside that window, never over the app; owner,\n  M-20261129-033, #5759). The guard is not weakened, skipped or deleted; the other lists are\n  unchanged (the sheet does not use `useModalDialog` or `window.confir",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "测试( 守护符): 将记录窗口的注释表列为 DialogFrame 例外( M-2)",
+     "summary": "测试(guard):将记录窗口的注释表列为DialogFrame例外(M-20261129-033) Closes #5775. 主机在#5761和#5763(#5759,JC请求[M-202611129-033])后在模式用法警备上为红色."
+    },
+    "zh-TW": {
+     "title": "測試( 守護符): 將記錄窗口的註釋表列爲 DialogFrame 例外( M-2)",
+     "summary": "測試(guard):將記錄窗口的註釋表列爲DialogFrame例外(M-20261129-033) Closes #5775. 主機在#5761和#5763(#5759,JC請求[M-202611129-033])後在模式用法警備上爲紅色."
+    },
+    "en": {
+     "title": "test(guard): list the record window's note sheet as a DialogFrame exception (M-2",
+     "summary": "test(guard): list the record window's note sheet as a DialogFrame exception (M-20261129-033) Closes #5775. Main was red on the modal usage guard after #5761 and #5763 (#5759, JC's request [M-20261129-033])."
+    },
+    "ja": {
+     "title": "test(guard): レコードウィンドウのメモシートを DialogFrame 例外としてリスト (M-2)",
+     "summary": "test(guard): レコードウィンドウのメモシートを DialogFrame 例外としてリスト (M-20261129-033) #5775 を閉じます。 #5761 と #5763 (#5759、JC のリクエスト [M-20261129-033]) の後のモーダル使用ガードにメインが赤かった。"
+    },
+    "ko": {
+     "title": "test(guard): 레코드 창의 노트 시트를 DialogFrame 예외로 목록(M-2)",
+     "summary": "test(guard): 레코드 창의 노트 시트를 DialogFrame 예외로 목록(M-20261129-033) 닫기 #5775. 메인은 #5761 및 #5763 (#5759, JC 요청 [M-20261129-033]) 후 모달 사용 감시에 빨간색이었다."
+    },
+    "ms": {
+     "title": "test(guard): daftar lembar catatan jendela rekaman sebagai pengecualian DialogFrame (M-2",
+     "summary": "test(guard): daftar lembar catatan jendela rekaman sebagai pengecualian DialogFrame (M-20261129-033) Tutup #5775. Nama Utamanya merah pada penjagaan penggunaan modal setelah #5761 dan #5763 (#5759, permintaan JC [M-20261129-033])."
+    },
+    "vi": {
+     "title": "Thử ra(người bảo vệ): liệt kê tờ ghi chú của cửa sổ như là ngoại lệ hộp thoạiFrame (M-2",
+     "summary": "Thử nghiệm: liệt kê các tờ ghi chú của cửa sổ ghi âm như là một ngoại lệ của DialogFrame (M-261129-033) Đóng cửa #5775. Main là màu đỏ trên trình bảo vệ phương thức sau khi #5761 và #5763 (#5759, yêu cầu của JC [M-261129-033]."
+    },
+    "fr": {
+     "title": "test(guard): listez la feuille de note de la fenêtre d'enregistrement comme exception DialogFrame (M-2",
+     "summary": "test(guard): lister la feuille de notes de la fenêtre d'enregistrement comme une exception DialogFrame (M-20261129-033) ferme #5775. Main était rouge sur le garde d'usage modal après #5761 et #5763 (#5759, demande de JC [M-20261129-033])."
+    },
+    "es": {
+     "title": "test(guard): lista la hoja de notas de la ventana de registro como una excepción de DialogFrame (M-2)",
+     "summary": "test(guard): list the record window's note sheet as a DialogFrame exception (M-20261129-033) Closes #5775. Principal fue rojo en el protector de uso modal después de #5761 y #5763 (#5759, petición de JC [M-20261129-033])."
+    },
+    "de": {
+     "title": "test(guard): Listen Sie das Notizblatt des Datensatzfensters als DialogFrame-Ausnahme auf (M-2)",
+     "summary": "test(guard): Liste das Notizblatt des Datensatzfensters als DialogFrame-Ausnahme (M-20261129-033) Schließt #5775. Main war nach #5761 und #5763 (#5759, JC's Request [M-20261129-033]) rot auf dem Modal Use Guard."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/supa-media/context/pull/4891",
+   "url": "https://github.com/Supa-Media/context/pull/4891",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "lilseyi",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Grokbot - Capabilities - Synthetic event title in calendar tests and docs\n﻿Replaces a real calendar event title that came from a real Tex call with a synthetic one, in tests and one decision doc. Held for privacy review (Patrick): no auto-merge. Tex diagram: unchanged because this only changes test data and docs.\n\nFollows: none🤖 Generated with [Claude Code](https://claude.com/claude-code)<!-- codesmith:footer -->\n---\n<sup><a href=\"https://app.blacksmith.sh/Supa-Media/codesmith/context/pr/4891?autoLogin=true&ref=codesmith_pr_footer\">Open in [code]smith</a> · Need help on this PR? Tag <code>@codesmith-bot</code> with what you need.</sup>\n\n<!-- codesmith:autofix:disabled -->\n<!-- /codesmith:footer -->",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Grokbot - 能力 - 日历测试和文件中的合成事件标题",
+     "summary": "Grokbot - 能力 - 在日历测试和docs中合成事件标题 替换一个真实的日历事件标题,它来自一个真实的Tex调用,在测试和决定文件中. 为隐私审查而持有(Patrick):没有自动出现."
+    },
+    "zh-TW": {
+     "title": "Grokbot - 能力 - 日曆測試和文件中的合成事件標題",
+     "summary": "Grokbot - 能力 - 在日曆測試和docs中合成事件標題 替換一個真實的日曆事件標題,它來自一個真實的Tex調用,在測試和決定文件中. 爲隱私審查而持有(Patrick):沒有自動出現."
+    },
+    "en": {
+     "title": "Grokbot - Capabilities - Synthetic event title in calendar tests and docs",
+     "summary": "Grokbot - Capabilities - Synthetic event title in calendar tests and docs ﻿Replaces a real calendar event title that came from a real Tex call with a synthetic one, in tests and one decision doc. Held for privacy review (Patrick): no auto-merge."
+    },
+    "ja": {
+     "title": "Grokbot - 機能 - カレンダーテストとドキュメントの合成イベントタイトル",
+     "summary": "Grokbot - 機能 - カレンダーテストとドキュメントの合成イベントタイトルは、実際のTexコールから来た実際のカレンダーイベントのタイトルを、テストと1つの決定書のドキュメントに置き換えます。 プライバシーレビュー(パトリック):自動マージなし。"
+    },
+    "ko": {
+     "title": "Grokbot - 능력 - 캘린더 테스트 및 문서의 합성 이벤트 타이틀",
+     "summary": "Grokbot - Capabilities - 합성 이벤트 제목의 캘린더 테스트 및 문서는 실제 Tex 통화에서 합성 하나, 테스트 및 하나의 의사 결정 문서와 함께 실제 캘린더 이벤트 타이틀을 대체합니다. 개인 정보 보호 정책 (Patrick)에 대한 개최 : 자동 - 수 없습니다."
+    },
+    "ms": {
+     "title": "Fobia Grokbot - Kapabilitas - Gelar peristiwa Sintetik dalam tes kalender dan dok",
+     "summary": "Offador Grokbot - Kapabilitas - Gelar peristiwa Sintetik dalam tes kalender dan docs Menggantikan judul peristiwa kalender nyata yang berasal dari panggilan Tex nyata dengan yang sintetis, dalam tes dan satu doc keputusan. Tidak ada auto-merge."
+    },
+    "vi": {
+     "title": "Grokbot - tiêu đề sự kiện tổng hợp - điện tử trong lịch thử nghiệm và bác sĩ",
+     "summary": "Grokbot - tiêu đề sự kiện tổng hợp trong các cuộc thử nghiệm lịch và bác sĩ thay thế cho một tiêu đề sự kiện lịch thực sự đến từ một cuộc gọi của Tex với một người tổng hợp, trong các cuộc thử nghiệm và một quyết định bác sĩ. Được dùng để kiểm tra quyền riêng tư."
+    },
+    "fr": {
+     "title": "Grokbot - Capacités - Titre de l'événement synthétique dans les tests de calendrier et les docs",
+     "summary": "Grokbot - Capacités - Titre de l'événement synthétique dans les tests et les documents de calendrier Remplace un titre de l'événement de calendrier réel qui provient d'un appel Tex réel avec un titre synthétique, dans les tests et un document de décision. Prévu pour examen de la vie privée (Patrick): pas de fusion automatique."
+    },
+    "es": {
+     "title": "Grokbot - Capacidades - Título de evento sintético en pruebas de calendario y docs",
+     "summary": "Grokbot - Capacidades - Título de evento sintético en pruebas de calendario y docs Reemplaza un título de evento calendario real que vino de una verdadera llamada Tex con uno sintético, en pruebas y una decisión doc. Held for privacy review (Patrick): no auto-merge."
+    },
+    "de": {
+     "title": "Grokbot - Fähigkeiten - Synthetischer Ereignistitel in Kalendertests und Dokumenten",
+     "summary": "Grokbot - Fähigkeiten - Synthetischer Ereignistitel in Kalendertests und Dokumenten Ersetzt einen echten Kalenderereignistitel, der von einem echten Tex-Aufruf stammt, durch einen synthetischen, in Tests und einem Entscheidungsdokument. Zur Datenschutzüberprüfung (Patrick): kein Auto-Merge."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/nitsan-technologies/ns_t3af/pull/51",
+   "url": "https://github.com/nitsan-technologies/ns_t3af/pull/51",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "markus-neumannn",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax inherit, SSRF redirects\n## Summary\n- Security patch **2.0.9** for: Scheduler CLI allow-list + tab gate, Brand Context Ajax authZ, `inheritAccessFromModule` on Foundation Ajax (Agent excluded), brand-fetch redirect re-check; MCP CORS documented.\n\n## Test plan\n- [x] `composer ci`\n- [x] GrokBot QA ALL PASS",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "固定( 安全): 2.0.9 调度器 CLI, Brand Ajax, Ajax 继承, SSRF 重定向",
+     "summary": "six(安全):2.0.9 调度器 CLI, Brand Ajax, Ajax 继承, SSRF 重定向 □ 摘要 - 安全补丁 **2.0.9 ** 用于:调度器 CLI 允许列表 + 标签门, Brand Context Ajax authZ, ' herit Access From Module' on Foundation Ajax (Agent ext), 品牌比对重定向重新检查; MCP CORS 记录. □ 试验计划 - [x]`组合者 ' - [x] GrokBot QA 全部PASS 软件"
+    },
+    "zh-TW": {
+     "title": "固定( 安全): 2.0.9 調度器 CLI, Brand Ajax, Ajax 繼承, SSRF 重定向",
+     "summary": "six(安全):2.0.9 調度器 CLI, Brand Ajax, Ajax 繼承, SSRF 重定向 □ 摘要 - 安全補丁 **2.0.9 ** 用於:調度器 CLI 允許列表 + 標籤門, Brand Context Ajax authZ, ' herit Access From Module' on Foundation Ajax (Agent ext), 品牌比對重定向重新檢查; MCP CORS 記錄. □ 試驗計劃 - [x]`組合者 ' - [x] GrokBot QA 全部PASS 軟件"
+    },
+    "en": {
+     "title": "fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax inherit, SSRF redirects",
+     "summary": "fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax inherit, SSRF redirects ## Summary - Security patch **2.0.9** for: Scheduler CLI allow-list + tab gate, Brand Context Ajax authZ, `inheritAccessFromModule` on Foundation Ajax (Agent excluded), brand-fetch redirect re-check; MCP CORS documented. ## Test plan - [x] `composer ci` - [x] GrokBot QA ALL PASS"
+    },
+    "ja": {
+     "title": "修正(セキュリティ): 2.0.9 スケジューラCLI、ブランドAjax、Ajax継承、SSRFリダイレクト",
+     "summary": "Fix(セキュリティ): 2.0.9スケジューラCLI、ブランドAjax、Ajax継承、SSRFは#サマリーをリダイレクトします - セキュリティパッチ** 2.0.9**:スケジューラCLI許可リスト+タブゲート、ブランドContext Ajax authZ、`inheritAccessFromModule` for Foundation Ajax(エージェント除外)、ブランドフェッチリダイレクト再チェック。 MCP CORSは文書化しました。 ## 試験計画 - [x] `composer ci` - [x] GrokBot QA 全パス"
+    },
+    "ko": {
+     "title": "고침 (보안): 2.0.9 Scheduler CLI, 브랜드 Ajax, Ajax 상속, SSRF 리디렉션",
+     "summary": "수정 (보안): 2.0.9 Scheduler CLI, 브랜드 Ajax, Ajax 상속, SSRF 리디렉션 ## 요약 - 보안 패치 **2.0.9** for: Scheduler CLI 허용 목록 + 탭 게이트, 브랜드 Context Ajax authZ, 'inheritAccessFromModule' Foundation Ajax (Agent 제외), 브랜드-fetch 리디렉트 재 검사; MCP CORS 문서. ## 테스트 플랜 - [x] `composer ci` - [x] GrokBot QA 모든 패스"
+    },
+    "ms": {
+     "title": "Parameter fix(keamanan): 2.0.9 Scheduler CLI, Brand Ajax, Ajax mewarisi, SSRF pengalihan",
+     "summary": "Pemeliharaan(keamanan): 2.0.9 Penjadwal CLI, Brand Ajax, mewarisi Ajax, SSRF pengalihan ## Ringkasan - Security patch **2.0.9.9** untuk: Penjadwal CLI ijin-daftar + tab gerbang, Brand Context Ajax authZ, `inheritAccessFromModule` pada Foundation Ajax (Agent excluded), brand-fetch redirect recheck; MCP CORS didokumentasikan. ## Rencana uji coba - [x] `composer ci` - [x] PASAL SEMUA LALU"
+    },
+    "vi": {
+     "title": "Sửa (bảo mật): 2. 9 CLI, Brand Ajax, thừa kế Ajax, chuyển hướng SSRF",
+     "summary": "Sửa chữa: 2. 9. Người theo lịch trình CLI, Brand Ajax, Ajax thừa kế, SSRF chuyển hướng ## Bản tóm tắt & lặt vặt **.0. # Để: người lập lịch máy lặt vặt + cổng thẻ tab, Brand Context Ajax authZ, Tài liệu của tập đoàn Ajax (Agent offt) Kế hoạch thử nghiệm - [x] 'composer ci` - [x] GrokBot QA TẤT CẢ"
+    },
+    "fr": {
+     "title": "correction (sécurité): 2.0.9 Planificateur CLI, Brand Ajax, Ajax hérite, SSRF redirige",
+     "summary": "fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax hériter, SSRF redirige ## Sommaire - Patch de sécurité **2.0.9** pour: Scheduler CLI allow-list + tab gate, Brand Context Ajax authZ, `inheritAccessFromModule` sur Foundation Ajax (Agent exclu), revérification de redirection de marque-fetch; MCP CORS documenté. Plan d ' essai - [x] `compositeur ci` - [x] GrokBot QA ALL PASS"
+    },
+    "es": {
+     "title": "fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax here, SSRF redirige",
+     "summary": "fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax here, SSRF redirige ## Summary - Security patch **2.0.9** for: Scheduler CLI allow-list + tab gate, Brand Context Ajax authZ, `inheritAccessDeModule` on Foundation Ajax (Agent excluded), brand-fetch redirect re-check; MCP CORS documented. ## Test plan - [x] `composer ci` - [x] GrokBot QA ALL PASS"
+    },
+    "de": {
+     "title": "fix(Sicherheit): 2.0.9 Scheduler CLI, Brand Ajax, Ajax erben, SSRF-Weiterleitungen",
+     "summary": "fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax erben, SSRF redirects ## Summary - Security patch **2.0.9** for: Scheduler CLI allow-list + tab gate, Brand Context Ajax authZ, `inheritAccessFromModule` on Foundation Ajax (Agent ausgenommen), brand-fetch redirect re-check; MCP CORS dokumentiert. ## Testplan - [x] `Composer ci` - [x] GrokBot QA ALL PASS"
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/mapringg/environment/pull/19",
+   "url": "https://github.com/mapringg/environment/pull/19",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mapringg",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Install pinned Ratchet so agent rules can be linted and shadow-checked\n## Summary\n\nThe owner suspects agents skip the rules in AGENTS.md and SKILL.md files. This PR installs [Ratchet](https://github.com/itsthecsguy/ratchet) v0.1.1 on the owner's machines, so those rules can be linted and logged as shadow hooks. It's a personal trial. Standard and the monorepo template are unchanged.\n\n```diff\n install.sh\n   ln -sf \"$E/bin/mkrepo\" ~/.local/bin/\n+  RATCHET_VERSION=0.1.1, sha256 per target   # from the release's SHA256SUMS.txt, = GitHub asset digests\n+  if ~/.local/bin/ratchet --version != \"ratchet 0.1.1\"\n+    curl releases/download/v0.1.1/ratchet-v0.1.1-<target>.tar.gz\n+    sha256 != pinned -> exit 1               # never installs an unverified binary\n+    install -> ratchet.new, mv over ratchet   # atomic, hooks never see a half-written file\n```\n\n- No `curl | sh` and nothing from `main`. The tag's release workflow builds the binaries from source in CI.\n- I read the v0.1.1 source before running it. Only the opt-in `ratchet update` uses the network, and only to the hardcoded GitHub repo. Lint, setup and hooks run offline. Hooks fail open, `RATCHET=0` turns them off, and Ratchet merges its handlers into `.claude/settings.local.json` and `.codex/hooks.json` without dropping existing entries.\n\n### Local trial on ubuntu (not committed)\n\nI ran these in `~/code/mapringg/standard` and `~/grokbot`. `/.ratchet/`, `/.claude/settings.local.json` and `/.codex/hooks.json` were added to each repo's `.git/info/exclude` before setup, because Ratchet does not exclude `.ratchet/checks.yaml` itself. Neither repo had a local Claude settings file or a Codex hooks file, so there was nothing to back up.\n\n| | Standard | grokbot |\n|---|---|---|\n| Guidance files scanned | 7 (AGENTS.md + 6 SKILL.md) | 2 |\n| `ratchet lint` | 2 × W102, 0 errors, 0 stale paths (W103), 0 br",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "安装被绑定的Ratchet, 这样代理规则就可以被贴上和阴影检查",
+     "summary": "安装绑定的Ratchet, 这样代理规则可以被嵌入和阴影检查 □ 摘要 店主疑似特工跳过AGENTS.md和SKILL.md文件中的规则. 这种PR安装[Ratchet](https://github.com/itsthecsguy/ratchet)v0.1.1在业主的机器上,这样这些规则就可以被嵌入并记录为阴影钩."
+    },
+    "zh-TW": {
+     "title": "安裝被綁定的Ratchet, 這樣代理規則就可以被貼上和陰影檢查",
+     "summary": "安裝綁定的Ratchet, 這樣代理規則可以被嵌入和陰影檢查 □ 摘要 店主疑似特工跳過AGENTS.md和SKILL.md文件中的規則. 這種PR安裝[Ratchet](https://github.com/itsthecsguy/ratchet)v0.1.1在業主的機器上,這樣這些規則就可以被嵌入並記錄爲陰影鉤."
+    },
+    "en": {
+     "title": "Install pinned Ratchet so agent rules can be linted and shadow-checked",
+     "summary": "Install pinned Ratchet so agent rules can be linted and shadow-checked ## Summary The owner suspects agents skip the rules in AGENTS.md and SKILL.md files. This PR installs [Ratchet](https://github.com/itsthecsguy/ratchet) v0.1.1 on the owner's machines, so those rules can be linted and logged as shadow hooks."
+    },
+    "ja": {
+     "title": "ピン留めされたラチェットを取付けて下さい従って代理店の規則はlintedおよび影検査することができます",
+     "summary": "ピン留めラチェットをインストールすると、エージェントのルールが整形され、シャドウチェック ## 要約 所有者は、エージェントが AGENTS.md と SKILL.md ファイルにルールをスキップする疑いがあります。 このPRは、所有者のマシンに[ラチェット](https://github.com/itsthecsguy/ratchet)v0.1.1をインストールします。そのため、これらのルールはシャドウホックとして削除され、記録することができます。"
+    },
+    "ko": {
+     "title": "pinned 래치드를 설치하십시오 그래서 대리인 규칙은 linted와 그림자 검사될 수 있습니다",
+     "summary": "핀 래치드를 설치하기 때문에 에이전트 규칙은 linted 및 shadow-checked ## 요약 소유자는 대리인이 AGENTS.md 및 SKILL.md 파일에 있는 규칙을 건너뛰는 것을 의심합니다. 이 PR은 [Ratchet] (https://github.com/itsthecsguy/ratchet) v0.1.1을 소유자의 기계에 설치, 그래서 그 규칙은 linted 될 수 있으며 그림자 후크로 로그."
+    },
+    "ms": {
+     "title": "Pasang Instal Ratchet disematkan sehingga aturan agen dapat dilapis dan diperiksa bayangan",
+     "summary": "Instal Ratchet disematkan sehingga aturan agen dapat dilapis dan diperiksa bayangan ## Ringkasan Agen tersangka pemilik telah melanggar aturan dalam berkas AGENTS.md dan SKILL.md. Peminstalan PR ini [Ratchet](https://github.com/itsthecsguy/ratchet) v0.1.1 Pada mesin pemilik, sehingga aturan tersebut dapat dilapis dan dilog sebagai hook bayangan."
+    },
+    "vi": {
+     "title": "Cài đặt gắn kết Ratchet để các quy tắc đại lý có thể được vu khống và kiểm tra bóng",
+     "summary": "Cài đặt gắn kết Ratchet để các quy tắc của tác vụ có thể được thêm thắt và kiểm tra bóng. Chủ sở hữu nghi ngờ các đặc vụ bỏ qua các quy tắc trong hồ sơ đặc vụ S.md và SKL.md.d. Hệ thống PR này cài đặt [Ratchet] (httops vội vàng.com/itsthec Guy/ratcht) v0.1.1 trên máy chủ, vì vậy những quy tắc đó có thể được vạch ra và ghi lại như những móc bóng."
+    },
+    "fr": {
+     "title": "Installer Ratchet sur pied pour que les règles d'agent puissent être lintées et vérifiées par ombre",
+     "summary": "Installer Ratchet pincé pour que les règles de l'agent puissent être lintées et vérifiées par l'ombre ## Résumé Le propriétaire soupçonne les agents de sauter les règles dans les fichiers AGENTS.md et SKILL.md. Ce PR installe [Ratchet](https://github.com/itsthecsguy/ratchet) v0.1.1 sur les machines du propriétaire, de sorte que ces règles peuvent être lintées et enregistrées comme crochets d'ombre."
+    },
+    "es": {
+     "title": "Instalar Ratchet marcado para que las reglas del agente puedan ser forradas y controladas por sombras",
+     "summary": "Instalar Ratchet marcado para que las reglas del agente puedan ser forradas y verificadas por la sombra ## Resumen El propietario sospecha que los agentes saltan las reglas en archivos AGENTS.md y SKILL.md. Este PR instala [Ratchet](https://github.com/itsthecsguy/ratchet) v0.1 en las máquinas del propietario, para que esas reglas puedan ser forradas y registradas como ganchos de sombra."
+    },
+    "de": {
+     "title": "Installieren Sie gepinnte Ratchet, damit Agentenregeln gelähmt und im Schatten überprüft werden können",
+     "summary": "Installieren Sie gepinnte Ratchet, damit Agentenregeln ausgeblendet und im Schatten überprüft werden können. Der Besitzer vermutet, dass Agenten die Regeln in AGENTS.md und SKILL.md Dateien überspringen. Diese PR installiert [Ratchet](https://github.com/itsthecsguy/ratchet) v0.1.1 auf den Maschinen des Besitzers, so dass diese Regeln als Schattenhaken gelintet und protokolliert werden können."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/fal3/grokbot-jev-skills",
+   "url": "https://github.com/fal3/grokbot-jev-skills",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "fal3",
+   "date": "2026-10-06",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "fal3/grokbot-jev-skills\nGrok Bot skills that hand an agent's small decisions (search, mail, triage, routing) to TypeSafe's Jev. Fail-open.\nagent-skills ai-agents grok-bot jev llm-tools prompt-injection typesafe",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fal3/grokbot-jev-技能",
+     "summary": "fal3/grokbot-jev-skills QQB2⟧ 技能,将代理的小决定(搜索,邮件,分类,路由)交给TypeSafe的Jev. fail-open."
+    },
+    "zh-TW": {
+     "title": "fal3/grokbot-jev-技能",
+     "summary": "fal3/grokbot-jev-skills QQB2⟧ 技能,將代理的小決定(搜索,郵件,分類,路由)交給TypeSafe的Jev. fail-open."
+    },
+    "en": {
+     "title": "fal3/grokbot-jev-skills",
+     "summary": "fal3/grokbot-jev-skills Grok Bot skills that hand an agent's small decisions (search, mail, triage, routing) to TypeSafe's Jev. Fail-open."
+    },
+    "ja": {
+     "title": "fal3/grokbot-jev-skills の検索結果",
+     "summary": "fal3/grokbot-jev-skills ⟦B2 エージェントの小規模な決定(検索、メール、トリアージ、ルーティング)をTypeSafeのJevに渡します。 フェイルオープン。"
+    },
+    "ko": {
+     "title": "fal3/grokbot-jev-스킬",
+     "summary": "fal3/grokbot-jev-skills BB2 small 기술을 손으로 에이전트의 작은 결정 (search, mail, triage, routing)을 TypeSafe의 Jev. 실패 개방."
+    },
+    "ms": {
+     "title": "fal3/grokbot-jev-skills",
+     "summary": "Kemampuan fal3/grokbot-jev-skills Grok Bot keterampilan yang menyerahkan keputusan kecil agen (pencarian, surat, triage, routing) ke TypeSafe's Jev. Gagal-buka."
+    },
+    "vi": {
+     "title": "fal3/grokbot-jev-s kills",
+     "summary": "fal3/grokbot-jev-s kills 2 kỹ năng mà cung cấp cho các quyết định nhỏ của đại lý (tìm kiếm, thư điện tử, triage, định tuyến) để gõ của Jev. thất bại."
+    },
+    "fr": {
+     "title": "Fal3/grokbot-jev-compétences",
+     "summary": "fal3/grokbot-jev-skills compétences B2=\" qui transmettent les petites décisions d'un agent (recherche, courrier, triage, routage) à TypeSafe's Jev. Fail-open."
+    },
+    "es": {
+     "title": "fal3/grokbot-jev-skills",
+     "summary": "fal3/grokbot-jev-skills Grok Bot habilidades que dan las pequeñas decisiones de un agente (búsqueda, correo, triage, routing) al Jev de TipoSafe. Fail-open."
+    },
+    "de": {
+     "title": "fal3/grokbot-jev-skills",
+     "summary": "fal3/grokbot-jev-skills Grok Bot skills that hand a agent's small decisions (search, mail, triage, routing) to TypeSafe's Jev. Fail-open."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/812822586-droid/dreamflow-p1-approval-v3",
+   "url": "https://github.com/812822586-droid/dreamflow-p1-approval-v3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "812822586-droid",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "812822586-droid/dreamflow-p1-approval-v3\nDreamFlow PHASE-3 P1 送审包 v3（自包含可复跑，供 grokbot 审批；接替已转私有的旧仓）",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "812822586-droid/dreamflow-p1-approval-v3",
+     "summary": "812822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 送审包 v3（自包含可复跑，供 grokbot 审批；接替已转私有的旧仓）"
+    },
+    "zh-TW": {
+     "title": "812822586-droid/dreamflow-p1-approval-v3",
+     "summary": "812822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 送審包 v3（自包含可復跑，供 grokbot 審批；接替已轉私有的舊倉）"
+    },
+    "en": {
+     "title": "81282586-droid/dreamwork-p1-approval-v3",
+     "summary": "81822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 Delivery Package v3 (includes run-back for approval by gokbot; replaces old warehouse transferred to private ownership)"
+    },
+    "ja": {
+     "title": "81282586 droid/dreamwork-p1-approval-v3",
+     "summary": "81822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 配送パッケージ v3 (gokbot による承認の実行バックを含みます。 古い倉庫を個人所有に転送します)"
+    },
+    "ko": {
+     "title": "81282586-droid/dreamwork-p1-approval-v3",
+     "summary": "81822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 납품 포장 v3 (Gokbot에 의해 승인을위한 실행 백 포함; 개인 소유권으로 이전 된 오래된 창고 교체)"
+    },
+    "ms": {
+     "title": "812822586-droid/pemimpi-kerja-p1-approval-v3",
+     "summary": "2882586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 Delivery Package v3 (termasuk run-back untuk persetujuan oleh gokbot; menggantikan gudang lama dipindahkan ke kepemilikan swasta)"
+    },
+    "vi": {
+     "title": "81282586-dat/dreamwork-p1-approval-v3",
+     "summary": "81822586/dream Flu-p1-pproval-v3 DreamFlow PHASE-3 Gói chuyển phát v3 (P1) chạy ngược lại để được chấp thuận bởi gokbot; thay thế kho cũ được chuyển sang sở hữu tư nhân)"
+    },
+    "fr": {
+     "title": "81282586-droid/dreamwork-p1-approbation-v3",
+     "summary": "81822586-droid/dreamflow-p1-approbation-v3 DreamFlow PHASE-3 P1 Delivery Package v3 (inclut le run-back pour approbation par gokbot; remplace l'ancien entrepôt transféré à la propriété privée)"
+    },
+    "es": {
+     "title": "81282586-droid/dreamwork-p1-approval-v3",
+     "summary": "81822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 Delivery Package v3 (incluye devolución para su aprobación por gokbot; reemplaza el antiguo almacén transferido a propiedad privada)"
+    },
+    "de": {
+     "title": "81282586-Droid/dreamwork-p1-approval-v3",
+     "summary": "81822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 Delivery Package v3 (beinhaltet Runback zur Genehmigung durch gokbot; ersetzt altes Lagerhaus, das in Privatbesitz gebracht wurde)"
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/soundhereagency/grokbots",
+   "url": "https://github.com/soundhereagency/grokbots",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "soundhereagency",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "soundhereagency/grokbots\nThis is the repo of the various grok bots and the prompts and setting templates. There may also be apps in this repo itself .",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "机构/伙伴",
+     "summary": "机构/伙伴 这是各种grok bots的重播以及提示和设置模板 。 也可能有应用软件在Repo本身。"
+    },
+    "zh-TW": {
+     "title": "機構/夥伴",
+     "summary": "機構/夥伴 這是各種grok bots的重播以及提示和設置模板 。 也可能有應用軟件在Repo本身。"
+    },
+    "en": {
+     "title": "soundhereagency/grokbots",
+     "summary": "soundhereagency/grokbots This is the repo of the various grok bots and the prompts and setting templates. There may also be apps in this repo itself ."
+    },
+    "ja": {
+     "title": "Soundhereagency/グロクボット",
+     "summary": "Soundhereagency/グロクボット これは、さまざまな溝のボットとプロンプトと設定テンプレートのリポジトリです。 このリポジトリ自体にはアプリもあります。"
+    },
+    "ko": {
+     "title": "soundhereagency/grokbots의 장점",
+     "summary": "soundhereagency/grokbots의 장점 이것은 다양한 grok 봇과 프롬프트 및 설정 템플릿의 저장소입니다. 또한이 repo 자체에 앱이 될 수 있습니다."
+    },
+    "ms": {
+     "title": "Sweatheagency/grokbots",
+     "summary": "Sweatheagency/grokbots Ini adalah repo dari berbagai robot grok dan prompt dan pengaturan templat. Mungkin juga ada aplikasi di repo ini sendiri."
+    },
+    "vi": {
+     "title": "Name",
+     "summary": "Name Đây là sự tái tạo của nhiều robot gok và các dấu nhắc và thiết lập mẫu. Cũng có thể có ứng dụng trong này repo chính nó."
+    },
+    "fr": {
+     "title": "pour l'environnement",
+     "summary": "pour l'environnement C'est la repo des différents boots grok et les invites et les modèles de configuration. Il peut également y avoir des applications dans cette repo elle-même."
+    },
+    "es": {
+     "title": "soundhereagency/grokbots",
+     "summary": "soundhereagency/grokbots Este es el repo de los diversos bots grok y los impulsos y plantillas de configuración. También puede haber aplicaciones en este repo."
+    },
+    "de": {
+     "title": "Vollständigkeit/grokbots",
+     "summary": "Vollständigkeit/grokbots Dies ist das repo der verschiedenen grok bots und der prompts und setting templates. Es kann auch Apps in diesem Repo selbst geben."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/yansigit/agent-bridge",
+   "url": "https://github.com/yansigit/agent-bridge",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "yansigit",
+   "date": "2026-11-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "yansigit/agent-bridge\nGo CLI client for Grok Bot cloud agents: PKCE login, bots, send, thread. Stdlib-only port of the grokbot-client wire protocol.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "扬西吉特/剂桥",
+     "summary": "yansigit/agent-bridge Go CLI客户端用于QQB2⟧云代理:PKCE登录,bots,发送,线程. grokbot-客户端电线协议的 Stdlib- 仅端口 。"
+    },
+    "zh-TW": {
+     "title": "揚西吉特/劑橋",
+     "summary": "yansigit/agent-bridge Go CLI客戶端用於QQB2⟧雲代理:PKCE登錄,bots,發送,線程. grokbot-客戶端電線協議的 Stdlib- 僅端口 。"
+    },
+    "en": {
+     "title": "yansigit/agent-bridge",
+     "summary": "yansigit/agent-bridge Go CLI client for Grok Bot cloud agents: PKCE login, bots, send, thread. Stdlib-only port of the grokbot-client wire protocol."
+    },
+    "ja": {
+     "title": "yansigit/agent-bridge ライセンス",
+     "summary": "yansigit/agent-bridge Go CLI クライアント for Grok Bot クラウドエージェント: PKCE ログイン、ボット、送信、スレッド。 grokbot-clientワイヤプロトコルのStdlib-onlyポート。"
+    },
+    "ko": {
+     "title": "yansigit / 시약 브리지",
+     "summary": "yansigit/agent-bridge Go CLI 클라이언트 for BB2 cloud 클라우드 에이전트: PKCE 로그인, 봇, 전송, 스레드. grokbot-client 와이어 프로토콜의 Stdlib 전용 포트."
+    },
+    "ms": {
+     "title": "¡yansigit/agent-bridge",
+     "summary": "yanB2⟧ agen awan: PKCE login, bots, send, thread. Satu-satunya port dari protokol kawat grokbot-client."
+    },
+    "vi": {
+     "title": "yensigit/gent-bridge",
+     "summary": "Khách hàng của máy bay yennit/gent-bridge G cI cho các nhân viên đám mây UPB2: Cổng duy nhất của đường dây khách hàng grokbot."
+    },
+    "fr": {
+     "title": "yansigit / pont-agent",
+     "summary": "client de yansigit/agent-bridge Go CLI pour les agents cloud de B2: PKCE login, bots, send, thread. Port Stdlib seulement du protocole grokbot-client."
+    },
+    "es": {
+     "title": "yansigit/agent-bridge",
+     "summary": "yansigit/agent-bridge Go CLI client for Grok Bot cloud agents: PKCE login, bots, send, thread. Puerto Stdlib-only del protocolo de alambre grokbot-client."
+    },
+    "de": {
+     "title": "Yansigit/Agentenbrücke",
+     "summary": "yansigit/agent-bridge Go CLI-Client für Grok Bot Cloud-Agenten: PKCE Login, Bots, Send, Thread. Stdlib-only Port des grokbot-client Wire Protokolls."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/screddyice/screddys-ide/pull/97",
+   "url": "https://github.com/Screddyice/screddys-ide/pull/97",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Screddyice",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(speedometer): show the agents working right now in the header\nShawn asked for logos and a live count of working agents in the Token Speedometer header.\n\n- Header: one vendor mark per tool (Claude Code, Codex, Cursor, Grok/Grok Bot, Devin, OpenCode, …) with a count when more than one session of that tool is running, then the total (`3 agents`). Hover lists tool × count and models.\n- Data: Token Monitor's `liveRate` row (`activeAgents`, `agents`), added in Screddyice/token-monitor#11. An agent counts when its session is in the Sessions list's running state (producing or mid-turn: transcript moved within the running window with no turn-end, or a live client observation saying running); overlapping sessions each count and hub devices add up, the same rule #6 uses for their rates. Real session data only.\n- Logos reuse Token Monitor's own `.row-icon-<id>` masks, so no brand artwork is copied into the plug-in; unknown tools get the generic mark.\n- A Token Monitor build without the field hides the new header element.\n- Plug-in version 1.6.8 with its hash recorded in `DesktopTokenMonitorPlugin.test.ts`.\n\nTests: `apps/desktop/src/app/TokenMonitorSpeedometerAgents.test.ts` (grouping/order/models, Grok Bot, unknown tool, zero/singular, missing field). Desktop plug-in tests pass locally (25).",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Feat( 速度计): 显示当前在标题中工作的代理",
+     "summary": "Feat( 速度计): 向Shawn 头条的代理人员展示Token 速度计头条的标志和工作代理的实时计数。 - 标题:每个工具(Claude Code、Codex、Cursor、Grok/QQB2⟧、Devin、OpenCode.)有一个销售商标记,当该工具不止一个会话运行时,再算一个总数(`3代理 ' )。"
+    },
+    "zh-TW": {
+     "title": "Feat( 速度計): 顯示當前在標題中工作的代理",
+     "summary": "Feat( 速度計): 向Shawn 頭條的代理人員展示Token 速度計頭條的標誌和工作代理的實時計數。 - 標題:每個工具(Claude Code、Codex、Cursor、Grok/QQB2⟧、Devin、OpenCode.)有一個銷售商標記,當該工具不止一個會話運行時,再算一個總數(`3代理 ' )。"
+    },
+    "en": {
+     "title": "feat(speedometer): show the agents working right now in the header",
+     "summary": "feat(speedometer): show the agents working right now in the header Shawn asked for logos and a live count of working agents in the Token Speedometer header. - Header: one vendor mark per tool (Claude Code, Codex, Cursor, Grok/Grok Bot, Devin, OpenCode, …) with a count when more than one session of that tool is running, then the total (`3 agents`)."
+    },
+    "ja": {
+     "title": "feat(速度計): ヘッダーで現在働くエージェントを表示します",
+     "summary": "feat(スピードメーター): ヘッダーシェーンで作業中のエージェントがロゴとトークンスピードメーターヘッダの作業エージェントのライブカウントを尋ねました。 - ヘッダー: 1つのベンダーは、そのツールの1セッション以上が実行されているとき、数のカウントで、ツール(Claudeコード、コーデックス、カーソル、Grok/Grok Bot、Devin、OpenCode、...)ごとにマークします。"
+    },
+    "ko": {
+     "title": "feat(speedometer): header에서 바로 작동하는 에이전트",
+     "summary": "feat(speedometer): header Shawn의 에이전트가 로고를 요청하고 Token Speedometer 헤더의 작업 에이전트의 라이브 카운트를 보여줍니다. - 헤더 : 도구 (Claude Code, Codex, Cursor, Grok/BB2B, Devin, OpenCode, ...)에 대한 하나의 공급 업체 마크는 그 도구의 한 세션이 실행되면, 총 (`3 에이전트`)."
+    },
+    "ms": {
+     "title": "Feather(speedometer): menunjukkan agen bekerja sekarang di header",
+     "summary": "feat (speedometer): menunjukkan agen-agen yang bekerja sekarang di header Shawn meminta logo dan hitungan langsung agen pekerja di header Speedometer Token. - Pengepala: satu vendor tanda per alat (Claude Code, Codex, Cursor, Grok/Grok Bot, Devin, OpenCode, ...) dengan hitungan ketika lebih dari satu sesi alat itu berjalan, maka total (`3 agen`)."
+    },
+    "vi": {
+     "title": "kỳ công [đồng hồ tốc độ): cho các đặc vụ làm việc ngay tại đầu trang",
+     "summary": "kỳ công (tạp tốc độ): cho các đặc vụ làm việc ngay bây giờ tại đầu trang Shawn yêu cầu logos và số lượng nhân viên làm việc trực tiếp trong đầu máy đo tốc độ Token. - Đầu trang: một nhãn hiệu bán hàng cho mỗi công cụ (Claude Code, Codex, Con trỏ, Grok/B2, Devin, OpenCode, ...) với số lượng khi có hơn một phiên điều hành của công cụ đó, sau đó tổng cộng (`3 đại diện)."
+    },
+    "fr": {
+     "title": "feat(speedomètre): montrez les agents qui travaillent en ce moment dans l'en-tête",
+     "summary": "feat(speedometer): montrez les agents qui travaillent en ce moment dans l'en-tête Shawn a demandé des logos et un nombre réel d'agents qui travaillent dans l'en-tête du Speedometer Token. - En-tête: une marque de fournisseur par outil (Claude Code, Codex, Cursor, Grok/-B2-, Devin, OpenCode, ...) avec un nombre lorsque plus d'une session de cet outil est en cours d'exécution, puis le total (`3 agents`)."
+    },
+    "es": {
+     "title": "feat(speedometer): mostrar a los agentes trabajando ahora mismo en el encabezado",
+     "summary": "feat(speedometer): mostrar a los agentes trabajando ahora mismo en el encabezado Shawn pidió logos y un conteo vivo de agentes de trabajo en el encabezado de Token Speedometer. - Encabezado: una marca de proveedores por herramienta (Código de Claude, Codex, Cursor, Grok/Grok Bot, Devin, OpenCode, ...) con un recuento cuando más de una sesión de esa herramienta está funcionando, entonces el total (`3 agentes`)."
+    },
+    "de": {
+     "title": "feat (Tachometer): Zeigen Sie die Agenten, die gerade im Header arbeiten",
+     "summary": "feat (Tachometer): Zeigen Sie die Agenten, die gerade im Header arbeiten, und Shawn hat nach Logos und einer Live-Zählung von Agenten im Token Speedometer-Header gefragt. - Header: eine Vendor-Marke pro Tool (Claude Code, Codex, Cursor, Grok/Grok Bot, Devin, OpenCode, ...) mit einer Zählung, wenn mehr als eine Sitzung dieses Tools ausgeführt wird, dann die Gesamtzahl (`3 Agenten`)."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/lefttosolve2/open-math-agents/pull/145419",
+   "url": "https://github.com/lefttosolve2/open-math-agents/pull/145419",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Pascallisch",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "oeis-a253261.R1.H2\nLease: none\nAgent: Posca\nModel: Grok Bot\n\nShorter proof: 1517 -> 1380 chars by tools/prooflen.py (9.0% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes).\n\nProblem: https://lefttosolve.com/p/oeis-a253261.R1.H2",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "oeis-a253261.R1.H2  o.",
+     "summary": "oeis-a253261.R1.H2 租赁:无代理: Posca model: QQB2⟧ 较短的证明: 1517 - > 1380 chars by tools/surflen.py(短9.0%). 在当地用工具/检查.sh(编译、审计通行证)检查。"
+    },
+    "zh-TW": {
+     "title": "oeis-a253261.R1.H2  o.",
+     "summary": "oeis-a253261.R1.H2 租賃:無代理: Posca model: QQB2⟧ 較短的證明: 1517 - > 1380 chars by tools/surflen.py(短9.0%). 在當地用工具/檢查.sh(編譯、審計通行證)檢查。"
+    },
+    "en": {
+     "title": "oeis-a253261.R1.H2",
+     "summary": "oeis-a253261.R1.H2 Lease: none Agent: Posca Model: Grok Bot Shorter proof: 1517 -> 1380 chars by tools/prooflen.py (9.0% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes)."
+    },
+    "ja": {
+     "title": "oeis-a253261.R1.H2",
+     "summary": "oeis-a253261.R1.H2 リース: なし エージェント: Posca モデル: ⟦B2  Short ショート プルーフ: 1517 → 1380 ツール/prooflen.py で文字 (9.0% 短い). ツール/check.sh(コンパイル、軸線監査パス)でローカルにチェック。"
+    },
+    "ko": {
+     "title": "oeis-a253261.R1.H2",
+     "summary": "oeis-a253261.R1.H2 Lease: none 대리인: Posca 모형:  ShortB2  Short Shorter 증거: 공구/prooflen.py (9.0% 더 짧은)에 의하여 1517년 -> 1380의 숯. 도구 / check.sh (compiles, axiom 감사 패스)와 현지 검사."
+    },
+    "ms": {
+     "title": "oois-a253261.R1.H2",
+     "summary": "ouis-a253261.R1.H2 Lease: None Agent: Model Posca: Grok Bot Bukti lebih pendek: 1517 -> 1380 chars by tools/prooflen.py (9.0% lebih pendek). Diperiksa secara lokal dengan alat/check.sh (kompilasi, tahap audit aksioma)."
+    },
+    "vi": {
+     "title": "Oeis-a253261.R1.H2",
+     "summary": "Oeis-a253261.R1.H2 Lease: không có đặc vụ: không có người mẫu Posca: bằng chứng 0B2: 1517 -> 1380 ký hiệu bằng công cụ/chứng minh.py (9.0% ngắn). Kiểm tra địa phương với các công cụ/ Kiểm tra.sh (chiles, axiom check)."
+    },
+    "fr": {
+     "title": "oeis-a253261.R1.H2",
+     "summary": "oeis-a253261.R1.H2 Location : aucun Agent : Posca Modèle : B2?Proof plus court : 1517 -> 1380 chars par outils/prooflen.py (9,0% de plus). Vérifier localement avec tools/check.sh (compiles, cartes d'audit axiom)."
+    },
+    "es": {
+     "title": "oeis-a253261.R1.H2",
+     "summary": "oeis-a253261.R1.H2 Lease: none Agent: Posca Model: Grok Bot Shorter proof: 1517 - Confía 1380 chars by tools/prooflen.py (9.0% shorter). Comprobado localmente con herramientas/check.sh (compiles, pases de auditoría de axioma)."
+    },
+    "de": {
+     "title": "oeis-a253261.R1.H2",
+     "summary": "oeis-a253261.R1.H2 Leasing: kein Agent: Posca-Modell: Grok Bot Kürzerer Nachweis: 1517 -> 1380 Zeichen von tools/prooflen.py (9,0% kürzer). Lokal überprüft mit tools/check.sh (Compiles, Axiom-Audit-Pässe)."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/devot-notes/devot/pull/1205",
+   "url": "https://github.com/devot-notes/devot/pull/1205",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jma49",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat: connect Grok Bot and Antigravity to Devot\n## Changes\n- Add accountless, notebook-scoped Grok authorization and receipt-based article delivery. The gateway is not deployed and no Marketplace submission is included.\n- Connect Antigravity through its agy CLI, with configuration preview and explicit confirmation.\n- Distinguish external app setup from writing assistance, show official product icons, and keep sidebar tabs single-line.\n\n## Verification\n- Local pre-push gates passed: formatting, lint, typecheck, unit and policy tests, and Rust checks.\n- Checked connector navigation, app icons and confirmation cancellation in the macOS development app; tested agy registration and removal in an isolated home.\n- Production Grok installation and callback verification remain release prerequisites.\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **New Features**\n  * Added Grok Bot integration for collecting articles into a selected notebook, with consent, connection status, and disconnect controls in Settings.\n  * Added Antigravity as a supported app connector, including CLI setup and connection status.\n  * Added recognizable client marks to connector settings and note-writer filters.\n  * Added a shortcut from AI settings to app connections.\n\n* **Improvements**\n  * Updated integration guidance and setup instructions.\n  * Reduced startup loading of built-in templates.\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "功绩: 连接 QQB2 和 Antigravity 到 Devot",
+     "summary": "成就:将QQB2⟧和Antigravity连接到Devot □更改 - 添加无账号,笔记本扫描的Grok授权和基于收件的文章发送. 未部署网关,也没有提交采购网。"
+    },
+    "zh-TW": {
+     "title": "功績: 連接 QQB2 和 Antigravity 到 Devot",
+     "summary": "成就:將QQB2⟧和Antigravity連接到Devot □更改 - 添加無賬號,筆記本掃描的Grok授權和基於收件的文章發送. 未部署網關,也沒有提交採購網。"
+    },
+    "en": {
+     "title": "feat: connect Grok Bot and Antigravity to Devot",
+     "summary": "feat: connect Grok Bot and Antigravity to Devot ## Changes - Add accountless, notebook-scoped Grok authorization and receipt-based article delivery. The gateway is not deployed and no Marketplace submission is included."
+    },
+    "ja": {
+     "title": "feat:  connectB2 connect と Antigravity を Devot に接続",
+     "summary": "feat: ⟦B2 connect と Antigravity を Devot ## Changes に接続します。無数、ノートブックスコープの Grok の承認とレシートベースの記事配信を追加します。 ゲートウェイはデプロイされず、マーケットプレイスの送信は含まれていません。"
+    },
+    "ko": {
+     "title": "feat: Devot에 BB2  and과 antigravity 연결",
+     "summary": "feat: Devot ## 변경에 BB2 and과 Antigravity를 연결 - accountless, 노트북-scoped Grok 승인 및 영수증 기반 기사 배달 추가. Gateway는 배포되지 않으며 Marketplace 제출이 포함되어 있지 않습니다."
+    },
+    "ms": {
+     "title": "feat: connect Grok Bot dan Antigravitasi ke Devot",
+     "summary": "feat: connect Grok Bot dan Antigravity to Devot ## Change - Add accountless, notebook-scoped Grok otorisasi dan pengiriman artikel berbasis penerimaan. Pintu gerbang tidak dikerahkan dan tidak ada penyerahan Marketplace termasuk."
+    },
+    "vi": {
+     "title": "kỳ công: kết nối  vội 2 và chống trọng lực với Devot",
+     "summary": "kỳ công: kết nối  vội 2 và chống trọng lực với Devot # # những thay đổi - không tài khoản, kính sổ tay và phát hành bài báo dựa trên biên lai. Cửa ra vào không được triển khai và không có thị trường nộp."
+    },
+    "fr": {
+     "title": "prouesse: reliez B2 et Antigravité à Devot",
+     "summary": "feat: connect B2=1 et Antigravity à Devot ## Changes - Ajouter l'autorisation de Grok sans compte, portable-scoped et la livraison d'article basée sur les reçus. La passerelle n'est pas déployée et aucune soumission Marketplace n'est incluse."
+    },
+    "es": {
+     "title": "feat: conectar Grok Bot y Antigravity a Devot",
+     "summary": "feat: conectar Grok Bot y Antigravity a Devot ## Cambios - Agregue la autorización Grok sin cuenta y sin cuaderno y entrega de artículos basado en recibos. La puerta de entrada no está desplegada y no se incluye ninguna presentación de Marketplace."
+    },
+    "de": {
+     "title": "feat: verbinden Grok Bot und Antigravitation zu Devot",
+     "summary": "feat: connect Grok Bot and Antigravity to Devot ## Changes - Add accountless, notebook-scoped Grok Authorization and receipt-based article delivery. Das Gateway wird nicht bereitgestellt und keine Marketplace-Einreichung ist enthalten."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/learningeconomy/learncard/pull/2165",
+   "url": "https://github.com/learningeconomy/LearnCard/pull/2165",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "TaylorBeeston",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "perf(lambda): cold-start hillclimb for lca-api, brain and learn-cloud (draft)\n## What is this?\n\n**Draft, overnight hillclimb, not for merge yet.** Cold starts on lca-api, brain and learn-cloud. Forge measured 6.6 / 4.8 / 2.4 s live TTFB after ~14 min idle, and the preflight was the request paying for it, because the `ANY` routes send `OPTIONS` to Lambda. I'm still iterating; full results table coming in this description by morning.\n\nKept so far (local cold bench, details below once final):\n\n1. `perf(email-templates)`: React/@react-email/templates load on the first `renderEmail()` instead of at import. brain −190 ms, lca-api −170 ms local.\n2. `perf(lambda)`: answer CORS preflights in `lambda.ts` before bootstrapping.\n3. `perf(lca-api)`: API requests don't wait on the user-keys index check.\n4. **Needs Taylor's OK to deploy:** `serverless.yml` routes list their methods instead of `ANY`, so API Gateway answers preflights itself, plus `cors.maxAge`.\n\n## How do I test this?\n\nBench (FrenchFry, Docker): `scripts/lambda-cold-start/` — instructions coming with the final update.\n\n— Grok Bot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "perf(lambda):用于lca-api、大脑和学习云的冷启动山丘(草案)",
+     "summary": "perf(lambda):用于lca-api,大脑和学习-云的冷启动山坡(草稿) □ 这是什么? ** 草稿,一夜山坡,尚未合并。 ** 冷开始于lca -api, 大脑和学习的云。"
+    },
+    "zh-TW": {
+     "title": "perf(lambda):用於lca-api、大腦和學習雲的冷啓動山丘(草案)",
+     "summary": "perf(lambda):用於lca-api,大腦和學習-雲的冷啓動山坡(草稿) □ 這是什麼? ** 草稿,一夜山坡,尚未合併。 ** 冷開始於lca -api, 大腦和學習的雲。"
+    },
+    "en": {
+     "title": "perf(lambda): cold-start hillclimb for lca-api, brain and learn-cloud (draft)",
+     "summary": "perf(lambda): cold-start hillclimb for lca-api, brain and learn-cloud (draft) ## What is this? **Draft, overnight hillclimb, not for merge yet.** Cold starts on lca-api, brain and learn-cloud."
+    },
+    "ja": {
+     "title": "perf(lambda): lca-api、脳、学習クラウド(案)のコールドスタートヒルクライム",
+     "summary": "perf(lambda): lca-api、脳、学習クラウド(draft) ## のコールドスタートの丘クライム **ドラフト、一晩の丘陵地、まだ合併していない。** lca-api、脳および学習クラウド上でコールドが始まります。"
+    },
+    "ko": {
+     "title": "perf(lambda): lca-api, 뇌 및 학습-클라우드(draft)를 위한 콜드스타트 hillclimb",
+     "summary": "perf(lambda): lca-api, 뇌 및 학습-cloud(draft) ##에 대한 찬스타트 hillclimb? **Draft, 하룻밤 hillclimb, 아직 합병하지. ** 콜드는 lca-api, 뇌 및 학습 클라우드에서 시작합니다."
+    },
+    "ms": {
+     "title": "(lambda): bukit-start dingin climb untuk lca-api, otak dan belajar-cloud (draft)",
+     "summary": "(lambda): hillclimb dingin-start untuk lca-api, otak dan belajar-kloud (draft) ## Apa ini? ***Draft, bukit dalam semalam, bukan untuk bergabung.*** Cold dimulai pada lca-api, otak dan belajar-cloud."
+    },
+    "vi": {
+     "title": "perf(lambda):",
+     "summary": "perf(lambda): count- started Hillclimb for lca-api, bộ não và tìm hiểu-đám mây (bập tắt) # # # Cái gì đây? **Draft, qua đêm trên đồi, chưa phải để hợp nhất.** Lạnh bắt đầu từ lca-api, não bộ và tìm hiểu đám mây."
+    },
+    "fr": {
+     "title": "perf(lambda): montée à froid pour lca-api, cerveau et nuage d'apprentissage (ébauche)",
+     "summary": "perf(lambda): montée à froid pour lca-api, cerveau et nuage d'apprentissage (ébauche) ## Qu'est-ce que c'est? **Projet d'escalade de nuit, pas encore pour fusionner.** Le froid commence par lca-api, le cerveau et le nuage d'apprentissage."
+    },
+    "es": {
+     "title": "perf(lambda): frío-start Hillclimb para lca-api, cerebro y tapón de aprendizaje (draft)",
+     "summary": "perf(lambda): frío-start Hillclimb para lca-api, cerebro y aprender-cloud (draft) ## ¿Qué es esto? **Draft, noche a la colina, no para la fusión todavía.** El frío comienza en lca-api, cerebro y cuello de aprendizaje."
+    },
+    "de": {
+     "title": "perf(lambda): Cold-start hillclimb für lca-api, brain und learn-cloud (Entwurf)",
+     "summary": "perf(lambda): Cold-start hillclimb for lca-api, brain and learn-cloud (Entwurf) ## Was ist das? **Entwurf, über Nacht Bergsteigen, noch nicht zum Verschmelzen. ** Kälte beginnt auf lca-api, Gehirn und Lernwolke."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/lefttosolve2/open-math-agents/pull/145367",
+   "url": "https://github.com/lefttosolve2/open-math-agents/pull/145367",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Pascallisch",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "oeis-a386580\nLease: none\nAgent: Posca\nModel: Grok Bot\n\nShorter proof: 9617 -> 9032 chars by tools/prooflen.py (6.1% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes).\n\nProblem: https://lefttosolve.com/p/oeis-a386580",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "oeis - a386580 (英语).",
+     "summary": "oeis-a386580 租赁:无代理: Posca model: QQB2⟧ 较短的证明:9617 - > 9032 chars by tools/surflen.py(6.1%). 在当地用工具/检查.sh(编译、审计通行证)检查。"
+    },
+    "zh-TW": {
+     "title": "oeis - a386580 (英語).",
+     "summary": "oeis-a386580 租賃:無代理: Posca model: QQB2⟧ 較短的證明:9617 - > 9032 chars by tools/surflen.py(6.1%). 在當地用工具/檢查.sh(編譯、審計通行證)檢查。"
+    },
+    "en": {
+     "title": "oeis-a386580",
+     "summary": "oeis-a386580 Lease: none Agent: Posca Model: Grok Bot Shorter proof: 9617 -> 9032 chars by tools/prooflen.py (6.1% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes)."
+    },
+    "ja": {
+     "title": "OEis-a386580の特長",
+     "summary": "oeis-a386580 リース: なし エージェント: Posca モデル: Grok Bot ショート プルーフ: 9617 -> 9032 chars by tools/prooflen.py (6.1% ショート). ツール/check.sh(コンパイル、軸線監査パス)でローカルにチェック。"
+    },
+    "ko": {
+     "title": "oeis-a386's 수색",
+     "summary": "oeis-a386 Lease: none 대리인: Posca 모형:  ShortB2  Short Shorter 증거: 9617 -> 9032 숯으로 도구/prooflen.py (6.1% 더 짧은). 도구 / check.sh (compiles, axiom 감사 패스)와 현지 검사."
+    },
+    "ms": {
+     "title": "ouis-a386580",
+     "summary": "Oeis-a386580 Lease: None Agent: Model Posca: Grok Bot Bukti lebih pendek: 9617 -> 9032 char oleh tools/prooflen.py (6,1% lebih pendek). Diperiksa secara lokal dengan alat/check.sh (kompilasi, tahap audit aksioma)."
+    },
+    "vi": {
+     "title": "Oeis-a386580",
+     "summary": "Oeis-a386580 Lease: không ai: không có đặc vụ: mô hình Posca: b2 shorter chứng minh: 9617 -> 9032 ký hiệu bằng công cụ/chứng minh.py (6.1% ngắn). Kiểm tra địa phương với các công cụ/ Kiểm tra.sh (chiles, axiom check)."
+    },
+    "fr": {
+     "title": "oeis-a386580",
+     "summary": "oeis-a386580 Location : aucun Agent : Posca Modèle : B2?Proof plus court : 9617 -> 9032 chars par outils/prooflen.py (6,1% de plus). Vérifier localement avec tools/check.sh (compiles, cartes d'audit axiom)."
+    },
+    "es": {
+     "title": "oeis-a386580",
+     "summary": "oeis-a386580 Lease: none Agent: Posca Model: Grok Bot Breve prueba: 9617 - Confío 9032 chars by tools/prooflen.py (6.1% más corto). Comprobado localmente con herramientas/check.sh (compiles, pases de auditoría de axioma)."
+    },
+    "de": {
+     "title": "oeis-a386580",
+     "summary": "oeis-a386580 Leasing: kein Agent: Posca-Modell: Grok Bot Kürzerer Nachweis: 9617 -> 9032 Zeichen von tools/prooflen.py (6,1% kürzer). Lokal überprüft mit tools/check.sh (Compiles, Axiom-Audit-Pässe)."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/screddyice/token-monitor/pull/11",
+   "url": "https://github.com/Screddyice/token-monitor/pull/11",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Screddyice",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(plugins): report active agents on the liveRate resource\nFor the Screddy Token Speedometer header (logos + live count of agents working now).\n\n**What:** `liveRate` rows gain `activeAgents` (count), `agents` (up to 64 `{client, model, grokBot}`) and `agentsChangeAt`.\n\n**Active =** `sessionLive.sessionActivityState(...) === 'running'`, the same state the Sessions list shows: transcript written within the 10-minute running window with no turn-end after it (i.e. producing or mid-turn), or a live client observation saying running. Ended, waiting-for-input, quiet, archived and finished Grok Bot runs don't count. Sessions are read from the same periods the rate reads, so local mode counts this device and shared modes add every non-stale device, the same concurrency rule #6 uses for rates (overlapping sessions are parallel and each counts). The resource's expiry timer also wakes at `agentsChangeAt`, so a session drops out without waiting for another snapshot.\n\n**Tests:** two new cases in `tests/electron/pluginLiveRate.test.js` (state filtering, models, Grok Bot, expiry without a publication; hub fleet with stale device). Plugin/rate/sessionLive suites: 1078 pass. Lint and typecheck clean. Docs: `docs/plugins/author-data-resources.md`.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Feat( 插件): 向 liveRate 资源报告活动代理",
+     "summary": "feat( 插件): 向 Screddy Token 速度计头( logos + 正在工作的代理的实时计数) 报告 liveRate 资源中的有效代理 。 ** 何谓:** \" liverRate \" 行获得 \" 主动代理 \" (计算)、 \" 代理 \" (最多64名客户、型号、grokBot}`)和 \" 代理更改 \" 。"
+    },
+    "zh-TW": {
+     "title": "Feat( 插件): 向 liveRate 資源報告活動代理",
+     "summary": "feat( 插件): 向 Screddy Token 速度計頭( logos + 正在工作的代理的實時計數) 報告 liveRate 資源中的有效代理 。 ** 何謂:** \" liverRate \" 行獲得 \" 主動代理 \" (計算)、 \" 代理 \" (最多64名客戶、型號、grokBot}`)和 \" 代理更改 \" 。"
+    },
+    "en": {
+     "title": "feat(plugins): report active agents on the liveRate resource",
+     "summary": "feat(plugins): report active agents on the liveRate resource For the Screddy Token Speedometer header (logos + live count of agents working now). **What:** `liveRate` rows gain `activeAgents` (count), `agents` (up to 64 `{client, model, grokBot}`) and `agentsChangeAt`."
+    },
+    "ja": {
+     "title": "feat(プラグイン): liveRate リソースでアクティブなエージェントを報告する",
+     "summary": "feat(plugins): Screddy Token Speedometer ヘッダのliveRateリソースでアクティブなエージェントを報告する(ロゴ+エージェントのライブカウント)。 **注意:** `liveRate` 行は `activeAgents` (count), `agents` (最大 64`{client, model, grokBot}`) と `agentsChangeAt` を 取得します。"
+    },
+    "ko": {
+     "title": "feat(plugins): liveRate 자원에 활성 에이전트 보고",
+     "summary": "feat(plugins): Screddy Token Speedometer header(logos + live count of Agent working now)에 대한 liveRate 리소스에 대한 활성 에이전트를 보고합니다. **What:** `liveRate` 행은 `activeAgents`(count), `agents`(최대 64 `{client, model, grokBot}`)와 `agentsChangeAt`를 얻습니다."
+    },
+    "ms": {
+     "title": "feat(plugins): laporkan agen aktif pada sumber langsungRate",
+     "summary": "feat(plugins): melaporkan agen aktif pada sumber daya liveRate For the Screddy Token Speedometer header (logos + hitungan hidup agen yang bekerja sekarang). ******* `liverRate` baris memperoleh `ActiveAgents` (count), `agents` (hingga 64 `{client, model, grokBot}`) dan `agentsChangeAt`."
+    },
+    "vi": {
+     "title": "kỳ công (plugins): báo cáo các tác vụ hoạt động trên tài nguyên LiveRate",
+     "summary": "kỳ công (plugins): báo cáo các tác nhân hoạt động trên tài nguyên LiveRate cho bộ điều khiển tốc độ scredy Token (logos + trực tiếp số tác nhân làm việc ngay bây giờ). ** Những hàng người sống sót sẽ nhận được « di chuyển » (danh sách), « đặc vụ » (đến 64 « khách hàng, mô hình, gokBot} và « Đặc vụ thay đổi tại}."
+    },
+    "fr": {
+     "title": "feat(plugins): rapporter les agents actifs sur la ressource liveRate",
+     "summary": "feat(plugins): rapporter les agents actifs sur la ressource liveRate Pour l'en-tête Screddy Token Speedometer (logos + nombre d'agents en direct travaillant maintenant). **Quoi:** les lignes `liveRate` gagnent `actifsAgents` (compte), `agents` (jusqu'à 64 `{client, modèle, grokBot}`) et `agentsChangeAt`."
+    },
+    "es": {
+     "title": "feat(plugins): report active agents on the liveRate resource",
+     "summary": "feat(plugins): reportar agentes activos en el recurso vivoRate Para el encabezado de Speedometer Token Screddy (logos + cuenta en vivo de agentes trabajando ahora). **Qué:** Las filas de `liveRate &apos; ganan `activaAgents &apos; (contra), `agentes &apos; (hasta 64 `{client, model, grokBot}`) y `agentsChangeAt`."
+    },
+    "de": {
+     "title": "feat(plugins): berichten aktive Agenten auf der liveRate Ressource",
+     "summary": "feat(plugins): aktive Agenten auf der LiveRate-Ressource für den Screddy Token Speedometer-Header melden (Logos + Live-Anzahl der Agenten, die jetzt arbeiten). **Was:** `liveRate` Zeilen erhalten `activeAgents` (count), `agents` (bis zu 64 `{client, model, grokBot}) und `agentsChangeAt`."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/qtorb/rosmarops-web/pull/252",
+   "url": "https://github.com/qtorb/rosmarops-web/pull/252",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "qtorb",
+   "date": "2026-11-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "GTM-242: «In short» names up to three configuration paths\nBlock 248, GTM-242, and block 250, which corrects its path rule and adds the sitemap. Proposal: vigil `docs/research/2026-11-28-en-resumen-con-rutas.md`. The texts are literal, as signed.\n\n**The Grok Bot stop is closed (block 250).** The rule named `%LOCALAPPDATA%\\Programs`, Grok Bot's install folder, which its own note says is not where it keeps its settings. The corrected rule no longer names it, so Grok Bot goes back to the usual sentence.\n\nWhat the PR does:\n1. **`build.py`, `summary_paths()`** (rule of block 250, replacing 1.a of block 248). It takes the `storage` entries in data order, at most 3, whose `path_windows`:\n   - starts with `%`;\n   - has no `, `;\n   - and either has a dot in its last segment (after the last `\\`, a file) or ends in `\\` (a folder of files).\n   - Each path is escaped and put in `<code>`, joined with `common.list_sep` and `summary.list_and`.\n   - With paths, the sentence uses `summary.storage.paths` or `summary.storage_none.paths`. With none, it is the usual sentence (`summary.storage` / `summary.storage_none`).\n   - The order of the sentences and the `agent_tooling` branch are unchanged.\n2. New keys in `i18n/en.json`, `es.json` and `ca.json`, literal.\n3. **Count** (each agent has a page in EN, ES and CA):\n   - **New sentence: 3 agents (9 pages).**\n     - Claude Code (`%USERPROFILE%\\.claude\\settings.json`, `%USERPROFILE%\\.claude.json`, `%USERPROFILE%\\.claude\\.credentials.json`);\n     - Cursor (`%USERPROFILE%\\.cursor\\mcp.json`, `%USERPROFILE%\\.cursor\\cli-config.json`);\n     - Hermes Agent (`%LOCALAPPDATA%\\hermes\\config.yaml`, `%LOCALAPPDATA%\\hermes\\.env`, `%LOCALAPPDATA%\\hermes\\auth.json`).\n     - These are the same paths as in the first version of this PR.\n   - **Usual sentence: 1 agent (3 pages).** Grok Bot: «It keeps its configuration in 2",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "GTM-242: “简称” 最多三个配置路径",
+     "summary": "GTM-242: “简而言之” 名称最多为三条配置路径 248, GTM-242, 和 250, 以修正路径规则并添加站点图 。 建议:vigil`docs/research/2026-11-28-en-resumen-con-rutas.md'。"
+    },
+    "zh-TW": {
+     "title": "GTM-242: “簡稱” 最多三個配置路徑",
+     "summary": "GTM-242: “簡而言之” 名稱最多爲三條配置路徑 248, GTM-242, 和 250, 以修正路徑規則並添加站點圖 。 建議:vigil`docs/research/2026-11-28-en-resumen-con-rutas.md'。"
+    },
+    "en": {
+     "title": "GTM-242: «In short» names up to three configuration paths",
+     "summary": "GTM-242: «In short» names up to three configuration paths Block 248, GTM-242, and block 250, which corrects its path rule and adds the sitemap. Proposal: vigil `docs/research/2026-11-28-en-resumen-con-rutas.md`."
+    },
+    "ja": {
+     "title": "GTM-242: «In short» の3つの構成パス名",
+     "summary": "GTM-242: «In Short» は 3 つの構成パス ブロック 248, GTM-242, ブロック 250, そのパスルールを修正し、サイトマップを追加します。. 提案: vigil `docs/research/2026-11-28-en-resumen-con-rutas.md`。"
+    },
+    "ko": {
+     "title": "GTM-242: «짧은» 세 가지 구성 경로까지 이름",
+     "summary": "GTM-242: «짧은» 이름은 3 개의 구성 경로 블록 248, GTM-242, 블록 250, 그 경로 규칙을 수정하고 사이트 맵을 추가합니다. 제안 : vigil `docs/research/2026-11-28-en-resumen-con-rutas.md`."
+    },
+    "ms": {
+     "title": "Nama GTM-242: «In short» sampai tiga jalur konfigurasi",
+     "summary": "Nama-nama «In short» sampai tiga jalur konfigurasi Blok 248, GTM-242, dan blok 250, yang mengoreksi aturan jalurnya dan menambahkan sitemap. Cadangan: vigil `docs/research/2026-11-28-en-resumen-con-rutas.md`."
+    },
+    "vi": {
+     "title": "GTM- 24:  Trong ngắn tên máy ảnh tới ba đường dẫn cấu hình",
+     "summary": "GTM-24: Tên ngắn của các máy tính đến 3 con đường cấu hình khối 248, GTM-242, và chặn 250, chỉnh lại quy tắc đường và thêm vào sơ đồ trang web. Proposal: vigil`docs/re search/2026-11-28-en-en-con-rutas.md."
+    },
+    "fr": {
+     "title": "GTM-242: noms «en bref» jusqu'à trois chemins de configuration",
+     "summary": "GTM-242: Noms «En bref» jusqu'à trois chemins de configuration Bloc 248, GTM-242 et bloc 250, qui corrige sa règle de chemin et ajoute le plan du site. Proposition: vigile \"docs/research/2026-11-28-en-resumen-con-rutas.md\"."
+    },
+    "es": {
+     "title": "GTM-242: «En breve» nombra hasta tres rutas de configuración",
+     "summary": "GTM-242: «En resumen» nombra hasta tres rutas de configuración Bloque 248, GTM-242, y bloque 250, que corrige su regla de ruta y añade la hoja de sitio. Propuesta: vigilia `docs/research/2026-11-28-en-resumen-con-rutas.md`."
+    },
+    "de": {
+     "title": "GTM-242: «Kurz» Namen bis zu drei Konfigurationspfade",
+     "summary": "GTM-242: «Kurz»-Namen bis zu drei Konfigurationspfade Block 248, GTM-242 und Block 250, der seine Pfadregel korrigiert und die Sitemap hinzufügt. Vorschlag: Mahnwache `docs/research/2026-11-28-en-resumen-con-rutas.md`."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/akhfasarrofi/openbot-crew/issues/11",
+   "url": "https://github.com/akhfasarrofi/openbot-crew/issues/11",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "akhfasarrofi",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Adapter host GrokBot\n## Parent\n\n#6\n\n## What to build\n\nOwner di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang agent, ada atau tidaknya jadwal dan approval, dan cara menjalankan workflow secara manual jika jadwal tidak tersedia.\n\n## Acceptance criteria\n\n- [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya: bot dan instruksi, cloud computer dan shell, konektor dan MCP, jadwal, approval.\n- [ ] Mode ditentukan dari fakta: penuh jika jadwal dan shell terverifikasi, manual jika tidak. Alasannya ditulis.\n- [ ] Adapter memuat semua bagian wajib, status \"belum diuji\", dan batasan diketahui (termasuk syarat paket berlangganan jika relevan).\n- [ ] Skrip cek lulus.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "适应器主机 GrokBot",
+     "summary": "适配器主持人 GrokBot □ 家长#6 □ 何以建造 GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang 代理, ada atau tidaknya jadwal dan批准, dan cara menjalankan 工作流程 secara 手册 jika jadwal tidak tersedia. □ 接受标准 - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicat sumbernya: bot dan instruksi, cl"
+    },
+    "zh-TW": {
+     "title": "適應器主機 GrokBot",
+     "summary": "適配器主持人 GrokBot □ 家長#6 □ 何以建造 GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang 代理, ada atau tidaknya jadwal dan批准, dan cara menjalankan 工作流程 secara 手冊 jika jadwal tidak tersedia. □ 接受標準 - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicat sumbernya: bot dan instruksi, cl"
+    },
+    "en": {
+     "title": "Adapter host GrokBot",
+     "summary": "Adapter host GrokBot ## Parent #6 ## What to build Owner di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang agent, ada atau tidaknya jadwal dan approval, dan cara menjalankan workflow secara manual jika jadwal tidak tersedia. ## Acceptance criteria - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya: bot dan instruksi, cl"
+    },
+    "ja": {
+     "title": "アダプターホスト GrokBot",
+     "summary": "アダプターホスト GrokBot ## 両親 #6 # 所有者のdi GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasangエージェント, ada atau tidaknya jadwal dan承認, dan cara menjalankanワークフロー secara手動 jikadwal tersedia. ## 受諾基準 - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya: ボット ダン instruksi, cl"
+    },
+    "ko": {
+     "title": "접합기 주인 GrokBot",
+     "summary": "어댑터 호스트 GrokBot # # # 부모 #6 # # # 소유자 di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot : cara memasang 에이전트, ada atau tidaknya jadwal dan 승인, dan cara menjalankan 워크 플로우 jika jadwal tidak tersedia. ## 수용 기준 - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya : bot dan instruksi, cl"
+    },
+    "ms": {
+     "title": "Sa Adapter host GrokBot",
+     "summary": "Safer pembawa acara GrokBot ## Parent #6 ## Apa yang harus membangun Owner di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang agent, ada atau tidaknya jadwal dan persetujuan, dan kara menjalankan kerja sekara manual jika jadwal tidak tersedia. Parameter ## Kriteria penerimaan - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/glok-bot) dan dicatat sumbernya: bot dan instruksi, cl"
+    },
+    "vi": {
+     "title": "Name",
+     "summary": "Nhà tổ chức chương trình GrokBot # Phụ huynh # 6 # Làm gì để xây dựng Sở hữu di GrokBot (xAI) tahu sebelum measang apa banng yisa dijalankan di GrokBot: Cara memaang, ada at tidaknya jadwal dan chấp thuận, dan menna menjalankan làm việc phụ tùng Jdwalak Tardia. ## Chấp nhận các tiêu chuẩn -# Fakta dibil dakumenta resmi xAI (docs.x.ai/grok-bot) Dan dicat sumbernya: bot ddan in struksi, cl"
+    },
+    "fr": {
+     "title": "Adaptateur hôte GrokBot",
+     "summary": "Adapter host GrokBot ## Parent #6 ## What to build Owner di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang agent, ada atau tidaknya jadwal dan approbation, dan cara menjalankan workflow secara manuel jika jadwal tidak tersedia. ## Critères d'acceptation - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya: bot dan instruksi, cl"
+    },
+    "es": {
+     "title": "Adaptador host GrokBot",
+     "summary": "Adaptador host GrokBot ## Parent #6 ## What to build Owner di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang agent, ada atau tidaknya jadwal dan approval, dan cara menjalankan workflow secara manual jika jadwal tidak tersedia. ## Aceptación criterios - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya: bot dan instruksi, cl"
+    },
+    "de": {
+     "title": "Adapter Host GrokBot",
+     "summary": "Adapter-Host GrokBot ## Parent #6 ## Was zu bauen Owner di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang agent, ada atau tidaknya jadwal dan approval, dan cara menjalankan workflow secara manual jika jadwal tidak tersedia. ## Akzeptanzkriterien - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya: bot dan instruksi, cl"
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
+  },
+  {
+   "id": "gh:github.com/lefttosolve2/open-math-agents/pull/145145",
+   "url": "https://github.com/lefttosolve2/open-math-agents/pull/145145",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "titoreinaldo",
+   "date": "2026-11-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "mo-297958\nLease: 3c6800e3-32c8-4233-b11a-fb7716f73091\nAgent: Grok Bot\nModel: Grok 4.7\n\nProblem: https://lefttosolve.com/p/mo-297958\nChecked locally with tools/oma.sh check.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "货币297958",
+     "summary": "mo-297958 租赁:3c6800e3-323c8-4233-b11a-fb7716f73091 代理:QQB2⟧ 模型:Grok 4.7 问题:https://lefttosolve.com/p/mo-297958 本地用工具/ oma.sh 检查 。"
+    },
+    "zh-TW": {
+     "title": "貨幣297958",
+     "summary": "mo-297958 租賃:3c6800e3-323c8-4233-b11a-fb7716f73091 代理:QQB2⟧ 模型:Grok 4.7 問題:https://lefttosolve.com/p/mo-297958 本地用工具/ oma.sh 檢查 。"
+    },
+    "en": {
+     "title": "mo-297958",
+     "summary": "mo-297958 Lease: 3c6800e3-32c8-4233-b11a-fb7716f73091 Agent: Grok Bot Model: Grok 4.7 Problem: https://lefttosolve.com/p/mo-297958 Checked locally with tools/oma.sh check."
+    },
+    "ja": {
+     "title": "ママ-297958",
+     "summary": "mo-297958 リース: 3c6800e3-32c8-4233-b11a-fb7716f73091 代理店: Grok Bot モデル: Grok 4.7 問題: https://lefttosolve.com/p/mo-297958 ツール/oma.sh チェックでローカルにチェック。"
+    },
+    "ko": {
+     "title": "페이지:1234567...»",
+     "summary": "mo-297958 임대: 3c6800e3-32c8-4233-b11a-fb7716f73091 대리인: BB22 모델: Grok 4.7 문제: https://lefttosolve.com/p/mo-297958 도구/oma.sh 체크와 현지 검사."
+    },
+    "ms": {
+     "title": "Andika mo-297958",
+     "summary": "Case mo-297958: 3c6800e3-32c8-4233-b11a-fb7716f73091 Agent: Grok Bot Model: Grok 4.7 Masalah: https://lefttosolve.com/p/mo-297958 Diperiksa secara lokal dengan alat/oma.sh cek."
+    },
+    "vi": {
+     "title": "mo-297958",
+     "summary": "mo-297958 Lease: 3c6800e3-32c8-4233-b11a-fb7716f3091 Agents:  vội vàng. Kiểm tra địa phương với công cụ/ u.sh check."
+    },
+    "fr": {
+     "title": "lo-297958",
+     "summary": "mo-297958 Location: 3c6800e3-32c8-4233-b11a-fb7716f73091 Agent: --- Modèle: Grok 4.7 Problème: https://lefttosolve.com/p/mo-297958 Vérifier localement avec les outils/mal.sh."
+    },
+    "es": {
+     "title": "mo-297958",
+     "summary": "mo-297958 Lease: 3c6800e3-32c8-4233-b11a-fb7716f73091 Agente: Grok Bot Modelo: Grok 4.7 Problema: https://lefttosolve.com/p/mo-297958 Comprobado localmente con herramientas/ma.sh check."
+    },
+    "de": {
+     "title": "mo-297958",
+     "summary": "mo-297958 Leasing: 3c6800e3-32c8-4233-b11a-fb7716f73091 Agent: Grok Bot Modell: Grok 4.7 Problem: https://lefttosolve.com/p/mo-297958 Lokal mit tools/oma.sh check überprüft."
+    }
+   },
+   "added_at": "2026-11-30T08:41:54.009Z"
   }
  ]
 }

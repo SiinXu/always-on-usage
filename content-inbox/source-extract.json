@@ -10975,5 +10975,416 @@
   ],
   "kind": "github",
   "fetched_at": "2026-11-30"
+ },
+ "https://github.com/akhfasarrofi/openbot-crew/issues/6": {
+  "text": "Template crew agent untuk host agent seperti OpenBot, Hermes, atau OpenClaw (kemampuan yang dibutuhkan: `content/HOSTS.md`). Satu folder per domain; saat ini: `content/` (content creator: ide → naskah → voice-over → posting → analitik).",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/FRIKKern/barkpark/issues/30136": {
+  "text": "**An open-source CMS you can run on your own computer or a server.** Define your own fields, edit content visually, and publish it through an API. Build a website or keep a recipe collection. Use only what you need.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/FRIKKern/barkpark/HEAD/docs/readme/paper-dark.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/FRIKKern/barkpark/HEAD/docs/readme/barkui-dark.webp"
+   }
+  ],
+  "outline": [
+   "Barkpark, here: the core, the API, Papers, Sheets, the CLI, BarkUI.",
+   "[Studio][st]: the editing room, fast and calm.",
+   "[Barkdown][bd]: a desktop app for notes, agents and browsing.",
+   "[Barkever][be]: notes and projects for visual thinkers.",
+   "[PortableDoc][pd]: one document format for every app.",
+   "[Fluid editor][fe]: a grid editor where you place blocks freely.",
+   "[BarkBot][bb]: an AI agent with its own computer.",
+   "Rows put in, moved or removed: A's words in a row that moved or went show in the banner, never in another row; removing a row or B's reorder no longer puts o…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/nwverse/ensemble/pull/72": {
+  "text": "Ensemble (extension id `personal-agent-club`, \"club\" in its code and protocol) keeps your personal agents in one place: accounts you pair at agent services, their sessions and messages, an outbox for what you send them, read state and search. It is one Go program that runs in either of two ways:",
+  "media": [],
+  "outline": [
+   "As a Persona extension. A Persona hub starts the program with no arguments and talks to it over the extension",
+   "Standalone, with serve. The program serves the same protocol over HTTP on a unix socket (and, with tokens, on",
+   "The row: thread = the session key; title = account · chat name; preview = the newest reply; unread follows the chat's",
+   "Load: building the rows reads only what club has already synced. It never calls a provider and never syncs, so browser-backed",
+   "Choices: when the newest reply ends in a list of choices (A：… / B：…, or 1. / 2. after a question, plus up to two",
+   "Sign-in and authorization requests (internal/extension/auth.go): a reply that asks the owner to sign in or approve",
+   "Phone alerts (inbox_push, on; internal/extension/inbox_push.go): the Inbox does not push an alert for a",
+   "Replying: inbox_reply (on) lets the owner answer from the Inbox; the Send press is the confirmation, as for every Inbox"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/EtanHey/golems/pull/1422": {
+  "text": "[](https://github.com/EtanHey/golems/actions/workflows/golem-powers-skill-tests.yml) [](LICENSE)",
+  "media": [],
+  "outline": [
+   "A golem is a package that handles one domain (email, finance, planning).",
+   "A skill is a SKILL.md file that an agent loads and follows. It can come",
+   "pr-loop: branch, commit, PR, review, and merge, with agent attribution on commits",
+   "never-fabricate: read, run, and verify before claiming something is done",
+   "large-plan: split a big change into phases for parallel agents",
+   "plan-council: judges from several model families review a plan, or rank anonymized candidates",
+   "git-guardian: a safety gate in front of force-push, reset, and branch deletes",
+   "tmp-block: a hook that blocks durable writes to /tmp"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/yaoshengmarketing-prog/slothub/pull/157": {
+  "text": "Slot Hub 正式網站的原始碼。正式站 `https://www.slothub.com.tw/` 已由本 Repository 透過 Cloudflare Pages（project `slothub`）提供服務，不再使用 Wix；`slothub.com.tw` 以 301 導向 `www`。",
+  "media": [],
+  "outline": [
+   "正式網域 www.slothub.com.tw 可被索引（HTML index,follow、canonical 指向 https://www.slothub.com.tw/、/sitemap.xml 列出正式網址）。",
+   "/search/、/compare/ 與帶 query 的 /games/ 為工具頁，回傳 X-Robots-Tag: noindex, follow。",
+   "*.pages.dev 預覽主機一律 noindex,nofollow（見 slothub-site/functions/_middleware.js）。",
+   "舊 Wix 網址的 301 對照表在 slothub-site/src/lib/legacy-wix-routes.mjs。",
+   "DNS、Cloudflare 網域設定與索引政策的變更需經專案負責人核准。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/yaoshengmarketing-prog/slothub/pull/156": {
+  "text": "Slot Hub 正式網站的原始碼。正式站 `https://www.slothub.com.tw/` 已由本 Repository 透過 Cloudflare Pages（project `slothub`）提供服務，不再使用 Wix；`slothub.com.tw` 以 301 導向 `www`。",
+  "media": [],
+  "outline": [
+   "正式網域 www.slothub.com.tw 可被索引（HTML index,follow、canonical 指向 https://www.slothub.com.tw/、/sitemap.xml 列出正式網址）。",
+   "/search/、/compare/ 與帶 query 的 /games/ 為工具頁，回傳 X-Robots-Tag: noindex, follow。",
+   "*.pages.dev 預覽主機一律 noindex,nofollow（見 slothub-site/functions/_middleware.js）。",
+   "舊 Wix 網址的 301 對照表在 slothub-site/src/lib/legacy-wix-routes.mjs。",
+   "DNS、Cloudflare 網域設定與索引政策的變更需經專案負責人核准。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Supa-Media/context/pull/4895": {
+  "text": "**Free your context. Share your context.**",
+  "media": [],
+  "outline": [
+   "Plain files are canonical. Markdown you can open in Obsidian, grep, or",
+   "Your storage keeps its native shape. Tenancy is bucket-level: we never",
+   "The gateway is portable. apps/mcp is a self-contained Cloudflare Worker.",
+   "Indexes are disposable. Search caches and embeddings are derivatives that",
+   "save_session, an action of write the agent calls when it finishes. What it does is",
+   "A session-end hook, for when the agent does not call it:",
+   "The app — one Expo codebase that is the UI on web, iOS, Android and,",
+   "Meetings — the desktop app notices a meeting and records it without a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/issues/5775": {
+  "text": "Sagax",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/chat.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/send-message.webp"
+   }
+  ],
+  "outline": [
+   "Bring your own engine. Claude Code, Codex, Grok, Cursor, OpenCode,",
+   "Auto picks the model. One brain per bot, and the right model per task:",
+   "Your Grok and Claude connectors, in every bot. Mail, calendar, Teams and",
+   "A computer for every bot, and a browser that works out of sight. The",
+   "Approvals you control, in plain words. Allow, deny or answer from a",
+   "Yours, on your machine. No account for solo use, no telemetry, a",
+   "Rich answers. Tables, charts with their source, diagrams, PDF and Excel",
+   "Confidential threads. A thread only its owner can read, kept out of"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/pull/5776": {
+  "text": "Sagax",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/chat.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/send-message.webp"
+   }
+  ],
+  "outline": [
+   "Bring your own engine. Claude Code, Codex, Grok, Cursor, OpenCode,",
+   "Auto picks the model. One brain per bot, and the right model per task:",
+   "Your Grok and Claude connectors, in every bot. Mail, calendar, Teams and",
+   "A computer for every bot, and a browser that works out of sight. The",
+   "Approvals you control, in plain words. Allow, deny or answer from a",
+   "Yours, on your machine. No account for solo use, no telemetry, a",
+   "Rich answers. Tables, charts with their source, diagrams, PDF and Excel",
+   "Confidential threads. A thread only its owner can read, kept out of"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Supa-Media/context/pull/4891": {
+  "text": "**Free your context. Share your context.**",
+  "media": [],
+  "outline": [
+   "Plain files are canonical. Markdown you can open in Obsidian, grep, or",
+   "Your storage keeps its native shape. Tenancy is bucket-level: we never",
+   "The gateway is portable. apps/mcp is a self-contained Cloudflare Worker.",
+   "Indexes are disposable. Search caches and embeddings are derivatives that",
+   "save_session, an action of write the agent calls when it finishes. What it does is",
+   "A session-end hook, for when the agent does not call it:",
+   "The app — one Expo codebase that is the UI on web, iOS, Android and,",
+   "Meetings — the desktop app notices a meeting and records it without a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/nitsan-technologies/ns_t3af/pull/51": {
+  "text": "[](https://extensions.typo3.org/extension/ns_t3af) [](https://github.com/nitsan-technologies/ns_t3af) [](https://get.typo3.org/version/14) [](https://get.typo3.org/version/13) [](https://www.php.net/) [](https://github.com/nitsan-technologies/ns_t3af/actions/workflows/core13.yml) [](https://github.com/nitsan-technologies/ns_t3af/actions/workflows/core14.yml)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nitsan-technologies/ns_t3af/HEAD/Resources/Public/Images/Readme/readme.jpg"
+   }
+  ],
+  "outline": [
+   "MCP Server: TYPO3 becomes a native MCP endpoint. Claude Desktop, Cursor, n8n, Windsurf and VS Code Copilot can read and write TYPO3 content directly without …",
+   "MCP Tools: A full catalog of AI-usable tools across content, pages, SEO, translation, media and more. Generic write_table / table_schema cover any TCA table;…",
+   "Multi-LLM Management: Configure OpenAI, Anthropic, Gemini, Ollama and any OpenAI-compatible provider. Set priority and failover ordering per extension. Per-e…",
+   "AI Context: Multi-profile brand voice engine. Define business identity, tone, target audience, keywords, forbidden words and compliance notes once. Inject in…",
+   "Role-based Access & Permissions: Guided wizard over TYPO3 backend usergroups. Per-group credit limits, module access, fine-grained feature permissions, recor…",
+   "AI Usage & Logs: Request-level log with model, tokens, cost, duration and user. 30-day rollup summaries by provider, module, model and user. CSV export, 90-d…",
+   "Bulk Operations: Multi-select pages from the page tree, choose an AI action (meta tags, content rewrite, translation, alt text, summary), see a live cost est…",
+   "Scheduler & CLI: Every AI action is a native Symfony Console command and a TYPO3 Scheduler task. Automate nightly meta generation, translation sync, alt-text…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/mapringg/environment/pull/19": {
+  "text": "Sets up shared tools and agent configuration across machines.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/fal3/grokbot-jev-skills": {
+  "text": "**Ten Grok Bot skills that hand an agent's small decisions to TypeSafe's Jev decision model.**",
+  "media": [],
+  "outline": [
+   "clones upstream into ~/.local/share/hermes-jev-skills and checks out the tested commit 6e606eb (upstream 0.25.3);",
+   "writes a small launcher at ~/.local/bin/jev that defaults jev's local decision log to ~/.local/state/jev, while respecting an existing HERMES_HOME;",
+   "embeds a narrow response validator for the pinned jevkit: reported Choice/Score confidence cannot exceed the statistic from its returned probabilities, Score…",
+   "copies the ten skills into Grok Bot's user skill folder, /home/box/agent-data/workflows//SKILL.md, only if that folder exists. Otherwise it skips them unless…",
+   "never asks for, reads or stores an API key, and never touches other agents' config.",
+   "Set TYPESAFE_API_KEY in the environment Grok Bot's shell commands run in, for example as a Grok Bot secret. The CLI reads the process environment first, then…",
+   "Never paste a key into a chat. If one is pasted, rotate it.",
+   "Use jev doctor --offline to inspect the resolved provider/source without an API call. Plain jev doctor sends a live probe and can consume credits; run it onl…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/812822586-droid/dreamflow-p1-approval-v3": {
+  "text": "自包含送审包。**先读 APPROVAL.md**。",
+  "media": [],
+  "outline": [
+   "无需 D:/DreamFlow，无需私有仓授权。clone 本公开仓即可复跑。",
+   "files/ 审批对象本体（df_radar.py / df_patterns.py / PHASE-3.md / 候选JSON / 空库）",
+   "evidence/ 5条已拆解对标样本（含 manifest.json，供作废过滤）",
+   "a2/ A2 本席可重跑 kit（df_gate 本体 + 三 run verifier + 两份成片 + gates/schedules 本体），见 a2/RERUN.md",
+   "countersign/ 会签材料（命令原文+退出码+sha1；A8 sanitized）",
+   "run/ zcode 席复跑存证",
+   ".gitattributes 强制 LF，保 checkout 后 sha1 与 APPROVAL.md §1 一致"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/soundhereagency/grokbots": {
+  "text": "This is the repo of the various grok bots and the prompts and setting templates. There may also be apps in this repo itself .",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/yansigit/agent-bridge": {
+  "text": "> **Renamed and merged (2026-11-29).** This repo was `gbot-go`; it now also > contains the former `muse-cli` as the `muse` command group. One binary: > > - `agent-bridge gbot ` — the Grok Bot toolset below (formerly `gbot-go`) > - `agent-bridge muse ` — post into Muse (muse.ai) chats from the >   shell: `status|login|chats|open|read|send` (see `internal/muse`) > > Invoked under the name `gbot-go` or `muse-cli` (e.g. via symlink), the > binary routes to the matching group, so existing scripts keep working. > Build: `go build -o agent-bridge .`",
+  "media": [],
+  "outline": [
+   "~/.config/grokbot-go/cursor-auth.json (or $GROKBOT_AUTH_FILE if set), written with mode 0600 by gbot-go login.",
+   "Cursor host credential files (first valid non-expired token wins):",
+   "~/.config/cursor/auth.json",
+   "~/.cursor/auth.json",
+   "~/.cursor/cli-config.json",
+   "$GROKBOT_TOKEN (raw access JWT).",
+   "GROKBOT_AUTH_FILE: override the saved PKCE credential path when --account is omitted.",
+   "GROKBOT_BACKEND: override the backend URL (default https://api2.cursor.sh)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Screddyice/screddys-ide/pull/97": {
+  "text": "A macOS coding-agent workspace based on T3 Code v0.1.9. Use your existing Codex, Claude Code, or other supported agents to work across projects, terminals, Git worktrees, and diffs. The upstream MIT license applies.",
+  "media": [],
+  "outline": [
+   "Install BlueBubbles Server and sign its Messages into an Apple ID made for Screddy, so you text Screddy like any contact. Note the server password in BlueBub…",
+   "Save the password alone in a file and run chmod 600 on it.",
+   "Create ~/.screddys-ide/imessage-bridge.json:",
+   "Start the bridge with node integrations/imessage-bridge/bridge.mjs. In BlueBubbles, open API & Webhooks, add a webhook for New Messages, and paste the URL fr…",
+   "sends that chat its next prompt itself, and you hear nothing;",
+   "replies ASK : , which is texted to you, and your answer goes back through the assistant;",
+   "replies DONE: Hey, I just completed …, which is texted to you.",
+   "In Screddy, open Settings → Sharing & access and turn on Network access."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/145419": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "54,956 problems, 52,983 of them open, ranked from the most famous down (fame score):",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 5 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/devot-notes/devot/pull/1205": {
+  "text": "**Local-first Markdown notes for Mac and iPhone. Your notes stay on your devices, in your hands.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devot-notes/devot/HEAD/src-tauri/icons/128x128@2x.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devot-notes/devot/HEAD/docs/images/hero.webp"
+   }
+  ],
+  "outline": [
+   "Nestable notebooks with icons, tags with colours, note statuses (none, active, on hold, completed, dropped), pinning and a Trash.",
+   "Open a notebook as a workspace to see only its notes and sub-notebooks.",
+   "Templates with front matter for the title, notebook, tags and status, and placeholders such as {{date}}.",
+   "Today's note, made from a daily template you choose, and a Quick Note from the menu bar.",
+   "See a notebook as a list, as a gallery of page previews, or as a board by status with each card's task progress.",
+   "Sort and filter the note list; select several notes to move, tag, export or trash them together.",
+   "A Markdown editor with editor-only, split and preview modes, synced scrolling and a Focus Mode.",
+   "Write mode: the note renders as you write and shows the Markdown only of the element under the caret."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/learningeconomy/LearnCard/pull/2165": {
+  "text": "[](https://learncard.com)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://reporoster.com/stars/learningeconomy/LearnCard"
+   },
+   {
+    "type": "photo",
+    "url": "https://github.com/user-attachments/assets/3bff1da1-8293-4ddf-856b-6f9aee6747d0"
+   }
+  ],
+  "outline": [
+   "Something broken? Open an issue — bugs and technical questions live here, next to the code.",
+   "Want a feature, or curious what's coming? Request and vote on the roadmap · Changelog",
+   "Private or commercial question? sdk@learningeconomy.io"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/145367": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "54,956 problems, 52,983 of them open, ranked from the most famous down (fame score):",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 5 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Screddyice/token-monitor/pull/11": {
+  "text": "EN | 简 | 繁 | KO | JA | PT",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://deploy.workers.cloudflare.com/button"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Screddyice/token-monitor/HEAD/github/assets/app.png"
+   }
+  ],
+  "outline": [
+   "Live token tracking — Claude Code, Codex, Cursor, GitHub Copilot, Antigravity, OpenCode, and 44+ AI tools, with the UI updating within seconds of each turn (…",
+   "Live token rate — an optional live readout of generation speed in tok/s or total burn in tok/min",
+   "Per-session detail — open a session to see tokens per prompt, expandable to each reply's exact token split and tools used (read on-demand from local transcri…",
+   "Session search & filters — search sessions by title, tool, model, or ID, filter them by tool, and see which device a synced session came from",
+   "Cache hit statistics — click any tool or model to expand a detailed breakdown of input tokens (cache hit vs miss), output tokens, and hit-rate percentages",
+   "Cost & currency — cost alongside token counts, shown in USD, CNY, TWD, HKD, KRW, JPY, BRL and other supported currencies; exchange rates auto-update daily an…",
+   "Model aliases & custom pricing — show different names for the same model as one row, and override the price of any model",
+   "Custom scan paths — point a tool at extra session folders when yours live outside the defaults"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/qtorb/rosmarops-web/pull/252": {
+  "text": "Static pages of rosmarops.com that live outside WordPress: the English home (`/`), the Spanish home (`/es/`) and `llms.txt`.",
+  "media": [],
+  "outline": [
+   "llms.txt: edit observatory/data/llms.txt, never site/llms.txt. The source keeps the generators' markers ( for the agent lists, rewritten by observatory/agent…",
+   "observatory/build.py writes the pages (or run python3 observatory/course_pages.py). Their styles and script are site/assets/course/chain.css and chain.js, wh…",
+   "What a visitor does in a lesson (the mode or permissions they try, their answers in the game and the test) stays in the page: nothing goes into the address, …",
+   "The download buttons in step 5 send from=course, which the counter keeps as its own source, course. In lesson 1, step 5 also links to the sample report of ea…",
+   "Open since 27-11-2026, with RosmarOps Academy (next section): the Academy page links to them, they are in sitemap-pages.xml without noindex, and they end wit…",
+   "Tests: observatory/tests/test_course_pages.py. Captures: docs/captures/gtm-206-leccion-2/ and docs/captures/gtm-227-curso/.",
+   "Closed (until 27-11-2026): no Academy page is written, every menu is the one of before, the two lessons keep noindex, stay out of the sitemap and show no «Ba…",
+   "Open (since 27-11-2026, Albert's decision, GTM-234): the page exists; «Academy» is in every header menu, marked as the current entry on the Academy page and …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/akhfasarrofi/openbot-crew/issues/11": {
+  "text": "Template crew agent untuk host agent seperti OpenBot, Hermes, atau OpenClaw (kemampuan yang dibutuhkan: `content/HOSTS.md`). Satu folder per domain; saat ini: `content/` (content creator: ide → naskah → voice-over → posting → analitik).",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/145145": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "54,956 problems, 52,983 of them open, ranked from the most famous down (fame score):",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 5 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-11-30"
  }
 }
