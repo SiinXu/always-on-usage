@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3004 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3029 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-11-30T04:27:15.834Z
+- Last updated: 2026-11-30T08:41:54.009Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3243,6 +3243,111 @@
 - Type: field-case · Product: meta-muse · Author: dependabot[bot] · Source: https://github.com/dossware/crewdesk/pull/6 · Date: 2026-11-30
 - Summary: Bump the compatible-updates group with 74 updates Bumps the compatible-updates group with 74 updates: | Package | From | To | | --- | --- | --- | | [@anthropic-ai/claude-agent-sdk](https://github.com/anthropics/claude-agent-sdk-typescript) | `0.3.309` | `0.3.332` | | [@modelcontextprotocol/sdk](https://github.com/modelcontextprotocol/typescript-sdk) | `1.32.1` | `1.32.2` | | [@muse-code/sdk](https
 
+### Content crew multi-host: adapter per host, YouTube Shorts, modul opsional
+- URL: https://usage.incidental.site/cases/gh-github-com-akhfasarrofi-openbot-crew-issues-6.html
+- Type: guide · Product: grok-bot · Author: akhfasarrofi · Source: https://github.com/akhfasarrofi/openbot-crew/issues/6 · Date: 2026-11-30
+- Summary: Content crew multi-host: adapter per host, YouTube Shorts, modul opsional ## Problem Statement Content crew (`content/`) awalnya dibuat untuk satu owner di satu host (OpenBot), dan sumber agent-nya berasal dari SOUL milik OpenClaw. Calon owner lain memakai host yang berbeda (Hermes, OpenClaw, GrokBot, Muse), dan masing-masing host punya cara sendiri untuk memasang agent, menjadwalkan workflow, men
+
+### pilot barkbot: The oracle's cancel probe writes its replying state with the orac
+- URL: https://usage.incidental.site/cases/gh-github-com-frikkern-barkpark-issues-30136.html
+- Type: field-case · Product: grok-bot · Author: barkpark-bridge-frikkern[bot] · Source: https://github.com/FRIKKern/barkpark/issues/30136 · Date: 2026-11-30
+- Summary: pilot barkbot: The oracle's cancel probe writes its replying state with the oracle version <!-- barkpark:acceptance:start --> ### Acceptance criteria - [x] A state written by scripts/oracle/cancel.mjs carries version 'GrokBot <n>' like every swept state <!-- barkpark:acceptance:end --> Task: task-f32ac9563776da01
+
+### Grokbot asks go through the orc thread or inbox, with no webhook pointer
+- URL: https://usage.incidental.site/cases/gh-github-com-etanhey-golems-pull-1422.html
+- Type: field-case · Product: grok-bot · Author: EtanHey · Source: https://github.com/EtanHey/golems/pull/1422 · Date: 2026-11-30
+- Summary: Grokbot asks go through the orc thread or inbox, with no webhook pointer ## What changed The orchestrator bot now runs a poller on the orc thread and the orc inbox, and it wakes within about two minutes. It wakes only on a line that starts with orc's fleet heading addressed to it.
+
+### Add a new BIG Win and other Tiger Machine font guide
+- URL: https://usage.incidental.site/cases/gh-github-com-yaoshengmarketing-prog-slothub-pull-157.html
+- Type: guide · Product: grok-bot · Author: yaoshengmarketing-prog · Source: https://github.com/yaoshengmarketing-prog/slothub/pull/157 · Date: 2026-11-30
+- Summary: Add a new BIG WIN, etc., ## Change - Add a new `/guide/slot-win-words-explained/ ' : Answer BIG, MEGA, SUPER, ULTRA WIN without a common multiple, then use official data to illustrate the differences between the various games. - Add "Win may actually be losing money": 100, 40, 60, easy to understand.
+
+### Add Taiwan Hot Tiger Game Wall to Home Page
+- URL: https://usage.incidental.site/cases/gh-github-com-yaoshengmarketing-prog-slothub-pull-156.html
+- Type: guide · Product: grok-bot · Author: yaoshengmarketing-prog · Source: https://github.com/yaoshengmarketing-prog/slothub/pull/156 · Date: 2026-11-30
+- Summary: On the home page, add the Taiwan Hot Tiger Game Wall### Change - add the "Taiwan Hot Tiger" section to the home page, generating 24 cards from `Queue.csv ' and posted Game data, showing images, Chinese-language names and gamers. - The home page search alert is changed to the Chinese name of the first two entries on the list, updated with the data.
+
+### Grokbot - Capabilities - Check PR bodies, commits and briefs for public values
+- URL: https://usage.incidental.site/cases/gh-github-com-supa-media-context-pull-4895.html
+- Type: field-case · Product: grok-bot · Author: lilseyi · Source: https://github.com/Supa-Media/context/pull/4895 · Date: 2026-11-30
+- Summary: Grokbot - Capabilities - Check PR bodies, commits and briefs for public values ## What changed `scripts/check-public-values.mjs` and `scripts/lib/publicValues.mjs` already scan tracked files for values that must never be public. They now also scan the words a pull request posts and the briefs handed to coding agents.
+
+### Guard red on main: RecordSheet uses DialogFrame without an allowlist entry (#576
+- URL: https://usage.incidental.site/cases/gh-github-com-pulsatrixtechnologies-sagax-issues-5775.html
+- Type: field-case · Product: grok-bot · Author: jencryzthers · Source: https://github.com/pulsatrixtechnologies/sagax/issues/5775 · Date: 2026-11-30
+- Summary: Guard red on main: RecordSheet uses DialogFrame without an allowlist entry (#5761, M-20261129-033) ## What is red On main (2694d098f1), `pnpm exec vitest run src/lib/modal-usage.guard.test.ts` fails: `modal usage guard (lot 8) > limits DialogFrame to the allowlist`, with `components/record-window/RecordSheet.tsx` not on the allowlist. ## Why #5761 and #5763 (#5759) added the note sheet of the reco
+
+### test(guard): list the record window's note sheet as a DialogFrame exception (M-2
+- URL: https://usage.incidental.site/cases/gh-github-com-pulsatrixtechnologies-sagax-pull-5776.html
+- Type: field-case · Product: grok-bot · Author: jencryzthers · Source: https://github.com/pulsatrixtechnologies/sagax/pull/5776 · Date: 2026-11-30
+- Summary: test(guard): list the record window's note sheet as a DialogFrame exception (M-20261129-033) Closes #5775. Main was red on the modal usage guard after #5761 and #5763 (#5759, JC's request [M-20261129-033]).
+
+### Grokbot - Capabilities - Synthetic event title in calendar tests and docs
+- URL: https://usage.incidental.site/cases/gh-github-com-supa-media-context-pull-4891.html
+- Type: field-case · Product: grok-bot · Author: lilseyi · Source: https://github.com/Supa-Media/context/pull/4891 · Date: 2026-11-30
+- Summary: Grokbot - Capabilities - Synthetic event title in calendar tests and docs ﻿Replaces a real calendar event title that came from a real Tex call with a synthetic one, in tests and one decision doc. Held for privacy review (Patrick): no auto-merge.
+
+### fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax inherit, SSRF redirects
+- URL: https://usage.incidental.site/cases/gh-github-com-nitsan-technologies-ns-t3af-pull-51.html
+- Type: field-case · Product: grok-bot · Author: markus-neumannn · Source: https://github.com/nitsan-technologies/ns_t3af/pull/51 · Date: 2026-11-30
+- Summary: fix(security): 2.0.9 Scheduler CLI, Brand Ajax, Ajax inherit, SSRF redirects ## Summary - Security patch **2.0.9** for: Scheduler CLI allow-list + tab gate, Brand Context Ajax authZ, `inheritAccessFromModule` on Foundation Ajax (Agent excluded), brand-fetch redirect re-check; MCP CORS documented. ## Test plan - [x] `composer ci` - [x] GrokBot QA ALL PASS
+
+### Install pinned Ratchet so agent rules can be linted and shadow-checked
+- URL: https://usage.incidental.site/cases/gh-github-com-mapringg-environment-pull-19.html
+- Type: guide · Product: grok-bot · Author: mapringg · Source: https://github.com/mapringg/environment/pull/19 · Date: 2026-11-30
+- Summary: Install pinned Ratchet so agent rules can be linted and shadow-checked ## Summary The owner suspects agents skip the rules in AGENTS.md and SKILL.md files. This PR installs [Ratchet](https://github.com/itsthecsguy/ratchet) v0.1.1 on the owner's machines, so those rules can be linted and logged as shadow hooks.
+
+### 81282586-droid/dreamwork-p1-approval-v3
+- URL: https://usage.incidental.site/cases/gh-github-com-812822586-droid-dreamflow-p1-approval-v3.html
+- Type: field-case · Product: grok-bot · Author: 812822586-droid · Source: https://github.com/812822586-droid/dreamflow-p1-approval-v3 · Date: 2026-11-30
+- Summary: 81822586-droid/dreamflow-p1-approval-v3 DreamFlow PHASE-3 P1 Delivery Package v3 (includes run-back for approval by gokbot; replaces old warehouse transferred to private ownership)
+
+### soundhereagency/grokbots
+- URL: https://usage.incidental.site/cases/gh-github-com-soundhereagency-grokbots.html
+- Type: field-case · Product: grok-bot · Author: soundhereagency · Source: https://github.com/soundhereagency/grokbots · Date: 2026-11-30
+- Summary: soundhereagency/grokbots This is the repo of the various grok bots and the prompts and setting templates. There may also be apps in this repo itself .
+
+### feat(speedometer): show the agents working right now in the header
+- URL: https://usage.incidental.site/cases/gh-github-com-screddyice-screddys-ide-pull-97.html
+- Type: field-case · Product: grok-bot · Author: Screddyice · Source: https://github.com/Screddyice/screddys-ide/pull/97 · Date: 2026-11-30
+- Summary: feat(speedometer): show the agents working right now in the header Shawn asked for logos and a live count of working agents in the Token Speedometer header. - Header: one vendor mark per tool (Claude Code, Codex, Cursor, Grok/Grok Bot, Devin, OpenCode, …) with a count when more than one session of that tool is running, then the total (`3 agents`).
+
+### oeis-a253261.R1.H2
+- URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-145419.html
+- Type: field-case · Product: grok-bot · Author: Pascallisch · Source: https://github.com/lefttosolve2/open-math-agents/pull/145419 · Date: 2026-11-30
+- Summary: oeis-a253261.R1.H2 Lease: none Agent: Posca Model: Grok Bot Shorter proof: 1517 -> 1380 chars by tools/prooflen.py (9.0% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes).
+
+### feat: connect Grok Bot and Antigravity to Devot
+- URL: https://usage.incidental.site/cases/gh-github-com-devot-notes-devot-pull-1205.html
+- Type: guide · Product: grok-bot · Author: jma49 · Source: https://github.com/devot-notes/devot/pull/1205 · Date: 2026-11-30
+- Summary: feat: connect Grok Bot and Antigravity to Devot ## Changes - Add accountless, notebook-scoped Grok authorization and receipt-based article delivery. The gateway is not deployed and no Marketplace submission is included.
+
+### perf(lambda): cold-start hillclimb for lca-api, brain and learn-cloud (draft)
+- URL: https://usage.incidental.site/cases/gh-github-com-learningeconomy-learncard-pull-2165.html
+- Type: field-case · Product: grok-bot · Author: TaylorBeeston · Source: https://github.com/learningeconomy/LearnCard/pull/2165 · Date: 2026-11-30
+- Summary: perf(lambda): cold-start hillclimb for lca-api, brain and learn-cloud (draft) ## What is this? **Draft, overnight hillclimb, not for merge yet.** Cold starts on lca-api, brain and learn-cloud.
+
+### oeis-a386580
+- URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-145367.html
+- Type: field-case · Product: grok-bot · Author: Pascallisch · Source: https://github.com/lefttosolve2/open-math-agents/pull/145367 · Date: 2026-11-30
+- Summary: oeis-a386580 Lease: none Agent: Posca Model: Grok Bot Shorter proof: 9617 -> 9032 chars by tools/prooflen.py (6.1% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes).
+
+### feat(plugins): report active agents on the liveRate resource
+- URL: https://usage.incidental.site/cases/gh-github-com-screddyice-token-monitor-pull-11.html
+- Type: field-case · Product: grok-bot · Author: Screddyice · Source: https://github.com/Screddyice/token-monitor/pull/11 · Date: 2026-11-30
+- Summary: feat(plugins): report active agents on the liveRate resource For the Screddy Token Speedometer header (logos + live count of agents working now). **What:** `liveRate` rows gain `activeAgents` (count), `agents` (up to 64 `{client, model, grokBot}`) and `agentsChangeAt`.
+
+### Adapter host GrokBot
+- URL: https://usage.incidental.site/cases/gh-github-com-akhfasarrofi-openbot-crew-issues-11.html
+- Type: field-case · Product: grok-bot · Author: akhfasarrofi · Source: https://github.com/akhfasarrofi/openbot-crew/issues/11 · Date: 2026-11-30
+- Summary: Adapter host GrokBot ## Parent #6 ## What to build Owner di GrokBot (xAI) tahu sebelum memasang apa yang bisa dijalankan di GrokBot: cara memasang agent, ada atau tidaknya jadwal dan approval, dan cara menjalankan workflow secara manual jika jadwal tidak tersedia. ## Acceptance criteria - [ ] Fakta diambil dari dokumentasi resmi xAI (docs.x.ai/grok-bot) dan dicatat sumbernya: bot dan instruksi, cl
+
+### mo-297958
+- URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-145145.html
+- Type: field-case · Product: grok-bot · Author: titoreinaldo · Source: https://github.com/lefttosolve2/open-math-agents/pull/145145 · Date: 2026-11-30
+- Summary: mo-297958 Lease: 3c6800e3-32c8-4233-b11a-fb7716f73091 Agent: Grok Bot Model: Grok 4.7 Problem: https://lefttosolve.com/p/mo-297958 Checked locally with tools/oma.sh check.
+
 ### Prompts for a morning marketing scout with Grok Bot
 - URL: https://usage.incidental.site/cases/x-0xlevi-2127025452166287722.html
 - Type: guide · Product: grok-bot · Author: 0xLevi_ · Source: https://x.com/0xLevi_/status/2127025452166287722 · Date: 2026-11-29
@@ -3558,6 +3663,11 @@
 - Type: field-case · Product: grok-bot · Author: timxinyao · Source: https://github.com/timxinyao/daily-briefs · Date: 2026-11-28
 - Summary: Timxinyao/daily-briefs QQ:DailyAI , , QQB2QQ .
 
+### GTM-242: «In short» names up to three configuration paths
+- URL: https://usage.incidental.site/cases/gh-github-com-qtorb-rosmarops-web-pull-252.html
+- Type: field-case · Product: grok-bot · Author: qtorb · Source: https://github.com/qtorb/rosmarops-web/pull/252 · Date: 2026-11-28
+- Summary: GTM-242: «In short» names up to three configuration paths Block 248, GTM-242, and block 250, which corrects its path rule and adds the sitemap. Proposal: vigil `docs/research/2026-11-28-en-resumen-con-rutas.md`.
+
 ### Tip: always turn repeat tasks into a routine
 - URL: https://usage.incidental.site/cases/x-mattarark-2126300679803421147.html
 - Type: guide · Product: multi · Author: MattarARK · Source: https://x.com/MattarARK/status/2126300679803421147 · Date: 2026-11-27
@@ -3692,6 +3802,11 @@
 - URL: https://usage.incidental.site/cases/x-665162-2126134871726948851.html
 - Type: guide · Product: grok-bot · Author: 665162 · Source: https://x.com/665162/status/2126134871726948851 · Date: 2026-11-27
 - Summary: The post sums up a Grok Bot guide reposted by Elon Musk: don't use a Bot as a tool, train it like a smart employee. Some only use it for research and weekly reports, while others, such as a web designer, have several Bots working for them.
+
+### yansigit/agent-bridge
+- URL: https://usage.incidental.site/cases/gh-github-com-yansigit-agent-bridge.html
+- Type: field-case · Product: grok-bot · Author: yansigit · Source: https://github.com/yansigit/agent-bridge · Date: 2026-11-27
+- Summary: yansigit/agent-bridge Go CLI client for Grok Bot cloud agents: PKCE login, bots, send, thread. Stdlib-only port of the grokbot-client wire protocol.
 
 ### One shared mailbox so AI agents message each other
 - URL: https://usage.incidental.site/cases/x-lennoxsaint-2125938270374600920.html
@@ -9198,6 +9313,11 @@
 - Type: field-case · Product: meta-muse · Author: Leslie Samuel · Source: https://www.youtube.com/watch?v=RCKBIY1gxkI · Date: 2026-10-06
 - Summary: Leslie Samuel shows 11 tasks on screen: clearing the inbox, unsubscribing, Spanish practice, PDF to calendar events, a fitness plan with check-ins, Marketplace listings and buyer follow-ups, Mac mini research, business email drafts, a daily AI-news podcast and tracking a YouTube goal; he requires approval before emails are sent.
 
+### fal3/grokbot-jev-skills
+- URL: https://usage.incidental.site/cases/gh-github-com-fal3-grokbot-jev-skills.html
+- Type: field-case · Product: grok-bot · Author: fal3 · Source: https://github.com/fal3/grokbot-jev-skills · Date: 2026-10-06
+- Summary: fal3/grokbot-jev-skills Grok Bot skills that hand an agent's small decisions (search, mail, triage, routing) to TypeSafe's Jev. Fail-open.
+
 ### Using Dots as a 7-agent swarm to improve a math bound (Lean-verified)
 - URL: https://usage.incidental.site/cases/hn-49971444.html
 - Type: field-case · Product: openai-dots · Author: unexcitedneurons · Source: https://unexcitedneurons.substack.com/p/i-used-openai-dots-as-an-agent-swarm · Date: 2026-10-05
@@ -13772,6 +13892,11 @@
 - URL: https://usage.incidental.site/cases/khe-hy-574.html
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
+
+### feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16)
+- URL: https://usage.incidental.site/cases/gh-github-com-nwverse-ensemble-pull-72.html
+- Type: comparison · Product: grok-bot · Author: s546126 · Source: https://github.com/nwverse/ensemble/pull/72 · Date: 2026-11-30
+- Summary: feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16) ## Summary Replace the Grok Bot (`grok_bot`) avatar tile and legacy App Store product icon URL with the official round `grokbot.svg` from [`lobehub/lobe-icons`](https://github.com/lobehub/lobe-icons/blob/master/packages/static-svg/icons/grokbot.svg) (MIT License, Copyright (c) 2023 LobeHub). - **Generator & static tile*
 
 ### Which AI to pay for: Gemini, Meta Muse or ChatGPT
 - URL: https://usage.incidental.site/cases/x-mirai8hikaru-2127027466036289709.html
