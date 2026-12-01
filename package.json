@@ -1,1 +1,16 @@
-{"name":"always-on-usage","private":true,"type":"module","scripts":{"gen":"node gen.mjs","dev":"node gen.mjs && vite","build":"node gen.mjs && vite build","preview":"npx serve dist -l 4173","update":"node scripts/update.mjs"},"devDependencies":{"vite":"^5.4.0"}}
+{
+  "name": "always-on-usage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen": "node gen.mjs",
+    "dev": "node gen.mjs && vite",
+    "build": "node gen.mjs && node scripts/check-null-hrefs.mjs cases stories topics digest public index.html compare.html compare-use-cases.html sources.html scenarios.html about.html calculator.html && vite build && node scripts/check-null-hrefs.mjs dist",
+    "preview": "npx serve dist -l 4173",
+    "update": "node scripts/update.mjs",
+    "check-null-hrefs": "node scripts/check-null-hrefs.mjs cases stories topics digest public dist index.html compare.html compare-use-cases.html sources.html scenarios.html about.html calculator.html"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
