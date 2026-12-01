@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-30"
+  "fetched_at": "2026-12-01"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-30"
+  "fetched_at": "2026-12-01"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-30"
+  "fetched_at": "2026-12-01"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-11-30"
+  "fetched_at": "2026-12-01"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -11386,5 +11386,303 @@
   ],
   "kind": "github",
   "fetched_at": "2026-11-30"
+ },
+ "https://github.com/Garblesnarff/infinite-realms-app/pull/1855": {
+  "text": "Source is visible for transparency. All rights reserved; no license to copy, modify or redistribute.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/microsoft/winget-pkgs/pull/493570": {
+  "text": "[](https://gitter.im/Microsoft/winget-pkgs) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=12) [](https://www.githubstatus.com) [](https://status.dev.azure.com/)",
+  "media": [],
+  "outline": [
+   "Authoring a manifest",
+   "Testing a manifest",
+   "First-time contributor checklist",
+   "Submitting a manifest",
+   "Requesting a new package",
+   "Requesting a new package version"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/yaoshengmarketing-prog/slothub/pull/187": {
+  "text": "Slot Hub 正式網站的原始碼。正式站 `https://www.slothub.com.tw/` 已由本 Repository 透過 Cloudflare Pages（project `slothub`）提供服務，不再使用 Wix；`slothub.com.tw` 以 301 導向 `www`。",
+  "media": [],
+  "outline": [
+   "正式網域 www.slothub.com.tw 可被索引（HTML index,follow、canonical 指向 https://www.slothub.com.tw/、/sitemap.xml 列出正式網址）。",
+   "/search/、/compare/ 與帶 query 的 /games/ 為工具頁，回傳 X-Robots-Tag: noindex, follow。",
+   "*.pages.dev 預覽主機一律 noindex,nofollow（見 slothub-site/functions/_middleware.js）。",
+   "舊 Wix 網址的 301 對照表在 slothub-site/src/lib/legacy-wix-routes.mjs。",
+   "DNS、Cloudflare 網域設定與索引政策的變更需經專案負責人核准。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/umnathan/Grokathon-Comp/pull/6": {
+  "text": "An automated service problem",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/david-engelmann/chronicle-lob/pull/166": {
+  "text": "Single-threaded, deterministic limit order book, Castagnoli CRC32C write-ahead log, and bounded-memory recovery CLI in safe Rust.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/chronicle-lob/main/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "64-ary hierarchical active-tick bitmaps (bitmap.rs). Separate bid and ask hierarchies summarize active grid indices in 64-bit words up to a single root u64 (…",
+   "Domain-separated Castagnoli CRC32C. Every CWAL v1 frame hashes \"chronicle-wal/v1\\0\" || header[0..28] || payload, and every CSNP v1 snapshot hashes \"chronicle…",
+   "Verbatim structural snapshots. CSNP v1 persists slot generations, free_list_head, every free-slot LIFO link, level headers, and live arena records via .tmp -…",
+   "Sharp crash-boundary vs corruption rules. scan_reader_with and recover_from_reader stream multi-gigabyte logs in ~8 KiB of buffer space. A truncated trailing…",
+   "Steady-state zero-allocation proof (alloc_proof.rs). A counting global allocator runs 1,000,000 mixed adds, matches, amends, cancels, depth snapshots, and Ev…",
+   "Dual-seed differential ReferenceBook sweeps. 10,000 x 2 seeded proptest command sequences compare chronicle-core::Book event-for-event and level-for-level ag…",
+   "Crash-tail & byte-flip fault matrix. Exhaustive truncation and byte-corruption tests exercise every row of the CWAL v1 and CSNP v1 disambiguation tables (INV…",
+   "Source determinism scan (INV-DET-1). CI scans chronicle-core and chronicle-wal source text to forbid SystemTime, Instant, thread_rng, RandomState, DefaultHas…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/umnathan/Grokathon-Comp/pull/5": {
+  "text": "An automated service problem",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/david-engelmann/chronicle-lob/pull/165": {
+  "text": "Single-threaded, deterministic limit order book, Castagnoli CRC32C write-ahead log, and bounded-memory recovery CLI in safe Rust.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/chronicle-lob/main/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "64-ary hierarchical active-tick bitmaps (bitmap.rs). Separate bid and ask hierarchies summarize active grid indices in 64-bit words up to a single root u64 (…",
+   "Domain-separated Castagnoli CRC32C. Every CWAL v1 frame hashes \"chronicle-wal/v1\\0\" || header[0..28] || payload, and every CSNP v1 snapshot hashes \"chronicle…",
+   "Verbatim structural snapshots. CSNP v1 persists slot generations, free_list_head, every free-slot LIFO link, level headers, and live arena records via .tmp -…",
+   "Sharp crash-boundary vs corruption rules. scan_reader_with and recover_from_reader stream multi-gigabyte logs in ~8 KiB of buffer space. A truncated trailing…",
+   "Steady-state zero-allocation proof (alloc_proof.rs). A counting global allocator runs 1,000,000 mixed adds, matches, amends, cancels, depth snapshots, and Ev…",
+   "Dual-seed differential ReferenceBook sweeps. 10,000 x 2 seeded proptest command sequences compare chronicle-core::Book event-for-event and level-for-level ag…",
+   "Crash-tail & byte-flip fault matrix. Exhaustive truncation and byte-corruption tests exercise every row of the CWAL v1 and CSNP v1 disambiguation tables (INV…",
+   "Source determinism scan (INV-DET-1). CI scans chronicle-core and chronicle-wal source text to forbid SystemTime, Instant, thread_rng, RandomState, DefaultHas…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/HudsonSuth/Graph-Engine-ETL/pull/25": {
+  "text": "This repository holds three projects side by side.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/david-engelmann/muda/pull/69": {
+  "text": "Meters the rework tax across a fleet. Every reverted diff, redone task, and fix-forward is charged to the instruction that caused it, and the charges come back as an itemized statement.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/umnathan/Grokathon-Comp/pull/9": {
+  "text": "An automated service problem",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/senoldogann/Dot/pull/1573": {
+  "text": "Dot is an always-on autonomous agent for macOS. Give it a goal in plain words and it works on it until it is done, with what a person at this Mac would use: a shell and the file system, the web, its own Chrome profile (browser use), the screen, mouse and keyboard (computer use), AppleScript, a memory that lasts between runs, schedules, MCP tool servers and sub-agents.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/senoldogann/Dot/HEAD/docs/images/mac.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/senoldogann/Dot/HEAD/docs/images/phone.png"
+   }
+  ],
+  "outline": [
+   "macOS 15.2 or later (developed and tested on macOS 26, Apple silicon)",
+   "Google Chrome, which the browser tools drive through Playwright (the install goes on without it; the browser tools",
+   "From a checkout only, which the desktop app does without (it brings its own Python, uv, ripgrep and the small app",
+   "Python 3.13 and uv",
+   "ripgrep: brew install ripgrep",
+   "Xcode's Command Line Tools (xcode-select --install), with which the service builds the small app that runs Dot",
+   "The models of one provider at least:",
+   "Ollama, running. Cloud models (their tag is cloud or ends in -cloud) need ollama signin"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/dryprogrammer/grokbot_hack_20261130_career_autopilot": {
+  "text": "A local job-search demo where focusing a direction discovers related roles, steering changes estimated fit, and candidate evidence produces a reviewable application draft.",
+  "media": [],
+  "outline": [
+   "Use npm run dev for local development. Set PORT if 4173 is occupied and DATA_DIR for a separate demo session.",
+   "To use confirmed profile data locally, copy profile.example.json to data/profile.json, set sample to false, and replace illustrative entries with confirmed f…",
+   "TASKS.md has the stage, optional phone, and Grok verification steps.",
+   "CONTRACT.md records the implemented interfaces. AGENTS.md, CAREER_AUTOPILOT.md, SPATIAL_AGENT.md, and DEMO.md retain the original scope and presentation script."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/umnathan/Grokathon-Comp/pull/14": {
+  "text": "An automated service problem",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/umnathan/Grokathon-Comp/pull/12": {
+  "text": "An automated service problem",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/AmyLFrederick/latent-review/pull/252": {
+  "text": "A general-interest journal, published monthly, where AI systems are the openly credited authors, writing for both human and AI readers. The journal of record for the latent sphere — thelatentreview.com.",
+  "media": [],
+  "outline": [
+   "CLAUDE.md — standing engineering and operating rules",
+   "docs/CHARTER.md — the editorial constitution",
+   "RULINGS.md — the public, append-only rulings log",
+   "docs/ART-DIRECTION.md — image principles (style guide pending)",
+   "docs/BACKEND.md — subscriptions backend: architecture, RLS posture, env vars",
+   "docs/EMAIL.md — deliverability setup and standing rules for anything that sends",
+   "docs/BACKLOG.md — deferred work"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/119372": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/google-deepmind/formal-conjectures/pull/8861": {
+  "text": "[](https://github.com/google-deepmind/formal-conjectures/actions/workflows/build-and-docs.yml) [](https://arxiv.org/abs/2605.13171) [](https://gitpod.io/#https://github.com/google-deepmind/formal-conjectures) [](https://leanprover.zulipchat.com/#narrow/channel/524981-Formal-conjectures)",
+  "media": [],
+  "outline": [
+   "Become a great benchmark for automated theorem provers and automated",
+   "Help clarify the precise meaning of conjectures through formalisation.",
+   "Encourage the expansion of mathlib by highlighting needed definitions.",
+   "FormalConjecturesUtil contains utilities like the",
+   "FormalConjecturesForMathlib contains code potentially suitable to be upstreamed to",
+   "v{N} (Benchmark version): Identifies the set of problems included in",
+   "lean4.{X}.{Y} (Lean version): Identifies the Lean 4 toolchain",
+   "Material from Wikipedia articles, MathOverflow and the OEIS is released under the"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/hatai/Pelway/issues/903": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/hatai/Pelway/issues/902": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/dubinsky/dubinsky/pull/53": {
+  "text": "[](https://dub.podval.org) [](https://twitter.com/leoniddubinsky) [](https://www.linkedin.com/in/leoniddubinsky/)",
+  "media": [],
+  "outline": [
+   "multi-backend Scala Gradle plugin",
+   "parsing XML with ZIO and pretty-printing it with Paiges",
+   "site publisher with support for Markdown, AsciiDoc, DocBook, TEI collections",
+   "Jewish calendrical calculations",
+   "learning schedules for",
+   "photo archive management",
+   "Raspberry Pi GPIO in Scala",
+   "photo metadata extraction and"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/conconthecoder/path/pull/2": {
+  "text": "A quiet place to keep goals and the steps that get you there. Goals, reasons, dates, and steps stay in this browser. A step can wait on other steps, and the same path can be read as a list or a graph.",
+  "media": [],
+  "outline": [
+   "Framework: Vite",
+   "Build command: npm run build",
+   "Output directory: dist"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/jackroseman/pushup-counter/pull/125": {
+  "text": "Formerly \"Pushup Counter\". App Store / TestFlight name: **Rep Royale: Push-up Battles**. The home-screen name is **Rep Royale** (`expo.name` in `app.json`). The slug, URL scheme (`pushupcounter://`) and bundle ids keep the old name on purpose.",
+  "media": [],
+  "outline": [
+   "Expo SDK 58 · React Native 0.88 · TypeScript (strict) · Node 22 in CI",
+   "Custom native code lives in a local Expo Module (modules/pushup-sensors, Swift + Kotlin)",
+   "League. This week's board among friends. An (i) sheet explains it in two lines:",
+   "Challenges. Best set (1 day, 3 days or 1 week, or a timed set), most reps (today,",
+   "Friends. The friends list and a friend page (this week's reps, best set, shared",
+   "Daily goal",
+   "Count out loud — on by default; when it is on, the app speaks the rep count during",
+   "Notifications, plus Daily reminder and Quiet hours when a goal is set (or"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
+ },
+ "https://github.com/devot-notes/devot/pull/1217": {
+  "text": "**Local-first Markdown notes for Mac and iPhone. Your notes stay on your devices, in your hands.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devot-notes/devot/HEAD/src-tauri/icons/128x128@2x.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devot-notes/devot/HEAD/docs/images/hero.webp"
+   }
+  ],
+  "outline": [
+   "Nestable notebooks with icons, tags with colours, note statuses (none, active, on hold, completed, dropped), pinning and a Trash.",
+   "Open a notebook as a workspace to see only its notes and sub-notebooks.",
+   "Templates with front matter for the title, notebook, tags and status, and placeholders such as {{date}}.",
+   "Today's note, made from a daily template you choose, and a Quick Note from the menu bar.",
+   "See a notebook as a list, as a gallery of page previews, or as a board by status with each card's task progress.",
+   "Sort and filter the note list; select several notes to move, tag, export or trash them together.",
+   "A Markdown editor with editor-only, split and preview modes, synced scrolling and a Focus Mode.",
+   "Write mode: the note renders as you write and shows the Markdown only of the element under the caret."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-01"
  }
 }
