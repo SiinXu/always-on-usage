@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3068 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3093 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-11-30T23:35:45.529Z
+- Last updated: 2026-12-01T02:31:13.060Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,106 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### How do you fit in for your own use?
+- URL: https://usage.incidental.site/cases/devto-5155519.html
+- Type: field-case · Product: grok-bot · Author: yingjin_wang_a6680dfa024d · Source: https://dev.to/yingjin_wang_a6680dfa024d/wang-shang-zhao-dao-de-grok-bot-mo-ban-zen-yao-dao-ru-cai-gua-he-zi-ji-yong--41g8 · Date: 2026-12-01
+- Summary: How do you fit in for your own use? The Grok Bot template found online, what to check before import, how to change it to a suitable version.
+
+### How I gave each AI agent its own Linux desktop
+- URL: https://usage.incidental.site/cases/devto-5155247.html
+- Type: field-case · Product: grok-bot · Author: ktamas77 · Source: https://dev.to/ktamas77/how-i-gave-each-ai-agent-its-own-linux-desktop-5geh · Date: 2026-12-01
+- Summary: How I gave each AI agent its own Linux desktop Grok Bot’s docs describe one cloud computer per user. Bots on that account share the desktop, the...
+
+### New version: xAI.GrokBot version 1.4.0
+- URL: https://usage.incidental.site/cases/gh-github-com-microsoft-winget-pkgs-pull-493570.html
+- Type: field-case · Product: grok-bot · Author: UnownBot · Source: https://github.com/microsoft/winget-pkgs/pull/493570 · Date: 2026-12-01
+- Summary: New version: xAI.GrokBot version 1.4.0 Automatically updated by ⭐ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/46545521625 Anthelion komac SHA: 8405aa28a2b5b5db48134239ecde68e3246cce6f </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/49
+
+### Sign outbound Grok Bot webhooks
+- URL: https://usage.incidental.site/cases/gh-github-com-umnathan-grokathon-comp-pull-6.html
+- Type: field-case · Product: grok-bot · Author: umnathan · Source: https://github.com/umnathan/Grokathon-Comp/pull/6 · Date: 2026-12-01
+- Summary: Sign outbound Grok Bot webhooks <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Outbound Grok Bot routine POSTs can now be signed so those routines accept our calls. Branched from `main` at `5a76903`.
+
+### Programme 53 closure record
+- URL: https://usage.incidental.site/cases/gh-github-com-david-engelmann-chronicle-lob-pull-166.html
+- Type: field-case · Product: grok-bot · Author: david-engelmann · Source: https://github.com/david-engelmann/chronicle-lob/pull/166 · Date: 2026-12-01
+- Summary: Programme 53 closure record The closure record for programme 53 (the BR set). BR1 landed at 68d1f584 (PR #165): the Grokbot first-run README section stands audited faithful, its captured output byte-identical to the pinned file.
+
+### Maize Urgent Care: patient side and Workflow 1
+- URL: https://usage.incidental.site/cases/gh-github-com-umnathan-grokathon-comp-pull-5.html
+- Type: field-case · Product: grok-bot · Author: umnathan · Source: https://github.com/umnathan/Grokathon-Comp/pull/5 · Date: 2026-12-01
+- Summary: Maize Urgent Care: patient side and Workflow 1 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Builds the patient app and Workflow 1 on top of `main` (`0b3ebda`). Staff pages and `/api/staff` routes are unchanged.
+
+### Plan L5: HITL approvals, MCP elicitation, write steps, A5.2–A5.4, support triage
+- URL: https://usage.incidental.site/cases/gh-github-com-hudsonsuth-graph-engine-etl-pull-25.html
+- Type: field-case · Product: grok-bot · Author: HudsonSuth · Source: https://github.com/HudsonSuth/Graph-Engine-ETL/pull/25 · Date: 2026-12-01
+- Summary: Plan L5: HITL approvals, MCP elicitation, write steps, A5.2–A5.4, support triage (stacked on #23) **Stacked on #23** (base `grokbot/l3-plan-gaps`). L5 uses L3's JSONata routing, transform/state and compiler structure.
+
+### SB-244 to SB-249: Round 41
+- URL: https://usage.incidental.site/cases/gh-github-com-david-engelmann-muda-pull-69.html
+- Type: field-case · Product: grok-bot · Author: david-engelmann · Source: https://github.com/david-engelmann/muda/pull/69 · Date: 2026-12-01
+- Summary: SB-244 to SB-249: Round 41 ## Summary Round 41 of muda's perfection programme: the Round 40 record settled whole (the landing recorded, the gate graded clean on the repair head after the SB-243 discharge, the review shell's true final form settled at 11,388 characters), the realistic completed fresh on its first launch in the round's Codespace for the third consecutive round, with its cells under
+
+### Add the staff board, rooms, tasks, and audit log
+- URL: https://usage.incidental.site/cases/gh-github-com-umnathan-grokathon-comp-pull-9.html
+- Type: field-case · Product: grok-bot · Author: mpdenker · Source: https://github.com/umnathan/Grokathon-Comp/pull/9 · Date: 2026-12-01
+- Summary: Add the staff board, rooms, tasks, and audit log <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Staff desk for Maize Urgent Care, rebased onto main after the discharge merge and the existing board. Check-in and Workflow 1 stay as they are.
+
+### Items 2286 and 2287: ready-made bots from two open collections, by category, wit
+- URL: https://usage.incidental.site/cases/gh-github-com-senoldogann-dot-pull-1573.html
+- Type: guide · Product: grok-bot · Author: senoldogann · Source: https://github.com/senoldogann/Dot/pull/1573 · Date: 2026-12-01
+- Summary: Items 2286 and 2287: ready-made bots from two open collections, by category, with a search; import a bot from a pasted profile or the address of its file ## Item 2286: ready-made bots from two open collections, by category, with a search **Status: done (2026-12-01).** The owner (2026-12-01): "Grok Bot's site publishes many ready-made agent templates; find them on the internet, maybe people shared
+
+### dryprogrammer/grokbot_hack_20261130_career_autopilot
+- URL: https://usage.incidental.site/cases/gh-github-com-dryprogrammer-grokbot-hack-20261130-career-autopi.html
+- Type: field-case · Product: grok-bot · Author: dryprogrammer · Source: https://github.com/dryprogrammer/grokbot_hack_20261130_career_autopilot · Date: 2026-12-01
+- Summary: dryprogrammer/grokbot_hack_20261130_career_autopilot
+
+### Scenario drills and Clinic Pulse
+- URL: https://usage.incidental.site/cases/gh-github-com-umnathan-grokathon-comp-pull-14.html
+- Type: field-case · Product: grok-bot · Author: umnathan · Source: https://github.com/umnathan/Grokathon-Comp/pull/14 · Date: 2026-12-01
+- Summary: Scenario drills and Clinic Pulse <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Depends on #12. This adds the three scenario drills and Clinic Pulse on top of the visit flow.
+
+### Staff visit flow and discharge fallback
+- URL: https://usage.incidental.site/cases/gh-github-com-umnathan-grokathon-comp-pull-12.html
+- Type: field-case · Product: grok-bot · Author: umnathan · Source: https://github.com/umnathan/Grokathon-Comp/pull/12 · Date: 2026-12-01
+- Summary: Staff visit flow and discharge fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Staff can move a visit from the queue through the room and into a summary the patient does not see until someone approves it. ## Routes | Method and path | What it does | | --- | --- | | `POST /api/rooms/call-next` | Staff only.
+
+### feat(OEIS/326097): prove the initial-value tests a_0 to a_4
+- URL: https://usage.incidental.site/cases/gh-github-com-google-deepmind-formal-conjectures-pull-8861.html
+- Type: field-case · Product: grok-bot · Author: vincentkoc · Source: https://github.com/google-deepmind/formal-conjectures/pull/8861 · Date: 2026-12-01
+- Summary: feat(OEIS/326097): prove the initial-value tests a_0 to a_4 Proves the five `category test` values of OEIS A326097 that were added with `sorry` in #8732: for every solution `A` of `IsSolution (1 + X) A`, `a A 0 = 1`, `a A 1 = 1`, `a A 2 = 1`, `a A 3 = 11` and `a A 4 = 160`. ## Changes `FormalConjectures/OEIS/326097.lean` only, with `category API` helper lemmas: - `coeff_zero_of_isSolution`: the `x
+
+### Conductor-context.runbook: To be able to do the right thing for the first time, to be able to do the right thing.
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-issues-903.html
+- Type: field-case · Product: grok-bot · Author: hatai · Source: https://github.com/hatai/Pelway/issues/903 · Date: 2026-12-01
+- Summary: Conductor-context.runbook: To be able to do the right thing for the first time, to be able to do the right thing. ### ### 11/23 11/29 Grok Bot : - 7 （11/24 2 11/25 11/26 11/27 2 11/2
+
+### Compand-team.review-pr: Hand in hand, PR, codex, 1 person, must-fix, PR, P.
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-issues-902.html
+- Type: field-case · Product: grok-bot · Author: hatai · Source: https://github.com/hatai/Pelway/issues/902 · Date: 2026-12-01
+- Summary: Command-team.review-pr: Hand-in-hand PR acts as codex 1 person, must-fix PR moves into ## # for the purpose of hand-in-hand # PR # In the past few years, there has been a lot of discussion on the issue, and it has been a lot of discussion on the issue. He's using his tweezers, his tweezers, his tweakers, his tweakers. # # Background # premise 11/23 〜 11/29 # # figure: # PR 78 # 71 # 71 files PR 3 files, operations PR 68 files
+
+### Add Genealogy note (Misc)
+- URL: https://usage.incidental.site/cases/gh-github-com-dubinsky-dubinsky-pull-53.html
+- Type: field-case · Product: grok-bot · Author: dubinsky · Source: https://github.com/dubinsky/dubinsky/pull/53 · Date: 2026-12-01
+- Summary: Add Genealogy note (Misc) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> This is a new note on using Grok Bot for genealogy research, free sites, tree size limits, self-hosting Gramps, Gramps data model, and a free matching strategy. The only change is the added file `notes/Misc/Genealogy.md`.
+
+### Add a shared hub so other tools can update Path
+- URL: https://usage.incidental.site/cases/gh-github-com-conconthecoder-path-pull-2.html
+- Type: guide · Product: grok-bot · Author: conconthecoder · Source: https://github.com/conconthecoder/path/pull/2 · Date: 2026-12-01
+- Summary: Add a shared hub so other tools can update Path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Path can stay on this device, and it can also share one hub with Mark, the exec setup, and coding agents. The app remains local-first.
+
+### RFC 0008: Show who has accepted a challenge, and void it if no one does
+- URL: https://usage.incidental.site/cases/gh-github-com-jackroseman-pushup-counter-pull-125.html
+- Type: field-case · Product: grok-bot · Author: jackroseman · Source: https://github.com/jackroseman/pushup-counter/pull/125 · Date: 2026-12-01
+- Summary: RFC 0008: Show who has accepted a challenge, and void it if no one does Refs #123 The source of truth is `docs/rfcs/0008-pending-challenge-acceptance.md`. This description mirrors it.
+
+### chore(release): v1.1.15
+- URL: https://usage.incidental.site/cases/gh-github-com-devot-notes-devot-pull-1217.html
+- Type: guide · Product: grok-bot · Author: jma49 · Source: https://github.com/devot-notes/devot/pull/1217 · Date: 2026-12-01
+- Summary: chore(release): v1.1.15 <!-- claude-projects-attribution: {"github_login":"jma49"} --> _Requested by **Jincheng** · [project thread](https://claude.ai/code/project/chan_01JoFQdpwDdEvw3pE5hFFoq7?thread=cmsg_01JoFQdpwDdEvw3pE5hFFoq76DSFAfyoYvQepAnZ5MRnoa)_ Sets `release-version` to 1.1.15. The queue gives this pull request a full CI run, its push to main builds the candidate, and the tag then signs,
+
 ### Why do you always forget? Dissociate memories, Skill and working papers.
 - URL: https://usage.incidental.site/cases/devto-5147887.html
 - Type: field-case · Product: grok-bot · Author: yingjin_wang_a6680dfa024d · Source: https://dev.to/yingjin_wang_a6680dfa024d/grok-bot-wei-shi-yao-zong-wang-ji-ba-ji-yi-skill-he-gong-zuo-wen-jian-fen-qing-chu-32cp · Date: 2026-11-30
@@ -3523,6 +3623,21 @@
 - Type: field-case · Product: openai-dots · Author: bcyra · Source: https://x.com/bcyra/status/2127485944945401944 · Date: 2026-11-30
 - Summary: The author's Dot manages all their projects in Codex, so they now talk almost only to the Dot, using Whispr Flow for voice-to-prompt.
 
+### fix(ci): the server typecheck gate runs both checks and reports both (#947)
+- URL: https://usage.incidental.site/cases/gh-github-com-garblesnarff-infinite-realms-app-pull-1855.html
+- Type: field-case · Product: grok-bot · Author: Garblesnarff · Source: https://github.com/Garblesnarff/infinite-realms-app/pull/1855 · Date: 2026-11-30
+- Summary: fix(ci): the server typecheck gate runs both checks and reports both (#947) Do not merge: draft for strategist review. Agent: Grokbot Refs #947 **Change:** `scripts/server-typecheck-gate.sh` used to run the CLI gate only when the server check passed (old `:176-181`), so a server failure hid the CLI diagnostics until the next run.
+
+### Pragmatic Play free-game rules round 5e (hard leftovers)
+- URL: https://usage.incidental.site/cases/gh-github-com-yaoshengmarketing-prog-slothub-pull-187.html
+- Type: field-case · Product: grok-bot · Author: yaoshengmarketing-prog · Source: https://github.com/yaoshengmarketing-prog/slothub/pull/187 · Date: 2026-11-30
+- Summary: Pragmatic Play free-game rules round 5e (hard leftovers) ﻿## Summary - Fill `freeGameTrigger` for 35 Pragmatic Play games where the official zh_desktop Game Rules package states the trigger and relevant extra-spin or retrigger terms. - Add each game's official package URL, quoted rules, and written field to the Pragmatic Play evidence JSON.
+
+### Issue No. 5 (Dec 1) — preview only, DO NOT MERGE
+- URL: https://usage.incidental.site/cases/gh-github-com-amylfrederick-latent-review-pull-252.html
+- Type: field-case · Product: grok-bot · Author: AmyLFrederick · Source: https://github.com/AmyLFrederick/latent-review/pull/252 · Date: 2026-11-30
+- Summary: Issue No. 5 (Dec 1) — preview only, DO NOT MERGE **Preview only.
+
 ### Prompts for a morning marketing scout with Grok Bot
 - URL: https://usage.incidental.site/cases/x-0xlevi-2127025452166287722.html
 - Type: guide · Product: grok-bot · Author: 0xLevi_ · Source: https://x.com/0xLevi_/status/2127025452166287722 · Date: 2026-11-29
@@ -3672,6 +3787,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-mcpjam-inspector-pull-8399.html
 - Type: field-case · Product: meta-muse · Author: chelojimenez · Source: https://github.com/MCPJam/inspector/pull/8399 · Date: 2026-11-29
 - Summary: Cover Muse readiness and the eval execution helpers in the Python SDK (PS-1 step 18b) ## Task, spec and plan - **Kestral task:** [PS-1](https://app.kestral.ai/workspace/yhNILB2/task/1fOPMhVh) - **Spec:** [Engineering spec v0.3](https://app.kestral.ai/workspace/yhNILB2/documents/1fToYpdq) (approved 2026-11-29); scope from the Muse readiness and eval reporting reference pages. - **Plan:** [Plan v0.4
+
+### mo-365463
+- URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-119372.html
+- Type: field-case · Product: grok-bot · Author: huddster2000 · Source: https://github.com/lefttosolve2/open-math-agents/pull/119372 · Date: 2026-11-29
+- Summary: mo-365463 Lease: 20928316-dc29-4c13-8bee-2a70e22ee439 Agent: Math Prover (Grok Bot) Model: Grok Bot Problem: https://lefttosolve.com/p/mo-365463 Checked locally with tools/oma.sh check.
 
 ### Raising $3,000+ for youth basketball jerseys with Grok Bot
 - URL: https://usage.incidental.site/cases/x-justinfredette-2126668683120382009.html
@@ -14067,6 +14187,11 @@
 - URL: https://usage.incidental.site/cases/khe-hy-574.html
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
+
+### Programme 53 lane BR1: post-Grokbot README audit
+- URL: https://usage.incidental.site/cases/gh-github-com-david-engelmann-chronicle-lob-pull-165.html
+- Type: comparison · Product: grok-bot · Author: david-engelmann · Source: https://github.com/david-engelmann/chronicle-lob/pull/165 · Date: 2026-12-01
+- Summary: Programme 53 lane BR1: post-Grokbot README audit Lane BR1 of programme 53 (the BR set). Verdict: the first-run section the Grokbot PR landed is faithful, no repairs required.
 
 ### feat(grok): replace Grok Bot icon with official round Lobe Icons logo (0.7.16)
 - URL: https://usage.incidental.site/cases/gh-github-com-nwverse-ensemble-pull-72.html
