@@ -1,6 +1,6 @@
 {
   "note": "公开条目聚合 / aggregated public items; see source_url",
-  "count": 3154,
+  "count": 3175,
   "fetched_at": "2026-10-12T11:54:58.322933+00:00",
   "items": [
     {
@@ -14225,6 +14225,1146 @@
       "prompt": null,
       "views": null,
       "slug": "gh-github-com-lefttosolve2-open-math-agents-pull-177819",
+      "scen": []
+    },
+    {
+      "title": "Dots + Codex 的授权弹窗死循环",
+      "summary": "作者用 OpenAI Dots 调 Codex 时反复点「允许 Codex 使用 ChatGPT」，提示说不会再问，却又连弹 4 张相同授权卡；最后误解范围、超时，什么也没发给 Codex。作者认为每次都要授权违背了常驻 agent 的意义。",
+      "en": {
+        "title": "Dots + Codex stuck in a permission loop",
+        "summary": "The author kept clicking \"Allow Codex to use ChatGPT?\" in OpenAI Dots; it promised not to ask again, then showed 4 more identical cards, misread the scope, timed out and sent nothing to Codex. They argue per-click approvals defeat the point of an always-on agent."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Dots + Codex 的授权弹窗死循环",
+          "summary": "作者用 OpenAI Dots 调 Codex 时反复点「允许 Codex 使用 ChatGPT」，提示说不会再问，却又连弹 4 张相同授权卡；最后误解范围、超时，什么也没发给 Codex。作者认为每次都要授权违背了常驻 agent 的意义。"
+        },
+        "zh-TW": {
+          "title": "Dots + Codex 的授權彈窗無限循環",
+          "summary": "作者用 OpenAI Dots 呼叫 Codex 時反覆點「允許 Codex 使用 ChatGPT」，提示說不會再問，卻又連跳 4 張相同授權卡；最後誤解範圍、逾時，什麼也沒送給 Codex。作者認為每次都要授權違背了常駐 agent 的意義。"
+        },
+        "en": {
+          "title": "Dots + Codex stuck in a permission loop",
+          "summary": "The author kept clicking \"Allow Codex to use ChatGPT?\" in OpenAI Dots; it promised not to ask again, then showed 4 more identical cards, misread the scope, timed out and sent nothing to Codex. They argue per-click approvals defeat the point of an always-on agent."
+        },
+        "ja": {
+          "title": "Dots と Codex の許可ダイアログが無限ループ",
+          "summary": "OpenAI Dots で「Codex に ChatGPT の使用を許可」を何度も押すと、もう聞かないと言いつつ同じカードがさらに4枚表示。結局スコープを誤解してタイムアウトし、Codex には何も送られませんでした。毎回の許可は常駐エージェントの意味をなくすと訴えています。"
+        },
+        "ko": {
+          "title": "Dots + Codex 권한 요청 무한 반복",
+          "summary": "작성자는 OpenAI Dots에서 'Codex가 ChatGPT를 사용하도록 허용' 을 계속 눌렀고, 다시 묻지 않겠다더니 같은 카드가 4장 더 떴습니다. 결국 범위를 잘못 이해하고 시간 초과로 Codex에 아무것도 보내지 않았습니다. 매번 승인하는 방식은 상시 에이전트의 의미를 없앤다고 지적합니다."
+        },
+        "ms": {
+          "title": "Dots + Codex terperangkap dalam gelung kebenaran",
+          "summary": "Penulis berulang kali menekan \"Benarkan Codex menggunakan ChatGPT?\" dalam OpenAI Dots; ia berjanji tidak bertanya lagi, lalu memaparkan 4 kad yang sama, salah faham skop, tamat masa dan tidak menghantar apa-apa kepada Codex. Menurutnya kelulusan setiap klik merosakkan tujuan ejen sentiasa aktif."
+        },
+        "vi": {
+          "title": "Dots + Codex kẹt trong vòng lặp xin quyền",
+          "summary": "Tác giả bấm \"Cho phép Codex dùng ChatGPT?\" trong OpenAI Dots nhiều lần; nó hứa không hỏi lại rồi hiện thêm 4 thẻ y hệt, hiểu sai phạm vi, hết thời gian và không gửi gì cho Codex. Tác giả cho rằng xin duyệt từng cú nhấp làm mất ý nghĩa của agent luôn bật."
+        },
+        "fr": {
+          "title": "Dots + Codex bloqué dans une boucle d'autorisations",
+          "summary": "L'auteur a cliqué maintes fois sur « Autoriser Codex à utiliser ChatGPT ? » dans OpenAI Dots ; l'outil promettait de ne plus demander, puis a affiché 4 cartes identiques, mal compris la portée, expiré et rien envoyé à Codex. Selon lui, approuver chaque clic annule l'intérêt d'un agent permanent."
+        },
+        "es": {
+          "title": "Dots + Codex atascado en un bucle de permisos",
+          "summary": "El autor pulsó una y otra vez «¿Permitir que Codex use ChatGPT?» en OpenAI Dots; prometió no volver a preguntar y mostró 4 tarjetas idénticas más, malinterpretó el alcance, agotó el tiempo y no envió nada a Codex. Sostiene que aprobar cada clic anula la idea de un agente siempre activo."
+        },
+        "de": {
+          "title": "Dots + Codex in einer Berechtigungsschleife",
+          "summary": "Der Autor klickte in OpenAI Dots immer wieder auf „Codex die Nutzung von ChatGPT erlauben?“; es versprach, nicht mehr zu fragen, zeigte dann 4 weitere gleiche Karten, missverstand den Umfang, lief in ein Timeout und schickte nichts an Codex. Freigaben pro Klick widersprechen laut ihm dem Sinn eines Always-on-Agenten."
+        }
+      },
+      "source_url": "https://x.com/ginipigi/status/2128018355584196787",
+      "source_name": "X",
+      "author": "ginipigi",
+      "product": "openai-dots",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 1,
+      "src": "x",
+      "text": "@OpenAI @OpenAIDevs\n\n​Trying to get work done with OpenAI Dots + Codex is genuinely infuriating right now.\n\n​I clicked \"Allow Codex to use ChatGPT?\" over and over, it literally promised \"I won't ask again,\" and then immediately spammed 4 more identical permission cards in a row.\n​After all that, it misunderstood the scope, timed out, and sent nothing to Codex. Asking for permission on every single window/click completely defeats the point of an always-on agent. Please fix this approval loop.",
+      "media": [
+        "https://pbs.twimg.com/media/HYg9aVZbUAAJbRm.jpg",
+        "https://pbs.twimg.com/media/HYg9amwbQAAIOua.jpg"
+      ],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-ginipigi-2128018355584196787",
+      "scen": [
+        "security",
+        "ship"
+      ]
+    },
+    {
+      "title": "让 Grok Bot 发广告邮件，它拒绝了",
+      "summary": "作者让 Grok Bot 帮忙发广告邮件，结果它不愿意做，并附上了截图。",
+      "en": {
+        "title": "Grok Bot declines to send ad emails",
+        "summary": "The author asked Grok Bot to send advertising emails for them, and it wasn't willing to; a screenshot is attached."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "让 Grok Bot 发广告邮件，它拒绝了",
+          "summary": "作者让 Grok Bot 帮忙发广告邮件，结果它不愿意做，并附上了截图。"
+        },
+        "zh-TW": {
+          "title": "請 Grok Bot 發廣告郵件，它拒絕了",
+          "summary": "作者請 Grok Bot 幫忙發廣告郵件，結果它不願意做，並附上了截圖。"
+        },
+        "en": {
+          "title": "Grok Bot declines to send ad emails",
+          "summary": "The author asked Grok Bot to send advertising emails for them, and it wasn't willing to; a screenshot is attached."
+        },
+        "ja": {
+          "title": "Grok Bot が広告メール送信を断る",
+          "summary": "投稿者が Grok Bot に広告メールの送信を頼んだところ、引き受けてもらえなかったとスクリーンショット付きで報告しています。"
+        },
+        "ko": {
+          "title": "Grok Bot이 광고 메일 발송을 거절",
+          "summary": "작성자가 Grok Bot에게 광고 메일 발송을 부탁했지만 하려 하지 않았다며 스크린샷을 첨부했습니다."
+        },
+        "ms": {
+          "title": "Grok Bot enggan menghantar e-mel iklan",
+          "summary": "Penulis meminta Grok Bot menghantar e-mel pengiklanan untuknya, tetapi ia tidak mahu; tangkapan skrin dilampirkan."
+        },
+        "vi": {
+          "title": "Grok Bot từ chối gửi email quảng cáo",
+          "summary": "Tác giả nhờ Grok Bot gửi email quảng cáo nhưng nó không chịu làm; kèm theo ảnh chụp màn hình."
+        },
+        "fr": {
+          "title": "Grok Bot refuse d'envoyer des e-mails publicitaires",
+          "summary": "L'auteur a demandé à Grok Bot d'envoyer des e-mails publicitaires à sa place, et il a refusé ; une capture d'écran est jointe."
+        },
+        "es": {
+          "title": "Grok Bot se niega a enviar correos publicitarios",
+          "summary": "El autor pidió a Grok Bot que enviara correos publicitarios por él y no quiso hacerlo; adjunta una captura de pantalla."
+        },
+        "de": {
+          "title": "Grok Bot lehnt Werbe-Mails ab",
+          "summary": "Der Autor bat Grok Bot, Werbe-E-Mails für ihn zu verschicken, doch der wollte nicht; ein Screenshot ist angehängt."
+        }
+      },
+      "source_url": "https://x.com/mydream2025/status/2128118048058155045",
+      "source_name": "X",
+      "author": "mydream2025",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 1,
+      "src": "x",
+      "text": "叫grok bot帮我发广告邮件，它不乐意的😂😂😂 https://t.co/M8UtBAcyNZ",
+      "media": [
+        "https://pbs.twimg.com/media/HYiX50aa8AAyJmb.jpg"
+      ],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-mydream2025-2128118048058155045",
+      "scen": [
+        "inbox"
+      ]
+    },
+    {
+      "title": "三个 Grok Bot 分工：X、销售、邮件日历",
+      "summary": "作者说主要用 Grok Bot，分成三个 bot：一个管 X，一个管销售，一个管邮件和日历。",
+      "en": {
+        "title": "Three Grok Bots: X, sales, email and calendar",
+        "summary": "The author says they mostly use Grok Bot, with one bot for X, one for sales, and one for email and calendar."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "三个 Grok Bot 分工：X、销售、邮件日历",
+          "summary": "作者说主要用 Grok Bot，分成三个 bot：一个管 X，一个管销售，一个管邮件和日历。"
+        },
+        "zh-TW": {
+          "title": "三個 Grok Bot 分工：X、銷售、郵件行事曆",
+          "summary": "作者說主要用 Grok Bot，分成三個 bot：一個管 X，一個管銷售，一個管郵件和行事曆。"
+        },
+        "en": {
+          "title": "Three Grok Bots: X, sales, email and calendar",
+          "summary": "The author says they mostly use Grok Bot, with one bot for X, one for sales, and one for email and calendar."
+        },
+        "ja": {
+          "title": "Grok Bot を3体で分担：X・営業・メールと予定",
+          "summary": "投稿者は主に Grok Bot を使い、X 用、営業用、メールとカレンダー用の3つのボットに分けていると説明しています。"
+        },
+        "ko": {
+          "title": "Grok Bot 세 개로 분담: X, 영업, 메일·캘린더",
+          "summary": "작성자는 주로 Grok Bot을 쓰며 X용, 영업용, 메일과 캘린더용으로 봇을 하나씩 두고 있다고 합니다."
+        },
+        "ms": {
+          "title": "Tiga Grok Bot: X, jualan, e-mel dan kalendar",
+          "summary": "Penulis berkata dia kebanyakannya menggunakan Grok Bot, dengan satu bot untuk X, satu untuk jualan, dan satu untuk e-mel dan kalendar."
+        },
+        "vi": {
+          "title": "Ba Grok Bot: X, bán hàng, email và lịch",
+          "summary": "Tác giả cho biết chủ yếu dùng Grok Bot, với một bot cho X, một cho bán hàng và một cho email cùng lịch."
+        },
+        "fr": {
+          "title": "Trois Grok Bots : X, ventes, e-mail et agenda",
+          "summary": "L'auteur dit utiliser surtout Grok Bot, avec un bot pour X, un pour les ventes et un pour l'e-mail et l'agenda."
+        },
+        "es": {
+          "title": "Tres Grok Bots: X, ventas, correo y calendario",
+          "summary": "El autor dice que usa sobre todo Grok Bot, con un bot para X, otro para ventas y otro para correo y calendario."
+        },
+        "de": {
+          "title": "Drei Grok Bots: X, Vertrieb, Mail und Kalender",
+          "summary": "Der Autor nutzt vor allem Grok Bot, mit je einem Bot für X, für den Vertrieb sowie für E-Mail und Kalender."
+        }
+      },
+      "source_url": "https://x.com/ericnordhoff/status/2128117942277878024",
+      "source_name": "X",
+      "author": "ericnordhoff",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "@tumichaelonline Grok Bot, mostly.  I have one for X, one for sales, and one for email and calendar.",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-ericnordhoff-2128117942277878024",
+      "scen": [
+        "inbox",
+        "calendar",
+        "finance"
+      ]
+    },
+    {
+      "title": "按上班日程自动预热特斯拉",
+      "summary": "作者用 Grok Bot 搭了一个按工作日程给车预热的流程，通过 teslascope 接收远程指令；调了大约一周才符合需求，现在运行良好。",
+      "en": {
+        "title": "Pre-heating a Tesla from the work schedule",
+        "summary": "The author built a Grok Bot setup that heats their car based on their work schedule, using teslascope to accept remote commands. It took about a week of tuning and is now working well."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "按上班日程自动预热特斯拉",
+          "summary": "作者用 Grok Bot 搭了一个按工作日程给车预热的流程，通过 teslascope 接收远程指令；调了大约一周才符合需求，现在运行良好。"
+        },
+        "zh-TW": {
+          "title": "依上班行程自動預熱特斯拉",
+          "summary": "作者用 Grok Bot 做了一個依工作行程替車預熱的流程，透過 teslascope 接收遠端指令；調整了大約一週才符合需求，現在運作良好。"
+        },
+        "en": {
+          "title": "Pre-heating a Tesla from the work schedule",
+          "summary": "The author built a Grok Bot setup that heats their car based on their work schedule, using teslascope to accept remote commands. It took about a week of tuning and is now working well."
+        },
+        "ja": {
+          "title": "勤務予定に合わせてテスラを自動暖房",
+          "summary": "投稿者は Grok Bot で勤務スケジュールに合わせて車を暖める仕組みを構築し、teslascope でリモートコマンドを受け付けています。調整に約1週間かかりましたが、今は順調に動いています。"
+        },
+        "ko": {
+          "title": "근무 일정에 맞춰 테슬라 자동 예열",
+          "summary": "작성자는 Grok Bot으로 근무 일정에 맞춰 차를 데우는 구성을 만들고 teslascope로 원격 명령을 받게 했습니다. 맞추는 데 약 일주일이 걸렸고 지금은 잘 작동한다고 합니다."
+        },
+        "ms": {
+          "title": "Memanaskan Tesla mengikut jadual kerja",
+          "summary": "Penulis membina persediaan Grok Bot yang memanaskan keretanya berdasarkan jadual kerja, menggunakan teslascope untuk menerima arahan jauh. Ia mengambil kira-kira seminggu untuk dilaraskan dan kini berfungsi dengan baik."
+        },
+        "vi": {
+          "title": "Tự sưởi xe Tesla theo lịch làm việc",
+          "summary": "Tác giả dùng Grok Bot để sưởi xe theo lịch làm việc, qua teslascope để nhận lệnh từ xa. Mất khoảng một tuần tinh chỉnh và giờ chạy rất tốt."
+        },
+        "fr": {
+          "title": "Préchauffer une Tesla selon l'agenda de travail",
+          "summary": "L'auteur a monté avec Grok Bot un système qui chauffe sa voiture selon son planning de travail, via teslascope pour les commandes à distance. Environ une semaine de réglages, et cela fonctionne bien."
+        },
+        "es": {
+          "title": "Precalentar un Tesla según el horario laboral",
+          "summary": "El autor creó con Grok Bot un sistema que calienta su coche según su horario de trabajo, usando teslascope para recibir comandos remotos. Le llevó una semana ajustarlo y ahora funciona muy bien."
+        },
+        "de": {
+          "title": "Tesla nach dem Arbeitsplan vorheizen",
+          "summary": "Der Autor hat mit Grok Bot ein Setup gebaut, das sein Auto nach dem Arbeitsplan vorheizt und über teslascope Fernbefehle annimmt. Das Feintuning dauerte etwa eine Woche, jetzt läuft es gut."
+        }
+      },
+      "source_url": "https://x.com/ScottAdvani/status/2128117629437259813",
+      "source_name": "X",
+      "author": "ScottAdvani",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "@JC70769 I’ve built something with grok bot to heat my car based on my work schedule and using @teslascope to accept remote commands. Took about a week to tune it to my needs but it’s working great!",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-scottadvani-2128117629437259813",
+      "scen": [
+        "calendar"
+      ]
+    },
+    {
+      "title": "Grok Bot 1.4.0：例行任务可改为事件触发",
+      "summary": "作者引用 1.4.0 更新日志：例行任务不必再定时醒来查邮件或新 PR，可以在事件到达时启动，比如潜在客户邮件、Slack 里的 Sentry 告警或新 PR；事件触发的任务不会为空检查消耗额度。",
+      "en": {
+        "title": "Grok Bot 1.4.0: routines can start on events",
+        "summary": "Citing the 1.4.0 changelog, the author notes a routine no longer has to wake on a timer to check mail or new PRs: it can start when the event arrives, such as a prospect email, a Sentry alert in Slack or a new PR, and event-based routines don't spend credits on empty checks."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Grok Bot 1.4.0：例行任务可改为事件触发",
+          "summary": "作者引用 1.4.0 更新日志：例行任务不必再定时醒来查邮件或新 PR，可以在事件到达时启动，比如潜在客户邮件、Slack 里的 Sentry 告警或新 PR；事件触发的任务不会为空检查消耗额度。"
+        },
+        "zh-TW": {
+          "title": "Grok Bot 1.4.0：例行任務可改為事件觸發",
+          "summary": "作者引用 1.4.0 更新日誌：例行任務不必再定時醒來查信或新 PR，可以在事件到達時啟動，例如潛在客戶來信、Slack 裡的 Sentry 警報或新 PR；事件觸發的任務不會為空檢查消耗額度。"
+        },
+        "en": {
+          "title": "Grok Bot 1.4.0: routines can start on events",
+          "summary": "Citing the 1.4.0 changelog, the author notes a routine no longer has to wake on a timer to check mail or new PRs: it can start when the event arrives, such as a prospect email, a Sentry alert in Slack or a new PR, and event-based routines don't spend credits on empty checks."
+        },
+        "ja": {
+          "title": "Grok Bot 1.4.0：ルーティンをイベントで起動",
+          "summary": "1.4.0 の変更履歴によると、ルーティンはメールや新しい PR を定期確認する必要がなくなり、見込み客のメール、Slack の Sentry アラート、新しい PR などのイベント到着時に起動できます。イベント型は空振りの確認でクレジットを消費しません。"
+        },
+        "ko": {
+          "title": "Grok Bot 1.4.0: 이벤트로 루틴 시작",
+          "summary": "작성자는 1.4.0 변경 기록을 인용해, 루틴이 더 이상 타이머로 깨어나 메일이나 새 PR을 확인할 필요 없이 잠재 고객 메일, Slack의 Sentry 알림, 새 PR 같은 이벤트가 도착할 때 시작될 수 있으며 빈 확인에 크레딧을 쓰지 않는다고 설명합니다."
+        },
+        "ms": {
+          "title": "Grok Bot 1.4.0: rutin boleh bermula pada peristiwa",
+          "summary": "Memetik log perubahan 1.4.0, penulis menyatakan rutin tidak lagi perlu bangun mengikut pemasa untuk menyemak e-mel atau PR baharu; ia boleh bermula apabila peristiwa tiba, seperti e-mel bakal pelanggan, amaran Sentry dalam Slack atau PR baharu, dan rutin berasaskan peristiwa tidak membelanjakan kredit untuk semakan kosong."
+        },
+        "vi": {
+          "title": "Grok Bot 1.4.0: routine chạy theo sự kiện",
+          "summary": "Trích changelog 1.4.0, tác giả cho biết routine không cần thức dậy theo giờ để kiểm tra thư hay PR mới nữa; nó có thể chạy khi sự kiện đến, như email khách tiềm năng, cảnh báo Sentry trong Slack hoặc PR mới, và routine theo sự kiện không tốn credit cho lần kiểm tra trống."
+        },
+        "fr": {
+          "title": "Grok Bot 1.4.0 : des routines déclenchées par événement",
+          "summary": "Citant le journal de la 1.4.0, l'auteur note qu'une routine n'a plus à se réveiller à heure fixe pour vérifier le courrier ou les nouvelles PR : elle peut démarrer à l'arrivée de l'événement (e-mail de prospect, alerte Sentry dans Slack, nouvelle PR), sans dépenser de crédits pour des vérifications vides."
+        },
+        "es": {
+          "title": "Grok Bot 1.4.0: rutinas que arrancan con eventos",
+          "summary": "Citando el changelog de la 1.4.0, el autor explica que una rutina ya no tiene que despertar con un temporizador para revisar el correo o nuevos PR: puede iniciarse cuando llega el evento, como un email de un cliente potencial, una alerta de Sentry en Slack o un PR nuevo, sin gastar créditos en revisiones vacías."
+        },
+        "de": {
+          "title": "Grok Bot 1.4.0: Routinen per Ereignis starten",
+          "summary": "Mit Verweis auf das 1.4.0-Changelog erklärt der Autor, dass eine Routine nicht mehr per Timer nach Mails oder neuen PRs schauen muss: Sie kann starten, wenn das Ereignis eintrifft, etwa eine Interessenten-Mail, ein Sentry-Alarm in Slack oder ein neuer PR, und verbraucht für leere Prüfungen keine Credits."
+        }
+      },
+      "source_url": "https://x.com/byubyv/status/2128117418480284096",
+      "source_name": "X",
+      "author": "byubyv",
+      "product": "grok-bot",
+      "type": "guide",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "If a Grok Bot still wakes on a timer to check for mail or a new pull request, that's optional now.\n\nThe 1.4.0 changelog says a routine can start when the event arrives — a prospect email, a Sentry alert in Slack, a new PR — and event-based routines don't spend credits on empty",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-byubyv-2128117418480284096",
+      "scen": [
+        "inbox",
+        "prs"
+      ]
+    },
+    {
+      "title": "用 Grok Bot 运营 X 一周前后对比",
+      "summary": "作者对比使用 Grok Bot 前后各一周，发帖量相近：回复从 80 到 200，点赞从 405 到 715，收藏从 148 到 257，单帖最高收藏从 41 到 107。",
+      "en": {
+        "title": "One week of X with Grok Bot, before vs. after",
+        "summary": "Comparing the week before and the week with Grok Bot at about the same posting volume, the author reports replies from 80 to 200, likes from 405 to 715, bookmarks from 148 to 257, and top bookmarks on one post from 41 to 107."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "用 Grok Bot 运营 X 一周前后对比",
+          "summary": "作者对比使用 Grok Bot 前后各一周，发帖量相近：回复从 80 到 200，点赞从 405 到 715，收藏从 148 到 257，单帖最高收藏从 41 到 107。"
+        },
+        "zh-TW": {
+          "title": "用 Grok Bot 經營 X 一週前後對比",
+          "summary": "作者比較使用 Grok Bot 前後各一週，發文量相近：回覆從 80 到 200，按讚從 405 到 715，收藏從 148 到 257，單篇最高收藏從 41 到 107。"
+        },
+        "en": {
+          "title": "One week of X with Grok Bot, before vs. after",
+          "summary": "Comparing the week before and the week with Grok Bot at about the same posting volume, the author reports replies from 80 to 200, likes from 405 to 715, bookmarks from 148 to 257, and top bookmarks on one post from 41 to 107."
+        },
+        "ja": {
+          "title": "Grok Bot 導入前後1週間の X 指標比較",
+          "summary": "投稿量はほぼ同じで、Grok Bot 導入前後の1週間を比較。リプライ 80→200、いいね 405→715、ブックマーク 148→257、1投稿の最多ブックマーク 41→107 と報告しています。"
+        },
+        "ko": {
+          "title": "Grok Bot 사용 전후 일주일 X 지표 비교",
+          "summary": "게시량은 비슷한 상태에서 Grok Bot 사용 전후 일주일을 비교했더니 답글 80→200, 좋아요 405→715, 북마크 148→257, 한 게시물 최다 북마크 41→107로 늘었다고 합니다."
+        },
+        "ms": {
+          "title": "Seminggu X dengan Grok Bot, sebelum dan selepas",
+          "summary": "Membandingkan minggu sebelum dan minggu menggunakan Grok Bot dengan jumlah siaran hampir sama, penulis melaporkan balasan daripada 80 ke 200, suka daripada 405 ke 715, penanda buku daripada 148 ke 257, dan penanda buku tertinggi satu siaran daripada 41 ke 107."
+        },
+        "vi": {
+          "title": "Một tuần dùng Grok Bot cho X: trước và sau",
+          "summary": "So sánh tuần trước và tuần dùng Grok Bot với lượng bài gần như nhau, tác giả báo cáo trả lời từ 80 lên 200, lượt thích từ 405 lên 715, lưu từ 148 lên 257, và lượt lưu cao nhất của một bài từ 41 lên 107."
+        },
+        "fr": {
+          "title": "Une semaine sur X avec Grok Bot : avant/après",
+          "summary": "En comparant la semaine précédente et celle avec Grok Bot, à volume de posts similaire, l'auteur passe de 80 à 200 réponses, de 405 à 715 j'aime, de 148 à 257 signets, et de 41 à 107 signets sur son meilleur post."
+        },
+        "es": {
+          "title": "Una semana en X con Grok Bot: antes y después",
+          "summary": "Comparando la semana anterior con la semana usando Grok Bot, con un volumen de publicaciones parecido, el autor pasó de 80 a 200 respuestas, de 405 a 715 me gusta, de 148 a 257 guardados y de 41 a 107 guardados en su mejor post."
+        },
+        "de": {
+          "title": "Eine Woche X mit Grok Bot: vorher und nachher",
+          "summary": "Bei ähnlicher Postanzahl vergleicht der Autor die Woche davor mit der Woche mit Grok Bot: Antworten von 80 auf 200, Likes von 405 auf 715, Lesezeichen von 148 auf 257 und meiste Lesezeichen eines Posts von 41 auf 107."
+        }
+      },
+      "source_url": "https://x.com/PenguinWeb3/status/2128115727592808836",
+      "source_name": "X",
+      "author": "PenguinWeb3",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 13,
+      "src": "x",
+      "text": "7 days with Grok Bot, so what changed?\n\nweek before vs week with it:\n\nreplies on my posts: from 80 to 200\nlikes: from 405 to 715\nbookmarks: from 148 to 257\nmost bookmarks on one post: from 41 to 107\n\nand i posted about the same amount, so here's what changed:\n\n&gt; i stopped https://t.co/UPQTIt2Whl",
+      "media": [
+        "https://pbs.twimg.com/media/HYiV8eUWYAA6PPC.jpg"
+      ],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-penguinweb3-2128115727592808836",
+      "scen": [
+        "report",
+        "prs",
+        "social"
+      ]
+    },
+    {
+      "title": "Grok Bot 接 HR 系统自动发薪",
+      "summary": "作者把 Grok Bot 接入公司的 HR 软件，拉取工资单并通过自己的产品给团队付款；其中一笔转账因银行信息与事先批准的不一致，在资金流出前就被拒绝。",
+      "en": {
+        "title": "Running payroll through Grok Bot",
+        "summary": "The author connected Grok Bot to their HR software; it pulled the payroll and paid the team through the author's own product. One transfer was refused before any money moved because the bank details didn't match the ones approved for that person."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Grok Bot 接 HR 系统自动发薪",
+          "summary": "作者把 Grok Bot 接入公司的 HR 软件，拉取工资单并通过自己的产品给团队付款；其中一笔转账因银行信息与事先批准的不一致，在资金流出前就被拒绝。"
+        },
+        "zh-TW": {
+          "title": "Grok Bot 串接 HR 系統自動發薪",
+          "summary": "作者把 Grok Bot 串接公司的 HR 軟體，拉取薪資單並透過自己的產品付款給團隊；其中一筆轉帳因銀行資料與事先核准的不一致，在資金流出前就被拒絕。"
+        },
+        "en": {
+          "title": "Running payroll through Grok Bot",
+          "summary": "The author connected Grok Bot to their HR software; it pulled the payroll and paid the team through the author's own product. One transfer was refused before any money moved because the bank details didn't match the ones approved for that person."
+        },
+        "ja": {
+          "title": "Grok Bot と HR ソフトで給与支払い",
+          "summary": "投稿者は Grok Bot を HR ソフトに接続し、給与データを取得して自社プロダクト経由でチームに支払いました。1件の送金は、承認済みの口座情報と一致しなかったため、資金が動く前に拒否されたそうです。"
+        },
+        "ko": {
+          "title": "Grok Bot으로 HR 연동 급여 지급",
+          "summary": "작성자는 Grok Bot을 HR 소프트웨어에 연결해 급여 내역을 가져오고 자신의 제품으로 팀에 지급했습니다. 한 건은 승인된 계좌 정보와 일치하지 않아 돈이 움직이기 전에 거부되었다고 합니다."
+        },
+        "ms": {
+          "title": "Menjalankan gaji melalui Grok Bot",
+          "summary": "Penulis menyambungkan Grok Bot ke perisian HR; ia menarik data gaji dan membayar pasukan melalui produk penulis sendiri. Satu pemindahan ditolak sebelum wang bergerak kerana butiran bank tidak sepadan dengan yang telah diluluskan untuk orang itu."
+        },
+        "vi": {
+          "title": "Trả lương qua Grok Bot",
+          "summary": "Tác giả kết nối Grok Bot với phần mềm nhân sự; nó lấy bảng lương và trả cho cả nhóm qua sản phẩm của tác giả. Một giao dịch bị từ chối trước khi tiền chuyển đi vì thông tin ngân hàng không khớp với thông tin đã duyệt cho người đó."
+        },
+        "fr": {
+          "title": "Faire la paie avec Grok Bot",
+          "summary": "L'auteur a relié Grok Bot à son logiciel RH : il a récupéré la paie et payé l'équipe via le produit de l'auteur. Un virement a été refusé avant tout mouvement d'argent, car les coordonnées bancaires ne correspondaient pas à celles approuvées pour cette personne."
+        },
+        "es": {
+          "title": "Pagar nóminas con Grok Bot",
+          "summary": "El autor conectó Grok Bot a su software de RR. HH.; obtuvo la nómina y pagó al equipo a través del producto del autor. Una transferencia se rechazó antes de mover dinero porque los datos bancarios no coincidían con los aprobados para esa persona."
+        },
+        "de": {
+          "title": "Gehaltsabrechnung über Grok Bot",
+          "summary": "Der Autor verband Grok Bot mit seiner HR-Software; er holte die Gehaltsdaten und bezahlte das Team über das Produkt des Autors. Eine Überweisung wurde abgelehnt, bevor Geld floss, weil die Bankdaten nicht mit den für diese Person freigegebenen übereinstimmten."
+        }
+      },
+      "source_url": "https://x.com/elyaskml/status/2128115707766350159",
+      "source_name": "X",
+      "author": "elyaskml",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "been experimenting with Grok Bot x payments lately.\n\ni connected it to our HR software, it pulled the payroll and paid the team through my product.\n\none transfer got refused before even moving money because the bank details didn't match the ones i had approved for that person. https://t.co/mUX8lVBqGP",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128115429742645248/img/5eTuYGIMa9N-KMgM.jpg"
+      ],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-elyaskml-2128115707766350159",
+      "scen": [
+        "ship"
+      ]
+    },
+    {
+      "title": "Grok Bot 用 Python 生成 AR 国际象棋动画",
+      "summary": "不用游戏引擎、Blender 或 three.js：Grok Bot 用 Pixar 开源的 USD 库写 Python，做出棋盘、32 枚金属棋子、材质和 41 秒的「歌剧院对局」动画，并导出为一个 USDZ（苹果 AR 格式）文件。",
+      "en": {
+        "title": "An AR chess animation from Grok Bot's Python",
+        "summary": "No engine, Blender or three.js: Grok Bot wrote Python with Pixar's open-source USD library, built the board, all 32 metal pieces, the materials and the full 41-second Opera Game as animation, and exported one USDZ file (Apple's AR format)."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Grok Bot 用 Python 生成 AR 国际象棋动画",
+          "summary": "不用游戏引擎、Blender 或 three.js：Grok Bot 用 Pixar 开源的 USD 库写 Python，做出棋盘、32 枚金属棋子、材质和 41 秒的「歌剧院对局」动画，并导出为一个 USDZ（苹果 AR 格式）文件。"
+        },
+        "zh-TW": {
+          "title": "Grok Bot 用 Python 生成 AR 西洋棋動畫",
+          "summary": "不用遊戲引擎、Blender 或 three.js：Grok Bot 用 Pixar 開源的 USD 函式庫寫 Python，做出棋盤、32 枚金屬棋子、材質和 41 秒的「歌劇院對局」動畫，並匯出為一個 USDZ（蘋果 AR 格式）檔案。"
+        },
+        "en": {
+          "title": "An AR chess animation from Grok Bot's Python",
+          "summary": "No engine, Blender or three.js: Grok Bot wrote Python with Pixar's open-source USD library, built the board, all 32 metal pieces, the materials and the full 41-second Opera Game as animation, and exported one USDZ file (Apple's AR format)."
+        },
+        "ja": {
+          "title": "Grok Bot が Python で AR チェスアニメを生成",
+          "summary": "エンジンも Blender も three.js も使わず、Grok Bot が Pixar のオープンソース USD ライブラリで Python を書き、盤・金属の駒32個・マテリアル・41秒の「オペラ座の対局」アニメを作成し、USDZ（Apple の AR 形式）ファイル1つに書き出しました。"
+        },
+        "ko": {
+          "title": "Grok Bot이 Python으로 만든 AR 체스 애니메이션",
+          "summary": "엔진, Blender, three.js 없이 Grok Bot이 Pixar의 오픈소스 USD 라이브러리로 Python 코드를 작성해 체스판, 금속 말 32개, 재질, 41초 분량의 '오페라 게임' 애니메이션을 만들고 USDZ(Apple AR 형식) 파일 하나로 내보냈습니다."
+        },
+        "ms": {
+          "title": "Animasi catur AR daripada Python Grok Bot",
+          "summary": "Tanpa enjin, Blender atau three.js: Grok Bot menulis Python dengan pustaka USD sumber terbuka Pixar, membina papan, 32 buah catur logam, bahan dan animasi penuh 41 saat Opera Game, lalu mengeksport satu fail USDZ (format AR Apple)."
+        },
+        "vi": {
+          "title": "Hoạt hình cờ vua AR từ mã Python của Grok Bot",
+          "summary": "Không engine, không Blender hay three.js: Grok Bot viết Python với thư viện USD mã nguồn mở của Pixar, dựng bàn cờ, 32 quân kim loại, vật liệu và toàn bộ ván Opera Game dài 41 giây thành hoạt hình, rồi xuất ra một tệp USDZ (định dạng AR của Apple)."
+        },
+        "fr": {
+          "title": "Une animation d'échecs en AR codée par Grok Bot",
+          "summary": "Sans moteur, Blender ni three.js : Grok Bot a écrit du Python avec la bibliothèque open source USD de Pixar, créé l'échiquier, les 32 pièces métalliques, les matériaux et toute la partie de l'Opéra en animation de 41 secondes, puis exporté un fichier USDZ (format AR d'Apple)."
+        },
+        "es": {
+          "title": "Una animación de ajedrez en AR hecha con Python por Grok Bot",
+          "summary": "Sin motor, Blender ni three.js: Grok Bot escribió Python con la biblioteca de código abierto USD de Pixar, creó el tablero, las 32 piezas metálicas, los materiales y la Partida de la Ópera completa en una animación de 41 segundos, y exportó un archivo USDZ (formato AR de Apple)."
+        },
+        "de": {
+          "title": "Eine AR-Schachanimation aus Grok Bots Python",
+          "summary": "Ohne Engine, Blender oder three.js: Grok Bot schrieb Python mit Pixars Open-Source-Bibliothek USD, baute Brett, alle 32 Metallfiguren, Materialien und die komplette 41-sekündige Opernpartie als Animation und exportierte eine USDZ-Datei (Apples AR-Format)."
+        }
+      },
+      "source_url": "https://x.com/Frank_SI_Lab/status/2128115610944946628",
+      "source_name": "X",
+      "author": "Frank_SI_Lab",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "How I did it 👇\n\nNo engine. No Blender. No three.js.\n\n1. Grok Bot wrote Python code with Pixar's open-source USD library\n2. It built the board, all 32 metal pieces, the materials, and the full 41-second Opera Game as animation\n3. It exported one USDZ file (Apple's AR format)\n4. I",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-franksilab-2128115610944946628",
+      "scen": [
+        "ship"
+      ]
+    },
+    {
+      "title": "用 Grok Bot 例行任务每周推荐新歌",
+      "summary": "作者给出一段提示词：填入年度前 5 位歌手，让 Grok 推荐 10 首你可能没听过的合口味歌曲，外加 1 首来自你从不选的曲风；还建议把它设成 Grok Bot 例行任务每周自动推送。",
+      "en": {
+        "title": "Weekly music picks as a Grok Bot routine",
+        "summary": "The author shares a prompt: list your top 5 artists of the year and ask Grok for 10 songs you've probably never heard that fit your taste, plus 1 wildcard from a genre you'd never pick, then set it up as a Grok Bot routine to get picks every week."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "用 Grok Bot 例行任务每周推荐新歌",
+          "summary": "作者给出一段提示词：填入年度前 5 位歌手，让 Grok 推荐 10 首你可能没听过的合口味歌曲，外加 1 首来自你从不选的曲风；还建议把它设成 Grok Bot 例行任务每周自动推送。"
+        },
+        "zh-TW": {
+          "title": "用 Grok Bot 例行任務每週推薦新歌",
+          "summary": "作者提供一段提示詞：填入年度前 5 位歌手，請 Grok 推薦 10 首你可能沒聽過的合口味歌曲，外加 1 首來自你從不選的曲風；也建議把它設成 Grok Bot 例行任務每週自動推送。"
+        },
+        "en": {
+          "title": "Weekly music picks as a Grok Bot routine",
+          "summary": "The author shares a prompt: list your top 5 artists of the year and ask Grok for 10 songs you've probably never heard that fit your taste, plus 1 wildcard from a genre you'd never pick, then set it up as a Grok Bot routine to get picks every week."
+        },
+        "ja": {
+          "title": "Grok Bot ルーティンで毎週の新曲レコメンド",
+          "summary": "投稿者は、今年のトップ5アーティストを入れて、好みに合う未聴の10曲と普段選ばないジャンルからの1曲を Grok に頼むプロンプトを紹介。毎週届くよう Grok Bot のルーティンに設定することも勧めています。"
+        },
+        "ko": {
+          "title": "Grok Bot 루틴으로 매주 음악 추천 받기",
+          "summary": "작성자는 올해 상위 5명 아티스트를 넣고 취향에 맞지만 들어 본 적 없을 10곡과 평소 고르지 않는 장르의 1곡을 Grok에 요청하는 프롬프트를 공유하고, 매주 받도록 Grok Bot 루틴으로 설정하라고 권합니다."
+        },
+        "ms": {
+          "title": "Cadangan muzik mingguan sebagai rutin Grok Bot",
+          "summary": "Penulis berkongsi prom: senaraikan 5 artis teratas tahun ini dan minta Grok 10 lagu yang mungkin belum pernah anda dengar tetapi sesuai citarasa, serta 1 lagu kejutan daripada genre yang tidak pernah anda pilih, kemudian tetapkan sebagai rutin Grok Bot setiap minggu."
+        },
+        "vi": {
+          "title": "Gợi ý nhạc hằng tuần bằng routine Grok Bot",
+          "summary": "Tác giả chia sẻ prompt: liệt kê 5 nghệ sĩ hàng đầu trong năm và nhờ Grok gợi ý 10 bài hợp gu mà bạn có thể chưa nghe, cộng 1 bài bất ngờ từ thể loại bạn không bao giờ chọn, rồi đặt thành routine Grok Bot để nhận hằng tuần."
+        },
+        "fr": {
+          "title": "Des suggestions musicales hebdo via une routine Grok Bot",
+          "summary": "L'auteur partage un prompt : indiquez vos 5 artistes de l'année et demandez à Grok 10 titres probablement inconnus qui vous correspondent, plus 1 joker d'un genre que vous ne choisiriez jamais, puis faites-en une routine Grok Bot hebdomadaire."
+        },
+        "es": {
+          "title": "Recomendaciones musicales semanales con una rutina de Grok Bot",
+          "summary": "El autor comparte un prompt: indica tus 5 artistas del año y pide a Grok 10 canciones que probablemente no conoces y encajan con tu gusto, más 1 comodín de un género que nunca elegirías; luego configúralo como rutina de Grok Bot semanal."
+        },
+        "de": {
+          "title": "Wöchentliche Musiktipps als Grok-Bot-Routine",
+          "summary": "Der Autor teilt einen Prompt: Nenne deine Top-5-Künstler des Jahres und bitte Grok um 10 passende Songs, die du wohl nicht kennst, plus 1 Joker aus einem Genre, das du nie wählen würdest, und richte das als wöchentliche Grok-Bot-Routine ein."
+        }
+      },
+      "source_url": "https://x.com/Campdirtybird/status/2128113944162181453",
+      "source_name": "X",
+      "author": "Campdirtybird",
+      "product": "grok-bot",
+      "type": "guide",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "Spotify Wrapped move most people skip:\n\nPaste this into Grok:\n\n\"My top 5 artists this year were [list]. Give me 10 songs I've probably never heard that fit my taste, plus 1 wildcard from a genre I'd never pick.\"\n\nWant it every week? Set it up as a Grok Bot routine and it drops 5 https://t.co/r0g3DsaRHE",
+      "media": [
+        "https://pbs.twimg.com/media/HYiUWpGXsAEHF-d.jpg"
+      ],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-campdirtybird-2128113944162181453",
+      "scen": [
+        "report"
+      ]
+    },
+    {
+      "title": "Grok Bot 直接把提醒写进 iPhone",
+      "summary": "作者让 Grok Bot 把提醒直接加到 iPhone 上；它本来就管着作者的日历，还有自己的电脑。作者觉得它说话像正常人，Siri 比不上，正考虑关掉 Siri。",
+      "en": {
+        "title": "Grok Bot puts reminders straight on the iPhone",
+        "summary": "The author got Grok Bot, which already runs their calendar and has its own computer, to drop reminders straight onto their iPhone. They say it speaks like a normal person, Siri isn't at that level, and they're considering turning Siri off."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Grok Bot 直接把提醒写进 iPhone",
+          "summary": "作者让 Grok Bot 把提醒直接加到 iPhone 上；它本来就管着作者的日历，还有自己的电脑。作者觉得它说话像正常人，Siri 比不上，正考虑关掉 Siri。"
+        },
+        "zh-TW": {
+          "title": "Grok Bot 直接把提醒寫進 iPhone",
+          "summary": "作者讓 Grok Bot 把提醒直接加到 iPhone 上；它本來就管著作者的行事曆，還有自己的電腦。作者覺得它說話像正常人，Siri 比不上，正考慮關掉 Siri。"
+        },
+        "en": {
+          "title": "Grok Bot puts reminders straight on the iPhone",
+          "summary": "The author got Grok Bot, which already runs their calendar and has its own computer, to drop reminders straight onto their iPhone. They say it speaks like a normal person, Siri isn't at that level, and they're considering turning Siri off."
+        },
+        "ja": {
+          "title": "Grok Bot がリマインダーを iPhone に直接登録",
+          "summary": "すでにカレンダーを管理し専用のコンピューターも持つ Grok Bot に、リマインダーを iPhone へ直接登録させたと投稿者。普通の人のように話し、Siri はその水準にないため Siri をオフにすることも考えているそうです。"
+        },
+        "ko": {
+          "title": "Grok Bot이 iPhone에 미리 알림을 바로 추가",
+          "summary": "이미 캘린더를 관리하고 자체 컴퓨터도 가진 Grok Bot이 iPhone에 미리 알림을 바로 넣게 했다고 합니다. 평범한 사람처럼 말하고 Siri는 그 수준이 아니라서 Siri를 끌까 고민 중이라고 합니다."
+        },
+        "ms": {
+          "title": "Grok Bot memasukkan peringatan terus ke iPhone",
+          "summary": "Penulis meminta Grok Bot, yang sudah mengurus kalendarnya dan mempunyai komputer sendiri, memasukkan peringatan terus ke iPhone. Katanya ia bercakap seperti orang biasa, Siri tidak setanding, dan dia sedang mempertimbangkan untuk mematikan Siri."
+        },
+        "vi": {
+          "title": "Grok Bot đưa lời nhắc thẳng vào iPhone",
+          "summary": "Tác giả để Grok Bot, vốn đã quản lý lịch và có máy tính riêng, đưa lời nhắc thẳng vào iPhone. Theo tác giả, nó nói chuyện như người bình thường, Siri không bằng, và đang cân nhắc tắt Siri."
+        },
+        "fr": {
+          "title": "Grok Bot ajoute des rappels directement sur l'iPhone",
+          "summary": "L'auteur a fait ajouter par Grok Bot, qui gère déjà son agenda et dispose de son propre ordinateur, des rappels directement sur son iPhone. Il trouve qu'il parle comme une personne normale, que Siri n'est pas au niveau, et envisage de désactiver Siri."
+        },
+        "es": {
+          "title": "Grok Bot añade recordatorios directamente al iPhone",
+          "summary": "El autor consiguió que Grok Bot, que ya gestiona su calendario y tiene su propio ordenador, añadiera recordatorios directamente a su iPhone. Dice que habla como una persona normal, que Siri no llega a ese nivel y que piensa desactivar Siri."
+        },
+        "de": {
+          "title": "Grok Bot legt Erinnerungen direkt aufs iPhone",
+          "summary": "Der Autor ließ Grok Bot, der schon seinen Kalender führt und einen eigenen Computer hat, Erinnerungen direkt auf dem iPhone anlegen. Er spreche wie ein normaler Mensch, Siri komme da nicht heran, und er überlegt, Siri abzuschalten."
+        }
+      },
+      "source_url": "https://x.com/drrobcincotta/status/2128112183745941645",
+      "source_name": "X",
+      "author": "drrobcincotta",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "Just got Grok Bot to drop reminders straight onto my iPhone  …. the same assistant that already runs my calendar and has its own computer. It speaks to me like a normal person  \n\nSiri…. Still doesn’t sound the same level…Seriously thinking about turning Siri off …",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-drrobcincotta-2128112183745941645",
+      "scen": [
+        "calendar"
+      ]
+    },
+    {
+      "title": "Grok Bot 从邮箱里解决一年未决的证券成本难题",
+      "summary": "作者被家庭证券账户的报税成本价问题困扰了约一年；他的 Grok Bot「Casey」在邮箱里找到银行对账单，核对每个日期、数量和价格，几分钟就解决了。",
+      "en": {
+        "title": "Grok Bot solves a year-old cost-basis problem",
+        "summary": "The author had been stuck for about a year on a family demat account tax cost-basis problem. Their Grok Bot, Casey, found the bank's statements in the inbox, checked every date, quantity and price, and solved it in minutes."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Grok Bot 从邮箱里解决一年未决的证券成本难题",
+          "summary": "作者被家庭证券账户的报税成本价问题困扰了约一年；他的 Grok Bot「Casey」在邮箱里找到银行对账单，核对每个日期、数量和价格，几分钟就解决了。"
+        },
+        "zh-TW": {
+          "title": "Grok Bot 從信箱裡解決一年未決的證券成本難題",
+          "summary": "作者被家庭證券帳戶的報稅成本價問題困擾了約一年；他的 Grok Bot「Casey」在信箱裡找到銀行對帳單，核對每個日期、數量和價格，幾分鐘就解決了。"
+        },
+        "en": {
+          "title": "Grok Bot solves a year-old cost-basis problem",
+          "summary": "The author had been stuck for about a year on a family demat account tax cost-basis problem. Their Grok Bot, Casey, found the bank's statements in the inbox, checked every date, quantity and price, and solved it in minutes."
+        },
+        "ja": {
+          "title": "Grok Bot が1年越しの取得原価問題を解決",
+          "summary": "投稿者は家族の証券口座の税務上の取得原価の問題で約1年行き詰まっていました。Grok Bot の「Casey」が受信箱から銀行の明細を見つけ、日付・数量・価格をすべて確認して数分で解決したそうです。"
+        },
+        "ko": {
+          "title": "Grok Bot이 1년 묵은 취득가 문제를 해결",
+          "summary": "작성자는 가족 증권 계좌의 세금 취득가 문제로 약 1년간 막혀 있었습니다. Grok Bot 'Casey'가 받은편지함에서 은행 명세서를 찾아 날짜·수량·가격을 모두 확인하고 몇 분 만에 해결했다고 합니다."
+        },
+        "ms": {
+          "title": "Grok Bot selesaikan masalah kos asas setahun",
+          "summary": "Penulis buntu kira-kira setahun dengan masalah kos asas cukai akaun demat keluarga. Grok Bot miliknya, Casey, menemui penyata bank dalam peti masuk, menyemak setiap tarikh, kuantiti dan harga, dan menyelesaikannya dalam beberapa minit."
+        },
+        "vi": {
+          "title": "Grok Bot giải bài toán giá vốn tồn đọng một năm",
+          "summary": "Tác giả bị kẹt khoảng một năm với vấn đề giá vốn tính thuế của tài khoản chứng khoán gia đình. Grok Bot tên Casey tìm sao kê ngân hàng trong hộp thư, kiểm tra từng ngày, số lượng và giá, rồi giải quyết trong vài phút."
+        },
+        "fr": {
+          "title": "Grok Bot règle un problème de prix de revient vieux d'un an",
+          "summary": "L'auteur butait depuis environ un an sur le prix de revient fiscal d'un compte-titres familial. Son Grok Bot, Casey, a trouvé les relevés bancaires dans sa boîte mail, vérifié chaque date, quantité et prix, et résolu le problème en quelques minutes."
+        },
+        "es": {
+          "title": "Grok Bot resuelve un problema de coste base de hace un año",
+          "summary": "El autor llevaba un año atascado con el coste base fiscal de una cuenta de valores familiar. Su Grok Bot, Casey, encontró los extractos bancarios en el correo, comprobó cada fecha, cantidad y precio, y lo resolvió en minutos."
+        },
+        "de": {
+          "title": "Grok Bot löst ein ein Jahr altes Anschaffungskosten-Problem",
+          "summary": "Der Autor steckte rund ein Jahr bei den steuerlichen Anschaffungskosten eines Familien-Depots fest. Sein Grok Bot Casey fand die Bankauszüge im Postfach, prüfte jedes Datum, jede Menge und jeden Preis und löste es in Minuten."
+        }
+      },
+      "source_url": "https://x.com/dhruvmah/status/2128106134674264251",
+      "source_name": "X",
+      "author": "dhruvmah",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "I'd been stuck on a family demat tax cost-basis problem for about a year. My Grok Bot, Casey, found the bank's statements in my inbox, checked every date, quantity and price, and solved it in minutes. Life got a lot easier. Thank you @elonmusk @xai 🙏 #GrokBot #AIAgents",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-dhruvmah-2128106134674264251",
+      "scen": [
+        "inbox",
+        "family"
+      ]
+    },
+    {
+      "title": "事件触发让 HR 例行任务从每天 285 次检查降到 12 次",
+      "summary": "作者介绍 Grok Bot 例行任务不再定时检查应用，而是在事件发生时立即启动；引用官方团队的例子：HR 入职例行任务从每天 285 次检查降到 12 次运行，token 少用 94%，并列出 6 个值得接入的事件。",
+      "en": {
+        "title": "Events cut an HR routine from 285 checks to 12 runs",
+        "summary": "The author explains that Grok Bot no longer checks apps on a timer and wakes the moment something happens. Citing the team's own example, an HR intake routine went from 285 checks a day to 12 runs with 94% fewer tokens, and they list 6 events worth wiring."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "事件触发让 HR 例行任务从每天 285 次检查降到 12 次",
+          "summary": "作者介绍 Grok Bot 例行任务不再定时检查应用，而是在事件发生时立即启动；引用官方团队的例子：HR 入职例行任务从每天 285 次检查降到 12 次运行，token 少用 94%，并列出 6 个值得接入的事件。"
+        },
+        "zh-TW": {
+          "title": "事件觸發讓 HR 例行任務從每天 285 次檢查降到 12 次",
+          "summary": "作者介紹 Grok Bot 例行任務不再定時檢查應用程式，而是在事件發生時立即啟動；引用官方團隊的例子：HR 入職例行任務從每天 285 次檢查降到 12 次執行，token 少用 94%，並列出 6 個值得接上的事件。"
+        },
+        "en": {
+          "title": "Events cut an HR routine from 285 checks to 12 runs",
+          "summary": "The author explains that Grok Bot no longer checks apps on a timer and wakes the moment something happens. Citing the team's own example, an HR intake routine went from 285 checks a day to 12 runs with 94% fewer tokens, and they list 6 events worth wiring."
+        },
+        "ja": {
+          "title": "イベント起動で HR ルーティンが1日285回から12回に",
+          "summary": "Grok Bot はタイマーでアプリを確認するのをやめ、何か起きた瞬間に起動するようになったと投稿者。公式チームの例では、HR の受付ルーティンが1日285回の確認から12回の実行に減り、トークンは94%削減。接続すべき6つのイベントも紹介しています。"
+        },
+        "ko": {
+          "title": "이벤트로 HR 루틴이 하루 285회 확인에서 12회 실행으로",
+          "summary": "작성자는 Grok Bot이 이제 타이머로 앱을 확인하지 않고 일이 생기는 즉시 깨어난다고 설명합니다. 팀의 사례로 HR 접수 루틴이 하루 285회 확인에서 12회 실행으로 줄고 토큰이 94% 감소했다며, 연결할 만한 이벤트 6가지를 소개합니다."
+        },
+        "ms": {
+          "title": "Peristiwa kurangkan rutin HR daripada 285 semakan kepada 12 larian",
+          "summary": "Penulis menerangkan Grok Bot tidak lagi menyemak aplikasi mengikut pemasa dan bangun sebaik sesuatu berlaku. Memetik contoh pasukan sendiri, rutin pengambilan HR turun daripada 285 semakan sehari kepada 12 larian dengan 94% kurang token, serta menyenaraikan 6 peristiwa yang patut disambungkan."
+        },
+        "vi": {
+          "title": "Sự kiện giảm routine nhân sự từ 285 lần kiểm tra xuống 12 lần chạy",
+          "summary": "Tác giả giải thích Grok Bot không còn kiểm tra ứng dụng theo giờ mà thức dậy ngay khi có chuyện xảy ra. Theo ví dụ của chính đội ngũ, routine tiếp nhận nhân sự giảm từ 285 lần kiểm tra mỗi ngày xuống 12 lần chạy, ít hơn 94% token, kèm 6 sự kiện nên kết nối."
+        },
+        "fr": {
+          "title": "Les événements font passer une routine RH de 285 vérifications à 12 exécutions",
+          "summary": "L'auteur explique que Grok Bot ne vérifie plus les apps à heure fixe et se réveille dès qu'il se passe quelque chose. Exemple de l'équipe : une routine d'accueil RH est passée de 285 vérifications par jour à 12 exécutions, avec 94 % de tokens en moins ; il liste 6 événements à brancher."
+        },
+        "es": {
+          "title": "Los eventos reducen una rutina de RR. HH. de 285 revisiones a 12 ejecuciones",
+          "summary": "El autor explica que Grok Bot ya no revisa las apps con un temporizador y despierta en cuanto ocurre algo. Según el ejemplo del propio equipo, una rutina de admisión de RR. HH. pasó de 285 revisiones diarias a 12 ejecuciones, con un 94 % menos de tokens, y enumera 6 eventos que conviene conectar."
+        },
+        "de": {
+          "title": "Ereignisse senken eine HR-Routine von 285 Prüfungen auf 12 Läufe",
+          "summary": "Der Autor erklärt, dass Grok Bot Apps nicht mehr per Timer prüft, sondern sofort aufwacht, wenn etwas passiert. Im Beispiel des Teams sank eine HR-Eingangsroutine von 285 Prüfungen am Tag auf 12 Läufe mit 94 % weniger Tokens; er nennt 6 Ereignisse, die sich lohnen."
+        }
+      },
+      "source_url": "https://x.com/kocer_eth/status/2128104155260633336",
+      "source_name": "X",
+      "author": "kocer_eth",
+      "product": "grok-bot",
+      "type": "guide",
+      "date": "2026-12-02",
+      "likes": 4,
+      "src": "x",
+      "text": "Grok Bot stopped checking your apps on a timer. it now wakes up the second something happens\n\nthe team's own example: their HR intake routine went from 285 checks a day to 12 runs. 94% fewer tokens\n\nmost people will read the announcement and change nothing. 6 events worth wiring https://t.co/aJ1jqLr3Ox https://t.co/F8f9JrPMZB",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128104061891219456/img/fghvzHcknlyQ7RLY.jpg"
+      ],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-kocereth-2128104155260633336",
+      "scen": [
+        "ship"
+      ]
+    },
+    {
+      "title": "一个人用 Grok Bot 管交易线索到美食 TikTok",
+      "summary": "作者说 Grok Bot 负责她的交易线索、赞助商外联、LinkedIn 和 X、CRM、收件箱、会员运营，甚至她的美食 TikTok 账号，而且自觉还没用到一半功能；她还提议在巴塞罗那办一场 Grok Bot Build Night。",
+      "en": {
+        "title": "From dealflow to a foodie TikTok with Grok Bot",
+        "summary": "The author says Grok Bot handles her dealflow, sponsor outreach, LinkedIn and X, CRM, inbox, membership ops and even her foodie TikTok account, and she thinks she isn't using even 50% of it. She also proposes a Grok Bot Build Night in Barcelona."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "一个人用 Grok Bot 管交易线索到美食 TikTok",
+          "summary": "作者说 Grok Bot 负责她的交易线索、赞助商外联、LinkedIn 和 X、CRM、收件箱、会员运营，甚至她的美食 TikTok 账号，而且自觉还没用到一半功能；她还提议在巴塞罗那办一场 Grok Bot Build Night。"
+        },
+        "zh-TW": {
+          "title": "一個人用 Grok Bot 管交易線索到美食 TikTok",
+          "summary": "作者說 Grok Bot 負責她的交易線索、贊助商聯繫、LinkedIn 和 X、CRM、收件匣、會員營運，甚至她的美食 TikTok 帳號，而且自覺還沒用到一半功能；她還提議在巴塞隆納辦一場 Grok Bot Build Night。"
+        },
+        "en": {
+          "title": "From dealflow to a foodie TikTok with Grok Bot",
+          "summary": "The author says Grok Bot handles her dealflow, sponsor outreach, LinkedIn and X, CRM, inbox, membership ops and even her foodie TikTok account, and she thinks she isn't using even 50% of it. She also proposes a Grok Bot Build Night in Barcelona."
+        },
+        "ja": {
+          "title": "案件管理からグルメ TikTok まで Grok Bot に",
+          "summary": "投稿者は Grok Bot に案件フロー、スポンサー開拓、LinkedIn と X、CRM、受信箱、会員運営、さらにグルメ系 TikTok アカウントまで任せており、まだ半分も使いこなせていないと感じているそうです。バルセロナでの Grok Bot Build Night も提案しています。"
+        },
+        "ko": {
+          "title": "딜플로우부터 맛집 TikTok까지 Grok Bot에",
+          "summary": "작성자는 Grok Bot이 딜플로우, 스폰서 섭외, LinkedIn과 X, CRM, 받은편지함, 멤버십 운영, 심지어 맛집 TikTok 계정까지 맡고 있으며 아직 절반도 못 쓰고 있다고 말합니다. 바르셀로나에서 Grok Bot Build Night를 열자고 제안했습니다."
+        },
+        "ms": {
+          "title": "Daripada aliran urus niaga hingga TikTok makanan dengan Grok Bot",
+          "summary": "Penulis berkata Grok Bot mengurus aliran urus niaga, jangkauan penaja, LinkedIn dan X, CRM, peti masuk, operasi keahlian dan juga akaun TikTok makanannya, dan dia rasa belum menggunakan 50% pun. Dia turut mencadangkan Grok Bot Build Night di Barcelona."
+        },
+        "vi": {
+          "title": "Từ dealflow đến TikTok ẩm thực với Grok Bot",
+          "summary": "Tác giả cho biết Grok Bot lo dealflow, liên hệ nhà tài trợ, LinkedIn và X, CRM, hộp thư, vận hành hội viên và cả tài khoản TikTok ẩm thực của cô, và cô nghĩ mình chưa dùng tới 50%. Cô còn đề xuất tổ chức Grok Bot Build Night ở Barcelona."
+        },
+        "fr": {
+          "title": "Du dealflow au TikTok culinaire avec Grok Bot",
+          "summary": "L'autrice confie à Grok Bot son dealflow, la prospection de sponsors, LinkedIn et X, le CRM, sa boîte mail, la gestion des membres et même son compte TikTok culinaire, et pense n'en utiliser même pas 50 %. Elle propose une Grok Bot Build Night à Barcelone."
+        },
+        "es": {
+          "title": "Del dealflow a un TikTok gastronómico con Grok Bot",
+          "summary": "La autora dice que Grok Bot gestiona su dealflow, la captación de patrocinadores, LinkedIn y X, el CRM, su bandeja de entrada, la gestión de miembros e incluso su cuenta gastronómica de TikTok, y cree que no usa ni el 50 %. Propone una Grok Bot Build Night en Barcelona."
+        },
+        "de": {
+          "title": "Vom Dealflow bis zum Food-TikTok mit Grok Bot",
+          "summary": "Die Autorin lässt Grok Bot ihren Dealflow, Sponsorenansprache, LinkedIn und X, CRM, Posteingang, Mitglieder-Organisation und sogar ihren Food-TikTok-Account erledigen und glaubt, nicht einmal 50 % davon zu nutzen. Sie schlägt eine Grok Bot Build Night in Barcelona vor."
+        }
+      },
+      "source_url": "https://x.com/angelamuba001/status/2128078852664467827",
+      "source_name": "X",
+      "author": "angelamuba001",
+      "product": "grok-bot",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 13,
+      "src": "x",
+      "text": "I'm a bit obsessed. Grok Bot handles my dealflow, sponsor outreach, LinkedIn and X, CRM, my inbox, our membership ops and even my foodie TikTok account. It keeps getting better and I'm sure I'm not using even 50% of it.\n\nWhy don't we organize a Grok Bot Build Night in Barcelona? https://t.co/bH4D0VSMV8",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-angelamuba001-2128078852664467827",
+      "scen": [
+        "inbox",
+        "social",
+        "food",
+        "finance",
+        "ship"
+      ]
+    },
+    {
+      "title": "希望能控制 Dot 的推理强度",
+      "summary": "作者希望能更多掌控 Dot 使用的推理程度，哪怕会多耗额度；理解追求速度的体验，但常常不敢通过 Dot 启动大任务，怕它误解。",
+      "en": {
+        "title": "Wanting control over a Dot's reasoning",
+        "summary": "The author would like more control over the reasoning their Dot uses, even if it cuts into usage. They understand the focus on speed but are often afraid to start big things through Dot in case it misinterprets something."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "希望能控制 Dot 的推理强度",
+          "summary": "作者希望能更多掌控 Dot 使用的推理程度，哪怕会多耗额度；理解追求速度的体验，但常常不敢通过 Dot 启动大任务，怕它误解。"
+        },
+        "zh-TW": {
+          "title": "希望能控制 Dot 的推理強度",
+          "summary": "作者希望能更多掌控 Dot 使用的推理程度，哪怕會多耗額度；理解追求速度的體驗，但常常不敢透過 Dot 啟動大任務，怕它誤解。"
+        },
+        "en": {
+          "title": "Wanting control over a Dot's reasoning",
+          "summary": "The author would like more control over the reasoning their Dot uses, even if it cuts into usage. They understand the focus on speed but are often afraid to start big things through Dot in case it misinterprets something."
+        },
+        "ja": {
+          "title": "Dot の推論レベルを自分で調整したい",
+          "summary": "投稿者は、使用量が増えても Dot の推論レベルをもっと制御したいと要望。速さ重視の体験は理解しつつ、誤解されるのが怖くて大きな作業を Dot で始めにくいそうです。"
+        },
+        "ko": {
+          "title": "Dot의 추론 수준을 직접 조절하고 싶다",
+          "summary": "작성자는 사용량이 더 들더라도 Dot이 쓰는 추론 수준을 더 통제하고 싶다고 합니다. 빠른 경험은 이해하지만, 잘못 해석할까 봐 큰 작업을 Dot으로 시작하기가 두렵다고 합니다."
+        },
+        "ms": {
+          "title": "Mahu kawal tahap penaakulan Dot",
+          "summary": "Penulis mahu lebih kawalan terhadap penaakulan yang digunakan Dot, walaupun ia menggunakan lebih kuota. Dia faham keutamaan kelajuan, tetapi sering takut memulakan tugas besar melalui Dot kerana bimbang ia tersalah tafsir."
+        },
+        "vi": {
+          "title": "Muốn kiểm soát mức suy luận của Dot",
+          "summary": "Tác giả muốn kiểm soát nhiều hơn mức suy luận Dot dùng, kể cả khi tốn thêm hạn mức. Hiểu việc ưu tiên tốc độ, nhưng thường ngại giao việc lớn qua Dot vì sợ nó hiểu sai."
+        },
+        "fr": {
+          "title": "Vouloir maîtriser le raisonnement de son Dot",
+          "summary": "L'auteur aimerait mieux contrôler le niveau de raisonnement de son Dot, quitte à consommer plus de quota. Il comprend la priorité donnée à la vitesse, mais hésite souvent à lancer de gros chantiers via Dot de peur d'une mauvaise interprétation."
+        },
+        "es": {
+          "title": "Querer controlar el razonamiento del Dot",
+          "summary": "El autor querría más control sobre el razonamiento que usa su Dot, aunque gaste más cuota. Entiende la prioridad de la rapidez, pero a menudo teme empezar tareas grandes con Dot por si malinterpreta algo."
+        },
+        "de": {
+          "title": "Mehr Kontrolle über das Reasoning des Dot",
+          "summary": "Der Autor wünscht sich mehr Kontrolle über das Reasoning seines Dot, auch wenn das mehr Kontingent kostet. Er versteht den Fokus auf Tempo, scheut sich aber oft, große Aufgaben über Dot zu starten, weil er Missverständnisse fürchtet."
+        }
+      },
+      "source_url": "https://x.com/mjwelt/status/2128104917629866053",
+      "source_name": "X",
+      "author": "mjwelt",
+      "product": "openai-dots",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "@victornunez I’d really like a way to be more in control of the reasoning my dot is using, even if it cuts into usage.\n\nI get it being fast in terms of experience, but I’m usually afraid to start big things through Dot in case it misinterprets something",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-mjwelt-2128104917629866053",
+      "scen": []
+    },
+    {
+      "title": "想让助理标出重要 WhatsApp 消息",
+      "summary": "作者想让个人 AI 助理标出需要处理的重要 WhatsApp 消息；Meta 提供企业消息 API，作者也能在 WhatsApp 里和 Muse 对话，但没找到让 ChatGPT Dots 检查个人聊天的直接方式。",
+      "en": {
+        "title": "Flagging critical WhatsApp messages",
+        "summary": "The author wants a personal AI assistant to flag critical WhatsApp messages. Meta offers a business messaging API and they can chat with Muse in WhatsApp, but they couldn't find a direct way for their ChatGPT Dots assistant to check personal chats."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "想让助理标出重要 WhatsApp 消息",
+          "summary": "作者想让个人 AI 助理标出需要处理的重要 WhatsApp 消息；Meta 提供企业消息 API，作者也能在 WhatsApp 里和 Muse 对话，但没找到让 ChatGPT Dots 检查个人聊天的直接方式。"
+        },
+        "zh-TW": {
+          "title": "想讓助理標出重要 WhatsApp 訊息",
+          "summary": "作者想讓個人 AI 助理標出需要處理的重要 WhatsApp 訊息；Meta 提供企業訊息 API，作者也能在 WhatsApp 裡和 Muse 對話，但沒找到讓 ChatGPT Dots 檢查個人聊天的直接方式。"
+        },
+        "en": {
+          "title": "Flagging critical WhatsApp messages",
+          "summary": "The author wants a personal AI assistant to flag critical WhatsApp messages. Meta offers a business messaging API and they can chat with Muse in WhatsApp, but they couldn't find a direct way for their ChatGPT Dots assistant to check personal chats."
+        },
+        "ja": {
+          "title": "重要な WhatsApp メッセージを通知させたい",
+          "summary": "投稿者は対応が必要な WhatsApp メッセージを個人 AI アシスタントに知らせてほしいと考えています。Meta はビジネス向けメッセージ API を提供し、WhatsApp で Muse とも話せますが、ChatGPT Dots で個人チャットを確認する直接の方法は見つからなかったそうです。"
+        },
+        "ko": {
+          "title": "중요한 WhatsApp 메시지 표시하기",
+          "summary": "작성자는 처리해야 할 중요한 WhatsApp 메시지를 개인 AI 비서가 표시해 주길 원합니다. Meta는 비즈니스 메시징 API를 제공하고 WhatsApp에서 Muse와 대화할 수도 있지만, ChatGPT Dots가 개인 채팅을 확인하게 하는 직접적인 방법은 찾지 못했다고 합니다."
+        },
+        "ms": {
+          "title": "Menanda mesej WhatsApp penting",
+          "summary": "Penulis mahu pembantu AI peribadi menanda mesej WhatsApp penting yang perlu ditindak. Meta menawarkan API pemesejan perniagaan dan dia boleh berbual dengan Muse dalam WhatsApp, tetapi tidak menemui cara langsung untuk ChatGPT Dots menyemak sembang peribadi."
+        },
+        "vi": {
+          "title": "Đánh dấu tin nhắn WhatsApp quan trọng",
+          "summary": "Tác giả muốn trợ lý AI cá nhân đánh dấu các tin nhắn WhatsApp quan trọng cần xử lý. Meta có API nhắn tin doanh nghiệp và tác giả có thể trò chuyện với Muse trong WhatsApp, nhưng chưa tìm được cách trực tiếp để ChatGPT Dots kiểm tra tin nhắn cá nhân."
+        },
+        "fr": {
+          "title": "Signaler les messages WhatsApp importants",
+          "summary": "L'auteur voudrait qu'un assistant IA personnel signale les messages WhatsApp importants. Meta propose une API de messagerie professionnelle et il peut discuter avec Muse dans WhatsApp, mais il n'a trouvé aucun moyen direct pour que ChatGPT Dots consulte ses discussions personnelles."
+        },
+        "es": {
+          "title": "Marcar los mensajes de WhatsApp importantes",
+          "summary": "El autor quiere que un asistente de IA personal marque los mensajes de WhatsApp importantes. Meta ofrece una API de mensajería para empresas y puede hablar con Muse en WhatsApp, pero no encontró una forma directa de que ChatGPT Dots revise sus chats personales."
+        },
+        "de": {
+          "title": "Wichtige WhatsApp-Nachrichten markieren",
+          "summary": "Der Autor möchte, dass ein persönlicher KI-Assistent wichtige WhatsApp-Nachrichten markiert. Meta bietet eine Business-Messaging-API und er kann in WhatsApp mit Muse chatten, fand aber keinen direkten Weg, wie ChatGPT Dots seine privaten Chats prüfen kann."
+        }
+      },
+      "source_url": "https://x.com/srmakam/status/2128090509063438677",
+      "source_name": "X",
+      "author": "srmakam",
+      "product": "multi",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "1/3 Can my personal AI assistant flag critical WhatsApp messages I need to act on? Meta offers a business messaging API, and I can chat with Muse in WhatsApp. I couldn’t find a direct way for my ChatGPT Dots assistant to check my personal chats.",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-srmakam-2128090509063438677",
+      "scen": [
+        "ship"
+      ]
+    },
+    {
+      "title": "Dot 与 Grok Bot 互相调用",
+      "summary": "作者把自己的 Dot 通过 MCP 接入、把 Grok Bot 通过 webhook 接入，只要开口它们就会帮你配好；Grok Bot 把请求发给 Dot，Dot 完成后再通知 Grok Bot。",
+      "en": {
+        "title": "A Dot and a Grok Bot calling each other",
+        "summary": "The author connected their Dot over MCP and their Grok Bot over webhooks, saying they set it up for you if you just ask. Grok Bot sends the request to the Dot, and once it's done, the Dot pings Grok Bot back."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Dot 与 Grok Bot 互相调用",
+          "summary": "作者把自己的 Dot 通过 MCP 接入、把 Grok Bot 通过 webhook 接入，只要开口它们就会帮你配好；Grok Bot 把请求发给 Dot，Dot 完成后再通知 Grok Bot。"
+        },
+        "zh-TW": {
+          "title": "Dot 與 Grok Bot 互相呼叫",
+          "summary": "作者把自己的 Dot 透過 MCP 串接、把 Grok Bot 透過 webhook 串接，只要開口它們就會幫你設定好；Grok Bot 把請求送給 Dot，Dot 完成後再通知 Grok Bot。"
+        },
+        "en": {
+          "title": "A Dot and a Grok Bot calling each other",
+          "summary": "The author connected their Dot over MCP and their Grok Bot over webhooks, saying they set it up for you if you just ask. Grok Bot sends the request to the Dot, and once it's done, the Dot pings Grok Bot back."
+        },
+        "ja": {
+          "title": "Dot と Grok Bot を相互に連携",
+          "summary": "投稿者は Dot を MCP で、Grok Bot を Webhook で接続。頼めば設定してくれるそうです。Grok Bot が Dot に依頼を送り、完了すると Dot が Grok Bot に通知を返します。"
+        },
+        "ko": {
+          "title": "Dot과 Grok Bot이 서로 호출",
+          "summary": "작성자는 Dot을 MCP로, Grok Bot을 웹훅으로 연결했고, 요청만 하면 알아서 설정해 준다고 합니다. Grok Bot이 Dot에 요청을 보내고, 작업이 끝나면 Dot이 Grok Bot에 다시 알립니다."
+        },
+        "ms": {
+          "title": "Dot dan Grok Bot saling memanggil",
+          "summary": "Penulis menyambungkan Dot melalui MCP dan Grok Bot melalui webhook, dan berkata mereka akan menyediakannya jika anda minta. Grok Bot menghantar permintaan kepada Dot, dan apabila selesai, Dot memaklumkan Grok Bot semula."
+        },
+        "vi": {
+          "title": "Dot và Grok Bot gọi lẫn nhau",
+          "summary": "Tác giả kết nối Dot qua MCP và Grok Bot qua webhook, nói rằng chỉ cần nhờ là chúng tự thiết lập. Grok Bot gửi yêu cầu cho Dot, khi xong Dot báo lại cho Grok Bot."
+        },
+        "fr": {
+          "title": "Un Dot et un Grok Bot qui s'appellent mutuellement",
+          "summary": "L'auteur a connecté son Dot via MCP et son Grok Bot via webhooks, et dit qu'ils s'en chargent si on le demande. Grok Bot envoie la requête au Dot, qui prévient Grok Bot une fois la tâche terminée."
+        },
+        "es": {
+          "title": "Un Dot y un Grok Bot que se llaman entre sí",
+          "summary": "El autor conectó su Dot por MCP y su Grok Bot por webhooks, y dice que lo configuran ellos si se lo pides. Grok Bot envía la solicitud al Dot y, cuando termina, el Dot avisa de vuelta a Grok Bot."
+        },
+        "de": {
+          "title": "Ein Dot und ein Grok Bot rufen sich gegenseitig auf",
+          "summary": "Der Autor hat seinen Dot per MCP und seinen Grok Bot per Webhooks verbunden; laut ihm richten sie das ein, wenn man fragt. Grok Bot schickt die Anfrage an den Dot, und wenn sie erledigt ist, meldet sich der Dot bei Grok Bot zurück."
+        }
+      },
+      "source_url": "https://x.com/telegraphic_dev/status/2128080793792848109",
+      "source_name": "X",
+      "author": "telegraphic_dev",
+      "product": "multi",
+      "type": "field-case",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "@seriouspeopleai I have my Dot connected https://t.co/GnPoqH8POq over MCP and my Grok Bot over webhooks. they set it up for you if you just ask. Grok Bot sends the request to my Dot and once it's done, Dot pings Grok Bot back\n\nhttps://t.co/HsPqjZgzKh",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-telegraphicdev-2128080793792848109",
       "scen": []
     },
     {
@@ -134984,6 +136124,282 @@
       ]
     },
     {
+      "title": "用了一个月 Grok Bot 后决定停用",
+      "summary": "作者称 Grok Bot 是试过的最好的常驻 agent（对比 Muse 和 Dots），但太多自动化、触发器和反馈循环带来的认知负担超过了节省的时间，于是暂停使用，打算再学怎么更高效地用。",
+      "en": {
+        "title": "A month with Grok Bot, then a pause",
+        "summary": "The author calls Grok Bot the best always-on agent they tried, ahead of Muse and Dots, but says too many automations, triggers and feedback loops added more cognitive overhead than they saved, so they stopped and plan to learn to use it more wisely."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "用了一个月 Grok Bot 后决定停用",
+          "summary": "作者称 Grok Bot 是试过的最好的常驻 agent（对比 Muse 和 Dots），但太多自动化、触发器和反馈循环带来的认知负担超过了节省的时间，于是暂停使用，打算再学怎么更高效地用。"
+        },
+        "zh-TW": {
+          "title": "用了一個月 Grok Bot 後決定停用",
+          "summary": "作者稱 Grok Bot 是試過最好的常駐 agent（對比 Muse 和 Dots），但太多自動化、觸發器和回饋循環帶來的認知負擔超過了省下的時間，於是暫停使用，打算再學怎麼更有效率地用。"
+        },
+        "en": {
+          "title": "A month with Grok Bot, then a pause",
+          "summary": "The author calls Grok Bot the best always-on agent they tried, ahead of Muse and Dots, but says too many automations, triggers and feedback loops added more cognitive overhead than they saved, so they stopped and plan to learn to use it more wisely."
+        },
+        "ja": {
+          "title": "Grok Bot を1か月使って一旦やめた理由",
+          "summary": "投稿者は Grok Bot を Muse や Dots を含め試した中で最高の常駐エージェントと評価。ただし自動化・トリガー・フィードバックループが増えすぎ、節約より認知負荷が大きくなったため利用を止め、賢い使い方を学び直すとしています。"
+        },
+        "ko": {
+          "title": "Grok Bot 한 달 사용 후 잠시 중단",
+          "summary": "작성자는 Grok Bot이 Muse, Dots를 포함해 써 본 상시 에이전트 중 최고라고 평가했지만, 자동화·트리거·피드백 루프가 너무 많아져 절약보다 인지 부담이 커졌다며 사용을 멈추고 더 현명한 사용법을 배우겠다고 했습니다."
+        },
+        "ms": {
+          "title": "Sebulan dengan Grok Bot, kemudian berhenti",
+          "summary": "Penulis menyifatkan Grok Bot sebagai ejen sentiasa aktif terbaik yang pernah dicuba, mengatasi Muse dan Dots, tetapi terlalu banyak automasi, pencetus dan gelung maklum balas menambah beban kognitif melebihi masa yang dijimatkan, jadi dia berhenti dan mahu belajar menggunakannya dengan lebih bijak."
+        },
+        "vi": {
+          "title": "Một tháng dùng Grok Bot rồi tạm dừng",
+          "summary": "Tác giả gọi Grok Bot là agent luôn bật tốt nhất từng thử, hơn cả Muse và Dots, nhưng quá nhiều tự động hóa, trigger và vòng phản hồi khiến gánh nặng nhận thức lớn hơn thời gian tiết kiệm được, nên đã dừng và muốn học cách dùng khôn ngoan hơn."
+        },
+        "fr": {
+          "title": "Un mois avec Grok Bot, puis une pause",
+          "summary": "L'auteur juge Grok Bot meilleur agent permanent testé, devant Muse et Dots, mais trop d'automatisations, de déclencheurs et de boucles de retour ont ajouté plus de charge mentale qu'ils n'ont fait gagner de temps ; il a arrêté et veut apprendre à l'utiliser plus sagement."
+        },
+        "es": {
+          "title": "Un mes con Grok Bot y luego una pausa",
+          "summary": "El autor considera Grok Bot el mejor agente siempre activo que ha probado, por delante de Muse y Dots, pero demasiadas automatizaciones, disparadores y bucles de retroalimentación le generaron más carga mental que tiempo ahorrado, así que lo dejó y quiere aprender a usarlo mejor."
+        },
+        "de": {
+          "title": "Ein Monat Grok Bot, dann eine Pause",
+          "summary": "Der Autor hält Grok Bot für den besten Always-on-Agenten, den er getestet hat, vor Muse und Dots. Zu viele Automationen, Trigger und Feedback-Schleifen erzeugten aber mehr mentale Last als Zeitersparnis, daher hat er aufgehört und will lernen, ihn klüger einzusetzen."
+        }
+      },
+      "source_url": "https://x.com/Solivagant7777/status/2128059642010022132",
+      "source_name": "X",
+      "author": "Solivagant7777",
+      "product": "grok-bot",
+      "type": "comparison",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "I’ve also spent a month using Grokbot, and I’m genuinely impressed. I’d say it’s the best always-on agent I’ve tried, including Muse and Dots.\n\nBut I eventually realized that too many automations, triggers, and feedback loops were creating more cognitive overhead than they were saving. So I decided to stop using it.Maybe I shall learn more about how to use it wisely and efficiently 💪🏼",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-solivagant7777-2128059642010022132",
+      "scen": []
+    },
+    {
+      "title": "试过多款替代品后对 Grok Bot 的评价",
+      "summary": "作者试过很多 Grok Bot 的替代品，认为它们都还没解决对话这一环，只是原样给出模型回复；而 Grok Bot 的回答可读性好，像人在说话。",
+      "en": {
+        "title": "Grok Bot vs. the alternatives on conversation",
+        "summary": "Having tried many Grok Bot alternatives, the author says none has cracked conversation yet; they return the model's response as is, while Grok Bot's replies feel very readable, like a human's."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "试过多款替代品后对 Grok Bot 的评价",
+          "summary": "作者试过很多 Grok Bot 的替代品，认为它们都还没解决对话这一环，只是原样给出模型回复；而 Grok Bot 的回答可读性好，像人在说话。"
+        },
+        "zh-TW": {
+          "title": "試過多款替代品後對 Grok Bot 的評價",
+          "summary": "作者試過很多 Grok Bot 的替代品，認為它們都還沒解決對話這一環，只是原樣給出模型回覆；而 Grok Bot 的回答可讀性好，像人在說話。"
+        },
+        "en": {
+          "title": "Grok Bot vs. the alternatives on conversation",
+          "summary": "Having tried many Grok Bot alternatives, the author says none has cracked conversation yet; they return the model's response as is, while Grok Bot's replies feel very readable, like a human's."
+        },
+        "ja": {
+          "title": "代替ツールと比べた Grok Bot の会話力",
+          "summary": "多くの代替ツールを試した投稿者は、どれもまだ会話の部分を解決できておらず、モデルの応答をそのまま返すだけだと指摘。Grok Bot の返答は人間のように読みやすいと評価しています。"
+        },
+        "ko": {
+          "title": "대안들과 비교한 Grok Bot의 대화 품질",
+          "summary": "여러 Grok Bot 대안을 써 본 작성자는 아직 어느 것도 대화 부분을 해결하지 못했고 모델 응답을 그대로 보여 줄 뿐이라며, Grok Bot의 답변은 사람처럼 읽기 쉽다고 평가합니다."
+        },
+        "ms": {
+          "title": "Grok Bot berbanding alternatif dari segi perbualan",
+          "summary": "Selepas mencuba banyak alternatif Grok Bot, penulis berkata belum ada yang menguasai bahagian perbualan; mereka memberikan respons model seadanya, manakala jawapan Grok Bot sangat mudah dibaca, seperti manusia."
+        },
+        "vi": {
+          "title": "Grok Bot so với các lựa chọn khác về hội thoại",
+          "summary": "Sau khi thử nhiều lựa chọn thay thế, tác giả cho rằng chưa cái nào giải quyết được phần hội thoại; chúng chỉ trả nguyên câu trả lời của mô hình, còn phản hồi của Grok Bot rất dễ đọc, như người thật."
+        },
+        "fr": {
+          "title": "Grok Bot face aux alternatives sur la conversation",
+          "summary": "Après avoir testé de nombreuses alternatives, l'auteur estime qu'aucune n'a encore réussi la partie conversation : elles renvoient la réponse du modèle telle quelle, alors que celles de Grok Bot se lisent facilement, comme celles d'un humain."
+        },
+        "es": {
+          "title": "Grok Bot frente a las alternativas en conversación",
+          "summary": "Tras probar muchas alternativas, el autor dice que ninguna ha resuelto aún la conversación: devuelven la respuesta del modelo tal cual, mientras que las de Grok Bot se leen con facilidad, como las de una persona."
+        },
+        "de": {
+          "title": "Grok Bot im Vergleich: Gesprächsqualität",
+          "summary": "Nach vielen getesteten Alternativen meint der Autor, keine habe den Gesprächsteil gelöst; sie geben die Modellantwort unverändert aus, während die Antworten von Grok Bot sehr lesbar und menschlich wirken."
+        }
+      },
+      "source_url": "https://x.com/anand_bongir/status/2128116858838827357",
+      "source_name": "X",
+      "author": "anand_bongir",
+      "product": "grok-bot",
+      "type": "comparison",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "i have tried many of the grokbot alternatives and here are my thoughts as of now: \n- none of them have cracked the conversation bit yet. they just give me the response from the model as it is. grokbot is in that sweet spot that the responses feel very readable, just like a human",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-anandbongir-2128116858838827357",
+      "scen": []
+    },
+    {
+      "title": "四款「直接办事」的 AI 助理对比",
+      "summary": "作者整理了四款会直接处理事务的 AI 助理：ChatGPT dots 每月 100 美元 Pro、韩国可用；Meta Muse 免费到 100 美元、韩国未上线；Instinct 通过短信和电话执行（邀请制）；Manus Q 提供专用邮箱和号码。作者认为要用到韩国本地的 Naver、Coupang，关键在本地化支持。",
+      "en": {
+        "title": "Four AI assistants that act, compared",
+        "summary": "The author lists four assistants that do tasks rather than just chat: ChatGPT dots at $100/month Pro, available in Korea; Meta Muse from free to $100, not launched in Korea; Instinct, which acts by text and phone (invite only); and Manus Q, with a dedicated email and number. Local support is key for Naver and Coupang."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "四款「直接办事」的 AI 助理对比",
+          "summary": "作者整理了四款会直接处理事务的 AI 助理：ChatGPT dots 每月 100 美元 Pro、韩国可用；Meta Muse 免费到 100 美元、韩国未上线；Instinct 通过短信和电话执行（邀请制）；Manus Q 提供专用邮箱和号码。作者认为要用到韩国本地的 Naver、Coupang，关键在本地化支持。"
+        },
+        "zh-TW": {
+          "title": "四款「直接辦事」的 AI 助理比較",
+          "summary": "作者整理了四款會直接處理事務的 AI 助理：ChatGPT dots 每月 100 美元 Pro、韓國可用；Meta Muse 免費到 100 美元、韓國未上線；Instinct 透過簡訊和電話執行（邀請制）；Manus Q 提供專用信箱和號碼。作者認為要用到韓國本地的 Naver、Coupang，關鍵在在地化支援。"
+        },
+        "en": {
+          "title": "Four AI assistants that act, compared",
+          "summary": "The author lists four assistants that do tasks rather than just chat: ChatGPT dots at $100/month Pro, available in Korea; Meta Muse from free to $100, not launched in Korea; Instinct, which acts by text and phone (invite only); and Manus Q, with a dedicated email and number. Local support is key for Naver and Coupang."
+        },
+        "ja": {
+          "title": "実際に動く AI アシスタント4種の比較",
+          "summary": "投稿者は会話だけでなく実務をこなすアシスタント4種を整理：ChatGPT dots は月100ドルの Pro で韓国対応、Meta Muse は無料〜100ドルで韓国未提供、Instinct は SMS・電話で実行（招待制）、Manus Q は専用メールと番号を提供。Naver や Coupang まで使うにはローカル対応が鍵だそうです。"
+        },
+        "ko": {
+          "title": "직접 일하는 AI 비서 4종 비교",
+          "summary": "작성자는 말만 하는 챗봇이 아닌 직접 일을 처리하는 AI 비서 4종을 정리했습니다: ChatGPT dots는 월 $100 Pro, 한국 이용 가능; Meta Muse는 무료~$100, 한국 미출시; Instinct는 문자·전화로 실행(초대제); Manus Q는 전용 메일·번호 제공. 네이버·쿠팡까지 쓰려면 로컬 대응이 관건이라고 합니다."
+        },
+        "ms": {
+          "title": "Empat pembantu AI yang bertindak, dibandingkan",
+          "summary": "Penulis menyenaraikan empat pembantu yang melaksanakan tugas, bukan sekadar berbual: ChatGPT dots Pro AS$100 sebulan, tersedia di Korea; Meta Muse percuma hingga AS$100, belum dilancarkan di Korea; Instinct bertindak melalui SMS dan telefon (jemputan sahaja); dan Manus Q dengan e-mel dan nombor khas. Sokongan tempatan penting untuk Naver dan Coupang."
+        },
+        "vi": {
+          "title": "So sánh bốn trợ lý AI biết làm việc",
+          "summary": "Tác giả liệt kê bốn trợ lý làm việc thật chứ không chỉ trò chuyện: ChatGPT dots gói Pro 100 USD/tháng, dùng được ở Hàn Quốc; Meta Muse từ miễn phí đến 100 USD, chưa ra mắt ở Hàn Quốc; Instinct thực hiện qua tin nhắn và điện thoại (chỉ theo lời mời); Manus Q có email và số riêng. Hỗ trợ nội địa là chìa khóa để dùng Naver và Coupang."
+        },
+        "fr": {
+          "title": "Quatre assistants IA qui agissent, comparés",
+          "summary": "L'auteur recense quatre assistants qui exécutent des tâches au lieu de simplement discuter : ChatGPT dots, Pro à 100 $/mois, disponible en Corée ; Meta Muse, de gratuit à 100 $, non lancé en Corée ; Instinct, qui agit par SMS et téléphone (sur invitation) ; Manus Q, avec e-mail et numéro dédiés. Le support local est clé pour Naver et Coupang."
+        },
+        "es": {
+          "title": "Cuatro asistentes de IA que actúan, comparados",
+          "summary": "El autor enumera cuatro asistentes que hacen tareas en lugar de solo conversar: ChatGPT dots, Pro a 100 $/mes, disponible en Corea; Meta Muse, de gratis a 100 $, sin lanzar en Corea; Instinct, que actúa por SMS y teléfono (por invitación); y Manus Q, con correo y número propios. El soporte local es clave para Naver y Coupang."
+        },
+        "de": {
+          "title": "Vier KI-Assistenten, die handeln, im Vergleich",
+          "summary": "Der Autor listet vier Assistenten, die Aufgaben erledigen statt nur zu chatten: ChatGPT dots, Pro für 100 $ im Monat, in Korea verfügbar; Meta Muse, kostenlos bis 100 $, in Korea noch nicht gestartet; Instinct, das per SMS und Telefon handelt (nur mit Einladung); und Manus Q mit eigener E-Mail und Nummer. Für Naver und Coupang ist lokale Unterstützung entscheidend."
+        }
+      },
+      "source_url": "https://x.com/shoeslover88/status/2128110291263349034",
+      "source_name": "X",
+      "author": "shoeslover88",
+      "product": "multi",
+      "type": "comparison",
+      "date": "2026-12-02",
+      "likes": 0,
+      "src": "x",
+      "text": "말만 하는 챗봇 말고 직접 일 처리하는 AI 비서 4종 정리해 봤어요.\n\n- ChatGPT dots: 월 $100 Pro, 한국 가능\n- Meta Muse: 무료~$100, 한국 미출시\n- Instinct: 문자·전화로 실행(초대제)\n- Manus Q: 전용 메일·번호 제공\n\n국내 네이버·쿠팡까지 쓰려면 로컬 대응이 관건이더라고요.",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-shoeslover88-2128110291263349034",
+      "scen": [
+        "inbox"
+      ]
+    },
+    {
+      "title": "Grok Bot 和 Dots 的使用体验差异",
+      "summary": "作者每天用 Grok Bot，觉得它的体验和 Dots 很不一样；至少目前作者不把 Dot 当生活助理，而是当作一个动态的 Codex 助手，也觉得这样可以。",
+      "en": {
+        "title": "Grok Bot vs. Dots: different UX",
+        "summary": "The author uses Grok Bot daily and finds its UX very different from Dots. So far they don't use their Dot as a life assistant but as a dynamic Codex assistant, which they're fine with."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "Grok Bot 和 Dots 的使用体验差异",
+          "summary": "作者每天用 Grok Bot，觉得它的体验和 Dots 很不一样；至少目前作者不把 Dot 当生活助理，而是当作一个动态的 Codex 助手，也觉得这样可以。"
+        },
+        "zh-TW": {
+          "title": "Grok Bot 和 Dots 的使用體驗差異",
+          "summary": "作者每天用 Grok Bot，覺得它的體驗和 Dots 很不一樣；至少目前作者不把 Dot 當生活助理，而是當作一個動態的 Codex 助手，也覺得這樣可以。"
+        },
+        "en": {
+          "title": "Grok Bot vs. Dots: different UX",
+          "summary": "The author uses Grok Bot daily and finds its UX very different from Dots. So far they don't use their Dot as a life assistant but as a dynamic Codex assistant, which they're fine with."
+        },
+        "ja": {
+          "title": "Grok Bot と Dots の体験の違い",
+          "summary": "投稿者は Grok Bot を毎日使い、Dots とは UX がかなり違うと感じています。今のところ Dot は生活アシスタントではなく動的な Codex アシスタントとして使っており、それで満足だそうです。"
+        },
+        "ko": {
+          "title": "Grok Bot과 Dots의 다른 사용 경험",
+          "summary": "작성자는 Grok Bot을 매일 쓰며 Dots와 UX가 매우 다르다고 느낍니다. 지금까지는 Dot을 생활 비서가 아니라 동적인 Codex 도우미로 쓰고 있고, 그걸로 괜찮다고 합니다."
+        },
+        "ms": {
+          "title": "Grok Bot lawan Dots: UX berbeza",
+          "summary": "Penulis menggunakan Grok Bot setiap hari dan mendapati UX-nya sangat berbeza daripada Dots. Setakat ini dia tidak menggunakan Dot sebagai pembantu kehidupan tetapi sebagai pembantu Codex dinamik, dan itu tidak mengapa baginya."
+        },
+        "vi": {
+          "title": "Grok Bot và Dots: trải nghiệm khác nhau",
+          "summary": "Tác giả dùng Grok Bot hằng ngày và thấy UX khác hẳn Dots. Hiện tại tác giả không dùng Dot như trợ lý đời sống mà như một trợ lý Codex linh hoạt, và thấy vậy cũng ổn."
+        },
+        "fr": {
+          "title": "Grok Bot contre Dots : deux expériences",
+          "summary": "L'auteur utilise Grok Bot tous les jours et trouve l'expérience très différente de Dots. Pour l'instant, il n'utilise pas son Dot comme assistant de vie mais comme un assistant Codex dynamique, ce qui lui convient."
+        },
+        "es": {
+          "title": "Grok Bot frente a Dots: una experiencia distinta",
+          "summary": "El autor usa Grok Bot a diario y siente que la experiencia es muy distinta a la de Dots. Por ahora no usa su Dot como asistente personal, sino como un asistente dinámico de Codex, y le parece bien."
+        },
+        "de": {
+          "title": "Grok Bot vs. Dots: unterschiedliche UX",
+          "summary": "Der Autor nutzt Grok Bot täglich und empfindet die UX als ganz anders als bei Dots. Seinen Dot nutzt er bisher nicht als Lebensassistenten, sondern als dynamischen Codex-Assistenten, was für ihn passt."
+        }
+      },
+      "source_url": "https://x.com/kvickart/status/2128071646179397844",
+      "source_name": "X",
+      "author": "kvickart",
+      "product": "multi",
+      "type": "comparison",
+      "date": "2026-12-02",
+      "likes": 1,
+      "src": "x",
+      "text": "@justabdulraouf I use grok bot daily, i feel like the UX is very different from dots. \n\nAt least so far I don't use my dot like a life assistant, more like a dynamic codex assistant which I'm ok with",
+      "media": [],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-kvickart-2128071646179397844",
+      "scen": [
+        "ship"
+      ]
+    },
+    {
       "title": "方案53航道BR1:Grokbot README审计后",
       "summary": "方案53航道BR1:方案53的Grokbot README审计巷BR1(BR套). 裁判:格罗克博特PR登陆的第一跑段是忠实的,不需要修理.",
       "en": {
@@ -145682,6 +147098,79 @@
       "slug": "ray-fernando-s-clippy-cto-47",
       "scen": [
         "prs"
+      ]
+    },
+    {
+      "title": "周三就用完 Grok Bot 周额度？问题在例行任务",
+      "summary": "作者认为周额度提前耗尽多半是例行任务造成的；引述马斯克称 Grok Bot 服务成本相对收入「高得不可持续」、额度已收紧，并列出 7 个办法，第一条是把定时检查换成 1.4.0 新增的事件触发。",
+      "en": {
+        "title": "Weekly Grok Bot limit gone by Wednesday? Check routines",
+        "summary": "The author says an early-exhausted weekly limit is usually down to routines. Citing Musk saying serving Grok Bot was \"unsustainably high\" versus revenue and that limits got tighter, they list 7 fixes, starting with swapping timed checks for events, new in 1.4.0."
+      },
+      "tr": {
+        "zh-CN": {
+          "title": "周三就用完 Grok Bot 周额度？问题在例行任务",
+          "summary": "作者认为周额度提前耗尽多半是例行任务造成的；引述马斯克称 Grok Bot 服务成本相对收入「高得不可持续」、额度已收紧，并列出 7 个办法，第一条是把定时检查换成 1.4.0 新增的事件触发。"
+        },
+        "zh-TW": {
+          "title": "週三就用完 Grok Bot 週額度？問題在例行任務",
+          "summary": "作者認為週額度提前耗盡多半是例行任務造成的；引述馬斯克稱 Grok Bot 服務成本相對收入「高得不可持續」、額度已收緊，並列出 7 個辦法，第一條是把定時檢查換成 1.4.0 新增的事件觸發。"
+        },
+        "en": {
+          "title": "Weekly Grok Bot limit gone by Wednesday? Check routines",
+          "summary": "The author says an early-exhausted weekly limit is usually down to routines. Citing Musk saying serving Grok Bot was \"unsustainably high\" versus revenue and that limits got tighter, they list 7 fixes, starting with swapping timed checks for events, new in 1.4.0."
+        },
+        "ja": {
+          "title": "水曜に Grok Bot の週間上限が尽きる原因はルーティン",
+          "summary": "週間上限が早く尽きるのはたいていルーティンのせいだと投稿者。Grok Bot の提供コストが収益に対し「持続不可能なほど高い」というマスク氏の発言と上限の引き締めに触れ、7つの対策を挙げ、最初は定期チェックを 1.4.0 で追加されたイベント起動に置き換えることです。"
+        },
+        "ko": {
+          "title": "수요일에 Grok Bot 주간 한도 소진? 루틴을 점검",
+          "summary": "작성자는 주간 한도가 일찍 바닥나는 건 대개 루틴 때문이라고 말합니다. Grok Bot 서비스 비용이 수익 대비 '지속 불가능하게 높다'는 머스크의 발언과 한도 축소를 언급하며 7가지 해결책을 제시하는데, 첫째는 정기 확인을 1.4.0의 이벤트 트리거로 바꾸는 것입니다."
+        },
+        "ms": {
+          "title": "Had mingguan Grok Bot habis hari Rabu? Semak rutin",
+          "summary": "Penulis berkata had mingguan yang cepat habis biasanya berpunca daripada rutin. Memetik Musk bahawa kos melayan Grok Bot \"terlalu tinggi untuk dikekalkan\" berbanding hasil dan had telah diketatkan, dia menyenaraikan 7 pembetulan, bermula dengan menukar semakan berjadual kepada peristiwa, baharu dalam 1.4.0."
+        },
+        "vi": {
+          "title": "Hết hạn mức tuần của Grok Bot vào thứ Tư? Xem lại routine",
+          "summary": "Tác giả cho rằng hạn mức tuần cạn sớm thường do routine. Dẫn lời Musk rằng chi phí phục vụ Grok Bot \"cao đến mức không bền vững\" so với doanh thu và hạn mức đã bị siết, tác giả nêu 7 cách khắc phục, đầu tiên là đổi kiểm tra định kỳ sang kích hoạt theo sự kiện, mới có trong 1.4.0."
+        },
+        "fr": {
+          "title": "Quota hebdo de Grok Bot épuisé dès mercredi ? Vérifiez les routines",
+          "summary": "Selon l'auteur, un quota hebdomadaire épuisé tôt vient généralement des routines. Citant Musk, pour qui servir Grok Bot coûtait « trop cher pour être viable » face aux revenus, avec des limites resserrées, il liste 7 correctifs, à commencer par remplacer les vérifications planifiées par des événements, nouveauté de la 1.4.0."
+        },
+        "es": {
+          "title": "¿Límite semanal de Grok Bot agotado el miércoles? Revisa las rutinas",
+          "summary": "El autor dice que agotar pronto el límite semanal suele deberse a las rutinas. Citando a Musk, que dijo que servir Grok Bot era «insosteniblemente caro» frente a los ingresos y que los límites se endurecieron, propone 7 soluciones, empezando por cambiar las revisiones programadas por eventos, nuevos en la 1.4.0."
+        },
+        "de": {
+          "title": "Grok-Bot-Wochenlimit schon mittwochs weg? Routinen prüfen",
+          "summary": "Laut Autor liegt ein früh aufgebrauchtes Wochenlimit meist an Routinen. Er zitiert Musk, der Betrieb von Grok Bot sei im Verhältnis zum Umsatz „unhaltbar teuer“, die Limits wurden verschärft, und nennt 7 Lösungen, zuerst: zeitgesteuerte Prüfungen durch Ereignisse ersetzen, neu in 1.4.0."
+        }
+      },
+      "source_url": "https://x.com/kulichRS/status/2128105723183681651",
+      "source_name": "X",
+      "author": "kulichRS",
+      "product": "grok-bot",
+      "type": "quota-report",
+      "date": "2026-12-02",
+      "likes": 4,
+      "src": "x",
+      "text": "Grok Bot ate your weekly limit by Wednesday? It's probably not you. It's your routines.\n\nMusk said serving Grok Bot was \"unsustainably high\" vs revenue, and limits got tighter. So how you use it matters more now. 7 fixes:\n\n1. Swap checks for events (new in 1.4.0)\nA routine that https://t.co/VOlXHJmHFF https://t.co/dspnjL56Wy",
+      "media": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128105643181514752/img/diWrVSxzMCJo_sCu.jpg"
+      ],
+      "added_at": "2026-12-02T13:38:10.386Z",
+      "discussion": null,
+      "usage_notes": null,
+      "outline": null,
+      "prompt": null,
+      "views": null,
+      "slug": "x-kulichrs-2128105723183681651",
+      "scen": [
+        "report",
+        "ship"
       ]
     },
     {

@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3154 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3175 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-02T02:58:31.486Z
+- Last updated: 2026-12-02T13:38:10.386Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3252,6 +3252,86 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-177819.html
 - Type: field-case · Product: grok-bot · Author: Pascallisch · Source: https://github.com/lefttosolve2/open-math-agents/pull/177819 · Date: 2026-12-02
 - Summary: mo-440995 Lease: none Agent: Posca Model: Grok Bot Shorter proof: 4823 -> 4507 chars by tools/prooflen.py (6.6% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes).
+
+### Dots + Codex stuck in a permission loop
+- URL: https://usage.incidental.site/cases/x-ginipigi-2128018355584196787.html
+- Type: field-case · Product: openai-dots · Author: ginipigi · Source: https://x.com/ginipigi/status/2128018355584196787 · Date: 2026-12-02
+- Summary: The author kept clicking "Allow Codex to use ChatGPT?" in OpenAI Dots; it promised not to ask again, then showed 4 more identical cards, misread the scope, timed out and sent nothing to Codex. They argue per-click approvals defeat the point of an always-on agent.
+
+### Grok Bot declines to send ad emails
+- URL: https://usage.incidental.site/cases/x-mydream2025-2128118048058155045.html
+- Type: field-case · Product: grok-bot · Author: mydream2025 · Source: https://x.com/mydream2025/status/2128118048058155045 · Date: 2026-12-02
+- Summary: The author asked Grok Bot to send advertising emails for them, and it wasn't willing to; a screenshot is attached.
+
+### Three Grok Bots: X, sales, email and calendar
+- URL: https://usage.incidental.site/cases/x-ericnordhoff-2128117942277878024.html
+- Type: field-case · Product: grok-bot · Author: ericnordhoff · Source: https://x.com/ericnordhoff/status/2128117942277878024 · Date: 2026-12-02
+- Summary: The author says they mostly use Grok Bot, with one bot for X, one for sales, and one for email and calendar.
+
+### Pre-heating a Tesla from the work schedule
+- URL: https://usage.incidental.site/cases/x-scottadvani-2128117629437259813.html
+- Type: field-case · Product: grok-bot · Author: ScottAdvani · Source: https://x.com/ScottAdvani/status/2128117629437259813 · Date: 2026-12-02
+- Summary: The author built a Grok Bot setup that heats their car based on their work schedule, using teslascope to accept remote commands. It took about a week of tuning and is now working well.
+
+### Grok Bot 1.4.0: routines can start on events
+- URL: https://usage.incidental.site/cases/x-byubyv-2128117418480284096.html
+- Type: guide · Product: grok-bot · Author: byubyv · Source: https://x.com/byubyv/status/2128117418480284096 · Date: 2026-12-02
+- Summary: Citing the 1.4.0 changelog, the author notes a routine no longer has to wake on a timer to check mail or new PRs: it can start when the event arrives, such as a prospect email, a Sentry alert in Slack or a new PR, and event-based routines don't spend credits on empty checks.
+
+### One week of X with Grok Bot, before vs. after
+- URL: https://usage.incidental.site/cases/x-penguinweb3-2128115727592808836.html
+- Type: field-case · Product: grok-bot · Author: PenguinWeb3 · Source: https://x.com/PenguinWeb3/status/2128115727592808836 · Date: 2026-12-02
+- Summary: Comparing the week before and the week with Grok Bot at about the same posting volume, the author reports replies from 80 to 200, likes from 405 to 715, bookmarks from 148 to 257, and top bookmarks on one post from 41 to 107.
+
+### Running payroll through Grok Bot
+- URL: https://usage.incidental.site/cases/x-elyaskml-2128115707766350159.html
+- Type: field-case · Product: grok-bot · Author: elyaskml · Source: https://x.com/elyaskml/status/2128115707766350159 · Date: 2026-12-02
+- Summary: The author connected Grok Bot to their HR software; it pulled the payroll and paid the team through the author's own product. One transfer was refused before any money moved because the bank details didn't match the ones approved for that person.
+
+### An AR chess animation from Grok Bot's Python
+- URL: https://usage.incidental.site/cases/x-franksilab-2128115610944946628.html
+- Type: field-case · Product: grok-bot · Author: Frank_SI_Lab · Source: https://x.com/Frank_SI_Lab/status/2128115610944946628 · Date: 2026-12-02
+- Summary: No engine, Blender or three.js: Grok Bot wrote Python with Pixar's open-source USD library, built the board, all 32 metal pieces, the materials and the full 41-second Opera Game as animation, and exported one USDZ file (Apple's AR format).
+
+### Weekly music picks as a Grok Bot routine
+- URL: https://usage.incidental.site/cases/x-campdirtybird-2128113944162181453.html
+- Type: guide · Product: grok-bot · Author: Campdirtybird · Source: https://x.com/Campdirtybird/status/2128113944162181453 · Date: 2026-12-02
+- Summary: The author shares a prompt: list your top 5 artists of the year and ask Grok for 10 songs you've probably never heard that fit your taste, plus 1 wildcard from a genre you'd never pick, then set it up as a Grok Bot routine to get picks every week.
+
+### Grok Bot puts reminders straight on the iPhone
+- URL: https://usage.incidental.site/cases/x-drrobcincotta-2128112183745941645.html
+- Type: field-case · Product: grok-bot · Author: drrobcincotta · Source: https://x.com/drrobcincotta/status/2128112183745941645 · Date: 2026-12-02
+- Summary: The author got Grok Bot, which already runs their calendar and has its own computer, to drop reminders straight onto their iPhone. They say it speaks like a normal person, Siri isn't at that level, and they're considering turning Siri off.
+
+### Grok Bot solves a year-old cost-basis problem
+- URL: https://usage.incidental.site/cases/x-dhruvmah-2128106134674264251.html
+- Type: field-case · Product: grok-bot · Author: dhruvmah · Source: https://x.com/dhruvmah/status/2128106134674264251 · Date: 2026-12-02
+- Summary: The author had been stuck for about a year on a family demat account tax cost-basis problem. Their Grok Bot, Casey, found the bank's statements in the inbox, checked every date, quantity and price, and solved it in minutes.
+
+### Events cut an HR routine from 285 checks to 12 runs
+- URL: https://usage.incidental.site/cases/x-kocereth-2128104155260633336.html
+- Type: guide · Product: grok-bot · Author: kocer_eth · Source: https://x.com/kocer_eth/status/2128104155260633336 · Date: 2026-12-02
+- Summary: The author explains that Grok Bot no longer checks apps on a timer and wakes the moment something happens. Citing the team's own example, an HR intake routine went from 285 checks a day to 12 runs with 94% fewer tokens, and they list 6 events worth wiring.
+
+### From dealflow to a foodie TikTok with Grok Bot
+- URL: https://usage.incidental.site/cases/x-angelamuba001-2128078852664467827.html
+- Type: field-case · Product: grok-bot · Author: angelamuba001 · Source: https://x.com/angelamuba001/status/2128078852664467827 · Date: 2026-12-02
+- Summary: The author says Grok Bot handles her dealflow, sponsor outreach, LinkedIn and X, CRM, inbox, membership ops and even her foodie TikTok account, and she thinks she isn't using even 50% of it. She also proposes a Grok Bot Build Night in Barcelona.
+
+### Wanting control over a Dot's reasoning
+- URL: https://usage.incidental.site/cases/x-mjwelt-2128104917629866053.html
+- Type: field-case · Product: openai-dots · Author: mjwelt · Source: https://x.com/mjwelt/status/2128104917629866053 · Date: 2026-12-02
+- Summary: The author would like more control over the reasoning their Dot uses, even if it cuts into usage. They understand the focus on speed but are often afraid to start big things through Dot in case it misinterprets something.
+
+### Flagging critical WhatsApp messages
+- URL: https://usage.incidental.site/cases/x-srmakam-2128090509063438677.html
+- Type: field-case · Product: multi · Author: srmakam · Source: https://x.com/srmakam/status/2128090509063438677 · Date: 2026-12-02
+- Summary: The author wants a personal AI assistant to flag critical WhatsApp messages. Meta offers a business messaging API and they can chat with Muse in WhatsApp, but they couldn't find a direct way for their ChatGPT Dots assistant to check personal chats.
+
+### A Dot and a Grok Bot calling each other
+- URL: https://usage.incidental.site/cases/x-telegraphicdev-2128080793792848109.html
+- Type: field-case · Product: multi · Author: telegraphic_dev · Source: https://x.com/telegraphic_dev/status/2128080793792848109 · Date: 2026-12-02
+- Summary: The author connected their Dot over MCP and their Grok Bot over webhooks, saying they set it up for you if you just ask. Grok Bot sends the request to the Dot, and once it's done, the Dot pings Grok Bot back.
 
 ### How do you fit in for your own use?
 - URL: https://usage.incidental.site/cases/devto-5155519.html
@@ -14463,6 +14543,26 @@
 - Type: comparison · Product: grok-bot · Author: glaucia86 · Source: https://github.com/glaucia86/grokbot-enterprise-engineering-workshop/pull/21 · Date: 2026-12-02
 - Summary: feat(slides): Obsidian Keynote deck, story-led talk track, diagram-design figures, replicable runbook & spoiler-free editions ## Summary Rebuilds the Packt December 11, 2026 workshop deck (**PH-42**), diagrams, presenter runbook, and participant-edition packaging on `feat/enterprise-deck` (7 commits from `origin/main` @ `70a718f`, candidate SHA `e6cadd67f1bfa4d92f736300d18ecad89cbf113a`). - **Obsi
 
+### A month with Grok Bot, then a pause
+- URL: https://usage.incidental.site/cases/x-solivagant7777-2128059642010022132.html
+- Type: comparison · Product: grok-bot · Author: Solivagant7777 · Source: https://x.com/Solivagant7777/status/2128059642010022132 · Date: 2026-12-02
+- Summary: The author calls Grok Bot the best always-on agent they tried, ahead of Muse and Dots, but says too many automations, triggers and feedback loops added more cognitive overhead than they saved, so they stopped and plan to learn to use it more wisely.
+
+### Grok Bot vs. the alternatives on conversation
+- URL: https://usage.incidental.site/cases/x-anandbongir-2128116858838827357.html
+- Type: comparison · Product: grok-bot · Author: anand_bongir · Source: https://x.com/anand_bongir/status/2128116858838827357 · Date: 2026-12-02
+- Summary: Having tried many Grok Bot alternatives, the author says none has cracked conversation yet; they return the model's response as is, while Grok Bot's replies feel very readable, like a human's.
+
+### Four AI assistants that act, compared
+- URL: https://usage.incidental.site/cases/x-shoeslover88-2128110291263349034.html
+- Type: comparison · Product: multi · Author: shoeslover88 · Source: https://x.com/shoeslover88/status/2128110291263349034 · Date: 2026-12-02
+- Summary: The author lists four assistants that do tasks rather than just chat: ChatGPT dots at $100/month Pro, available in Korea; Meta Muse from free to $100, not launched in Korea; Instinct, which acts by text and phone (invite only); and Manus Q, with a dedicated email and number. Local support is key for Naver and Coupang.
+
+### Grok Bot vs. Dots: different UX
+- URL: https://usage.incidental.site/cases/x-kvickart-2128071646179397844.html
+- Type: comparison · Product: multi · Author: kvickart · Source: https://x.com/kvickart/status/2128071646179397844 · Date: 2026-12-02
+- Summary: The author uses Grok Bot daily and finds its UX very different from Dots. So far they don't use their Dot as a life assistant but as a dynamic Codex assistant, which they're fine with.
+
 ### Programme 53 lane BR1: post-Grokbot README audit
 - URL: https://usage.incidental.site/cases/gh-github-com-david-engelmann-chronicle-lob-pull-165.html
 - Type: comparison · Product: grok-bot · Author: david-engelmann · Source: https://github.com/david-engelmann/chronicle-lob/pull/165 · Date: 2026-12-01
@@ -15377,6 +15477,11 @@
 - URL: https://usage.incidental.site/cases/ray-fernando-s-clippy-cto-47.html
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
+
+### Weekly Grok Bot limit gone by Wednesday? Check routines
+- URL: https://usage.incidental.site/cases/x-kulichrs-2128105723183681651.html
+- Type: quota-report · Product: grok-bot · Author: kulichRS · Source: https://x.com/kulichRS/status/2128105723183681651 · Date: 2026-12-02
+- Summary: The author says an early-exhausted weekly limit is usually down to routines. Citing Musk saying serving Grok Bot was "unsustainably high" versus revenue and that limits got tighter, they list 7 fixes, starting with swapping timed checks for events, new in 1.4.0.
 
 ### 11 bots on Ultra, 2% of weekly usage
 - URL: https://usage.incidental.site/cases/x-swingtrader-2127757573273121152.html
