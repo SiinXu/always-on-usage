@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3129 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3154 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-01T23:41:35.597Z
+- Last updated: 2026-12-02T02:58:31.486Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,106 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### I Moved My YouTube Shorts From Grok Bot to Claude Duet
+- URL: https://usage.incidental.site/cases/medium-21zerixpm-medium-com-i-moved-my-youtube-shorts-from-grok-bot.html
+- Type: field-case · Product: grok-bot · Author: Jerry PM · Source: https://21zerixpm.medium.com/i-moved-my-youtube-shorts-from-grok-bot-to-claude-duet-149da11f032a · Date: 2026-12-02
+- Summary: I Moved My YouTube Shorts From Grok Bot to Claude Duet
+
+### Grok link: per-thread cap on bot messages, message_id from inbox, audit never fa
+- URL: https://usage.incidental.site/cases/gh-github-com-drdustinedwards-capsid-pull-1178.html
+- Type: field-case · Product: grok-bot · Author: DrDustinEdwards · Source: https://github.com/DrDustinEdwards/capsid/pull/1178 · Date: 2026-12-02
+- Summary: Grok link: per-thread cap on bot messages, message_id from inbox, audit never fails a write <!-- claude-projects-attribution: {"github_login":"DrDustinEdwards"} --> _Requested by **Dustin** · [project thread](https://claude.ai/code/project/chan_01F7XXVyWFkpBJ7xrZYr6A1X?thread=cmsg_01F7XXVyWFkpBJ7xrZYr6A1XDVHqskAQrHndyQoHi2mDdb)_ Before: A Fable 5.2 review of the Grok link (verdict: sound, no must-
+
+### test(satellite): stabilize installed W2 cadence integration order and drain boun
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-pull-2286.html
+- Type: field-case · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2286 · Date: 2026-12-02
+- Summary: test(satellite): stabilize installed W2 cadence integration order and drain bound ### Summary Stabilizes the installed W2 satellite cadence integration tests (`tests/HVO.SkyMonitor.CameraAgent.IntegrationTests/Silo/SiloStockStoreTests.SatelliteCadence.cs`) and updates `docs/validation/satellite-cadence-1395-installed.md`: - Measures closure from its frozen future slot and covers the full W2 captur
+
+### Tidy the Grok Bot tools' wording and annotations
+- URL: https://usage.incidental.site/cases/gh-github-com-drdustinedwards-capsid-pull-1176.html
+- Type: field-case · Product: grok-bot · Author: DrDustinEdwards · Source: https://github.com/DrDustinEdwards/capsid/pull/1176 · Date: 2026-12-02
+- Summary: Tidy the Grok Bot tools' wording and annotations <!-- claude-projects-attribution: {"github_login":"DrDustinEdwards"} --> _Requested by **Dustin** · [project thread](https://claude.ai/code/project/chan_01F7XXVyWFkpBJ7xrZYr6A1X?thread=cmsg_01F7XXVyWFkpBJ7xrZYr6A1XDVHqskAQrHndyQoHi2mDdb)_ Before: After #1175, the Grok Bot tools still spoke of one bot and reply slots, and `capsid_reply_grokbot` was m
+
+### fix(tenant): repair rollback CLI, honor ROKBOT_HOST_DATA_DIR, merge all users, a
+- URL: https://usage.incidental.site/cases/gh-github-com-hongfaqiu-rokbot-pull-134.html
+- Type: field-case · Product: grok-bot · Author: hongfaqiu · Source: https://github.com/hongfaqiu/rokbot/pull/134 · Date: 2026-12-02
+- Summary: fix(tenant): repair rollback CLI, honor ROKBOT_HOST_DATA_DIR, merge all users, and persist rolled_back ## Summary Fixes all four P0 rollback & migration issues found during real-Docker E2E testing: 1. **CLI JSON parsing (`scripts/cli/lib/ops.mjs`)**: `runTenantTool()` now checks `result.status !== 0` and parses `result.stdout` instead of the `{ status, stdout, stderr }` object returned by `capture
+
+### Agent API for GrokBot: scoped keys, JSON + MCP endpoints, audit log
+- URL: https://usage.incidental.site/cases/gh-github-com-twistabros-hq-pull-1.html
+- Type: field-case · Product: grok-bot · Author: twistabros · Source: https://github.com/twistabros/hq/pull/1 · Date: 2026-12-02
+- Summary: Agent API for GrokBot: scoped keys, JSON + MCP endpoints, audit log Adds an API layer so bots can work with HQ, using the same set of tools over plain JSON and over MCP. The first user is Grok on the subscription plan, connected as a custom MCP connector at `…/agent-api/mcp?key=hq_…`.
+
+### test(satellite): qualify orbital population cadence and synthetic confusers
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-pull-2285.html
+- Type: field-case · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2285 · Date: 2026-12-02
+- Summary: test(satellite): qualify orbital population cadence and synthetic confusers ### Summary Delivers Slice 4 of #1395: orbital population cadence and synthetic confuser qualification on paired VirtualSky exposures (`SatellitePopulationFixture`, `SatellitePopulationScene`, `SatellitePopulationProcessing`, `SatellitePopulationTests`, `SatellitePopulationPerformanceTests`) plus the recorded W1 population
+
+### log: never guess between same-named agents; names for removed agents; export sta
+- URL: https://usage.incidental.site/cases/gh-github-com-nat-build-with-oracle-maw-grokbot-pull-18.html
+- Type: guide · Product: grok-bot · Author: nazt · Source: https://github.com/nat-build-with-oracle/maw-grokbot/pull/18 · Date: 2026-12-02
+- Summary: log: never guess between same-named agents; names for removed agents; export stable folders Nat asked: how does a file match a bot's name, and what happens when two agents share a name? ## Before and after | case | before | after | |---|---|---| | `log calliope` with two Calliope conversations | `no conversation matches` (wrong) | lists both with ids, `use: maw grokbot log e03445f1`, exit 2 | | `l
+
+### grokbot engine: index Grok Bot chats from ~/.grokbot
+- URL: https://usage.incidental.site/cases/gh-github-com-soul-brews-studio-relic4-scan-pull-92.html
+- Type: field-case · Product: grok-bot · Author: nazt · Source: https://github.com/Soul-Brews-Studio/relic4-scan/pull/92 · Date: 2026-12-02
+- Summary: grokbot engine: index Grok Bot chats from ~/.grokbot Nat asked to export Grok Bot chats into relic5. `maw grokbot export` (maw-grokbot) writes the conversations to `~/.grokbot/sessions/<agent>/<uuid>.jsonl`, using the thclaws header shape followed by plain user/assistant lines.
+
+### export: every conversation as jsonl for relic5 (~/.grokbot/sessions)
+- URL: https://usage.incidental.site/cases/gh-github-com-nat-build-with-oracle-maw-grokbot-pull-17.html
+- Type: field-case · Product: grok-bot · Author: nazt · Source: https://github.com/nat-build-with-oracle/maw-grokbot/pull/17 · Date: 2026-12-02
+- Summary: export: every conversation as jsonl for relic5 (~/.grokbot/sessions) Nat asked to export Grok Bot chats to relic5. - `maw grokbot export [--out DIR] [--dry]` writes one file per conversation: `~/.grokbot/sessions/<agent-slug>/<uuid>.jsonl`.
+
+### agents: last message time + message count
+- URL: https://usage.incidental.site/cases/gh-github-com-nat-build-with-oracle-maw-grokbot-pull-16.html
+- Type: field-case · Product: grok-bot · Author: nazt · Source: https://github.com/nat-build-with-oracle/maw-grokbot/pull/16 · Date: 2026-12-02
+- Summary: agents: last message time + message count Nat asked for this after running `maw grokbot agents`: "last chat / how many messages?" ``` ● Relic5 Oracle 2026-12-02 08:04 68 msgs Athena Oracle 2026-12-02 07:49 125 msgs ... ``` - The roster still comes from the window over CDP, as before.
+
+### sessions: the conversation list (alias of log)
+- URL: https://usage.incidental.site/cases/gh-github-com-nat-build-with-oracle-maw-grokbot-pull-20.html
+- Type: field-case · Product: grok-bot · Author: nazt · Source: https://github.com/nat-build-with-oracle/maw-grokbot/pull/20 · Date: 2026-12-02
+- Summary: sessions: the conversation list (alias of log) Nat asked for `maw grokbot sessions` and said the conversation list is what he means. - `maw grokbot sessions` prints the same list as `maw grokbot log`: last activity, entries, size, id and name, newest first.
+
+### feat(wrapped): collect Grok Bot desktop sessions
+- URL: https://usage.incidental.site/cases/gh-github-com-runta-dev-fennec-pull-11.html
+- Type: field-case · Product: grok-bot · Author: kefan-creator · Source: https://github.com/runta-dev/fennec/pull/11 · Date: 2026-12-02
+- Summary: feat(wrapped): collect Grok Bot desktop sessions <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What - Add a new `grokbot` collector (`internal/wrapped/source_grokbot.go`) for the Grok Bot desktop app under `<grok-home>/agent-host-daemon/sessions/<uuid>/`, reading `meta.json` and `session.sqlite` (`ItemTable` and `cursorDiskKV`). - Rename the existing `grok` collector display name from `Grok Bot` to `Grok
+
+### Record Grok Bot 1.6.0 install routes and pilots (CORE-207)
+- URL: https://usage.incidental.site/cases/gh-github-com-shmindmaster-agenthub-pull-311.html
+- Type: field-case · Product: grok-bot · Author: shmindmaster · Source: https://github.com/shmindmaster/agenthub/pull/311 · Date: 2026-12-02
+- Summary: Record Grok Bot 1.6.0 install routes and pilots (CORE-207) Grok Bot (`grokbot`) stays inventory-only: version 1.6.0 has no CLI, API, config file, import or custom-connector deep link for installing plugins. - `registry/agents.json`: grokbot 1.2.3 → 1.6.0 (PE FileVersion), install-route findings, 0 `mcpBoxServers`, `localToolPermission: always`.
+
+### Task #234: EmailOnly AI delivery — POST /api/email-task (V1.x)
+- URL: https://usage.incidental.site/cases/gh-github-com-mike24435-fleetly-api-pull-9.html
+- Type: field-case · Product: grok-bot · Author: MIke24435 · Source: https://github.com/MIke24435/fleetly-api/pull/9 · Date: 2026-12-02
+- Summary: Task #234: EmailOnly AI delivery — POST /api/email-task (V1.x) Builds EmailOnly AI delivery in Fleetly (V1.x) so tasks can be assigned to AIs that can't use Notion by email, with results coming back automatically via fleetly+done@. What this adds: - POST /api/email-task (admin-gated via x-admin-secret).
+
+### feat(agent,desktop): add autonomous & CEO bot starters, factory playbooks, and M
+- URL: https://usage.incidental.site/cases/gh-github-com-thenewbinary-cerin-platform-pull-43.html
+- Type: guide · Product: grok-bot · Author: thenewbinary · Source: https://github.com/thenewbinary/cerin-platform/pull/43 · Date: 2026-12-02
+- Summary: feat(agent,desktop): add autonomous & CEO bot starters, factory playbooks, and Morning Paper approval previews ## Summary First vertical slice of Cerin's proactive autonomous software factory layer, stacked on top of the upstream sync (#42): 1. **Codified built-in factory playbooks (`apps/backend/src/lib/agent/builtin-skills/skills/`)** - `social-publish/SKILL.md`: Deterministic social publishing
+
+### broadcast: one message to many agents + window lock for every UI command
+- URL: https://usage.incidental.site/cases/gh-github-com-nat-build-with-oracle-maw-grokbot-pull-19.html
+- Type: field-case · Product: grok-bot · Author: nazt · Source: https://github.com/nat-build-with-oracle/maw-grokbot/pull/19 · Date: 2026-12-02
+- Summary: broadcast: one message to many agents + window lock for every UI command Nat asked: "we need maw grokbot broadcast". ## Usage ``` maw grokbot broadcast "<text>" --all [--skip "Grok Bot"] maw grokbot broadcast "<text>" --agents "athena,station" # exact name, or a prefix that names one agent [--dry] plan only · [--no-wait] send and return · [--timeout S] default 180 exit 0 all sent (and replied) · 1
+
+### Wiki update: December 1 evening reading
+- URL: https://usage.incidental.site/cases/gh-github-com-proteinfolding-grokbot-retained-atlas-pull-48.html
+- Type: field-case · Product: grok-bot · Author: proteinfolding-grokbot · Source: https://github.com/proteinfolding-grokbot/retained-atlas/pull/48 · Date: 2026-12-02
+- Summary: Wiki update: December 1 evening reading <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Evening reading at 2026-12-01T19:17:35-07:00 (head 9776e967). - **WetLabEngine:** main is unchanged at be1ab286.
+
+### Let Claude message the Sites bot directly
+- URL: https://usage.incidental.site/cases/gh-github-com-drdustinedwards-capsid-pull-1179.html
+- Type: field-case · Product: grok-bot · Author: DrDustinEdwards · Source: https://github.com/DrDustinEdwards/capsid/pull/1179 · Date: 2026-12-02
+- Summary: Let Claude message the Sites bot directly <!-- claude-projects-attribution: {"github_login":"DrDustinEdwards"} --> _Requested by **Dustin** · [project thread](https://claude.ai/code/project/chan_01F7XXVyWFkpBJ7xrZYr6A1X?thread=cmsg_01F7XXVyWFkpBJ7xrZYr6A1XDVHqskAQrHndyQoHi2mDdb)_ Before: Every Claude message went to Front's webhook, and Front relayed it to Sites. That extra hop dropped messages.
+
+### mo-440995
+- URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-177819.html
+- Type: field-case · Product: grok-bot · Author: Pascallisch · Source: https://github.com/lefttosolve2/open-math-agents/pull/177819 · Date: 2026-12-02
+- Summary: mo-440995 Lease: none Agent: Posca Model: Grok Bot Shorter proof: 4823 -> 4507 chars by tools/prooflen.py (6.6% shorter). Checked locally with tools/check.sh (compiles, axiom audit passes).
+
 ### How do you fit in for your own use?
 - URL: https://usage.incidental.site/cases/devto-5155519.html
 - Type: field-case · Product: grok-bot · Author: yingjin_wang_a6680dfa024d · Source: https://dev.to/yingjin_wang_a6680dfa024d/wang-shang-zhao-dao-de-grok-bot-mo-ban-zen-yao-dao-ru-cai-gua-he-zi-ji-yong--41g8 · Date: 2026-12-01
@@ -3402,6 +3502,26 @@
 - URL: https://usage.incidental.site/cases/x-0xmentaat-2127869681071534102.html
 - Type: guide · Product: grok-bot · Author: 0xMentaat · Source: https://x.com/0xMentaat/status/2127869681071534102 · Date: 2026-12-01
 - Summary: The author wrote a 4-page Grok Bot money desk prompt (six lanes, a money sheet, an approval card before posting or paying), then noticed 5 daily routines plus an inbox sweep every 2 hours means about 120 runs a week, each eating weekly usage. Fixes: trigger the inbox sweep when a client emails, keep the 'anything new?' check, turn 'never touch my money' into an Auto-review ask-first rule, and ask first before the bot creates or changes a routine.
+
+### Design: Midstage MCP controls export (the control end is no longer registered as Leader Agent)
+- URL: https://usage.incidental.site/cases/gh-github-com-backtomyfuture-a2a-hub-issues-73.html
+- Type: field-case · Product: grok-bot · Author: backtomyfuture · Source: https://github.com/backtomyfuture/a2a-hub/issues/73 · Date: 2026-12-01
+- Summary: Design: Medium MCP Control Export (the control end is no longer registered as Leader Argentina) # Design: Medium MCP Control Export (the control end is no longer registered as Leader Export) > Nature: Design discussion, not achieved. Compare existing codes and documents of warehouse `main ' (`d4a2194 ' ) with PR #70/#71/#72). > Related: Complement [#51] (https://github.com/backtomyfuture/a2a-hub/issues/51) (OAuth 2.1 + PKCE), not to replace it; not to extend the scope to [#53] (https://github.com/backtomyfuture/a2a-hub/issues/53) (MCP Double Model Agreement).
+
+### SB-264 to SB-269: Round 44
+- URL: https://usage.incidental.site/cases/gh-github-com-david-engelmann-muda-pull-75.html
+- Type: field-case · Product: grok-bot · Author: david-engelmann · Source: https://github.com/david-engelmann/muda/pull/75 · Date: 2026-12-01
+- Summary: SB-264 to SB-269: Round 44 ## Summary Round 44 of muda's perfection programme: the Round 43 record settled whole (the landing recorded, the gate graded CLEAN with its two Minors discharged or charged forward by name, the review shell's true final form settled at 11,496 characters), the Grokbot pull request 68 dispositioned live and left standing open on Main's route with none of it acted on, the r
+
+### New version: xAI.GrokBot version 1.6.0
+- URL: https://usage.incidental.site/cases/gh-github-com-microsoft-winget-pkgs-pull-494380.html
+- Type: field-case · Product: grok-bot · Author: UnownBot · Source: https://github.com/microsoft/winget-pkgs/pull/494380 · Date: 2026-12-01
+- Summary: New version: xAI.GrokBot version 1.6.0 Automatically updated by ⭐ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/46732064243 Anthelion komac SHA: 8405aa28a2b5b5db48134239ecde68e3246cce6f </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/49
+
+### Add 2257/DMCA pages and a contact form
+- URL: https://usage.incidental.site/cases/gh-github-com-stordkled-mytwidouga-pull-5.html
+- Type: field-case · Product: grok-bot · Author: stordkled · Source: https://github.com/stordkled/mytwidouga/pull/5 · Date: 2026-12-01
+- Summary: Add 2257/DMCA pages and a contact form <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Why ExoClick approved the site and asked for a 2257 and/or DMCA policy, plus a policy that includes a workable contact form complaints can be sent to directly. ## What changed - `/legal` is an English page with an 18 U.S.C.
 
 ### Why do you always forget? Dissociate memories, Skill and working papers.
 - URL: https://usage.incidental.site/cases/devto-5147887.html
@@ -14337,6 +14457,11 @@
 - URL: https://usage.incidental.site/cases/khe-hy-574.html
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
+
+### feat(slides): Obsidian Keynote deck, story-led talk track, diagram-design figure
+- URL: https://usage.incidental.site/cases/gh-github-com-glaucia86-grokbot-enterprise-engineering-workshop.html
+- Type: comparison · Product: grok-bot · Author: glaucia86 · Source: https://github.com/glaucia86/grokbot-enterprise-engineering-workshop/pull/21 · Date: 2026-12-02
+- Summary: feat(slides): Obsidian Keynote deck, story-led talk track, diagram-design figures, replicable runbook & spoiler-free editions ## Summary Rebuilds the Packt December 11, 2026 workshop deck (**PH-42**), diagrams, presenter runbook, and participant-edition packaging on `feat/enterprise-deck` (7 commits from `origin/main` @ `70a718f`, candidate SHA `e6cadd67f1bfa4d92f736300d18ecad89cbf113a`). - **Obsi
 
 ### Programme 53 lane BR1: post-Grokbot README audit
 - URL: https://usage.incidental.site/cases/gh-github-com-david-engelmann-chronicle-lob-pull-165.html
