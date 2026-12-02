@@ -1,5 +1,6 @@
 // Fail the build if any generated href/src/canonical/og:url/sitemap loc
 // contains a path segment that is the literal string "null" or "undefined".
+// Covers /cases/, /topics/, /digest/, and /stories/ (and the same with .html or a trailing slash).
 import fs from "fs";
 import path from "path";
 

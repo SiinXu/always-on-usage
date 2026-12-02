@@ -9,7 +9,7 @@
 // with content. URLs, status codes, redirects, headers (content-type, cache-control, x-uh-cache), ?lang= rewrite and the
 // content-hash edge cache key are unchanged.
 import fs from "fs";import path from "path";import crypto from "crypto";
-const T={html:"text/html; charset=utf-8",css:"text/css",js:"application/javascript",json:"application/json",txt:"text/plain; charset=utf-8",png:"image/png",xml:"application/xml; charset=utf-8",svg:"image/svg+xml",webp:"image/webp",jpg:"image/jpeg"};
+const T={html:"text/html; charset=utf-8",css:"text/css",js:"application/javascript",json:"application/json",txt:"text/plain; charset=utf-8",png:"image/png",xml:"application/xml; charset=utf-8",svg:"image/svg+xml",webp:"image/webp",jpg:"image/jpeg",ico:"image/x-icon"};
 const IDX={},MAN={};let total=0,count=0,maxFile=0;
 const walk=d=>{for(const f of fs.readdirSync(d).sort()){const p=path.join(d,f);if(fs.statSync(p).isDirectory())walk(p);else{
   const rel="/"+path.relative("dist",p).split(path.sep).join("/"),ext=f.split(".").pop(),ty=T[ext]||"application/octet-stream",b=fs.readFileSync(p);
@@ -27,11 +27,12 @@ async function serve(r,env){const k=key(r);if(k){const e=I[k],o=new URL(r.url).o
   return new Response("Not found",{status:404,headers:{"content-type":"text/plain; charset=utf-8"}})}
 // Edge copy keyed by the served file's content hash (I[k][1], sha256/12): unchanged pages keep their copy across deploys.
 // KV bumps only when the Worker's own transform logic changes.
-const KV="k3";
+const KV="k4";
 // 2026-11-14: directory URLs without a trailing slash (e.g. /stories) 301 to the slashed form (query string kept).
 function slashRedirect(r){const url=new URL(r.url);let u;try{u=decodeURIComponent(url.pathname)}catch{u="/"}if(u.length>1&&!u.endsWith("/")&&!/\\.[A-Za-z0-9]+$/.test(u)&&I[u.replace(/\\/?$/,"/")+"index.html"]&&!I[u]&&!I[u+".html"])return Response.redirect(url.origin+u+"/"+url.search,301);return null}
 // 2026-11-30: stale crawlers still hit /cases/null /topics/null /digest/null from older templates; send them to the section index (301) so they stop 404-ing.
-function nullSegRedirect(r){const url=new URL(r.url);let u;try{u=decodeURIComponent(url.pathname)}catch{u="/"}const m=u.match(/^\\/(cases|topics|digest)\\/(null|undefined)(?:\\.html)?\\/?$/);if(m)return Response.redirect(url.origin+"/"+m[1]+"/"+url.search,301);return null}
+// 2026-12-01: same for /stories/null and /stories/undefined.
+function nullSegRedirect(r){const url=new URL(r.url);let u;try{u=decodeURIComponent(url.pathname)}catch{u="/"}const m=u.match(/^\\/(cases|topics|digest|stories)\\/(null|undefined)(?:\\.html)?\\/?$/);if(m)return Response.redirect(url.origin+"/"+m[1]+"/"+url.search,301);return null}
 function ck(r,e){const u=new URL(r.url);return new Request(u.origin+u.pathname+"?__c="+KV+"."+e[1],{method:"GET"})}
 // 2026-11-24: ?lang= only rewrites canonical + og:url in <head>, on the way out, so all locales share one edge copy.
 function rewriteLang(u8,L,ctype){if(!L||!LC.includes(L)||!String(ctype||"").startsWith("text/html"))return u8;const n=Math.min(u8.length,16384);const head=new TextDecoder().decode(u8.subarray(0,n));const cut=head.lastIndexOf(">");if(cut<0)return u8;const prefix=head.slice(0,cut+1);const next=prefix.replace(/(<link rel="canonical" href=")([^"]*)"/,(m,a,h)=>a+h+"?lang="+L+'"').replace(/(<meta property="og:url" content=")([^"]*)"/,(m,a,h)=>a+h+"?lang="+L+'"');if(next===prefix)return u8;const te=new TextEncoder(),preB=te.encode(prefix),nextB=te.encode(next);const outB=new Uint8Array(nextB.length+u8.length-preB.length);outB.set(nextB,0);outB.set(u8.subarray(preB.length),nextB.length);return outB}
