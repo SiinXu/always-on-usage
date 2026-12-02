@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-01"
+  "fetched_at": "2026-12-02"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-01"
+  "fetched_at": "2026-12-02"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-01"
+  "fetched_at": "2026-12-02"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-01"
+  "fetched_at": "2026-12-02"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -11684,5 +11684,466 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-01"
+ },
+ "https://github.com/backtomyfuture/a2a-hub/issues/73": {
+  "text": "**不用写编排代码，跑在自己电脑上的零依赖多助手中台**",
+  "media": [],
+  "outline": [
+   "26 种本机 CLI 自动发现 + 多路真并发池：自动识别 Claude Code、Codex、OpenCode、Amp、Droid、Grok、Cursor、Copilot、Qwen、Kimi 等 26 种编程/终端 CLI（完整名单见 兼容生态）。单台设备默认 maxConcurrent = 4 并行调度，同一…",
+   "12 套云端与桌面端 Agent 预设：内置 Muse、AutoClaw（Leader 主协调）、Gemini 桌面端、Amazon Quick、Grok Bot、WorkBuddy、豆包、小豆、灵光、千问、Today AI 与通用模板，创建即生成包含专属 Token 的接入提示词。",
+   "原生 MCP 接入：Hub 自带零依赖 MCP 服务（Streamable HTTP /api/v1/mcp 与本机 stdio ah mcp），共 24 个工具。总管可派单、在 ≥ 30 分钟护栏内管理中台定时任务、只读查看其他总管的线程，并对已结束的任务接力。",
+   "任务附件全链路：派单、回复、追问与回执都能挂文件（hub://files/）。多节点扇出时每个目标节点自动获得下载授权。",
+   "严格安全边界：任务请求严禁夹带 command / cwd / env 等控制键；高危任务经 auth-required 由机主使用 Hub 私钥产出 Ed25519 签名，远端执行器本地验签通过才允许执行。完整模型见 SECURITY.md。",
+   "零构建 Web 控制台：浅色 / 深色主题，主导航为「首页概览」「Agent 与电脑」「任务记录」「定时任务」。",
+   "目标电脑只发起出站连接，不需要任何入站端口。",
+   "已安装过 ah 的电脑快捷接入：ah join  --device 。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/david-engelmann/muda/pull/75": {
+  "text": "Meters the rework tax across a fleet. Every reverted diff, redone task, and fix-forward is charged to the instruction that caused it, and the charges come back as an itemized statement.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/DrDustinEdwards/capsid/pull/1178": {
+  "text": "Capsid is a Model Context Protocol (MCP) server and control plane for AI coding agents. It runs as a single Cloudflare Worker and provides three functions to the agents that connect to it:",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DrDustinEdwards/capsid/HEAD/docs/images/explorer-light.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DrDustinEdwards/capsid/HEAD/docs/images/health-light.png"
+   }
+  ],
+  "outline": [
+   "a versioned knowledge base of project documents, stored in D1 and searchable by keyword and by meaning;",
+   "per-agent credentials with explicit scopes, enforced at a single authorization point;",
+   "mediated access to GitHub repositories through a GitHub App.",
+   "Architecture",
+   "Components",
+   "MCP tools",
+   "HTTP interface",
+   "Repository layout"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2286": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/glaucia86/grokbot-enterprise-engineering-workshop/pull/21": {
+  "text": "**Packt Advanced Workshop · December 11, 2026 · 60 minutes**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/glaucia86/grokbot-enterprise-engineering-workshop/HEAD/docs/media/procurement-hub-home.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/glaucia86/grokbot-enterprise-engineering-workshop/HEAD/docs/media/procurement-hub.webp"
+   }
+  ],
+  "outline": [
+   "Workshop pillars · The PH-42 incident",
+   "Application preview · Application architecture · The five Grok Bots",
+   "Quick start · Engineering commands · Workshop editions and recovery",
+   "Documentation and reusable assets · Attribution · About the presenter",
+   "Northstar Cost Center CC-ENG-01 has an Allocated Budget of $10,000.00.",
+   "Two PENDING purchase requests require $7,000.00 each.",
+   "On workshop/starter, approving both concurrently commits $14,000.00 against $10,000.00 (-$4,000.00 available), violating INV-01 and INV-02.",
+   "Your task is to investigate the failure, propose a fix and verify all ten business invariants (INV-01–INV-10) with reproducible evidence. Compare with the re…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/DrDustinEdwards/capsid/pull/1176": {
+  "text": "Capsid is a Model Context Protocol (MCP) server and control plane for AI coding agents. It runs as a single Cloudflare Worker and provides three functions to the agents that connect to it:",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DrDustinEdwards/capsid/HEAD/docs/images/explorer-light.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DrDustinEdwards/capsid/HEAD/docs/images/health-light.png"
+   }
+  ],
+  "outline": [
+   "a versioned knowledge base of project documents, stored in D1 and searchable by keyword and by meaning;",
+   "per-agent credentials with explicit scopes, enforced at a single authorization point;",
+   "mediated access to GitHub repositories through a GitHub App.",
+   "Architecture",
+   "Components",
+   "MCP tools",
+   "HTTP interface",
+   "Repository layout"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/hongfaqiu/rokbot/pull/134": {
+  "text": "RokBot",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/hongfaqiu/rokbot/HEAD/docs/media/rokbot-promo-teaser.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/hongfaqiu/rokbot/HEAD/site/img/admin-models.webp"
+   }
+  ],
+  "outline": [
+   "用浏览器打开 http://127.0.0.1:18080/admin，输入上一步的初始化密钥，设置管理员密码（12–128 位）。",
+   "进入「对话模型」，添加模型服务：选择接口格式，填写 Base URL 和 API Key。",
+   "读取模型列表，创建模型档案并测试连接，再把它设为默认路由。",
+   "同机模拟（省事，实验）：Linux 先装 qemu-user-static binfmt-support，运行 sudo update-binfmts --enable qemu-x86_64；Apple Silicon 上启用 Rosetta。再照上面的命令跑 python3 deploy.py doctor，…",
+   "分开部署（更稳）：ARM 那台只跑 Host，doctor 和 init 都加 --host-only（python3 deploy.py --host-only doctor、python3 deploy.py --host-only init），再 python3 deploy.py up；执行桌面放在另一台…",
+   "桌面端和网页版不带 --source 时，工具会自动下载锁定版本的官方安装包并校验大小和 SHA-256；桌面端需要 Node.js 22.12+。",
+   "Android 和 iOS 的原版安装包要自己准备：安卓可从 APKPure 获取，iOS（IPA）可从 IPA Filezone 获取。",
+   "装好后，在管理页「设备与通知」创建 6 位配对码，在客户端里填 Host 地址和配对码即可接入。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/twistabros/hq/pull/1": {
+  "text": "Front-end prototype of the rostering app. No back end yet: all data is seeded in the browser and saved to localStorage, so you can click through everything, change things, and reset with **Reset demo** in the sidebar.",
+  "media": [],
+  "outline": [
+   "/ Week board: calendar grid, click an event for the run sheet panel, assign staff / trailer / car, send rosters",
+   "/events and /events/:id list and full-page event with run sheet, notes, standing rules, activity",
+   "/availability staff × days grid, ask and nudge",
+   "/reports post-event hours, sales and notes, chase overdue",
+   "/staff directory with person panel and editing",
+   "/fleet trailers & cars with This week / Maintenance / Equipment tabs",
+   "/automations switches (display only) and the message log",
+   "⌘K jumps anywhere"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2285": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/nat-build-with-oracle/maw-grokbot/pull/18": {
+  "text": "Grok Bot desktop app from the terminal — a maw-js plugin that sends text chat to Grok Bot agents by driving the real desktop app (macOS or Linux) over its local CDP port. Loopback only; it never navigates the page and never touches credentials.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/30-new.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/S1-new-calliope.png"
+   }
+  ],
+  "outline": [
+   "tab / esc — switch between the agent list and the composer",
+   "↑/↓ then ↵ — open a conversation (j/k also move; q quits)",
+   "↵ in the composer — send; the text comes back if the send is refused",
+   "pgup/pgdn, ↑/↓ in the composer — scroll the transcript; reaching the bottom follows again",
+   "ctrl+u / ctrl+w — clear the composer / delete the word left of the cursor",
+   "ctrl+l — repaint; ctrl+c — quit",
+   "GROKBOT_CDP_PORT — CDP port (default 9222)",
+   "GROKBOT_APP — app location: the .app bundle on macOS (default /Applications/Grok Bot.app),"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/Soul-Brews-Studio/relic4-scan/pull/92": {
+  "text": "ARRA Relic Scan",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Soul-Brews-Studio/relic4-scan/HEAD/site/public/scan/img/scan.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Soul-Brews-Studio/relic4-scan/HEAD/docs/media/tui.gif"
+   }
+  ],
+  "outline": [
+   "--out: defaults to ~/.relic-scan. With --kind and no --out it is ~/.relic-scan/, so a kind-only run never shares its state with a run over every agent. serve…",
+   "One writer: a run takes a lock on OUT/.lock. A second run, meta or map on the same directory stops with a message instead of racing the first.",
+   "Crash safety: month files, meta tables and _state.tsv are written to a temporary file, fsynced, then renamed. The state goes last, so a crash costs a re-read…",
+   "Peak memory: files are read in 32 MiB chunks (RELIC_SCAN_CHUNK bytes to change it). The biggest files are parsed side by side, so reading them whole used to …",
+   "Local only: the server binds 127.0.0.1, and the page makes no network calls.",
+   "How it runs: it starts the server inside its own process on a free 127.0.0.1 port and opens a window on it.",
+   "Index button: runs an incremental run in that process. On a first launch the window shows a welcome page with the button.",
+   "RELIC_SCAN_KIND: all (the default, the same folder as relic-scan run), claude, or a comma-separated list."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/nat-build-with-oracle/maw-grokbot/pull/17": {
+  "text": "Grok Bot desktop app from the terminal — a maw-js plugin that sends text chat to Grok Bot agents by driving the real desktop app (macOS or Linux) over its local CDP port. Loopback only; it never navigates the page and never touches credentials.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/30-new.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/S1-new-calliope.png"
+   }
+  ],
+  "outline": [
+   "tab / esc — switch between the agent list and the composer",
+   "↑/↓ then ↵ — open a conversation (j/k also move; q quits)",
+   "↵ in the composer — send; the text comes back if the send is refused",
+   "pgup/pgdn, ↑/↓ in the composer — scroll the transcript; reaching the bottom follows again",
+   "ctrl+u / ctrl+w — clear the composer / delete the word left of the cursor",
+   "ctrl+l — repaint; ctrl+c — quit",
+   "GROKBOT_CDP_PORT — CDP port (default 9222)",
+   "GROKBOT_APP — app location: the .app bundle on macOS (default /Applications/Grok Bot.app),"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/nat-build-with-oracle/maw-grokbot/pull/16": {
+  "text": "Grok Bot desktop app from the terminal — a maw-js plugin that sends text chat to Grok Bot agents by driving the real desktop app (macOS or Linux) over its local CDP port. Loopback only; it never navigates the page and never touches credentials.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/30-new.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/S1-new-calliope.png"
+   }
+  ],
+  "outline": [
+   "tab / esc — switch between the agent list and the composer",
+   "↑/↓ then ↵ — open a conversation (j/k also move; q quits)",
+   "↵ in the composer — send; the text comes back if the send is refused",
+   "pgup/pgdn, ↑/↓ in the composer — scroll the transcript; reaching the bottom follows again",
+   "ctrl+u / ctrl+w — clear the composer / delete the word left of the cursor",
+   "ctrl+l — repaint; ctrl+c — quit",
+   "GROKBOT_CDP_PORT — CDP port (default 9222)",
+   "GROKBOT_APP — app location: the .app bundle on macOS (default /Applications/Grok Bot.app),"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/nat-build-with-oracle/maw-grokbot/pull/20": {
+  "text": "Grok Bot desktop app from the terminal — a maw-js plugin that sends text chat to Grok Bot agents by driving the real desktop app (macOS or Linux) over its local CDP port. Loopback only; it never navigates the page and never touches credentials.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/30-new.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/S1-new-calliope.png"
+   }
+  ],
+  "outline": [
+   "tab / esc — switch between the agent list and the composer",
+   "↑/↓ then ↵ — open a conversation (j/k also move; q quits)",
+   "↵ in the composer — send; the text comes back if the send is refused",
+   "pgup/pgdn, ↑/↓ in the composer — scroll the transcript; reaching the bottom follows again",
+   "ctrl+u / ctrl+w — clear the composer / delete the word left of the cursor",
+   "ctrl+l — repaint; ctrl+c — quit",
+   "GROKBOT_CDP_PORT — CDP port (default 9222)",
+   "GROKBOT_APP — app location: the .app bundle on macOS (default /Applications/Grok Bot.app),"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/runta-dev/fennec/pull/11": {
+  "text": "Fennec Run your coding agents in the cloud, connected to your Mac.",
+  "media": [],
+  "outline": [
+   "Open Fennec from your menu bar and sign in with your Runta account.",
+   "Choose an agent. Select Cloud computer to enable cloud execution.",
+   "Open your terminal and launch that agent as usual—for example, codex.",
+   "Press Ctrl+C to detach. Fennec prints the command for that specific session. Run it to return, or run fen to choose from your live sessions."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/shmindmaster/agenthub/pull/311": {
+  "text": "[](https://github.com/shmindmaster/agenthub/actions/workflows/ci.yml) [](https://www.npmjs.com/package/@shmindmaster/agenthub) [](./LICENSE)",
+  "media": [],
+  "outline": [
+   "Which agents are set up, from their own config files: Claude Code, Claude Desktop, OpenAI Codex, Cursor and the Cursor CLI, GitHub Copilot CLI, OpenCode, Cli…",
+   "What each host declares: MCP servers (JSON, JSONC and TOML, in each agent's own dialect), skills including the shared ~/.agents/skills library, and global in…",
+   "Risky MCP configs: keys and tokens written into a config (the value is never printed), remote servers over plain http://, remote servers with no credentials,…",
+   "Drift: the same server defined differently in two agents, servers present in some agents but not others, two copies of one skill, skills without name/descrip…",
+   "Audit first. sync reports drift and changes nothing. sync --apply runs validation first and stops if it fails.",
+   "Your hand-written files are safe. A host instruction file is rewritten only if AgentHub's own managed marker is in it. Anything else is reported as unmanaged…",
+   "No secrets in the registry. MCP entries refer to environment variables or OAuth, never to values. SECURITY.md lists what must never be committed.",
+   "A rehearsal mode. The sync scripts take -UserProfile, which points every read and write at a throwaway home directory. The tests use it, so they cannot touch…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/MIke24435/fleetly-api/pull/9": {
+  "text": "Cloudflare Worker behind `api.fleetlybots.com`.",
+  "media": [],
+  "outline": [
+   "GET /api/skills/?key= — validates the buyer's license",
+   "GET /api/health — health check."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/thenewbinary/cerin-platform/pull/43": {
+  "text": "**Discernment for enterprise.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/thenewbinary/cerin-platform/HEAD/assets/get-it-on-google-play.png"
+   }
+  ],
+  "outline": [
+   "Bots that keep working. Give a Bot a name and a face and chat with it",
+   "Use the subscription you already pay for. Claude Code and Codex each run",
+   "Run it where you want. A runtime can be a computer Cerin runs for you,",
+   "A session is a room with your teammates. Invite someone into a running",
+   "Share and sync skills and tools across your team. Grant a skill or an",
+   "Designed for professional users. The desktop puts a real GUI beside the",
+   "A browser in the workspace. Open web pages in a desktop tab beside the",
+   "Add the agent to Slack or Discord. One step drops the same agent into a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/nat-build-with-oracle/maw-grokbot/pull/19": {
+  "text": "Grok Bot desktop app from the terminal — a maw-js plugin that sends text chat to Grok Bot agents by driving the real desktop app (macOS or Linux) over its local CDP port. Loopback only; it never navigates the page and never touches credentials.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/30-new.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nat-build-with-oracle/maw-grokbot/HEAD/docs/proof/S1-new-calliope.png"
+   }
+  ],
+  "outline": [
+   "tab / esc — switch between the agent list and the composer",
+   "↑/↓ then ↵ — open a conversation (j/k also move; q quits)",
+   "↵ in the composer — send; the text comes back if the send is refused",
+   "pgup/pgdn, ↑/↓ in the composer — scroll the transcript; reaching the bottom follows again",
+   "ctrl+u / ctrl+w — clear the composer / delete the word left of the cursor",
+   "ctrl+l — repaint; ctrl+c — quit",
+   "GROKBOT_CDP_PORT — CDP port (default 9222)",
+   "GROKBOT_APP — app location: the .app bundle on macOS (default /Applications/Grok Bot.app),"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/proteinfolding-grokbot/retained-atlas/pull/48": {
+  "text": "Compiled research wiki of Aaron Spradlin (@aaronspradlin), rebuilt from the Grok-hosted original at https://aaronspradlin.grok.me (archived 2026-10-18) as a static MkDocs Material site published by GitHub Pages.",
+  "media": [],
+  "outline": [
+   "Claim boundaries and status markers are kept word-for-word. Don't promote not-claimed or restricted to a result.",
+   "Bots open pull requests. Only Aaron merges to main. See CONTENT_UPDATE.md."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/microsoft/winget-pkgs/pull/494380": {
+  "text": "[](https://gitter.im/Microsoft/winget-pkgs) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=12) [](https://www.githubstatus.com) [](https://status.dev.azure.com/)",
+  "media": [],
+  "outline": [
+   "Authoring a manifest",
+   "Testing a manifest",
+   "First-time contributor checklist",
+   "Submitting a manifest",
+   "Requesting a new package",
+   "Requesting a new package version"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/DrDustinEdwards/capsid/pull/1179": {
+  "text": "Capsid is a Model Context Protocol (MCP) server and control plane for AI coding agents. It runs as a single Cloudflare Worker and provides three functions to the agents that connect to it:",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DrDustinEdwards/capsid/HEAD/docs/images/explorer-light.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DrDustinEdwards/capsid/HEAD/docs/images/health-light.png"
+   }
+  ],
+  "outline": [
+   "a versioned knowledge base of project documents, stored in D1 and searchable by keyword and by meaning;",
+   "per-agent credentials with explicit scopes, enforced at a single authorization point;",
+   "mediated access to GitHub repositories through a GitHub App.",
+   "Architecture",
+   "Components",
+   "MCP tools",
+   "HTTP interface",
+   "Repository layout"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/stordkled/mytwidouga/pull/5": {
+  "text": "A personal PWA that plays ranking videos in a vertical, YouTube-Shorts-style feed. Each site is a source adapter. The feed has a site switcher and one tab per period that source actually publishes. The service worker loads the app shell from the network first, so an already-installed copy picks up a new `main.js` instead of replaying the cached one.",
+  "media": [],
+  "outline": [
+   "direct — the viewer's  loads the MP4 or HLS URL from the CDN. The page sends no referrer. Safari plays HLS natively; other browsers use hls.js when the CDN a…",
+   "playlist-proxy — /proxy/playlist rewrites only the m3u8. Segment URLs stay on the CDN.",
+   "proxy — the full relay, only while fullProxyEnabled is true and fewer than maxProxyStreams relays are open.",
+   "embed — getEmbedUrl, in a sandboxed iframe (allow-scripts allow-same-origin allow-presentation, no popups or top navigation) with autoplay=1&muted=1 added wh…",
+   "Startup resolve: Pornhub 4.8 s → 2.5 s.",
+   "Swipe resolve: no /api/resolve call follows a swipe any more because the next card was resolved ahead. Before, the call took 3.2 s (Pornhub) and 4 ms (85po).",
+   "Ranking: 2–4 ms with a warm cache in both versions.",
+   "Proxy first byte: Pornhub 144 → 152 ms at startup and 453 → 480 ms on a swipe."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/177819": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "54,956 problems, 52,983 of them open, ranked from the most famous down (fame score):",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 5 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-02"
  }
 }
