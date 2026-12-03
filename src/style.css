@@ -439,6 +439,15 @@ ul.steps{gap:10px}
 .related{margin:48px 0 0}
 .related h2{font-size:24px;margin:0 0 16px}
 .cases.rel{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+/* 2026-12-02: similar cases at the bottom of each case page.
+   Structure from UI Hub gold/unflagged The Component Gallery (kicker + H2 + lead + outlined cards, hairline rule).
+   Tokens stay on the site system; the new kicker is --muted, not --accent, so this block does not add more blue.
+   See DESIGN_NOTES-related-1202.md. */
+#similar-cases{margin:56px 0 0;padding-top:28px;border-top:1px solid var(--line)}
+#similar-cases .rel-kicker{margin:0 0 6px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
+#similar-cases h2{font-size:24px;margin:0 0 8px}
+#similar-cases .rel-lead{margin:0 0 20px;font-size:14px;line-height:1.55;color:var(--muted);max-width:62ch}
+#similar-cases .case-card,#similar-cases .case-card a{cursor:pointer}
 /* one next-related case after the subscribe band; the 6-card .related grid is unchanged */
 /* 2026-11-14: make the block easier to see, using the same surface/line/radius tokens as case cards (UI Hub resource-library card chrome). */
 #next-rel{max-width:1200px;margin:32px auto 0;padding:28px 24px;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--hi)}
