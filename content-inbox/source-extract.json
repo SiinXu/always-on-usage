@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-03"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-03"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-03"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-02"
+  "fetched_at": "2026-12-03"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -12145,5 +12145,323 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-02"
+ },
+ "https://github.com/PanamaDonne/radio-days/pull/32": {
+  "text": "Radio Days is a voice agent. An ESP32-S3 talks to a local home server. The spec is SPEC.md (v2.1). v1 is English.",
+  "media": [],
+  "outline": [
+   "npm run typecheck",
+   "npm run lint",
+   "npm run test",
+   "npm run check runs all three",
+   "npm run sync-skills fetches skills from ~/Desktop/skills"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/Shenick7/ai-starter-kit/issues/15": {
+  "text": "Beginner-friendly AI tools sorted by task, with \"what it is / how to start in 5 minutes / is the free plan enough\" pages, short Learn guides, a weekly newsletter, tool comparison pages, and three sponsor slots: Featured $29/month (about ₹2,700), site-wide bar $15/month (about ₹1,400), newsletter $9/month (about ₹850).",
+  "media": [],
+  "outline": [
+   "/ task buttons + top beginner picks + newsletter signup",
+   "/category/[slug], /tools/[slug], /search?q= (zero-result searches are logged)",
+   "/compare, /compare/[slug] (side-by-side tool comparisons; add one in lib/compare.ts)",
+   "/learn, /learn/[slug]",
+   "/submit → submissions table (admin review queue)",
+   "/sponsor live stats from DB + inquiry form → sponsor_inquiries",
+   "/contact message form → messages, emailed to the owner via Resend",
+   "/go/[slug] logged redirect for every outbound tool/sponsor link"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/rupret007/StoryBoard/pull/164": {
+  "text": "[](https://github.com/rupret007/StoryBoard/actions/workflows/quality.yml)",
+  "media": [],
+  "outline": [
+   "Manager OS: guided intake, 90-day plan, goals, decisions, evidence-grounded",
+   "Booking: CRM, one-market prospecting, pipeline, pitch campaigns, tracked",
+   "Band operations: events/availability, show readiness and phone day-of,",
+   "Social (Phase 1): drop media plus a note, draft per-platform captions in",
+   "Approvals: human decide → explicit execute → append-only reconciliation.",
+   "Team and auth: Google operator sign-in (optional local Dev login),",
+   "Two-band pilot (engineering candidate, not activated): owners can create",
+   "pnpm workspace monorepo (Node 22.22.x, pnpm 10.x)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/hatai/Pelway/pull/1008": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/hatai/Pelway/issues/1005": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/CorentinLumineau/blackhole/issues/1772": {
+  "text": "Blackhole takes an open issue backlog and drives it to zero, autonomously — one PR per issue, reviewed, merged, looped — without running the same rigid pipeline on every issue regardless of what it actually needs.",
+  "media": [],
+  "outline": [
+   "Adaptive, not fixed. The router decides per-issue whether a design step, an investigation,",
+   "Parallel workers. Non-overlapping issues run concurrently in isolated git worktrees.",
+   "TDD enforced for the default execution mode; refactor and docs-only issues get their own",
+   "Plan-conformance gates. Workers are blocked from editing outside their declared Touch-Paths",
+   "PR hygiene. Every PR carries Closes #N, is audited for AI-slop and security findings, and"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/CorentinLumineau/blackhole/issues/1752": {
+  "text": "Blackhole takes an open issue backlog and drives it to zero, autonomously — one PR per issue, reviewed, merged, looped — without running the same rigid pipeline on every issue regardless of what it actually needs.",
+  "media": [],
+  "outline": [
+   "Adaptive, not fixed. The router decides per-issue whether a design step, an investigation,",
+   "Parallel workers. Non-overlapping issues run concurrently in isolated git worktrees.",
+   "TDD enforced for the default execution mode; refactor and docs-only issues get their own",
+   "Plan-conformance gates. Workers are blocked from editing outside their declared Touch-Paths",
+   "PR hygiene. Every PR carries Closes #N, is audited for AI-slop and security findings, and"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/ShaftHQ/chaosengine-harness/issues/521": {
+  "text": "A portable, provider-neutral working contract so coding agents research, plan, implement, verify, review, and learn the same way.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/Johan2418/Juego-Uleam/pull/4": {
+  "text": "Juego top-down en **Godot 4.6** (GDScript) ambientado en la Universidad Laica Eloy Alfaro de Manabí: creas a tu universitario, eliges clase (Guerrero, Mago o Chain) y te enfrentas a los 8 bosses de las facultades desde el **Salón de las Facultades**.",
+  "media": [],
+  "outline": [
+   "Abre la carpeta con Godot 4.6 (*Import* → project.godot) y pulsa F5.",
+   "Crea tu personaje → campus → puerta grande SALÓN DE LAS FACULTADES → acércate a una estatua y pulsa E.",
+   "scripts/ — lógica (combate en scripts/combat/, un archivo por boss + sus efectos _fx)",
+   "scenes/ — escenas (main.tscn campus, combat/boss_hall.tscn salón, combat/boss_test.tscn arena)",
+   "assets/ — sprites, arenas y música (la música se genera con tools/boss_music.py y afines)",
+   "tools/ — scripts de Python para cortar hojas de sprites y generar música",
+   "personajes_seleccionables/, referencias_animacion/ — material de origen y prompts de arte",
+   "Abre Godot 4.6 y elige Import / Open sobre esta carpeta (prototipo)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/cc0zh/mini-grokbot/pull/12": {
+  "text": "A private workspace where two fixed roles turn team notes into a single briefing, keeping confirmed progress separate from open questions.",
+  "media": [],
+  "outline": [
+   "Run pnpm install --frozen-lockfile and pnpm build.",
+   "Copy .env.example to .env and set ACCESS_TOKEN to a high-entropy token. The default AI_MODE=mock uses offline model replies through the real service. For liv…",
+   "Run pnpm start, open http://127.0.0.1:3000 (or the configured PORT), and enter the same access token. Hono serves the workbench and API from that origin; the…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/CaptainPhantasy/FloydBot/pull/12": {
+  "text": "A personal assistant that runs on your Mac and can be used from your iPhone over Tailscale. Bring your own model connection and choose your coding platform. Chats and files stay under your control; requests to a cloud model still go to that model's provider.",
+  "media": [],
+  "outline": [
+   "Open Models & costs and add an OpenAI-compatible, Anthropic-compatible or Ollama connection. Supply its API address and key. FloydBot imports its model catal…",
+   "Choose a coding platform: built-in agent, Codex, Claude Code or a custom command. External coding programs use their own installed settings and account. Thei…",
+   "Set a working directory. Files & drives can browse other directories and mounted drives as well.",
+   "In My bots, choose each bot’s provider and model, or explicitly use your default. Start a conversation, or use Coding platform mode to run your selected prog…",
+   "Header: the bot's name and the model this conversation uses. Tap the model to switch to any saved model for just this conversation, or back to the bot's own.…",
+   "Replies: stream in behind a typing bubble, and Send becomes Stop while they do. Code is syntax colored with a Copy button, unified diffs show as a diff with …",
+   "Versions: Retry and Edit never overwrite. The earlier turn is kept, and arrows on your message flip between versions, like branches. Fork copies the conversa…",
+   "Reply actions: Copy, Retry, Fork, Share (copy as Markdown, or save as a self-contained web page; nothing is published), and thumbs up or down, saved with the…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/cgray787/GrayYachts.com/pull/108": {
+  "text": "This is a Next.js project bootstrapped with `create-next-app`.",
+  "media": [],
+  "outline": [
+   "Next.js Documentation - learn about Next.js features and API.",
+   "Learn Next.js - an interactive Next.js tutorial."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/donggrri/dmuxai/pull/445": {
+  "text": "One terminal. Multiple AI coding agents.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/donggrri/dmuxai/HEAD/docs/images/tui.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/donggrri/dmuxai/HEAD/docs/images/web-dashboard.png"
+   }
+  ],
+  "outline": [
+   "The printed line can remain in terminal scrollback, tmux or screen logs,",
+   "When a token is present, opening the URL in a browser can store it in",
+   "Redact ?token=… before sharing logs, screenshots, or bug reports.",
+   "Save: /remember  in the TUI (project note), or",
+   "Approve: agents can only *propose* notes. Review them with /memory,",
+   "MCP: dmuxai mcp-memory is a stdio MCP server with memory_search,",
+   "Displaying the configured MCP server list (GET /api/mcp/servers).",
+   "Importing Jira issues or Confluence pages into to-dos (POST /api/import) when configured with kind = \"jira\" or kind = \"confluence\"."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/33": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/tailerchimchar/ai-video-editor/pull/40": {
+  "text": "Local-first AI video editor that turns gameplay recordings (League of Legends, Valorant, Twitch VODs) into ranked highlight reels — without uploading source footage anywhere.",
+  "media": [],
+  "outline": [
+   "Local-first. Source video never leaves your machine. The only",
+   "Candidate-first architecture. Hundreds of cheap deterministic",
+   "Per-event clip windows. A kill milks the celebration; a teamfight",
+   "Narrative compile mode. Three sections (intro / main / outro) in",
+   "Editor that's a thin shortcut over the API. Every webapp action",
+   "User-edit feedback loop. Every extend / remove / revert is logged"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/lhx692135353/PI-BOT/issues/121": {
+  "text": "一个可以自托管的个人 Bot 平台：每个 Bot 有独立的人设、角色形象、长期记忆和连续时间线。Mac 或 Linux 为 Bot 提供工作电脑，Android 与 iOS（iPhone / iPad）用于随时聊天、查看结果与处理审批。",
+  "media": [],
+  "outline": [
+   "多 Bot 与长期记忆：为不同任务设置人设、模型和角色形象，沿同一条时间线持续协作。",
+   "Mac / Linux 工作电脑：在 ~/pi-bot// 中读写文件、执行命令；访问资料库外路径需要审批。",
+   "手机协作：聊天、查看任务进展、批准请求，按文件来源浏览各机器的资料库。",
+   "图片聊天：Mac、Linux、Android 和 iOS 可上传、预览和发送图片，也可只发图片；支持 JPEG、PNG、WebP、GIF，单条消息最多 10 件附件（图片和文件合计），单张原图不超过 20 MB、图片原图合计不超过 32 MB。图片理解需要配置支持视觉输入的模型。",
+   "后台任务与目标：对话过程中安排后台任务；每个智能体可以有自己的目标，由云端定期调度可用机器对照现状并推进，有新进展才发到聊天里。",
+   "A2UI 交互工具：在对话里展示表单、计算器、图表和表格，提交后继续任务。",
+   "服务端统一配置模型：管理员配置支持 Responses API 的模型和 API Key；客户端经服务端代理调用。",
+   "可选扩展：服务端配置 Tavily 或启用模型原生搜索后提供联网搜索；可接入 Langfuse 记录云端追踪；ESP32 桌面屏可跟随 Bot 显示表情。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/cgray787/GrayYachts.com/pull/107": {
+  "text": "This is a Next.js project bootstrapped with `create-next-app`.",
+  "media": [],
+  "outline": [
+   "Next.js Documentation - learn about Next.js features and API.",
+   "Learn Next.js - an interactive Next.js tutorial."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/cc0zh/mini-grokbot/pull/13": {
+  "text": "A private workspace where two fixed roles turn team notes into a single briefing, keeping confirmed progress separate from open questions.",
+  "media": [],
+  "outline": [
+   "Run pnpm install --frozen-lockfile and pnpm build.",
+   "Copy .env.example to .env and set ACCESS_TOKEN to a high-entropy token. The default AI_MODE=mock uses offline model replies through the real service. For liv…",
+   "Run pnpm start, open http://127.0.0.1:3000 (or the configured PORT), and enter the same access token. Hono serves the workbench and API from that origin; the…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/rxshah/grokbot-icon": {
+  "text": "Grokbot icon is the skill a Grok Bot loads when it turns a photo or a persona into a tiny Grokbot-style avatar. The result is a round glossy head with tall capsule eyes that keeps hair, colors, and a signature look.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/rxshah/grokbot-icon/HEAD/assets/icon.png"
+   }
+  ],
+  "outline": [
+   "Install this plugin from the repo's marketplace listing. The add link goes here once Cursor lists it.",
+   "Copy skills/grokbot-icon into the agent's skills folder. Keep style.jpg next to SKILL.md."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/GrabbyGrabby/GrabBots": {
+  "text": "**Local-first AI agent squad platform** — run a focused team of autonomous bots (**Zeus**, **Kraken**, **Knull**, **Xerxes**) directly on your machine with isolated workspaces, tool execution, BYO AI providers, and cross-platform web, desktop, and Android support.",
+  "media": [],
+  "outline": [
+   "Autonomous Squad Architecture: Specialized agents (Zeus, Kraken, Knull, Xerxes) with persistent thread memory, shared context, routines, and group collaborat…",
+   "Interactive Open Bot Avatars: Vector SVG avatars powered by open-bot-avatar with real-time cursor tracking and live state feedback (bunny, egg, cat, controll…",
+   "Bring Your Own AI: Connect existing subscriptions or API keys (Claude, ChatGPT/Codex, Gemini, Grok, OpenRouter, Ollama, and local OpenAI-compatible endpoints).",
+   "Sandboxed Execution: Built-in workspace isolation, CUA desktop/browser control, and human-in-the-loop approval gates.",
+   "Cross-Platform: Web app, Windows (.exe), Linux (.deb / .AppImage), and Capacitor-packaged Android APK.",
+   "Web UI: http://127.0.0.1:5199/",
+   "Download Page: http://127.0.0.1:5199/download",
+   "Pairing / Login: http://127.0.0.1:5199/pair"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/im45145v/Yapi/pull/1": {
+  "text": "An ADHD/neurodivergent-friendly task manager for macOS. Built with Swift and SwiftUI, prioritizing a calm, non-intimidating UI over feature count.",
+  "media": [],
+  "outline": [
+   "Time made visible: Visual timers, now lines, and clear time-until displays",
+   "Zero-friction capture: Global hotkey → speak or type → done. No fields required.",
+   "No guilt, no shame: No streaks, no red \"overdue\" indicators, no \"you missed X\" counters",
+   "Coming back is progress: After a gap, see only your top 3 tasks with positive framing",
+   "Gentle day timeline: One vertical day view, not an overwhelming calendar grid",
+   "Companion pet that never decays: Reacts to hard work, never punishes absence",
+   "Local-only insights: Optional usage tracking that stays on your Mac, with curious observations instead of shame",
+   "Dumb journal: Voice/text notes with timestamps, no metrics"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
+ },
+ "https://github.com/heelago/Advolog/pull/6": {
+  "text": "Advolog עוזרת למטופלים ולמלווים להגיע לרופא עם עמוד אחד מסודר: מה קרה, מה נוסה, ואילו שאלות חשוב לשאול. היא חבילה, לא אתר ולא מעטפת: שום דבר לא עובר דרכנו, ואותה חבילה נפתחת איפה שכבר יש הרשאות. בכל דרך שפותחים אותה, העוזרת מכוונת אל ההקמה הכי מתאימה שיש. היא רצה בתוך Claude, ChatGPT או העוזר האישי שכבר יש לכם, בלי חשבון ובלי שרת. לא מאבחנת, לא ממליצה על טיפול, לא שירות חירום.",
+  "media": [],
+  "outline": [
+   "בודקים אימון, זיכרון, גישה לאינטרנט ויצירת קבצים.",
+   "מדביקים את הבלוק העברי ב־package/prompts/setup-from-repo.md. העוזרת קוראת את README, מסבירה, אומרת מה יש בחשבון, ושואלת כן אחד. רק כן הזה מוריד את החבילה הצי…",
+   "שאלות, לעולם לא עצות: שום אבחנה, שום המלצה טיפולית, שום מינון.",
+   "רובדי ראיות מסומנים תמיד, לעולם לא מעורבבים: מקורות רשמיים · פרסומים מדעיים · דיווחי מטופלים.",
+   "שום ציטוט מומצא. מקור שאי אפשר לאמת מושמט, בקול.",
+   "ברגעי מצוקה: משאבים אמיתיים (101 · ער\"ן 1201 · סה\"ר), בלי שיטות, בלי בהלה.",
+   "המשתמש/ת בשליטה, והכלי לעולם לא שולח דבר.",
+   "כל־זכות: מאגר המידע החינמי על זכויות תושבי ישראל והדרך למימושן. העמודים שלו הם המקור לשכבה הישראלית של Advolog, למשל תרופות שאינן בסל וביטוח בריאות פרטי."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-03"
  }
 }
