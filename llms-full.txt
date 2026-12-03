@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3193 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3218 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-02T23:45:29.160Z
+- Last updated: 2026-12-03T07:46:13.052Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,85 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### Từ Chatbot thụ động sang Event-Driven AI Agent: Phân tích kiến trúc vận hành của
+- URL: https://usage.incidental.site/cases/devto-5171415.html
+- Type: field-case · Product: openai-dots · Author: tintucai · Source: https://dev.to/tintucai/tu-chatbot-thu-dong-sang-event-driven-ai-agent-phan-tich-kien-truc-van-hanh-cua-chatgpt-dots-6pc · Date: 2026-12-03
+- Summary: Từ Chatbot thụ động sang Event-Driven AI Agent: Phân tích kiến trúc vận hành của ChatGPT Dots Với lập trình viên xây dựng ứng dụng AI, ranh giới giữa một LLM wrapper truyền thống và một AI... openai chatgptplus chatgptdots agents
+
+### ChatGPT Expands Dots Worldwide and Redesigns Its Mobile App for Faster Access
+- URL: https://usage.incidental.site/cases/devto-5170841.html
+- Type: field-case · Product: openai-dots · Author: alifar · Source: https://dev.to/alifar/chatgpt-expands-dots-worldwide-and-redesigns-its-mobile-app-for-faster-access-3g47 · Date: 2026-12-03
+- Summary: ChatGPT Expands Dots Worldwide and Redesigns Its Mobile App for Faster Access OpenAI has expanded Dots across ChatGPT's paid and business offerings worldwide, explicitly including... ai automation tools openai
+
+### ChatGPT Dots Is Now on Plus: A 10-Minute Safe Setup Before You Let It Sign In or
+- URL: https://usage.incidental.site/cases/medium-medium-com-dinhchi110782-chatgpt-dots-is-now-on-plus-a-10-mi.html
+- Type: guide · Product: openai-dots · Author: Dinhchi · Source: https://medium.com/@dinhchi110782/chatgpt-dots-is-now-on-plus-a-10-minute-safe-setup-before-you-let-it-sign-in-or-buy-anything-06cfc82b3a8d · Date: 2026-12-03
+- Summary: ChatGPT Dots Is Now on Plus: A 10-Minute Safe Setup Before You Let It Sign In or Buy Anything
+
+### Remove the review action that summons Vera
+- URL: https://usage.incidental.site/cases/gh-github-com-panamadonne-radio-days-pull-32.html
+- Type: field-case · Product: grok-bot · Author: PanamaDonne · Source: https://github.com/PanamaDonne/radio-days/pull/32 · Date: 2026-12-03
+- Summary: Remove the review action that summons Vera <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changed The review GitHub Action is removed. Vera is a Grok bot and reviews a pull request on her own, so the workflow that posted an `@cursor` request on each new head is not needed.
+
+### feat: Ask Grok Bot escalations (signed webhook, HMAC callback, approvals only)
+- URL: https://usage.incidental.site/cases/gh-github-com-rupret007-storyboard-pull-164.html
+- Type: field-case · Product: grok-bot · Author: rupret007 · Source: https://github.com/rupret007/StoryBoard/pull/164 · Date: 2026-12-03
+- Summary: feat: Ask Grok Bot escalations (signed webhook, HMAC callback, approvals only) ## What "Ask Grok Bot" escalation from StoryBoard to Grok Bot for work the app can't do itself (call a venue, help negotiate, research). - **Button** on a booking reply (inbox), a booking (pipeline card) and a venue (venue pack).
+
+### github.com
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-pull-1008.html
+- Type: guide · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/pull/1008 · Date: 2026-12-03
+
+### fix: CI ChaosEngine git identity turns unit-test gates into authorship blocks
+- URL: https://usage.incidental.site/cases/gh-github-com-shafthq-chaosengine-harness-issues-521.html
+- Type: field-case · Product: grok-bot · Author: MohabMohie · Source: https://github.com/ShaftHQ/chaosengine-harness/issues/521 · Date: 2026-12-03
+- Summary: fix: CI ChaosEngine git identity turns unit-test gates into authorship blocks <!-- chaos-engine:agentic --> Parent / related / duplicates checked: PR 513 mocked one reflection test. No open issue for the CI git identity leaking into later mutation tests.
+
+### Boss 1 de Historia: MEMORY LEAK + ayudas de Sudo
+- URL: https://usage.incidental.site/cases/gh-github-com-johan2418-juego-uleam-pull-4.html
+- Type: field-case · Product: grok-bot · Author: Johan2418 · Source: https://github.com/Johan2418/Juego-Uleam/pull/4 · Date: 2026-12-03
+- Summary: Boss 1 de Historia: MEMORY LEAK + ayudas de Sudo Primer jefe del modo Historia: **MEMORY LEAK**, metal líquido gris que copia ataques. Se pelea en el laboratorio de cómputo de la FCVT.
+
+### When I was a kid, I was like, "Oh, my God.
+- URL: https://usage.incidental.site/cases/gh-github-com-cc0zh-mini-grokbot-pull-12.html
+- Type: field-case · Product: grok-bot · Author: cc0zh · Source: https://github.com/cc0zh/mini-grokbot/pull/12 · Date: 2026-12-03
+- Summary: Feat: copy of `.env.example ' to `.env ' , set high entropy `ACCESS TOKEN ' → `pnpm start ' . Open `http://127.0.0.1:3000 ' (available `PORT ' ) and enter the same Bearer voucher; the correct certificate is saved locally in the browser. `DB PATH ' Default `./mini-gokbot.sqlite ' should be placed outside the front source code and static asset catalogue. Default `AI MODE=mock ' to use real services and offline Pi models; live with additional `AI MODE=live ' and `ANTHROPIC API KEY '. - Hono hosts `/ `, constructs assets with API. Reused
+
+### Schedules keep their time, skip weekends, retry when busy; Ollama models can thi
+- URL: https://usage.incidental.site/cases/gh-github-com-captainphantasy-floydbot-pull-12.html
+- Type: field-case · Product: grok-bot · Author: CaptainPhantasy · Source: https://github.com/CaptainPhantasy/FloydBot/pull/12 · Date: 2026-12-03
+- Summary: Schedules keep their time, skip weekends, retry when busy; Ollama models can think Before: FloydBot schedules only knew "every N minutes from when it last fired". A 7:00 daily brief drifted later each day, weekday routines also ran on Saturday and Sunday, and if the bot was still busy at start time the run was pushed back a whole period, so a daily brief silently skipped a day.
+
+### feat(run): requester and request-note tags on runs (SPEC-grokbot-panel PR 1)
+- URL: https://usage.incidental.site/cases/gh-github-com-donggrri-dmuxai-pull-445.html
+- Type: field-case · Product: grok-bot · Author: donggrri · Source: https://github.com/donggrri/dmuxai/pull/445 · Date: 2026-12-03
+- Summary: feat(run): requester and request-note tags on runs (SPEC-grokbot-panel PR 1) ## Summary PR 1 of [SPEC-grokbot-panel](docs/specs/SPEC-grokbot-panel.md): label a headless run with who asked for it and why, so an external orchestrator (Grok Bot first) can later show those runs in a Grokbot dashboard panel. No MCP changes (VISION hold).
+
+### [rationale] 에이전트 흔적 2026-12-03
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-33.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/33 · Date: 2026-12-03
+- Summary: [rationale] 에이전트 흔적 2026-12-03 # 에이전트 흔적 20261203-00 (KST 2026-12-03T00:56:59+09:00) - git `codex/owned-runtime-browser-restart`@2bc8169e: 커밋 1h=0 / 24h=7, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 41 (1h 0, 24h 0), 이유 누락 전체=4.9% / 24h=None% - Devin run 24h=12 (1h 12, 실행중 3), 실패 1 (timeout 0 = 종료분의 0.0%), OK율 88.9%, 평균 19.8분, verdict {'DONE': 8, 'DEFERRED_COOLDOWN'
+
+### docs: spec every-stage-travels + owner rule
+- URL: https://usage.incidental.site/cases/gh-github-com-tailerchimchar-ai-video-editor-pull-40.html
+- Type: field-case · Product: grok-bot · Author: tailerchimchar · Source: https://github.com/tailerchimchar/ai-video-editor/pull/40 · Date: 2026-12-03
+- Summary: docs: spec every-stage-travels + owner rule ## Summary - New spec `docs/specs/spec-every-stage-travels.md`: Supabase `videos` bucket keyed `<stem>/<stage>/`, stage ledger in the data repo, auto-publish from `story-join` / narration export / `story-polish`, `video-push` / `video-pull`, `assets` bucket, `narration-transcribe`, voice+game stems, `story-polish` typed ops, runner `grokbot-mirror` + sto
+
+### Functional proposal: Support Bot Group Management
+- URL: https://usage.incidental.site/cases/gh-github-com-lhx692135353-pi-bot-issues-121.html
+- Type: field-case · Product: grok-bot · Author: TYzzt · Source: https://github.com/lhx692135353/PI-BOT/issues/121 · Date: 2026-12-03
+- Summary: Functional proposal: Supporting Bot Group Management # New Functional Recommendation # hopes that PI-BOT will support Bot Group Management. This is a functional recommendation and does not mean that the capacity has been achieved. # Background and use of scenes when the number of Bots is larger, flat lists are difficult to quickly locate and manage. Users want Bot to be displayed in the sidebar under cluster headings such as `cloudlink ' , `tweet ' , `ungroup ' , and each Bot maintains a header, a name and a summary of recent news, as provided for in the GrokBot.
+
+### Feat (web): Polish Page comments and the playworkbech
+- URL: https://usage.incidental.site/cases/gh-github-com-cc0zh-mini-grokbot-pull-13.html
+- Type: field-case · Product: grok-bot · Author: cc0zh · Source: https://github.com/cc0zh/mini-grokbot/pull/13 · Date: 2026-12-03
+- Summary: feat(web): Polish Page submissions and the play workbench#T4.5 experience grinding Business changes only `src/web/** ' and add an automatic end-to-end smoke. `src/web/client.ts ' bytes remain unchanged; no contract, service, running time, CI or reliance on change. | | | | | 1.
+
+### Grok Bot folder guide and unpublished template source
+- URL: https://usage.incidental.site/cases/gh-github-com-heelago-advolog-pull-6.html
+- Type: guide · Product: grok-bot · Author: heelago · Source: https://github.com/heelago/Advolog/pull/6 · Date: 2026-12-03
+- Summary: Grok Bot folder guide and unpublished template source נוספו מדריך תיקייה והרשאות, קישורים, קובצי מקור לתבנית ותסריט בדיקה ידנית. המדריך מסביר היכן הרשומה נשמרת ומה אפשר להכין לקראת ביקור, לפי מה שבוחרים לשתף.
+
 ### I Moved My YouTube Shorts From Grok Bot to Claude Duet
 - URL: https://usage.incidental.site/cases/medium-21zerixpm-medium-com-i-moved-my-youtube-shorts-from-grok-bot.html
 - Type: field-case · Product: grok-bot · Author: Jerry PM · Source: https://21zerixpm.medium.com/i-moved-my-youtube-shorts-from-grok-bot-to-claude-duet-149da11f032a · Date: 2026-12-02
@@ -3412,6 +3491,11 @@
 - URL: https://usage.incidental.site/cases/x-godofprompt-2128127557791006740.html
 - Type: guide · Product: grok-bot · Author: godofprompt · Source: https://x.com/godofprompt/status/2128127557791006740 · Date: 2026-12-02
 - Summary: The author says Grok Bot now acts the moment something happens (a prospect replies, an invoice is paid, a teammate messages) and shares three instructions: sort replies and draft an answer under 80 words; log payments, draft a thank-you and conditionally offer a next service; triage teammate messages. Each says never send without approval.
+
+### Muse handoff: briefs and reviews from Grok Bot
+- URL: https://usage.incidental.site/cases/gh-github-com-shenick7-ai-starter-kit-issues-15.html
+- Type: field-case · Product: grok-bot · Author: Shenick7 · Source: https://github.com/Shenick7/ai-starter-kit/issues/15 · Date: 2026-12-02
+- Summary: Muse handoff: briefs and reviews from Grok Bot This issue is the handoff thread between Grok Bot and Muse, opened with Shenick Jain's approval on 2 December 2026 (IST). Comments on this issue, and review comments on open pull requests, are how Grok Bot will send briefs and decisions.
 
 ### How do you fit in for your own use?
 - URL: https://usage.incidental.site/cases/devto-5155519.html
@@ -3682,6 +3766,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-stordkled-mytwidouga-pull-5.html
 - Type: field-case · Product: grok-bot · Author: stordkled · Source: https://github.com/stordkled/mytwidouga/pull/5 · Date: 2026-12-01
 - Summary: Add 2257/DMCA pages and a contact form <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Why ExoClick approved the site and asked for a 2257 and/or DMCA policy, plus a policy that includes a workable contact form complaints can be sent to directly. ## What changed - `/legal` is an English page with an 18 U.S.C.
+
+### Yapi v2: on-device parser, compile fixes, journal playback, Patterns
+- URL: https://usage.incidental.site/cases/gh-github-com-im45145v-yapi-pull-1.html
+- Type: field-case · Product: grok-bot · Author: im45145v · Source: https://github.com/im45145v/Yapi/pull/1 · Date: 2026-12-01
+- Summary: Yapi v2: on-device parser, compile fixes, journal playback, Patterns Built on Grok Bot compute, not a Cursor cloud agent. Commit `21de99f` on top of `b2f543b`.
 
 ### Why do you always forget? Dissociate memories, Skill and working papers.
 - URL: https://usage.incidental.site/cases/devto-5147887.html
@@ -14618,6 +14707,16 @@
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
 
+### grokbot: GitHub Actions {Buildkite}} \}
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-issues-1005.html
+- Type: comparison · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/issues/1005 · Date: 2026-12-03
+- Summary: a. / /
+
+### SE-46: /sell quiz is really 6 steps + mobile last-step CTA above the recap
+- URL: https://usage.incidental.site/cases/gh-github-com-cgray787-grayyachts-com-pull-107.html
+- Type: comparison · Product: grok-bot · Author: cgray787 · Source: https://github.com/cgray787/GrayYachts.com/pull/107 · Date: 2026-12-03
+- Summary: SE-46: /sell quiz is really 6 steps + mobile last-step CTA above the recap Fixes the '6 quick questions / about 60 seconds' vs 'Question 1 of 9' mismatch by shortening the quiz to 6 real steps (brand + year/make/model combined; optional location + listing link moved to the contact card). On <=640px the last step shows Name/Email/Phone + Send My Valuation before the recap.
+
 ### feat(slides): Obsidian Keynote deck, story-led talk track, diagram-design figure
 - URL: https://usage.incidental.site/cases/gh-github-com-glaucia86-grokbot-enterprise-engineering-workshop.html
 - Type: comparison · Product: grok-bot · Author: glaucia86 · Source: https://github.com/glaucia86/grokbot-enterprise-engineering-workshop/pull/21 · Date: 2026-12-02
@@ -14797,6 +14896,11 @@
 - URL: https://usage.incidental.site/cases/x-piresgame-2125583033604706413.html
 - Type: comparison · Product: multi · Author: pires_game · Source: https://x.com/pires_game/status/2125583033604706413 · Date: 2026-11-25
 - Summary: The author compared Dots, Grok Bot and Muse for 13 days on a daily morning news-gathering task. The biggest difference was how much re-checking each needed; a note article covers the three tools' traits and how to choose.
+
+### GrabbyGrabby/GrabBots
+- URL: https://usage.incidental.site/cases/gh-github-com-grabbygrabby-grabbots.html
+- Type: comparison · Product: grok-bot · Author: GrabbyGrabby · Source: https://github.com/GrabbyGrabby/GrabBots · Date: 2026-11-25
+- Summary: GrabbyGrabby/GrabBots Free GrokBot Alternative
 
 ### A DIY stand-in while Dots isn't in the EU
 - URL: https://usage.incidental.site/cases/x-augustkrupo-2125174374957203522.html
@@ -15568,6 +15672,16 @@
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
 
+### SE-49: public-site cleanup (JBY credits, public contact email, comment scrub)
+- URL: https://usage.incidental.site/cases/gh-github-com-cgray787-grayyachts-com-pull-108.html
+- Type: quota-report · Product: grok-bot · Author: cgray787 · Source: https://github.com/cgray787/GrayYachts.com/pull/108 · Date: 2026-12-03
+- Summary: SE-49: public-site cleanup (JBY credits, public contact email, comment scrub) Live + repo audit found /, /catalog, /compare, /sell clean (200s, 0 errors, no 390px overflow, no conversion events on load). Leftovers fixed here: - newsletter image credits named Jeff Brown Yachts (52 entries) - public pages (/privacy, /yachts, campaign pages) used a personal Gmail instead of connor@grayyachts.com - jb
+
+### rxshah/grokbot-icon
+- URL: https://usage.incidental.site/cases/gh-github-com-rxshah-grokbot-icon.html
+- Type: quota-report · Product: grok-bot · Author: rxshah · Source: https://github.com/rxshah/grokbot-icon · Date: 2026-12-03
+- Summary: rxshah/grokbot-icon Turns a photo or persona into a tiny Grokbot-style avatar. Style credit: @Multi_Serio_Ai.
+
 ### Weekly Grok Bot limit gone by Wednesday? Check routines
 - URL: https://usage.incidental.site/cases/x-kulichrs-2128105723183681651.html
 - Type: quota-report · Product: grok-bot · Author: kulichRS · Source: https://x.com/kulichRS/status/2128105723183681651 · Date: 2026-12-02
@@ -15577,6 +15691,16 @@
 - URL: https://usage.incidental.site/cases/x-swingtrader-2127757573273121152.html
 - Type: quota-report · Product: grok-bot · Author: Swingtrader · Source: https://x.com/Swingtrader/status/2127757573273121152 · Date: 2026-12-01
 - Summary: The author runs 11 Grok Bots on the Ultra plan and is at 2% of the week's usage.
+
+### docs(run-context): document HostAdapter hosts (grokbot, generic) and stack_api f
+- URL: https://usage.incidental.site/cases/gh-github-com-corentinlumineau-blackhole-issues-1772.html
+- Type: quota-report · Product: grok-bot · Author: CorentinLumineau · Source: https://github.com/CorentinLumineau/blackhole/issues/1772 · Date: 2026-12-01
+- Summary: docs(run-context): document HostAdapter hosts (grokbot, generic) and stack_api field Follow-up from Phase 4 reviews of PR #1765 (#1754) and PR #1748 (#1626) (`V-DOCSYNC-01`): - Update `src/references/run-context.md` lines 3-5 and 56 to list the expanded host matrix (`claude`, `cursor`, `antigravity`, `grokbot`, `generic`) and remove the stale claim that `unknown` reads the Claude rate-limit cache
+
+### feat(plugin): HostAdapter + PlatformAdapter — any agent, any OS
+- URL: https://usage.incidental.site/cases/gh-github-com-corentinlumineau-blackhole-issues-1752.html
+- Type: quota-report · Product: grok-bot · Author: CorentinLumineau · Source: https://github.com/CorentinLumineau/blackhole/issues/1752 · Date: 2026-12-01
+- Summary: feat(plugin): HostAdapter + PlatformAdapter — any agent, any OS Owner request (2026-12-01, 15:49 Europe/Zurich): « blackhole plugin should be enoughly flexible to work perfectly with antigravity or any agent, cursor/claude whatever, and enoughly flexible for linux/windows/wsl/macos, and enoughly flexible for anythings ». Do not claim this tracking issue.
 
 ### chore(llm): log outputTokens on LLM_CACHE_TOKENS (#352)
 - URL: https://usage.incidental.site/cases/gh-github-com-garblesnarff-infinite-realms-app-pull-1838.html
