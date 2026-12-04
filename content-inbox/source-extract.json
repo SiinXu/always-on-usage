@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-03"
+  "fetched_at": "2026-12-04"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-03"
+  "fetched_at": "2026-12-04"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-03"
+  "fetched_at": "2026-12-04"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-03"
+  "fetched_at": "2026-12-04"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -12463,5 +12463,207 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-03"
+ },
+ "https://github.com/jaxxon33/hive-linux-oss/pull/3": {
+  "text": "Hive 2 for Linux desktops (first target: **Omarchy**, Arch with Hyprland), built with **Tauri 2**. It behaves like the iPhone/iPad/Mac Hive 2: the hexagon hive, project → thread navigation, Settle / Snooze / Next with the \"read to the end\" rule, replies with agent tiles, New Thread, resumable New Project, screenshots, quotas, GX10 telemetry, and Settings (server, signing identity, device pairing).",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/pranaybop/health-log/pull/111": {
+  "text": "A GLP-1 and health tracker: a native iPhone app (`ios-app/`, SwiftUI) on top of the private `log` schema in Supabase project `qnbshmenmurdaogslmrj` (`supabase/`). What the app does, how to build it and how to install it are in `ios-app/README.md`.",
+  "media": [],
+  "outline": [
+   "checkin_upsert — upsert today’s (or day) check-in for this user; merges provided fields so a 3-tap does not wipe a deep check-in",
+   "earn_it — { earned: true|false, day? }",
+   "weigh_in — insert { weight_lb, measured_at?, notes? }",
+   "dose_log — insert { compound, dose_mg, units?, site?, skipped?, taken_at?, notes? }; updates protocol.next_site after a real shot",
+   "dose_update — change one of this user's doses: { id, compound, dose_mg, units?, site?, skipped?, taken_at?, notes? }; not_found for an id that is not theirs",
+   "dose_delete — remove one of this user's doses by { id }; not_found for an id that is not theirs",
+   "side_effect_upsert — upsert { effect, severity, recorded_on?, notes? } on (user_id, recorded_on, effect)",
+   "measurement — insert { metric, value, unit?, measured_at?, notes? }"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/MisterE123/spark-tour-studio/issues/33": {
+  "text": "Windows authoring application with a shared Radix / Three.js web viewer. Scenes can use streamed SOGS or a single SOG file. Existing RAD projects open in Studio so authors can replace their scene assets with SOGS. Previously exported tours keep their bundled viewer. See the Radix guide for conversion options and format compatibility.",
+  "media": [],
+  "outline": [
+   "File → New project: choose an empty project directory, or File → Open project to reopen a project/export. Save, Preview and Export remain one-click actions.",
+   "Choose New scene at the foot of the tour browser, or Add → New scene…, and pick what the scene is made from: A .sog file on this computer for a compact scene…",
+   "Adjust scene orientation/scale under Splat transform. Tour coordinates use meters and Y-up. Set names, thumbnails, allowed modes and entry views. Scene → Bac…",
+   "Drag to look, use Free fly with WASD/arrows and Space/E up or Shift/Q down to position the camera, then Add → Capture viewpoint. Select Views in the tour bro…",
+   "Set the scene transform, then use Tools → Set up collision to build collision for Walk and Free fly. See collision generation for the area, detail and walkin…",
+   "Use Place bubble or Add → Information bubble, then choose Content as its bubble type. The bubble label also supplies its popup title. Edit formatted text, he…",
+   "Scene and View link bubbles derive their labels automatically from their destinations (for example, “Go to Scene: North” and “Go to View: Start”). Refine pos…",
+   "Preview, validate under Tools → Validate project, save, then export to an empty folder outside the project."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/getpaseo/plugins/issues/4374": {
+  "text": "The reviewed plugin registry behind paseo.sh/plugins. Each record pins an npm artifact or a Git commit. Merge approves that exact artifact.",
+  "media": [],
+  "outline": [
+   "Open the submission form and use your plugin's name as the issue title.",
+   "In Source, paste its GitHub repository or folder URL, npm package page or",
+   "The bot opens a review PR containing your submission. Git tags and commits",
+   "The reviewer inspects the artifact under REVIEW.md, completes the",
+   "What it is and does in plain terms, in one or two short paragraphs.",
+   "How it works, only when that is not obvious.",
+   "Setup, when needed: settings, accounts, tokens, providers, tools, or other",
+   "Capabilities and settings worth explaining, what each option does, what it"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/getpaseo/plugins/pull/4375": {
+  "text": "The reviewed plugin registry behind paseo.sh/plugins. Each record pins an npm artifact or a Git commit. Merge approves that exact artifact.",
+  "media": [],
+  "outline": [
+   "Open the submission form and use your plugin's name as the issue title.",
+   "In Source, paste its GitHub repository or folder URL, npm package page or",
+   "The bot opens a review PR containing your submission. Git tags and commits",
+   "The reviewer inspects the artifact under REVIEW.md, completes the",
+   "What it is and does in plain terms, in one or two short paragraphs.",
+   "How it works, only when that is not obvious.",
+   "Setup, when needed: settings, accounts, tokens, providers, tools, or other",
+   "Capabilities and settings worth explaining, what each option does, what it"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/cc0zh/mini-grokbot/pull/24": {
+  "text": "A private workspace for your own Bots and groups. Each group has a conversation and its own briefing Page. Start with the built-in 简报团队 (Briefing Team), or create Bots and explicitly `@` the ones you want to run in order.",
+  "media": [],
+  "outline": [
+   "Run pnpm install --frozen-lockfile.",
+   "Run pnpm build.",
+   "Copy .env.example to .env and set ACCESS_TOKEN to a high-entropy token.",
+   "Run pnpm start, open http://127.0.0.1:3000 (or your configured PORT), and enter that token."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/ypspy/quality-updates/pull/239": {
+  "text": "회계·감사 분야 규제 모니터링을 위한 정적 문서 사이트입니다. 금융위원회·금융감독원·회계기준원 등 주요 기관의 보도자료, 제도 개정, 감리 결과를 시기별로 정리하여 제공합니다.",
+  "media": [],
+  "outline": [
+   "규제 업데이트: 분기별 보도자료·제도 변경 정리 (2022년~현재)",
+   "품질관리감리: 금융감독원 회계법인 품질관리감리 관련 문서 요약",
+   "한국어: 검색·탐색·테마(라이트/다크)",
+   "질의회신 아카이브: 원문은 사이트에 게시하지 않는다",
+   "Python: 3.11–3.12 (CI는 3.11)",
+   "Node.js (선택): dev, build:strict, test",
+   "플랫폼: Render",
+   "동작: main 브랜치 푸시 시 자동 빌드·배포"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/34": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/ThangLe9804/ShinyMangaApp/issues/6": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/cargopete/dino-code/issues/351": {
+  "text": "Dino Code is an open-source terminal coding agent written in Rust and designed for Rust work. By default it runs Kimi K3.1 Pro on Moonshot's API, which beat Qwen3.7-Max on the 2026-10-30 run of the whole corpus, 95 to 90 with no overlap (`evals/MODEL-CHOICE.md`). It is built to work with open-weight models too, such as Qwen3.8 27B, whose Apache-2.0 weights you serve yourself, on your own GPU or one rented by the hour. Hosted Claude models are kept as the baseline the others are measured against. The catalogue is deliberately bounded, rather than assuming that every model behaves like one API wearing a false moustache.",
+  "media": [],
+  "outline": [
+   "Three native transports. OpenAI Responses, Anthropic Messages and Qwen",
+   "Seventeen tools. read returns bounded, numbered, fingerprinted ranges.",
+   "Approval enforced below the model. Every call is classified read-only,",
+   "A line-based session. Not an alternate-screen interface, deliberately: the",
+   "A status line of your own. status_line = [\"sh\", \"-c\", \"...\"] in the",
+   "Resumable sessions. dino --resume continues the most recent conversation",
+   "Checkpoints and /rewind. In a git work tree, an interactive session",
+   "A context budget. A session used to grow until the provider refused the"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/cargopete/dino-code/issues/350": {
+  "text": "Dino Code is an open-source terminal coding agent written in Rust and designed for Rust work. By default it runs Kimi K3.1 Pro on Moonshot's API, which beat Qwen3.7-Max on the 2026-10-30 run of the whole corpus, 95 to 90 with no overlap (`evals/MODEL-CHOICE.md`). It is built to work with open-weight models too, such as Qwen3.8 27B, whose Apache-2.0 weights you serve yourself, on your own GPU or one rented by the hour. Hosted Claude models are kept as the baseline the others are measured against. The catalogue is deliberately bounded, rather than assuming that every model behaves like one API wearing a false moustache.",
+  "media": [],
+  "outline": [
+   "Three native transports. OpenAI Responses, Anthropic Messages and Qwen",
+   "Seventeen tools. read returns bounded, numbered, fingerprinted ranges.",
+   "Approval enforced below the model. Every call is classified read-only,",
+   "A line-based session. Not an alternate-screen interface, deliberately: the",
+   "A status line of your own. status_line = [\"sh\", \"-c\", \"...\"] in the",
+   "Resumable sessions. dino --resume continues the most recent conversation",
+   "Checkpoints and /rewind. In a git work tree, an interactive session",
+   "A context budget. A session used to grow until the provider refused the"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/Guillaume-Dx/poc-timon-public/issues/3": {
+  "text": "Timon",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Guillaume-Dx/poc-timon-public/HEAD/github/assets/banner.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Guillaume-Dx/poc-timon-public/HEAD/github/assets/screen-cockpit.jpg"
+   }
+  ],
+  "outline": [
+   "🧠 Memory that reaches the agent: a rule learned once is injected into the next mission",
+   "🔁 Missions that survive: every turn and tool call is kept, a dead mission is resumed",
+   "🪂 Quota fallbacks: when one subscription runs dry, the work moves to the next backend",
+   "🌐 A built-in browser: isolated per mission, with annotations and recordings",
+   "🎙️ Voice: dictate a request, hear the answer",
+   "📱 Reachable anywhere: desktop app, browser, phone, Telegram, CLI, remote API",
+   "🖥️ Three systems, one service: Windows, macOS and Linux, running in the background",
+   "Plugin quickstart"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
+ },
+ "https://github.com/Guillaume-Dx/poc-timon-public/issues/2": {
+  "text": "Timon",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Guillaume-Dx/poc-timon-public/HEAD/github/assets/banner.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Guillaume-Dx/poc-timon-public/HEAD/github/assets/screen-cockpit.jpg"
+   }
+  ],
+  "outline": [
+   "🧠 Memory that reaches the agent: a rule learned once is injected into the next mission",
+   "🔁 Missions that survive: every turn and tool call is kept, a dead mission is resumed",
+   "🪂 Quota fallbacks: when one subscription runs dry, the work moves to the next backend",
+   "🌐 A built-in browser: isolated per mission, with annotations and recordings",
+   "🎙️ Voice: dictate a request, hear the answer",
+   "📱 Reachable anywhere: desktop app, browser, phone, Telegram, CLI, remote API",
+   "🖥️ Three systems, one service: Windows, macOS and Linux, running in the background",
+   "Plugin quickstart"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-04"
  }
 }
