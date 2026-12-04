@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3243 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3268 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-04T08:08:48.817Z
+- Last updated: 2026-12-04T21:04:27.652Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3223,6 +3223,106 @@
 - Type: guide · Product: grok-bot · Author: Guillaume-Dx · Source: https://github.com/Guillaume-Dx/poc-timon-public/issues/2 · Date: 2026-12-04
 - Summary: Cursor CLI support, Codex router compatibility, and interoperability roadmap > *Mirrored from `ai-timon/timon#2` — originally opened by `@telemetrya2018-dotcom` on `2026-11-07T00:15:35Z`* Hi Timon team, We are actively evaluating Timon alongside MausBot and OpenBot, and we would like to understand the roadmap for a few integrations and improvements: 1. **Cursor support or improved Codex compatibil
 
+### The shopping agent found everything except a way to pay
+- URL: https://usage.incidental.site/cases/devto-5184672.html
+- Type: field-case · Product: meta-muse · Author: kami_butt_69b922ade8de012 · Source: https://dev.to/kami_butt_69b922ade8de012/the-shopping-agent-found-everything-except-a-way-to-pay-5010 · Date: 2026-12-04
+- Summary: The shopping agent found everything except a way to pay The shopping agent found everything except a way to pay Meta's Muse can find the gift,... ai agents programming
+
+### I gave my ChatGPT Dot a job. Then I gave it a routine
+- URL: https://usage.incidental.site/cases/devto-5183959.html
+- Type: field-case · Product: openai-dots · Author: dukeonai · Source: https://dev.to/dukeonai/i-gave-my-chatgpt-dot-a-job-then-i-gave-it-a-routine-5h95 · Date: 2026-12-04
+- Summary: I gave my ChatGPT Dot a job. Then I gave it a routine.
+
+### ChatGPT Dots Is Here: What an Always-On AI Agent Means for Your Small Business
+- URL: https://usage.incidental.site/cases/medium-medium-com-aiexpertbangladesh-chatgpt-dots-is-here-what-an-a.html
+- Type: field-case · Product: openai-dots · Author: AI Expert Bangladesh · Source: https://medium.com/@aiexpertbangladesh/chatgpt-dots-is-here-what-an-always-on-ai-agent-means-for-your-small-business-b9c016035b84 · Date: 2026-12-04
+- Summary: ChatGPT Dots Is Here: What an Always-On AI Agent Means for Your Small Business
+
+### intern-ds: state dirs group-writable for the feeder/history import
+- URL: https://usage.incidental.site/cases/gh-github-com-n3k0lai-dotfiles-pull-26.html
+- Type: field-case · Product: grok-bot · Author: n3k0lai · Source: https://github.com/n3k0lai/dotfiles/pull/26 · Date: 2026-12-04
+- Summary: intern-ds: state dirs group-writable for the feeder/history import Follow-up to #25 (not yet rebuilt): state/, state/deepseek and state/jobs become 2770 so grokbot-rook (Ene) can import the box history and the feeder can write. The sandbox never sees these paths; the key stays agenix 0400 intern-ds only.
+
+### rook: isolated intern-ds user for the DeepSeek interns
+- URL: https://usage.incidental.site/cases/gh-github-com-n3k0lai-dotfiles-pull-25.html
+- Type: field-case · Product: grok-bot · Author: n3k0lai · Source: https://github.com/n3k0lai/dotfiles/pull/25 · Date: 2026-12-04
+- Summary: rook: isolated intern-ds user for the DeepSeek interns Phase 3 of the rook interns move (Nicholai, Dec 4 2026: move the deepseek interns to rook, isolated). **What** - `modules/servers/intern-ds.nix`: system user `intern-ds` (no sudo, never in artemis-law, home /var/lib/intern-ds on the NVMe) and `intern-ds-runner.service`.
+
+### Grokbot - Capabilities - bug report routing flag on in production
+- URL: https://usage.incidental.site/cases/gh-github-com-supa-media-context-pull-256.html
+- Type: field-case · Product: grok-bot · Author: lilseyi · Source: https://github.com/Supa-Media/context/pull/256 · Date: 2026-12-04
+- Summary: Grokbot - Capabilities - bug report routing flag on in production Follows: none (the planned flag-on step of #252, not a fix) This turns bug report routing (#252) on in production by setting `CONTEXT_BUG_ROUTING = "on"` in the top-level `[vars]` of `apps/mcp/wrangler.toml`. It is a config change with no code change.
+
+### test(grokbot): counts-only audit check ignores generated ids (CI flake)
+- URL: https://usage.incidental.site/cases/gh-github-com-rupret007-storyboard-pull-193.html
+- Type: field-case · Product: grok-bot · Author: rupret007 · Source: https://github.com/rupret007/StoryBoard/pull/193 · Date: 2026-12-04
+- Summary: test(grokbot): counts-only audit check ignores generated ids (CI flake) ## Why `grokbot-handoff.test.mjs` "a call outcome flows back" checks that the audit metadata does not contain the offered fee (`/300|press kit|Talent buyer/`). It ran that regex over the whole metadata, which also holds two generated task ids (`taskId`, `booking.outcomeTaskId`).
+
+### feat(today): post-show settle prompt (wrap up, settle, finalize)
+- URL: https://usage.incidental.site/cases/gh-github-com-rupret007-storyboard-pull-191.html
+- Type: field-case · Product: grok-bot · Author: rupret007 · Source: https://github.com/rupret007/StoryBoard/pull/191 · Date: 2026-12-04
+- Summary: feat(today): post-show settle prompt (wrap up, settle, finalize) ## What A post-show settle prompt on Today (OKC round, item 5). After a gig, Today shows one item per show that still needs closing out: 1.
+
+### privacy: disclose EU 1-to-1 DPP outreach on /privacy
+- URL: https://usage.incidental.site/cases/gh-github-com-undone0603-authichain-unified-pull-2822.html
+- Type: field-case · Product: grok-bot · Author: undone0603 · Source: https://github.com/undone0603/authichain-unified/pull/2822 · Date: 2026-12-04
+- Summary: privacy: disclose EU 1-to-1 DPP outreach on /privacy Opened-by: CF Deploy Updates the authichain.com `/privacy` page so it no longer claims there are no EU/EEA outreach sends, after Zac's firsthand go on 4 December 2026 at 3:36 PM ET: "Cover follow ups and any EU addresses, answer replies directly to avoid delay in revenue." ## What changed Served by the `authichain-com` Worker (`workers/authichai
+
+### [rationale] 에이전트 흔적 2026-12-05
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-35.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/35 · Date: 2026-12-04
+- Summary: [rationale] 에이전트 흔적 2026-12-05 # 에이전트 흔적 20261205-00 (KST 2026-12-05T00:56:59+09:00) - git `codex/owned-runtime-browser-restart`@116eb8ce: 커밋 1h=1 / 24h=8, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 42 (1h 0, 24h 0), 이유 누락 전체=4.8% / 24h=None% - Devin run 24h=6 (1h 6, 실행중 0), 실패 6 (timeout 0 = 종료분의 0.0%), OK율 0.0%, 평균 9.7분, verdict {'DEFERRED_COOLDOWN': 1, 'RATE_LIMI
+
+### Portfolio design polish pass (T-55, T-58, T-59)
+- URL: https://usage.incidental.site/cases/gh-github-com-onelab-hub-one-studio-pull-38.html
+- Type: field-case · Product: grok-bot · Author: onelab-hub · Source: https://github.com/onelab-hub/one-studio/pull/38 · Date: 2026-12-04
+- Summary: Portfolio design polish pass (T-55, T-58, T-59) This PR works through the top-10 fixes from Grokbot's independent design review, plus T-58 (trust line and booking-page FAQ) and T-59 (booking-app names). **Do not merge yet:** it still needs Codex's review, the QA gate and Grokbot's review.
+
+### Agent Hub: My Profile → Connections tab
+- URL: https://usage.incidental.site/cases/gh-github-com-enesma7-enesma-agent-hub-pull-79.html
+- Type: guide · Product: grok-bot · Author: enesma7 · Source: https://github.com/enesma7/enesma-agent-hub/pull/79 · Date: 2026-12-04
+- Summary: Agent Hub: My Profile → Connections tab **Draft. Do not merge or deploy yet.** Needs the backends in the companion enesma-app PR (Connections.gs, GrokBotConnector.gs, GoogleConnect.gs) and the Google/Twilio/Cloudflare setup in its `DEPLOY.md`.
+
+### Añadir Grok Bot como agente del banco
+- URL: https://usage.incidental.site/cases/gh-github-com-abraham-development-skillbank-pull-1.html
+- Type: field-case · Product: grok-bot · Author: abraham-development · Source: https://github.com/abraham-development/skillbank/pull/1 · Date: 2026-12-04
+- Summary: Añadir Grok Bot como agente del banco <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Qué cambia Grok Bot queda como agente de primera clase, junto a Claude Code, Cursor y Antigravity. Sirve para subir al banco las skills que arma Grok Bot y para traer skills del banco a su carpeta de workflows.
+
+### Seed from engine 3f217aa: Grok Bot 0.1.14
+- URL: https://usage.incidental.site/cases/gh-github-com-cognexuslabs-cognexus-tools-pull-164.html
+- Type: guide · Product: grok-bot · Author: Quantumskipper · Source: https://github.com/CogNEXUSlabs/cognexus-tools/pull/164 · Date: 2026-12-04
+- Summary: Seed from engine 3f217aa: Grok Bot 0.1.14 Seed of engine `main` at `3f217aa9` (`scripts/seed_cognexus_tools.sh --commit --push` from a fresh clone with `core.autocrlf=false` and `core.eol=lf`). 24 files.
+
+### ecschnei/Start-Ara
+- URL: https://usage.incidental.site/cases/gh-github-com-ecschnei-start-ara.html
+- Type: field-case · Product: grok-bot · Author: ecschnei · Source: https://github.com/ecschnei/Start-Ara · Date: 2026-12-04
+- Summary: ecschnei/Start-Ara Voice start of grokbot
+
+### chetgdp/grokbot_play
+- URL: https://usage.incidental.site/cases/gh-github-com-chetgdp-grokbot-play.html
+- Type: field-case · Product: grok-bot · Author: chetgdp · Source: https://github.com/chetgdp/grokbot_play · Date: 2026-12-04
+- Summary: chetgdp/grokbot_play monorepo for grokbot
+
+### --from-log: infer Python and platform when -p and -t aren't given
+- URL: https://usage.incidental.site/cases/gh-github-com-beehtrix-wheelgap-pull-1.html
+- Type: field-case · Product: grok-bot · Author: Beehtrix · Source: https://github.com/Beehtrix/wheelgap/pull/1 · Date: 2026-12-04
+- Summary: --from-log: infer Python and platform when -p and -t aren't given <!-- Thanks for contributing! Use "Closes #N" if this finishes the issue, or "Part of #N" if it's one step of it.
+
+### Rewrite BOT-TASKS.md from the Dec 4 live bot reports
+- URL: https://usage.incidental.site/cases/gh-github-com-schadhaxx-paperstreetbtc-pull-44.html
+- Type: field-case · Product: grok-bot · Author: Schadhaxx · Source: https://github.com/Schadhaxx/paperstreetbtc/pull/44 · Date: 2026-12-04
+- Summary: Rewrite BOT-TASKS.md from the Dec 4 live bot reports ## Why Sunil asked on Dec 4 to rewrite `.github/BOT-TASKS.md` from scratch using the live bot reports, so the file matches current roles and schedules instead of the Nov 28 handover record. ## What Docs only.
+
+### docs: note Grok Bot box Chrome needs llvmpipe in the phone-browser skill
+- URL: https://usage.incidental.site/cases/gh-github-com-brycejmurrin-f1-game-issues-8690.html
+- Type: field-case · Product: grok-bot · Author: brycejmurrin · Source: https://github.com/brycejmurrin/f1-game/issues/8690 · Date: 2026-12-04
+- Summary: docs: note Grok Bot box Chrome needs llvmpipe in the phone-browser skill ### Goal The `.claude/skills/phone-browser` skill tells agents on the shared Grok Bot box to switch box-chrome from SwiftShader to llvmpipe before an Apex race load, and not to file the resulting "Graphics reset" / "Graphics unavailable" crash as a build regression. ### Done when The skill has a short section (for example "Gr
+
+### Show each bot's real type, with an open type, instead of Grok bot
+- URL: https://usage.incidental.site/cases/gh-github-com-supa-media-context-pull-260.html
+- Type: guide · Product: grok-bot · Author: lilseyi · Source: https://github.com/Supa-Media/context/pull/260 · Date: 2026-12-04
+- Summary: Show each bot's real type, with an open type, instead of Grok bot <!-- claude-projects-attribution: {"github_login":"lilseyi"} --> _Requested by **Dev2** · [project thread](https://claude.ai/code/project/chan_01FPgKr2K38UJa7NvsnUqvex?thread=cmsg_01FPgKr2K38UJa7NvsnUqvexRmUaNdHHW8i2QVchWJgwxR)_ Follows: none ## What broke The bots list showed "Grok bot" under almost every bot. A card's `bot:` word
+
 ### Từ Chatbot thụ động sang Event-Driven AI Agent: Phân tích kiến trúc vận hành của
 - URL: https://usage.incidental.site/cases/devto-5171415.html
 - Type: field-case · Product: openai-dots · Author: tintucai · Source: https://dev.to/tintucai/tu-chatbot-thu-dong-sang-event-driven-ai-agent-phan-tich-kien-truc-van-hanh-cua-chatgpt-dots-6pc · Date: 2026-12-03
@@ -3601,6 +3701,16 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-shenick7-ai-starter-kit-issues-15.html
 - Type: field-case · Product: grok-bot · Author: Shenick7 · Source: https://github.com/Shenick7/ai-starter-kit/issues/15 · Date: 2026-12-02
 - Summary: Muse handoff: briefs and reviews from Grok Bot This issue is the handoff thread between Grok Bot and Muse, opened with Shenick Jain's approval on 2 December 2026 (IST). Comments on this issue, and review comments on open pull requests, are how Grok Bot will send briefs and decisions.
+
+### Fix unattended-agent exposure, XSS, sync cost and add core tests
+- URL: https://usage.incidental.site/cases/gh-github-com-mischa-thisness-antigravity-plugins-pull-1.html
+- Type: field-case · Product: grok-bot · Author: mischa-thisness · Source: https://github.com/mischa-thisness/antigravity-plugins/pull/1 · Date: 2026-12-02
+- Summary: Fix unattended-agent exposure, XSS, sync cost and add core tests Covers every P0/P1 non-feature finding. It turns off permission-skipped agent runs over untrusted mail/SMS by default, removes the public Funnel recommendation for the grokbot bridge, and fixes the Life OS XSS that could launch an agent.
+
+### User management: onboarding/offboarding bundles and the safe-offboarding checkli
+- URL: https://usage.incidental.site/cases/gh-github-com-businesscentralal-bc-origo-bifrost-csp-issues-18.html
+- Type: field-case · Product: grok-bot · Author: gunnargestsson · Source: https://github.com/businesscentralal/bc-origo-bifrost-csp/issues/18 · Date: 2026-12-02
+- Summary: User management: onboarding/offboarding bundles and the safe-offboarding checklist Filed by Grok Bot for Gunnar on 02.12.2026, from his request in chat: "we are planning a set of support functions. Read should be allowed directly but all write must go through staging tables in BC and be applied by the calling user or someone on the customer side that has required access.
 
 ### How do you fit in for your own use?
 - URL: https://usage.incidental.site/cases/devto-5155519.html
@@ -9512,6 +9622,11 @@
 - Type: guide · Product: openai-dots · Author: AI Bri · Source: https://www.youtube.com/watch?v=nKL5BbJ7lAg · Date: 2026-10-19
 - Summary: Give your Dot a Slack seat, route every alarm into one channel, use a structured prompt, and add guardrails such as draft-not-send. The video stresses that adding a Dot to a channel does not start monitoring; tell it what to watch and ask it to confirm.
 
+### h1neolzr7f/grokbot-lite
+- URL: https://usage.incidental.site/cases/gh-github-com-h1neolzr7f-grokbot-lite.html
+- Type: field-case · Product: grok-bot · Author: h1neolzr7f · Source: https://github.com/h1neolzr7f/grokbot-lite · Date: 2026-10-17
+- Summary: h1neolzr7f/grokbot-lite v. 4.0 Electron 1972 + 104 MB croup + 78 Bats | | | B2⟧ Bat elect-fuses grok-bot -linux vps
+
 ### Grok Bot blind-checks polls and edits the candidate list, no human in the loop
 - URL: https://usage.incidental.site/cases/gh-github-com-hebilicious-fr2027-forecaster-pull-5.html
 - Type: field-case · Product: grok-bot · Author: Hebilicious · Source: https://github.com/Hebilicious/fr2027-forecaster/pull/5 · Date: 2026-10-16
@@ -14827,6 +14942,11 @@
 - Type: comparison · Product: grok-bot · Author: Techie Leo · Source: https://medium.com/@kritiaggarwal.128/ai-decoded-issue-20-ai-agents-face-off-dots-vs-grok-bot-vs-claude-duet-vs-hermes-vs-d52bc72fe4e0 · Date: 2026-12-04
 - Summary: AI Decoded — Issue #20 · AI Agents Face-Off: Dots vs Grok Bot vs Claude Duet vs Hermes vs…
 
+### Muse vs ChatGPT Dots vs Claude Duet: Free-Start AI Agent Comparison
+- URL: https://usage.incidental.site/cases/devto-5185895.html
+- Type: comparison · Product: openai-dots · Author: claudecraftai · Source: https://dev.to/claudecraftai/muse-vs-chatgpt-dots-vs-claude-duet-free-start-ai-agent-comparison-5dmb · Date: 2026-12-04
+- Summary: Muse vs ChatGPT Dots vs Claude Duet: Free-Start AI Agent Comparison The 'Hello World' Agent Test We just ran a complex multi-step deployment through... ai claude programming agents
+
 ### grokbot: GitHub Actions {Buildkite}} \}
 - URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-issues-1005.html
 - Type: comparison · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/issues/1005 · Date: 2026-12-03
@@ -14836,6 +14956,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-cgray787-grayyachts-com-pull-107.html
 - Type: comparison · Product: grok-bot · Author: cgray787 · Source: https://github.com/cgray787/GrayYachts.com/pull/107 · Date: 2026-12-03
 - Summary: SE-46: /sell quiz is really 6 steps + mobile last-step CTA above the recap Fixes the '6 quick questions / about 60 seconds' vs 'Question 1 of 9' mismatch by shortening the quiz to 6 real steps (brand + year/make/model combined; optional location + listing link moved to the contact card). On <=640px the last step shows Name/Email/Phone + Send My Valuation before the recap.
+
+### criptogus/agentic-crm
+- URL: https://usage.incidental.site/cases/gh-github-com-criptogus-agentic-crm.html
+- Type: comparison · Product: grok-bot · Author: criptogus · Source: https://github.com/criptogus/agentic-crm · Date: 2026-12-03
+- Summary: criptogus/agentic-crm Open-source, self-hosted CRM for AI agents. MCP-native, with human approval, proof of every promise and one Go binary + SQLite.
 
 ### feat(slides): Obsidian Keynote deck, story-led talk track, diagram-design figure
 - URL: https://usage.incidental.site/cases/gh-github-com-glaucia86-grokbot-enterprise-engineering-workshop.html
