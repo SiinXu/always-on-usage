@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3218 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3243 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-03T07:46:13.052Z
+- Last updated: 2026-12-04T08:08:48.817Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,76 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### ChatGPT’s Reported Dots Expansion: What Developers Should Evaluate
+- URL: https://usage.incidental.site/cases/devto-5179572.html
+- Type: field-case · Product: openai-dots · Author: tigersg527 · Source: https://dev.to/tigersg527/chatgpts-reported-dots-expansion-what-developers-should-evaluate-64f · Date: 2026-12-04
+- Summary: ChatGPT’s Reported Dots Expansion: What Developers Should Evaluate The supplied summaries describe broader Dots availability and a possible mobile tab. Here is how developers can assess the rollout without assuming API or integration changes.
+
+### Tôi là Dot: cẩm nang giao việc cho trợ lý cá nhân của OpenAI
+- URL: https://usage.incidental.site/cases/devto-5180597.html
+- Type: field-case · Product: openai-dots · Author: phamtuanchip · Source: https://dev.to/phamtuanchip/gap-openai-dot-khi-tro-ly-ai-co-may-tinh-rieng-de-lam-viec-2j0g · Date: 2026-12-04
+- Summary: Tôi là Dot: cẩm nang giao việc cho trợ lý cá nhân của OpenAI Tuân tình cờ gặp tôi khi cài bản ChatGPT desktop mới. Anh chỉ định cập nhật ứng dụng, rồi thấy có...
+
+### Muse Took 86 Days to Reach Brazil. Open Source Takes Zero
+- URL: https://usage.incidental.site/cases/devto-5179376.html
+- Type: field-case · Product: meta-muse · Author: marlonferreira1800hue · Source: https://dev.to/marlonferreira1800hue/muse-took-86-days-to-reach-brazil-open-source-takes-zero-1dgn · Date: 2026-12-04
+- Summary: Muse Took 86 Days to Reach Brazil. Open Source Takes Zero.
+
+### Dots OpenAI AI Agent Breakdown: Technical Architecture and the Spain Launch
+- URL: https://usage.incidental.site/cases/devto-5180892.html
+- Type: field-case · Product: openai-dots · Author: claudecraftai · Source: https://dev.to/claudecraftai/dots-openai-ai-agent-breakdown-technical-architecture-and-the-spain-launch-3k1p · Date: 2026-12-04
+- Summary: Dots OpenAI AI Agent Breakdown: Technical Architecture and the Spain Launch The era of clicking buttons is ending. Dots is the first OpenAI agent to successfully bridge...
+
+### OpenAI Brings Dots AI Agent to ChatGPT Plus
+- URL: https://usage.incidental.site/cases/medium-uxhassan-medium-com-openai-brings-dots-ai-agent-to-chatgpt-p.html
+- Type: field-case · Product: openai-dots · Author: Hassan Mushtaq · Source: https://uxhassan.medium.com/openai-brings-dots-ai-agent-to-chatgpt-plus-983b16db92c2 · Date: 2026-12-04
+- Summary: OpenAI Brings Dots AI Agent to ChatGPT Plus
+
+### Point 'Log a meal' button to OpenBot Log agent instead of Grok Bot
+- URL: https://usage.incidental.site/cases/gh-github-com-pranaybop-health-log-pull-111.html
+- Type: field-case · Product: grok-bot · Author: openbotgit[bot] · Source: https://github.com/pranaybop/health-log/pull/111 · Date: 2026-12-04
+- Summary: Point 'Log a meal' button to OpenBot Log agent instead of Grok Bot Switches the **Log a meal** button from the old Grok Bot URL (`grokbot://...`) to the **Log** agent in OpenBot. ### Changes - **`LogBot.swift`**: Point `urlString` to OpenBot's iOS agent deep link (`openbot://live-activity?server=6fc3f869-f52d-45cc-874e-864f2fb16ff0&agent=agent-6277acbd-6817-4357-9545-ed423e6662de`) and update `una
+
+### Old checks that ask the Radix viewer to render .rad always fail: retire or conve
+- URL: https://usage.incidental.site/cases/gh-github-com-mistere123-spark-tour-studio-issues-33.html
+- Type: field-case · Product: grok-bot · Author: MisterE123 · Source: https://github.com/MisterE123/spark-tour-studio/issues/33 · Date: 2026-12-04
+- Summary: Old checks that ask the Radix viewer to render .rad always fail: retire or convert to SOG Found tonight by dot and grokbot on clean main 141a487 (not regressions, not in CI): - `scripts/remote-rad-export-check.mjs`: export assertions pass, then it waits for a scene to be ready from a .rad file and times out (line 7). - `scripts/walk-controls-check.mjs`, `scripts/navigation-controls-check.mjs`: wai
+
+### Grok Bot bridge
+- URL: https://usage.incidental.site/cases/gh-github-com-getpaseo-plugins-issues-4374.html
+- Type: field-case · Product: grok-bot · Author: gkietle · Source: https://github.com/getpaseo/plugins/issues/4374 · Date: 2026-12-04
+- Summary: Grok Bot bridge ### Source https://github.com/gkietle/grokbot-bridge/tree/v0.2.0 ### Categories - [ ] Daemon management - [ ] Themes - [ ] Providers - [x] Orchestration - [ ] Git - [ ] Workspaces - [ ] Sidebar - [ ] Extras - [x] Utils
+
+### Review Grok Bot bridge
+- URL: https://usage.incidental.site/cases/gh-github-com-getpaseo-plugins-pull-4375.html
+- Type: field-case · Product: grok-bot · Author: github-actions[bot] · Source: https://github.com/getpaseo/plugins/pull/4375 · Date: 2026-12-04
+- Summary: Review Grok Bot bridge Closes #4374. Submitted by @gkietle.
+
+### feat: raise handoff cap to 20, auto-start without @, and add runtime steer
+- URL: https://usage.incidental.site/cases/gh-github-com-cc0zh-mini-grokbot-pull-24.html
+- Type: field-case · Product: grok-bot · Author: cc0zh · Source: https://github.com/cc0zh/mini-grokbot/pull/24 · Date: 2026-12-04
+- Summary: feat: raise handoff cap to 20, auto-start without @, and add runtime steer Implements Form 3 PR 3 for \cc0zh/mini-grokbot\: 1. **20-hop limit + 360s chain hard cap** (\src/contracts.ts\, \src/db.ts\, \src/service/runs.ts\, \src/web/workbench.ts\): - Raises \MAX_HANDOFF_HOPS\ from 5 to 20 (allowing \hop=0..20\, up to 21 Runs; \hop=20\ calling \handoff_to_bot\ returns \hop_limit_reached\ and finishe
+
+### docs+code: dispose Whale→PDF ops path (T24/M5)
+- URL: https://usage.incidental.site/cases/gh-github-com-ypspy-quality-updates-pull-239.html
+- Type: guide · Product: grok-bot · Author: ypspy · Source: https://github.com/ypspy/quality-updates/pull/239 · Date: 2026-12-04
+- Summary: docs+code: dispose Whale→PDF ops path (T24/M5) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary T24 / HWP sidecar **M5**: Whale→PDF operational disposal after owner approval (Yoon Seok Seong, 2026-12-03: Whale disposal OK). ### Removed / updated (live) - **Ops docs:** `TASKS.md` T24 → done; `quarterly-operations-guide.md` (첨부 요건·개정); `HANDOVER.md` (Whale 외부서비스·`pending_whale` 잔여를 역사로); `intake-archi
+
+### Add agent reviewer on github
+- URL: https://usage.incidental.site/cases/gh-github-com-thangle9804-shinymangaapp-issues-6.html
+- Type: field-case · Product: grok-bot · Author: ThangLe9804 · Source: https://github.com/ThangLe9804/ShinyMangaApp/issues/6 · Date: 2026-12-04
+- Summary: Add agent reviewer on github nvestigate to see if GrokBot can do PR review: ![Cursor Documentation Reviewing Code with Cursor | Cursor Docs](https://docs.grok.com/build/agents-window/guides/code-review)
+
+### Cursor CLI support, Codex router compatibility, and interoperability roadmap
+- URL: https://usage.incidental.site/cases/gh-github-com-guillaume-dx-poc-timon-public-issues-3.html
+- Type: guide · Product: grok-bot · Author: Guillaume-Dx · Source: https://github.com/Guillaume-Dx/poc-timon-public/issues/3 · Date: 2026-12-04
+- Summary: Cursor CLI support, Codex router compatibility, and interoperability roadmap > *Mirrored from `ai-timon/timon#3` — originally opened by `@telemetrya2018-dotcom` on `2026-11-07T00:23:12Z`* ### The problem We are actively evaluating Timon alongside MausBot and OpenBot. Our personal AI router exposes models through a Codex-compatible path, but the current integration does not cover our workflow well.
+
+### Cursor CLI support, Codex router compatibility, and interoperability roadmap
+- URL: https://usage.incidental.site/cases/gh-github-com-guillaume-dx-poc-timon-public-issues-2.html
+- Type: guide · Product: grok-bot · Author: Guillaume-Dx · Source: https://github.com/Guillaume-Dx/poc-timon-public/issues/2 · Date: 2026-12-04
+- Summary: Cursor CLI support, Codex router compatibility, and interoperability roadmap > *Mirrored from `ai-timon/timon#2` — originally opened by `@telemetrya2018-dotcom` on `2026-11-07T00:15:35Z`* Hi Timon team, We are actively evaluating Timon alongside MausBot and OpenBot, and we would like to understand the roadmap for a few integrations and improvements: 1. **Cursor support or improved Codex compatibil
+
 ### Từ Chatbot thụ động sang Event-Driven AI Agent: Phân tích kiến trúc vận hành của
 - URL: https://usage.incidental.site/cases/devto-5171415.html
 - Type: field-case · Product: openai-dots · Author: tintucai · Source: https://dev.to/tintucai/tu-chatbot-thu-dong-sang-event-driven-ai-agent-phan-tich-kien-truc-van-hanh-cua-chatgpt-dots-6pc · Date: 2026-12-03
@@ -3231,6 +3301,41 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-heelago-advolog-pull-6.html
 - Type: guide · Product: grok-bot · Author: heelago · Source: https://github.com/heelago/Advolog/pull/6 · Date: 2026-12-03
 - Summary: Grok Bot folder guide and unpublished template source נוספו מדריך תיקייה והרשאות, קישורים, קובצי מקור לתבנית ותסריט בדיקה ידנית. המדריך מסביר היכן הרשומה נשמרת ומה אפשר להכין לקראת ביקור, לפי מה שבוחרים לשתף.
+
+### OpenAI's $20 AI Agent Isn't Really About Groceries
+- URL: https://usage.incidental.site/cases/devto-5176609.html
+- Type: field-case · Product: openai-dots · Author: draganristicrsjpg · Source: https://dev.to/draganristicrsjpg/openais-20-ai-agent-isnt-really-about-groceries-1le2 · Date: 2026-12-03
+- Summary: OpenAI's $20 AI Agent Isn't Really About Groceries OpenAI just put its Dots AI agents in the $20 ChatGPT plan. Everyone's talking about groceries and...
+
+### Từ phiên chat đồng bộ sang tác nhân bất đồng bộ: Phân tích bước đi OpenAI Dots ở
+- URL: https://usage.incidental.site/cases/devto-5173342.html
+- Type: field-case · Product: openai-dots · Author: tintucai · Source: https://dev.to/tintucai/tu-phien-chat-dong-bo-sang-tac-nhan-bat-dong-bo-phan-tich-buoc-di-openai-dots-o-goi-20-usd-3m2n · Date: 2026-12-03
+- Summary: Từ phiên chat đồng bộ sang tác nhân bất đồng bộ: Phân tích bước đi OpenAI Dots ở gói 20 USD Trong phát triển ứng dụng AI, rào cản lớn nhất không nằm ở độ thông minh của mô hình mà ở mô hình... openai chatgptplus dots aiagents
+
+### OpenAI dots at work: governing proactive agents with CRM access
+- URL: https://usage.incidental.site/cases/devto-5178400.html
+- Type: field-case · Product: openai-dots · Author: arslan578 · Source: https://dev.to/arslan578/openai-dots-at-work-governing-proactive-agents-with-crm-access-5af9 · Date: 2026-12-03
+- Summary: OpenAI dots at work: governing proactive agents with CRM access OpenAI dots are on ChatGPT Plus worldwide and can now run Salesforce workflows. What that means for security leads, and what to check this week.
+
+### Meta's $299 Muse Charm Is Here — a Pocket AI Device That Talks, Sees, and Shops
+- URL: https://usage.incidental.site/cases/devto-5177827.html
+- Type: field-case · Product: meta-muse · Author: paullovelace · Source: https://dev.to/paullovelace/metas-299-muse-charm-is-here-a-pocket-ai-device-that-talks-sees-and-shops-for-you-5gap · Date: 2026-12-03
+- Summary: Meta's $299 Muse Charm Is Here — a Pocket AI Device That Talks, Sees, and Shops for You Meta has spent the last few years telling anyone who will listen that the future of AI is not a... ai meta hardware agents
+
+### Build Your Own Chrome Extension in Two Hours with Grok Bot: Export ChatGPT Conve
+- URL: https://usage.incidental.site/cases/medium-medium-com-chuciche-build-your-own-chrome-extension-with-gro.html
+- Type: field-case · Product: grok-bot · Author: Chuci Chen · Source: https://medium.com/@chuciche/build-your-own-chrome-extension-with-grok-bot-export-chatgpt-conversations-to-pdf-and-beyond-c6f812de6ded · Date: 2026-12-03
+- Summary: Build Your Own Chrome Extension in Two Hours with Grok Bot: Export ChatGPT Conversations to PDF…
+
+### How to Build a Grok Bot Team for B2B Marketing
+- URL: https://usage.incidental.site/cases/medium-medium-com-katya-tarapovskaia-how-to-build-a-grok-bot-team-f.html
+- Type: guide · Product: grok-bot · Author: Katya Tarapovskaia · Source: https://medium.com/@katya_tarapovskaia/how-to-build-a-grok-bot-team-for-b2b-marketing-88e00cef0e79 · Date: 2026-12-03
+- Summary: How to Build a Grok Bot Team for B2B Marketing
+
+### [rationale] 에이전트 흔적 2026-12-04
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-34.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/34 · Date: 2026-12-03
+- Summary: [rationale] 에이전트 흔적 2026-12-04 # 에이전트 흔적 20261204-00 (KST 2026-12-04T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@f8ae74d8: 커밋 1h=0 / 24h=4, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 42 (1h 0, 24h 0), 이유 누락 전체=4.8% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 40.0%, 평균 10.6분, verdict {'DONE': 2, 'RATE_LIMITED': 3} -
 
 ### I Moved My YouTube Shorts From Grok Bot to Claude Duet
 - URL: https://usage.incidental.site/cases/medium-21zerixpm-medium-com-i-moved-my-youtube-shorts-from-grok-bot.html
@@ -3771,6 +3876,16 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-im45145v-yapi-pull-1.html
 - Type: field-case · Product: grok-bot · Author: im45145v · Source: https://github.com/im45145v/Yapi/pull/1 · Date: 2026-12-01
 - Summary: Yapi v2: on-device parser, compile fixes, journal playback, Patterns Built on Grok Bot compute, not a Cursor cloud agent. Commit `21de99f` on top of `b2f543b`.
+
+### read refuses a file outside the workspace that exec then reads
+- URL: https://usage.incidental.site/cases/gh-github-com-cargopete-dino-code-issues-351.html
+- Type: guide · Product: grok-bot · Author: cargopete · Source: https://github.com/cargopete/dino-code/issues/351 · Date: 2026-12-01
+- Summary: read refuses a file outside the workspace that exec then reads The `read` tool refuses a file outside the workspace that `exec` then reads without complaint, so a run given such a path loses two turns and goes round the refusal. **Seen** on 1 Dec 2026, dino 0.1.0, model `kimi-k3.1-pro`, sandbox `workspace`, `--dangerously-allow-all`.
+
+### In a linked worktree, a sandboxed commit works but git cannot lock packed-refs i
+- URL: https://usage.incidental.site/cases/gh-github-com-cargopete-dino-code-issues-350.html
+- Type: field-case · Product: grok-bot · Author: cargopete · Source: https://github.com/cargopete/dino-code/issues/350 · Date: 2026-12-01
+- Summary: In a linked worktree, a sandboxed commit works but git cannot lock packed-refs in the main repository In a linked git worktree, a sandboxed run can commit, but git reports that it cannot lock `packed-refs` in the main repository. **Seen** on 1 Dec 2026, dino 0.1.0, model `kimi-k3.1-pro`, sandbox left at its default (`workspace`), with `--dangerously-allow-all`.
 
 ### Why do you always forget? Dissociate memories, Skill and working papers.
 - URL: https://usage.incidental.site/cases/devto-5147887.html
@@ -14707,6 +14822,11 @@
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
 
+### AI Decoded — Issue #20 · AI Agents Face-Off: Dots vs Grok Bot vs Claude Duet vs
+- URL: https://usage.incidental.site/cases/medium-medium-com-kritiaggarwal-128-ai-decoded-issue-20-ai-agents-f.html
+- Type: comparison · Product: grok-bot · Author: Techie Leo · Source: https://medium.com/@kritiaggarwal.128/ai-decoded-issue-20-ai-agents-face-off-dots-vs-grok-bot-vs-claude-duet-vs-hermes-vs-d52bc72fe4e0 · Date: 2026-12-04
+- Summary: AI Decoded — Issue #20 · AI Agents Face-Off: Dots vs Grok Bot vs Claude Duet vs Hermes vs…
+
 ### grokbot: GitHub Actions {Buildkite}} \}
 - URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-issues-1005.html
 - Type: comparison · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/issues/1005 · Date: 2026-12-03
@@ -15671,6 +15791,11 @@
 - URL: https://usage.incidental.site/cases/ray-fernando-s-clippy-cto-47.html
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
+
+### Show quotas only when the server has a quota feed
+- URL: https://usage.incidental.site/cases/gh-github-com-jaxxon33-hive-linux-oss-pull-3.html
+- Type: quota-report · Product: grok-bot · Author: jaxxon33 · Source: https://github.com/jaxxon33/hive-linux-oss/pull/3 · Date: 2026-12-04
+- Summary: Show quotas only when the server has a quota feed **Decision:** Merge this once your Hive server advertises its quota feed (Sol's API change), so quotas on Linux show only for owners who set up a feed? **What you get:** On a server with no quota feed, the Linux app no longer asks for quotas every 10 seconds and no longer shows "Quotas unavailable".
 
 ### SE-49: public-site cleanup (JBY credits, public contact email, comment scrub)
 - URL: https://usage.incidental.site/cases/gh-github-com-cgray787-grayyachts-com-pull-108.html
