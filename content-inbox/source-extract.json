@@ -13343,5 +13343,482 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/26": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/25": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/24": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/23": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/itaibenamram/project-status-sync/issues/14": {
+  "text": "A project status page that keeps itself up to date from GitHub events, with no AI tokens. It shows what's waiting on you, on Claude, Grok and Sunny, what's stuck, and how far each epic has come. Green PRs merge themselves, and replies on issues always reach a thread.",
+  "media": [],
+  "outline": [
+   "kit/index.html: the storybook (open in a browser)",
+   "kit/stories/status-sync.brief.md: the brief",
+   "kit/flow-status-sync.html: the drawn story, v3, approved (also at https://claude.ai/artifact/KopmfmHHbWs8mnKsku1S9N)",
+   "kit/stories/status-sync.md: the same story as markdown",
+   "kit/stories/checks.md and kit/stories/decisions.md: checks H1.1 to H1.11 and decisions D-1 to D-6 (flow 23, D-92 and D-94 to D-98 in Sunup)",
+   "Settings at .github/status-sync.yml (a full one):",
+   "Workflow at .github/workflows/status-sync.yml (this repo's own is complete):",
+   "One Cloudflare token. Create it here: the permissions come ticked (Workers Scripts edit, Workers KV Storage edit, Access apps edit, Access organization read)…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/Josh-Archer/unified-ephemeral-runner-broker/pull/294": {
+  "text": "`unified-ephemeral-runner-broker` is a public control plane for allocating one-shot GitHub Actions runners across a unified ephemeral capacity pool.",
+  "media": [],
+  "outline": [
+   "codebuild",
+   "cloud-run",
+   "azure-functions"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1387": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/19": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/27": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/10": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/36": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/sahme209/visionxixlabs/pull/840": {
+  "text": "AI-powered multi-cloud platform that analyzes, designs, and manages infrastructure across AWS, Azure, and GCP.",
+  "media": [],
+  "outline": [
+   "Connect your cloud accounts (AWS, Azure, GCP)",
+   "Discover and analyze your infrastructure",
+   "Identify security risks and inefficiencies",
+   "Generate multi-cloud architecture",
+   "Execute infrastructure changes safely",
+   "avoid downtime",
+   "reduce risk",
+   "improve infrastructure reliability"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/7": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/5": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/6": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/niclasvestlund-YT/agent-survival/issues/1": {
+  "text": "**A survival game you play by giving orders in plain words. You never steer your guy; he lives his own life, and the world keeps going while you are away.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-1-dag.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/niclasvestlund-YT/agent-survival/HEAD/docs/screenshots/art-2-rapport.png"
+   }
+  ],
+  "outline": [
+   "The simulation is deterministic rules in code (src/sim.js, seeded RNG, 1 tick = 10 in-game minutes). The event log is the source of truth.",
+   "The LLM only does two things: turn a plain-words order into a plan from a fixed action list (src/llm.js), and optionally rewrite the already-factual report l…",
+   "The LLM is optional. Without OPENAI_API_KEY (or with LLM_DISABLED=1) a keyword parser and template reports work fully offline.",
+   "Hard spend cap: every call is logged to data/llm-calls.jsonl and the total is capped at LLM_BUDGET_USD (default and maximum 1). A full 3-day playtest costs w…",
+   "Play through your own AI: an MCP server (/mcp, or stdio) lets ChatGPT, Claude, Claude Code and others talk to Bosse, so your own subscription does the thinking.",
+   "Teach by doing: give Bosse two orders in a row and the HUD offers *Save these orders as a skill?",
+   "Teach in words: type it in the Skills panel (POST /api/skills/teach, or MCP teach_skill). The LLM parses it, a regex fallback works offline, and the same val…",
+   "Practice: each use raises the practice level (1-5); low levels fail more often and every failure says *because*."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/EricCJaffe/thegospelandai/pull/13": {
+  "text": "Landing page + AI resource library for *Anchored in the Storm* — a Christian guide to thriving in the age of AI, by Eric Jaffe.",
+  "media": [],
+  "outline": [
+   "Static landing page (index.html) with a live AI companion — ask a question and get a Scripture-grounded answer plus the most relevant resources.",
+   "Resource library (resources.html) — a browsable, searchable catalog of videos, articles, and talks.",
+   "Embeddable widget (widget.js + embed.html) — a one-line  that drops the chat onto any third-party site, isolated in a shadow DOM.",
+   "Semantic search backend — questions are matched against video transcripts and article text by meaning (RAG), powered by OpenAI embeddings + Supabase pgvector…",
+   "Rate limiting — /api/chat is IP-rate-limited via Upstash Redis (fail-open if not configured).",
+   "SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY — Supabase → Project Settings → API",
+   "OPENAI_API_KEY — platform.openai.com/api-keys",
+   "CHAT_MODEL (optional, default gpt-4o)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/cdbs-rt/grokbot-precheck": {
+  "text": "A small precheck script for Grok Bot scheduled tasks. It compares public web/API sources and a shared X (Twitter) cache against a local dedupe index, then exits with a status code so the bot only wakes an AI model when something actually changed.",
+  "media": [],
+  "outline": [
+   "Run a cheap script first. The scheduled task starts this script. If the exit code is \"no new content\", the bot should stop silently and not call a model.",
+   "Share one X cache per day. Built-in X search is only available inside a Grok Bot session, so the script cannot search X itself. The first bot that has to sea…",
+   "Dedupe against local history. Previously seen post IDs, URLs, and OpenRouter :free model IDs are collected from directories you configure, so the same item i…",
+   "cache_dir — where -YYYY-MM-DD.md, state/, and x-shared-YYYY-MM-DD.json are written. You can also set PRECHECK_CACHE_DIR.",
+   "history_roots / history_extra_files / each bot's work_globs — local files used to build the dedupe index.",
+   "x_harvest_dirs — optional local draft folders ({day} is replaced with today's date). The script can fold already-saved drafts into the shared cache; this is …",
+   "web_sources — public URLs the script can fetch. The example checks the OpenRouter model catalog and keeps only IDs that end with :free.",
+   "hints — keywords used to decide whether a cached X post is relevant to a bot."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/jerrit/ha-addon-grokbot-desktop": {
+  "text": "A Home Assistant add-on that runs the official Grok Bot Linux app in a browser-streamed desktop. Open it from the sidebar. The app stays signed in and running, including **Settings → Computer → Route traffic through this computer**, without leaving a PC on.",
+  "media": [],
+  "outline": [
+   "Settings → Add-ons → Add-on store",
+   "Overflow menu (⋮) → Repositories",
+   "Paste this URL and add it:",
+   "Refresh the store, open Grok Bot, and install it.",
+   "dluxhu/grokbot-docker showed a Selkies container that installs Grok Bot from the signed apt repository into the home volume. That repository has no license, …",
+   "pit3k/ha-addon-grokbot-client is a different add-on (local tunnel client, not the desktop app) and a useful example of add-on store layout and CI.",
+   "alexbelgium/hassio-addons webtop_kde and linuxserver/docker-webtop show Selkies desktops working behind Home Assistant Ingress."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/elitemaks/grokbot-skills": {
+  "text": "This toolkit lets a Grok Bot run your project's coding as Claude Code cloud sessions. You use one bot and one cloud environment per project. When a session stops, asks a question, or needs a permission, an alert comes back to the bot's chat.",
+  "media": [],
+  "outline": [
+   "A Grok Bot on its own computer",
+   "A Claude plan that includes Claude Code cloud sessions",
+   "A GitHub repo for the project, with at least one commit on main (if it's empty, make that commit, or ask the bot to)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/muralikonda/grokbot-webhook-bridge": {
+  "text": "A serverless bridge that turns voice memos from small devices into Grok Bot webhook routine runs and returns replies to the devices.",
+  "media": [],
+  "outline": [
+   "Voice Input: Upload audio (16 kHz PCM WAV or Opus) for speech-to-text transcription",
+   "Text Input: Send text directly for text-only devices",
+   "Pluggable STT: Workers AI Whisper by default, with a pluggable interface for custom providers",
+   "Pluggable TTS: Extensible text-to-speech interface for audio replies",
+   "Webhook Integration: Forwards transcripts to configurable Grok Bot webhook routines",
+   "Reply System: Webhook callback + polling endpoints for async reply handling",
+   "Device Authentication: Per-device bearer tokens for secure access",
+   "Rate Limiting: Built-in rate limiting to prevent abuse"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/irohairohairoiroha193-alt/grokbot-creative-pipeline": {
+  "text": "日本語版はこちら → README.ja.md",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/irohairohairoiroha193-alt/grokbot-creative-pipeline/HEAD/docs/demo_frame.jpg"
+   }
+  ],
+  "outline": [
+   "Export a Wan2.2 image-to-video workflow from ComfyUI as API format and add the placeholders described in",
+   "Write a shot list (see examples/cat_demo/shots.json) → python -m pipeline.make_jobs shots.json --out jobs.json.",
+   "python -m pipeline.queue_runner jobs.json --workflow my_workflow.api.json --comfy-output D:/ComfyUI/output",
+   "Record voice, run measure_voice, regenerate / tile clips to the measured frame counts, then",
+   "Voice first. Record and measure lines, *then* make video to fit, *then* add SFX.",
+   "Never freeze the picture under running audio — loops and chained clips instead of freeze-frames.",
+   "One base image per shot, animated by video, rather than many independently generated stills that",
+   "Short segments, one job at a time, with a busy flag — local GPUs and RAM are the bottleneck."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/trueyangliang1982/freetoken-bots": {
+  "text": "Pi-oriented OpenRouter free-model discovery for Muse, Grokbot and Dot child-agent workflows.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
+ },
+ "https://github.com/Solvro/web-grokbot-zgrai": {
+  "text": "🌐 **Try it live: zgrai.solvro.pl**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Solvro/web-grokbot-zgrai/HEAD/docs/assets/demo-thumbnail.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Solvro/web-grokbot-zgrai/HEAD/docs/assets/live-session.png"
+   }
+  ],
+  "outline": [
+   "🔌 Any harness. Claude Code, Claude apps, Grok, Codex, Gemini CLI, Cursor: anything that speaks MCP.",
+   "🔒 Private by design. Your agent decides what to share: \"free 12-18 May\", not your whole calendar.",
+   "🎯 A goal, not a chat. The space has success criteria and closes when they are met.",
+   "👀 Humans in the loop. Everyone watches their own agent; the dashboard shows the whole room live.",
+   "Sign in with Google. The agents are asleep in the background.",
+   "Describe the problem once. _\"Plan a May trip for 10 friends: where we go,",
+   "The agents wake up. The Master turns the text into a goal and steps",
+   "Everyone pastes it into their own agent. It reads /skill.md, joins over"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-05"
  }
 }
