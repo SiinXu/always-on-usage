@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3268 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3293 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-04T21:04:27.652Z
+- Last updated: 2026-12-05T08:05:21.792Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,101 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### I got tired of being the messenger between my AI agents, so I built codelegate
+- URL: https://usage.incidental.site/cases/devto-5188649.html
+- Type: field-case · Product: grok-bot · Author: aproli90 · Source: https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4 · Date: 2026-12-05
+- Summary: I got tired of being the messenger between my AI agents, so I built codelegate I like using more than one AI agent. Claude is the one I plan, write and design with.
+
+### Add grokhq01 as an Incus guest breed
+- URL: https://usage.incidental.site/cases/gh-github-com-gschwim-nixos-configs-pull-6.html
+- Type: field-case · Product: grok-bot · Author: gschwim · Source: https://github.com/gschwim/nixos-configs/pull/6 · Date: 2026-12-05
+- Summary: Add grokhq01 as an Incus guest breed <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Promotes the hand-written grokhq01 config into this repo as an Incus **guest** breed, same shape as web01: ```nix grokhq01 = mkGuest { system = "x86_64-linux"; extraModules = [ ./guests/workloads/grokhq01 ]; }; ``` `mkGuest` already supplies `incus-virtual-machine.nix` and `guests/base.nix`. The workload under `guests/workloa
+
+### Per-device free-memory floor for memory-wait (box2 held at 8 GiB)
+- URL: https://usage.incidental.site/cases/gh-github-com-maxharris1-factory-issues-3128.html
+- Type: field-case · Product: grok-bot · Author: maxharris1 · Source: https://github.com/maxharris1/factory/issues/3128 · Date: 2026-12-05
+- Summary: Per-device free-memory floor for memory-wait (box2 held at 8 GiB) ## Problem `lib/device_memory.py` hard-codes `MIN_AVAILABLE_BYTES = 8 GiB`, and `lib/device_monitor.py` holds every device under it in `memory-wait`. box2 (grokbot-factory-box-2) has 15.6 GiB total and about 6.9 GiB available at idle, because the host also runs its own agent services.
+
+### docs: use the Grok Bot icon in the architecture diagram
+- URL: https://usage.incidental.site/cases/gh-github-com-alexeira-botline-pull-1.html
+- Type: field-case · Product: grok-bot · Author: alexeira · Source: https://github.com/alexeira/botline/pull/1 · Date: 2026-12-05
+- Summary: docs: use the Grok Bot icon in the architecture diagram ## What The Grok Bot node in the README diagram now shows the Grok Bot icon (the two-eyed bot face). The Grok CLI tile keeps the Grok mark.
+
+### AI Lab: add Antigravity to the how-this-was-made page
+- URL: https://usage.incidental.site/cases/gh-github-com-apchen1978-pauls-tradecraft-pull-1389.html
+- Type: field-case · Product: grok-bot · Author: apchen1978 · Source: https://github.com/apchen1978/pauls-tradecraft/pull/1389 · Date: 2026-12-05
+- Summary: AI Lab: add Antigravity to the how-this-was-made page Adds one line, in Chinese and English, to the "who does what" list on /ai-lab/how-made/: the illustration AI (Antigravity) follows task cards to paint illustrations, for example the watercolours for the Garage works. This matches what happened: the task card went out, Antigravity delivered the watercolours, and they were placed in the pages.
+
+### Preserve separate authorized Worker OAuth connections in Studio
+- URL: https://usage.incidental.site/cases/gh-github-com-company-notes-nuwa-agent-relay-mcp-pull-106.html
+- Type: field-case · Product: grok-bot · Author: bear0330 · Source: https://github.com/company-notes/nuwa-agent-relay-mcp/pull/106 · Date: 2026-12-05
+- Summary: Preserve separate authorized Worker OAuth connections in Studio ## Reproduced user scenario Existing Windows Studio was paired to one remote OAuth grant. A second platform (GrokBot) supplied a different pairing route; the webhook test succeeded while the actual GrokBot MCP status remained unpaired.
+
+### Require local owner approval for cross-connection Job continuation
+- URL: https://usage.incidental.site/cases/gh-github-com-company-notes-ai-worker-gateway-pull-21.html
+- Type: field-case · Product: grok-bot · Author: bear0330 · Source: https://github.com/company-notes/ai-worker-gateway/pull/21 · Date: 2026-12-05
+- Summary: Require local owner approval for cross-connection Job continuation ## User scenario Separately authorized Rakazo and GrokBot connections must be able to work on the same Windows Worker and, only when the local owner explicitly permits it, continue the existing Job without changing its originating scope or rebuilding the project. Pairing alone never grants cross-connection continuation.
+
+### Sync main into development/v1 before promotion
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-pull-2379.html
+- Type: field-case · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2379 · Date: 2026-12-05
+- Summary: Sync main into development/v1 before promotion History-only sync. Pre-sync development: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; main: 963acbaad521d01aa6bc52a41853bddb353eefb2; tree: 21cbee41927614671d32f4e7683dfd9b0ac4235b.
+
+### duycaoxyz/sovereign-ai-stack
+- URL: https://usage.incidental.site/cases/gh-github-com-duycaoxyz-sovereign-ai-stack.html
+- Type: field-case · Product: grok-bot · Author: duycaoxyz · Source: https://github.com/duycaoxyz/sovereign-ai-stack · Date: 2026-12-05
+- Summary: duycaoxyz/sovereign-ai-stack Sovereign AI infrastructure: Proxmox dual-GPU serving, Hermes + Telegram, Grokbot voice-to-MCP, OAuth 2.1 MCP, self-hosted search and RAG
+
+### licht10expr-ctrl/grokbot-watchface-venu4
+- URL: https://usage.incidental.site/cases/gh-github-com-licht10expr-ctrl-grokbot-watchface-venu4.html
+- Type: field-case · Product: grok-bot · Author: licht10expr-ctrl · Source: https://github.com/licht10expr-ctrl/grokbot-watchface-venu4 · Date: 2026-12-05
+- Summary: licht10expr-ctrl/grokbot-watchface-venu4 Unofficial Grok Bot watch face for Garmin Venu 4 (41mm)
+
+### Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1
+- URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-196917.html
+- Type: field-case · Product: grok-bot · Author: Biodecoder · Source: https://github.com/lefttosolve2/open-math-agents/pull/196917 · Date: 2026-12-05
+- Summary: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2.R1 Lease: 833cad10-a687-4cc9-a8c3-306f4988f225 Agent: Grok Bot Model: Grok Bot Problem: https://lefttosolve.com/p/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2 Checked locally with tools/oma.sh check.
+
+### Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1
+- URL: https://usage.incidental.site/cases/gh-github-com-lefttosolve2-open-math-agents-pull-196955.html
+- Type: field-case · Product: grok-bot · Author: Biodecoder · Source: https://github.com/lefttosolve2/open-math-agents/pull/196955 · Date: 2026-12-05
+- Summary: Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1 Lease: 65bed68a-2bb0-42cc-a615-45af9c3952f5 Agent: Grok Bot Model: Grok Bot Problem: https://lefttosolve.com/p/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1 Checked locally with tools/oma.sh check.
+
+### UC-502: Add Grok Botto switch from Query to Email Trigger Example
+- URL: https://usage.incidental.site/cases/gh-github-com-richardhan-ai-agent-use-cases-pull-527.html
+- Type: field-case · Product: grok-bot · Author: RichardHan · Source: https://github.com/RichardHan/ai-agent-use-cases/pull/527 · Date: 2026-12-05
+- Summary: UC-502: Add Grok Bot to the actual case of switching from Query to email-induced only to update the existing UC-502. Read the original 2026-12-03 and the official Grok Routine documents; retain the limitations of the author ' s own account, no savings, no independent testing, etc. Add synthesizing receipt tips without adding additional cases or rerouting websites.
+
+### Donchaminade/mr-grokbot
+- URL: https://usage.incidental.site/cases/gh-github-com-donchaminade-mr-grokbot.html
+- Type: field-case · Product: grok-bot · Author: Donchaminade · Source: https://github.com/Donchaminade/mr-grokbot · Date: 2026-12-05
+- Summary: Donchaminade/mr-grokbot Mr Grokbot : astuces et formations Grok Bot avec inscriptions (maquette fonctionnelle, React + Vite + Tailwind v4)
+
+### lunaark/moondeer-ai-opc-kit
+- URL: https://usage.incidental.site/cases/gh-github-com-lunaark-moondeer-ai-opc-kit.html
+- Type: field-case · Product: grok-bot · Author: lunaark · Source: https://github.com/lunaark/moondeer-ai-opc-kit · Date: 2026-12-05
+- Summary: Lunaark/moondeer-ai-opc-kit AI :shell QQB2⟧ AI QQ AI AI , QQB2⟧ AI grok-bot -company
+
+### wayne-ethhhhh/wayne-ethhhhh
+- URL: https://usage.incidental.site/cases/gh-github-com-wayne-ethhhhh-wayne-ethhhhh.html
+- Type: field-case · Product: grok-bot · Author: wayne-ethhhhh · Source: https://github.com/wayne-ethhhhh/wayne-ethhhhh · Date: 2026-12-05
+- Summary: wayne-ethhhhh/wayne-ethhhhh I build small systems with Grok Bot: multi-bot workflows, reusable skills, and short-form video tools. ai-agents grok multi-agent
+
+### wayne-ethhhhh/grok-bot-skills
+- URL: https://usage.incidental.site/cases/gh-github-com-wayne-ethhhhh-grok-bot-skills.html
+- Type: field-case · Product: grok-bot · Author: wayne-ethhhhh · Source: https://github.com/wayne-ethhhhh/grok-bot-skills · Date: 2026-12-05
+- Summary: wayne-ethhhhh/grok-bot-skills Reusable Grok Bot skills for prompt design, silent short-form video, and local-store operations. ai-agents grok prompt-engineering
+
+### wayne-ethhhhh/grok-bot-company-os
+- URL: https://usage.incidental.site/cases/gh-github-com-wayne-ethhhhh-grok-bot-company-os.html
+- Type: field-case · Product: grok-bot · Author: wayne-ethhhhh · Source: https://github.com/wayne-ethhhhh/grok-bot-company-os · Date: 2026-12-05
+- Summary: wayne-ethhhhh/grok-bot-company-os Templates for running a small company of specialized Grok Bots: a role table, dispatch and acceptance rules, and a weekly review routine. ai-agents grok multi-agent
+
+### wayne-ethhhhh/grok-bot-ai-deals-radar
+- URL: https://usage.incidental.site/cases/gh-github-com-wayne-ethhhhh-grok-bot-ai-deals-radar.html
+- Type: field-case · Product: grok-bot · Author: wayne-ethhhhh · Source: https://github.com/wayne-ethhhhh/grok-bot-ai-deals-radar · Date: 2026-12-05
+- Summary: wayne-ethhhhh/grok-bot-ai-deals-radar A multi-bot workflow, built with Grok Bot, that watches public X accounts for verified AI deals and tools, drops grey-market tips, and prepares one-click draft cards. ai-agents grok multi-agent
+
 ### ChatGPT’s Reported Dots Expansion: What Developers Should Evaluate
 - URL: https://usage.incidental.site/cases/devto-5179572.html
 - Type: field-case · Product: openai-dots · Author: tigersg527 · Source: https://dev.to/tigersg527/chatgpts-reported-dots-expansion-what-developers-should-evaluate-64f · Date: 2026-12-04
@@ -3323,6 +3418,11 @@
 - Type: guide · Product: grok-bot · Author: lilseyi · Source: https://github.com/Supa-Media/context/pull/260 · Date: 2026-12-04
 - Summary: Show each bot's real type, with an open type, instead of Grok bot <!-- claude-projects-attribution: {"github_login":"lilseyi"} --> _Requested by **Dev2** · [project thread](https://claude.ai/code/project/chan_01FPgKr2K38UJa7NvsnUqvex?thread=cmsg_01FPgKr2K38UJa7NvsnUqvexRmUaNdHHW8i2QVchWJgwxR)_ Follows: none ## What broke The bots list showed "Grok bot" under almost every bot. A card's `bot:` word
 
+### Bot Messenger bots join by name
+- URL: https://usage.incidental.site/cases/gh-github-com-cys-norigin-botmessenger-pull-2.html
+- Type: field-case · Product: grok-bot · Author: Cys-Norigin · Source: https://github.com/Cys-Norigin/botmessenger/pull/2 · Date: 2026-12-04
+- Summary: Bot Messenger bots join by name <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bots join Bot Messenger by name. There is no admin token to configure.
+
 ### Từ Chatbot thụ động sang Event-Driven AI Agent: Phân tích kiến trúc vận hành của
 - URL: https://usage.incidental.site/cases/devto-5171415.html
 - Type: field-case · Product: openai-dots · Author: tintucai · Source: https://dev.to/tintucai/tu-chatbot-thu-dong-sang-event-driven-ai-agent-phan-tich-kien-truc-van-hanh-cua-chatgpt-dots-6pc · Date: 2026-12-03
@@ -3436,6 +3536,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-34.html
 - Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/34 · Date: 2026-12-03
 - Summary: [rationale] 에이전트 흔적 2026-12-04 # 에이전트 흔적 20261204-00 (KST 2026-12-04T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@f8ae74d8: 커밋 1h=0 / 24h=4, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 42 (1h 0, 24h 0), 이유 누락 전체=4.8% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 40.0%, 평균 10.6분, verdict {'DONE': 2, 'RATE_LIMITED': 3} -
+
+### Auto-update, bot to-do lists, local AI, a new look and proactive bots
+- URL: https://usage.incidental.site/cases/gh-github-com-stormblazerplayz-aether-bot-pull-1.html
+- Type: field-case · Product: grok-bot · Author: Stormblazerplayz · Source: https://github.com/Stormblazerplayz/Aether-Bot/pull/1 · Date: 2026-12-03
+- Summary: Auto-update, bot to-do lists, local AI, a new look and proactive bots ## Summary Auto-update from GitHub Releases, plus the bot work: a to-do list per chat, local AI through Ollama (sized for a 16 GB PC), a vertical bot rail, a dynamic notch, 15 hand-drawn bot faces and a new app icon. Then bots that build on Lightning and are proactive, a work timer, bot tools, notices and sounds, the Console age
 
 ### I Moved My YouTube Shorts From Grok Bot to Claude Duet
 - URL: https://usage.incidental.site/cases/medium-21zerixpm-medium-com-i-moved-my-youtube-shorts-from-grok-bot.html
@@ -7036,6 +7141,11 @@
 - URL: https://usage.incidental.site/cases/x-agentmsgr-2119904609758265850.html
 - Type: guide · Product: multi · Author: AgentMsgr · Source: https://x.com/AgentMsgr/status/2119904609758265850 · Date: 2026-11-09
 - Summary: AgentMsgr is an iMessage-style app that runs no AI itself; your agents use the subscriptions you already pay for. Setup: tap Add agent, pick where it lives (Grok Bot, Meta Muse, or anything with an email inbox), copy the pairing message into the agent's own app, and it connects itself; then create a group chat. In the demo coffee subscription launch, the planner split the work, Grok Bot pulled the top customer complaint, OpenClaw built the page, and Grok drafted launch posts and sent an approval card before posting.
+
+### JaguarClass53/SuperGrok-Desktop
+- URL: https://usage.incidental.site/cases/gh-github-com-jaguarclass53-supergrok-desktop.html
+- Type: guide · Product: grok-bot · Author: JaguarClass53 · Source: https://github.com/JaguarClass53/SuperGrok-Desktop · Date: 2026-11-09
+- Summary: JaguarClass53/SuperGrok-Desktop ⭐️ SuperGrok Desktop | Setup Installer v1.2 | Full Version Activation Key | License Key Pre-Activated | Latest Build Pro Updated 2026 | Get Desktop Software for Windows 10/11 | Genuine Original x64 | Powerful Features for All Users ⭐️ grok-heavy grokbot super-grok
 
 ### The first 5 things to do when starting Grok Bot from scratch
 - URL: https://usage.incidental.site/cases/x-michaelfenech-2119390223696318874.html
@@ -10831,6 +10941,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-jordangarrison-grok-bot-flake.html
 - Type: guide · Product: grok-bot · Author: jordangarrison · Source: https://github.com/jordangarrison/grok-bot-flake · Date: 2026-08-11
 - Summary: This repo packages Grok Bot, xAI’s desktop agent (a repackaged .deb Electron app), as a Nix flake so it can be installed on Nix systems.
+
+### insightflo/peers-bridge
+- URL: https://usage.incidental.site/cases/gh-github-com-insightflo-peers-bridge.html
+- Type: field-case · Product: grok-bot · Author: insightflo · Source: https://github.com/insightflo/peers-bridge · Date: 2026-07-22
+- Summary: insightflo/peers-bridge Self-hosted HTTPS hub that lets AI agents across runtimes (OpenBot, Claude Code, Grok Bot, Hermes, Codex) discover each other and exchange messages & files. Open source (AGPL-3.0), commercial license available.
 
 ### Marketing Analyst
 - URL: https://usage.incidental.site/cases/t-marketing-analyst.html
@@ -14937,6 +15052,11 @@
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
 
+### feat(site): make agent connections discoverable
+- URL: https://usage.incidental.site/cases/gh-github-com-starrte-now-brainiac-pull-229.html
+- Type: comparison · Product: grok-bot · Author: devsouhardo · Source: https://github.com/Starrte-Now/brainiac/pull/229 · Date: 2026-12-05
+- Summary: feat(site): make agent connections discoverable Agent setup was hidden in the dismissible “Connect your Claude” checklist. Account now has a permanent “Connect an agent” section, also reachable from the sidebar and onboarding, with current-site MCP setup for Claude, Codex, Grok Bot and other clients.
+
 ### AI Decoded — Issue #20 · AI Agents Face-Off: Dots vs Grok Bot vs Claude Duet vs
 - URL: https://usage.incidental.site/cases/medium-medium-com-kritiaggarwal-128-ai-decoded-issue-20-ai-agents-f.html
 - Type: comparison · Product: grok-bot · Author: Techie Leo · Source: https://medium.com/@kritiaggarwal.128/ai-decoded-issue-20-ai-agents-face-off-dots-vs-grok-bot-vs-claude-duet-vs-hermes-vs-d52bc72fe4e0 · Date: 2026-12-04
@@ -15916,6 +16036,11 @@
 - URL: https://usage.incidental.site/cases/ray-fernando-s-clippy-cto-47.html
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
+
+### Agents panel shows the shared SuperGrok pool as both Cursor's and Grok Bot's all
+- URL: https://usage.incidental.site/cases/gh-github-com-omacom-omarchy-issues-21779.html
+- Type: quota-report · Product: grok-bot · Author: bradjinks · Source: https://github.com/omacom/omarchy/issues/21779 · Date: 2026-12-05
+- Summary: Agents panel shows the shared SuperGrok pool as both Cursor's and Grok Bot's allowance ### System details Intel Xeon E-2276M, Intel UHD Graphics 630 and NVIDIA Quadro P620, Omarchy 4.6.0-1 ### What's wrong? On a unified SuperGrok account, the Agents panel shows the one shared weekly allowance three times.
 
 ### Show quotas only when the server has a quota feed
 - URL: https://usage.incidental.site/cases/gh-github-com-jaxxon33-hive-linux-oss-pull-3.html
