@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-04T21:04:27.652Z",
+ "last_ingest": "2026-12-05T08:05:21.792Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -103717,6 +103717,1408 @@
     }
    },
    "added_at": "2026-12-04T21:04:27.652Z"
+  },
+  {
+   "id": "devto:5188649",
+   "url": "https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4",
+   "source": "devto",
+   "source_name": "DEV Community",
+   "author": "aproli90",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "I got tired of being the messenger between my AI agents, so I built codelegate\nI like using more than one AI agent. Claude is the one I plan, write and design with. GrokBot is the...\nmcp claude opensource ai",
+   "media": [
+    "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fxzui473fj1eh1j2v85um.png"
+   ],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "我厌倦了做人工智能特工之间的信使 所以我盖了密码门",
+     "summary": "我厌倦了做人工智能特工之间的信使,所以我建造了编码门,我喜欢使用不止一个人工智能特工. 克劳德是我计划、写作和设计的人"
+    },
+    "zh-TW": {
+     "title": "我厭倦了做人工智能特工之間的信使 所以我蓋了密碼門",
+     "summary": "我厭倦了做人工智能特工之間的信使,所以我建造了編碼門,我喜歡使用不止一個人工智能特工. 克勞德是我計劃、寫作和設計的人"
+    },
+    "en": {
+     "title": "I got tired of being the messenger between my AI agents, so I built codelegate",
+     "summary": "I got tired of being the messenger between my AI agents, so I built codelegate I like using more than one AI agent. Claude is the one I plan, write and design with."
+    },
+    "ja": {
+     "title": "私はAIエージェント間でメッセンジャーであることに飽きてしまったので、私はコーデリーゲートを構築しました",
+     "summary": "私はAIエージェント間でメッセンジャーであることに飽きてしまったので、複数のAIエージェントを使ってコードレゲートを作りました。 クロードは、私が計画、書き込み、設計するものです。"
+    },
+    "ko": {
+     "title": "나는 내 AI 에이전트 사이에 메신저의 피곤, 그래서 나는 codelegate를 내장",
+     "summary": "나는 내 AI 에이전트 사이에 메신저의 피곤했다, 그래서 나는 1 AI 에이전트를 사용하고 싶습니다 코렐게이트를 구축. Claude는 내가 계획, 쓰기 및 디자인입니다."
+    },
+    "ms": {
+     "title": "Aku bosan menjadi utusan antara agen AI saya, jadi saya membangun codelegate",
+     "summary": "Aku bosan menjadi pembawa pesan antara agen AI-ku, jadi aku membuat kode codelegate yang aku suka menggunakan lebih dari satu agen AI. Claude adalah yang saya rencanakan, menulis dan desain dengan."
+    },
+    "vi": {
+     "title": "Tôi đã chán làm người đưa tin giữa các đặc vụ AI của tôi, nên tôi đã lập một mật mã.",
+     "summary": "Tôi đã chán làm người đưa tin giữa các đặc vụ AI của tôi, nên tôi đã xây dựng một mật mã mà tôi thích sử dụng hơn một đặc vụ AI. Claude là người tôi dự định, viết và thiết kế cùng."
+    },
+    "fr": {
+     "title": "J'en ai eu assez d'être le messager entre mes agents de l'IA, donc j'ai construit le codelegate",
+     "summary": "J'en ai eu marre d'être le messager entre mes agents d'IA, alors j'ai construit un codelegate que j'aime utiliser plus d'un agent d'IA. Claude est celui avec qui je planifie, écris et dessine."
+    },
+    "es": {
+     "title": "Me cansé de ser el mensajero entre mis agentes de IA, así que construí codelegate",
+     "summary": "Me cansé de ser el mensajero entre mis agentes de IA, así que construí codelegate me gusta usar más de un agente de IA. Claude es el que planeo, escribo y diseña con."
+    },
+    "de": {
+     "title": "Ich habe es satt, der Messenger zwischen meinen KI-Agenten zu sein, also habe ich Codelegate gebaut",
+     "summary": "Ich habe es satt, der Messenger zwischen meinen KI-Agenten zu sein, also habe ich Codelegate erstellt, das ich gerne mit mehr als einem KI-Agenten verwende. Claude ist derjenige, mit dem ich plane, schreibe und designe."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/gschwim/nixos-configs/pull/6",
+   "url": "https://github.com/gschwim/nixos-configs/pull/6",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "gschwim",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add grokhq01 as an Incus guest breed\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nPromotes the hand-written grokhq01 config into this repo as an Incus **guest** breed, same shape as web01:\n\n```nix\ngrokhq01 = mkGuest { system = \"x86_64-linux\"; extraModules = [ ./guests/workloads/grokhq01 ]; };\n```\n\n`mkGuest` already supplies `incus-virtual-machine.nix` and `guests/base.nix`. The workload under `guests/workloads/grokhq01/` is the old `guests/local/grokhq01.nix` overlay plus the 13 `grokhq01-*.nix` modules and their data files (`syncthing-health.py`, `zeppbridge-sync.sh`, `kdbx-add.sh`, `bitrail-zimbra-selfsigned.pem`), unchanged apart from living next to the modules that `readFile` them. Those data files are git-tracked.\n\nBased on master `0757eba` (includes the hmctl rename, PR #5). Nothing in this branch says `homectl`.\n\nDo not merge. No switch on the VM.\n\n## Host-info and desktop\n\n`guests/base.nix` sets `my.host.role = \"server\"`. `desktop.nix` still enables GNOME, GDM, and xrdp directly and does **not** set `my.desktop.gnome.enable`. Evaluated `/etc/nixos-host-info`:\n\n```\nHOSTNAME=grokhq01\nFLAKE_TARGET=grokhq01\nROLE=server\nDESKTOP_ENVIRONMENT=none\nREBUILD_COMMIT=7cdfb3fe4081683d2ed640f3473e07323c751742\n```\n\nhmctl therefore keeps the headless `linux-x86` profile. GNOME is running (`services.desktopManager.gnome.enable = true`) while the option system-info reads stays false.\n\n## Users stay local\n\n`my.users.sets` is the default `[ \"admins\" ]` (schwim, from the catalog, same account the stale base inlined). `my.users.extra` is `[ ]`. finn, it, ferb, and the other bots are defined in this directory. Catalog finn is not used, so the `finn@grokhq01-web01-deploy` key is not installed. Evaluated finn keys are only `finn@grokbot` and the localhost box-recovery key.\n\n## nixpkgs-unstable\n\nNew flake input, no `follows`, locked",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "加入grokhq01作为客串品种",
+     "summary": "添加 grokhq01 作为客串品种 <! > - CURSOR AGENT PR BODY BEGIN - > 将手写grokhq01配置到这个repo中,作为Incus **guest** 品种,形状与web01相同: ```nix grokhq01 = mkguest { system = \"x86 64-linux\"; extraModules = [./guests/workloads/grokhq01]]]; }mkguest 已提供 'incus-vitual-monet.nix ' 和 'guests/base.nix'. \" 客人/工作室 \" 项下的工作量"
+    },
+    "zh-TW": {
+     "title": "加入grokhq01作爲客串品種",
+     "summary": "添加 grokhq01 作爲客串品種 <! > - CURSOR AGENT PR BODY BEGIN - > 將手寫grokhq01配置到這個repo中,作爲Incus **guest** 品種,形狀與web01相同: ```nix grokhq01 = mkguest { system = \"x86 64-linux\"; extraModules = [./guests/workloads/grokhq01]]]; }mkguest 已提供 'incus-vitual-monet.nix ' 和 'guests/base.nix'. \" 客人/工作室 \" 項下的工作量"
+    },
+    "en": {
+     "title": "Add grokhq01 as an Incus guest breed",
+     "summary": "Add grokhq01 as an Incus guest breed <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Promotes the hand-written grokhq01 config into this repo as an Incus **guest** breed, same shape as web01: ```nix grokhq01 = mkGuest { system = \"x86_64-linux\"; extraModules = [ ./guests/workloads/grokhq01 ]; }; ``` `mkGuest` already supplies `incus-virtual-machine.nix` and `guests/base.nix`. The workload under `guests/workloa"
+    },
+    "ja": {
+     "title": "grokhq01をIncusゲスト品種として追加",
+     "summary": "grokhq01をIncusのゲスト品種として追加 <!-- CURSOR AGENT PR BODY BEGIN --> このリポジトリに、Incus **guest** の品種と同じ形を web01 に示すように、手書き grokhq01 = mkGuest { システム = \"x86 64-linux\"; extraModules = [ ./guests/workloads/grokhq01 ];;;``````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````````` `guests/workloa の下のワークロード"
+    },
+    "ko": {
+     "title": "grokhq01 을 Incus 손님 품종으로 추가하십시오.",
+     "summary": "grokhq01을 Incus 손님 품종으로 추가하십시오. <!-- CURSOR AGENT PR BODY BEGIN --> web01: ``nix grokhq01 = mkGuest { system = \"x86 64-linux\"; extraModules = [ ./guests/workloads/grokh01 ]; };````mkGuest` 이미 `cus-virtual-machine.nix` nix`./guests/workloads/grokhq01 ]; };`````mkGuest`는 `cus-virtual-machine.nix.nix. `guests/workloa의 워크로드"
+    },
+    "ms": {
+     "title": "(Inggris)",
+     "summary": "Tambah grokhq01 sebagai ras tamu Incus <!-- CURSOR AGENT PR BODY BEGIN --> Buatan grokhq01 yang ditulis tangan mengkonfigurasi ke dalam repo ini sebagai Incus **guest** berkembang biak, bentuk yang sama seperti web01: ``nix grokhq01 = mkGuest { sistem = \"x86 64-linux\"; extraModules = [ ./guests/workloads/grokhq01]; }; ``'mkGuest` sudah memasok `incus-virtual-chine.ni` dan `guest/bases/nix`. Beban kerja di bawah `guru/workloa"
+    },
+    "vi": {
+     "title": "Thêm grokhq01 vào đó là giống của khách Incus",
+     "summary": "Thêm grokhq01 như là một người khách lcus giống <! >-- CURSOR AGEN PR BEGIN --> cổ vũ sự kết hợp bằng tay viết vào trong thư viện này như là một con Incus ** guest** giống nhau, hình dạng như web01:`nix lgrokhq01 = mkGuest{ hệ thống = \"x86 64-linux\", mở rộngModules = [./guests/loads/grokhq01];''mkkhq1'est đã cung cấp 'x-lex-lex' và' sngues/ syx. Nạp công việc dưới « guest/workloa »"
+    },
+    "fr": {
+     "title": "Ajouter grokhq01 comme race d'invités Incus",
+     "summary": "Ajouter grokhq01 comme race d'invités Incus <!-- CURSOR AGENT PR BODY BEGIN --> Promeuve la config grokhq01 manuscrite dans cette repo en tant qu'incus **invité** race, la même forme que web01: ``nix grokhq01 = mkGuest { system = \"x86 64-linux\"; extraModules = [ ./invités/charges de travail/grokhq01 ]; }; ``` `mkGuest` fournit déjà `incus-virtual-machine.nix` et `invités/base.nix`. La charge de travail au titre de la rubrique «invités/travailleurs»"
+    },
+    "es": {
+     "title": "Añadir grokhq01 como una raza de invitados Incus",
+     "summary": "Añadir grokhq01 como una raza de invitados Incus.-- CURSOR AGENT PR BODY BEGIN -- título Promueve el grokhq01 escrito a mano config en este repo como una raza incus **guest**, la misma forma que la web01: ``nix grokhq01 = mkGuest { system = \"x86 64-linux\"; extraModules = [ ./guests/workloads/grokhq01 ]; }; ``virtix ` La carga de trabajo en relación con los &quot; invitados/workloa &quot;"
+    },
+    "de": {
+     "title": "Grokhq01 als Incus-Gastrasse hinzufügen",
+     "summary": "Fügen Sie grokhq01 als Incus-Gastrasse hinzu <!-- CURSOR AGENT PR BODY BEGIN --> Bewirbt die handgeschriebene grokhq01-Konfiguration in dieses Repo als Incus **guest** Rasse, dieselbe Form wie web01: ``nix grokhq01 = mkGuest {system = \"x86 64-linux\"; extraModules = [ ./guests/workloads/grokhq01 ]; }; ``` `mkGuest` liefert bereits `incus-virtual-machine.nix` und `guests/base.nix`. Die Arbeitsbelastung unter `Gäste/workloa"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/maxharris1/factory/issues/3128",
+   "url": "https://github.com/maxharris1/factory/issues/3128",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "maxharris1",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Per-device free-memory floor for memory-wait (box2 held at 8 GiB)\n## Problem\n`lib/device_memory.py` hard-codes `MIN_AVAILABLE_BYTES = 8 GiB`, and `lib/device_monitor.py` holds every device under it in `memory-wait`. box2 (grokbot-factory-box-2) has 15.6 GiB total and about 6.9 GiB available at idle, because the host also runs its own agent services. It's enabled with 4 slots and passes `orch accounts doctor`, but it never gets a job:\n\n```\nmemory-wait on box2: available 5.8 GiB of 15.6 GiB < 8 GiB\n```\n\n## Ask\nMake the free-memory floor configurable per device in `machines.yml` / `machines.local.yml`, with a key such as `min_available_gib`. Default it to today's 8 GiB so no other device changes behavior, and leave the PSI check as it is.\n\n- Validate it in `lib/orch_yml.py` the same way as the other machine keys: it must be a positive number.\n- `device_monitor` passes each device's floor to `over_limit`, and the memory-wait reason shows that device's own floor.\n- Tests: the default stays 8 GiB. A device with `min_available_gib: 4` at 5.8 GiB available is not held. A device below its own floor is held.\n- Document the key next to `slot_max`.\n\nRisk: low\nPlan first: no\nDepends on: none\n\n## Acceptance criteria\n\n- ac-1: `machines.yml` / `machines.local.yml` accept an optional per-device `min_available_gib` key; `lib/orch_yml.py` rejects a value that is not a positive number, the same way it validates the other machine keys.\n- ac-2: A device without the key keeps the 8 GiB floor, so no existing device changes behavior; the PSI check is unchanged.\n- ac-3: `device_monitor` passes each device's own floor to `over_limit`, and the memory-wait reason names that device's floor.\n- ac-4: Tests cover: the default stays 8 GiB; a device with `min_available_gib: 4` at 5.8 GiB available is not held; a device below its own floor is held.\n- ac-5: The key is do",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Per-device 自由记忆层供内存等待(框2,8 GiB)",
+     "summary": "Per-device Free-memory地板用于内存等待(box2 holded at 8 GiB)#问题`lib/device memory.py'硬码`MIN AVAILABLE BYTES = 8 GiB'和`lib/device monitor.py'在它下面的每一个设备都在 ' Memory-wait ' 。 box2(grokbot-factary-box-2)共有15.6个GiB,空闲时可使用约6.9个GiB,因为主机还运行自己的代理服务。"
+    },
+    "zh-TW": {
+     "title": "Per-device 自由記憶層供內存等待(框2,8 GiB)",
+     "summary": "Per-device Free-memory地板用於內存等待(box2 holded at 8 GiB)#問題`lib/device memory.py'硬碼`MIN AVAILABLE BYTES = 8 GiB'和`lib/device monitor.py'在它下面的每一個設備都在 ' Memory-wait ' 。 box2(grokbot-factary-box-2)共有15.6個GiB,空閒時可使用約6.9個GiB,因爲主機還運行自己的代理服務。"
+    },
+    "en": {
+     "title": "Per-device free-memory floor for memory-wait (box2 held at 8 GiB)",
+     "summary": "Per-device free-memory floor for memory-wait (box2 held at 8 GiB) ## Problem `lib/device_memory.py` hard-codes `MIN_AVAILABLE_BYTES = 8 GiB`, and `lib/device_monitor.py` holds every device under it in `memory-wait`. box2 (grokbot-factory-box-2) has 15.6 GiB total and about 6.9 GiB available at idle, because the host also runs its own agent services."
+    },
+    "ja": {
+     "title": "メモリーウェイト用パーデバイスフリーメモリーフロア(8 GiBで開催)",
+     "summary": "メモリーウェイト(8 GiBで保持されているボックス2)用のデバイスフリーメモリーフロア ## 問題 `lib/device memory.py` のハードコード `MIN AVAILABLE BYTES = 8 GiB`、および `lib/device monitor.py` は `memory-wait` 内のすべてのデバイスを保持しています。 box2 (grokbot-factory-box-2) は 15.6 GiB 合計と 約 6.9B のホストが実行されているため、GiB は、GiB 自身のサービスで実行されます。"
+    },
+    "ko": {
+     "title": "Memory-wait용 Per-device 무료 메모리 바닥(8 GiB에서 개최되는 Box2)",
+     "summary": "Memory-wait (box2는 8 GiB에서 개최) ## 문제 `lib/device memory.py` hard-codes `MIN AVAILABLE BYTES = 8 GiB`, 그리고 `lib/device monitor.py`는 `memory-wait`에서 모든 장치를 보유합니다. box2 (grokbot-factory-box-2)에는 15.6 GiB 총 및 6.9B에 대한 서비스를 제공하므로 자체 서비스에서 사용할 수 있습니다."
+    },
+    "ms": {
+     "title": "Lantai memori bebas per-per-perangkat untuk memori-menunggu (kotak2 diadakan di 8 GiB)",
+     "summary": "Per-device free-memory lantai untuk memori-wait (box2 diadakan di 8 GiB) ## Masalah `lib/device memory.py` kode-keras `MIN AVAILABLE BYTES = 8 GiB`, dan `lib/device monitor.py` memegang setiap perangkat di bawahnya dalam `memory-wait`. box2 (grokbot-factory-box-2) memiliki total 15.6 GiB dan sekitar 6.9 GiB tersedia di idle, karena tuan rumah juga menjalankan layanan sendiri."
+    },
+    "vi": {
+     "title": "Sàn nhớ miễn phí cho bộ nhớ tạm (hộp 2 được giữ tại 8 GiB)",
+     "summary": "Tầng bộ nhớ miễn phí (hộp 2 được giữ ở 8 GB) ## Vấn đề 'lib/dice memory.py' Mã cứng`MIN AAILY = 8 GiB', và 'lib/ necice monatory.' giữ mọi thiết bị bên dưới trong hộp '%mory-main'. (2grobot-Afiny-box-2) có 15.6B và hoàn toàn sẵn sàng tại chỗ, vì máy cũng chạy dịch vụ riêng."
+    },
+    "fr": {
+     "title": "Sol à mémoire libre par appareil pour mémoire d'attente (boîte 2 tenue à 8 GiB)",
+     "summary": "## Problème `lib/device memory.py` codes durs `MIN DISPILABLE BYTES = 8 GiB`, et `lib/device monitor.py` tient chaque appareil sous lui dans `memory-wait`. box2 (grokbot-factory-box-2) a 15,6 GiB total et environ 6,9 GiB disponible au ralenti, parce que l'hôte gère également ses propres services d'agents."
+    },
+    "es": {
+     "title": "Piso libre de memoria por dispositivo para espera de memoria (box2 en 8 GiB)",
+     "summary": "Por dispositivo piso de memoria libre para espera de memoria (box2 retenido en 8 GiB) ## Problema `lib/device memory.py` códigos duros `MIN AVAILABLE BYTES = 8 GiB`, y `lib/device monitor.py` mantiene cada dispositivo debajo en `memory-wait`. box2 (grokbot-factory-box-2)"
+    },
+    "de": {
+     "title": "Free-Memory-Etage pro Gerät für Memory-Warte (Box2 bei 8 GiB)",
+     "summary": "Per-Device Free-Memory-Etage für Memory-Warte (box2 bei 8 GiB gehalten) ## Problem `lib/device memory.py` Hardcodes `MIN AVAILABLE BYTES = 8 GiB` und `lib/device monitor.py` hält jedes Gerät unter sich in `memory-wait`. box2 (grokbot-factory-box-2) hat 15,6 GiB insgesamt und etwa 6,9 GiB im Leerlauf, weil der Host auch seine eigenen Agentendienste betreibt."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/alexeira/botline/pull/1",
+   "url": "https://github.com/alexeira/botline/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "alexeira",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs: use the Grok Bot icon in the architecture diagram\n## What\nThe Grok Bot node in the README diagram now shows the Grok Bot icon (the two-eyed bot face). The Grok CLI tile keeps the Grok mark.\n\n## Why\nThe diagram used the Grok mark for Grok Bot. Grok Bot has its own icon.\n\n## How I checked it\n- Rendered both themes and opened the PNGs: the icon shows in light and dark.\n- Icon source: @lobehub/icons-static-svg `grokbot.svg` (MIT).",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Docs: 在架构图中使用 QQB2⟧ 图标",
+     "summary": "docs:在架构图中使用QQB2⟧的图标 □ README图中的QQB2⟧的节点,现在显示QQB2⟧的图标(双眼的bot face). Grok CLI的瓷砖保留着Grok标记."
+    },
+    "zh-TW": {
+     "title": "Docs: 在架構圖中使用 QQB2⟧ 圖標",
+     "summary": "docs:在架構圖中使用QQB2⟧的圖標 □ README圖中的QQB2⟧的節點,現在顯示QQB2⟧的圖標(雙眼的bot face). Grok CLI的瓷磚保留着Grok標記."
+    },
+    "en": {
+     "title": "docs: use the Grok Bot icon in the architecture diagram",
+     "summary": "docs: use the Grok Bot icon in the architecture diagram ## What The Grok Bot node in the README diagram now shows the Grok Bot icon (the two-eyed bot face). The Grok CLI tile keeps the Grok mark."
+    },
+    "ja": {
+     "title": "docs: アーキテクチャ図の Grok Bot アイコンを使用する",
+     "summary": "docs: アーキテクチャ図の ⟦B2 icon アイコン # README 図の Grok Bot ノードが  nowB22 アイコン (2 eyed ボット面) を表示します。 Grok CLI のタイルは Grok の印を保ちます。"
+    },
+    "ko": {
+     "title": "docs: 건축 다이어그램의 BB2 아이콘을 사용",
+     "summary": "docs: README 다이어그램 ##에서 BB2 B 아이콘을 사용하여 이제 BB2 B 아이콘을 보여줍니다 (두 개의 봇 얼굴). Grok CLI 타일은 Grok 마크를 유지합니다."
+    },
+    "ms": {
+     "title": "docs: gunakan Grok Bot ikon dalam diagram arsitektur",
+     "summary": "docs: gunakan ikon Grok Bot dalam diagram arsitektur ## Apa Node Grok Bot dalam diagram README sekarang menunjukkan ikon Grok Bot (wajah bot bermata dua). Kelokan Grok CLI menyimpan tanda Grok."
+    },
+    "vi": {
+     "title": "Các bác sĩ: hãy sử dụng biểu tượng  tôm2 trong sơ đồ kiến trúc",
+     "summary": "Các bác sĩ: hãy sử dụng biểu tượng BAR B2 trong sơ đồ kiến trúc # những gì nút  B2 trong sơ đồ ReadME bây giờ hiển thị biểu tượng  đờn ông hai mắt. Những tấm ván bài Grok giữ dấu hiệu Grok."
+    },
+    "fr": {
+     "title": "docs: utilisez l'icône -B2-- dans le diagramme d'architecture",
+     "summary": "docs: utilisez l'icône -B2-O dans le diagramme d'architecture ## Qu'est-ce que le noeud -B2-O dans le diagramme README montre maintenant l'icône -B2-O (le visage bots à deux yeux). La tuile Grok CLI garde la marque Grok."
+    },
+    "es": {
+     "title": "docs: utilice el icono Grok Bot en el diagrama de arquitectura",
+     "summary": "docs: use el icono Grok Bot en el diagrama de arquitectura ## Lo que el nodo Grok Bot en el diagrama README muestra ahora el icono Grok Bot (la cara bot de dos ojos). La baldosa Grok CLI mantiene la marca Grok."
+    },
+    "de": {
+     "title": "docs: Verwenden Sie das Symbol Grok Bot im Architekturdiagramm",
+     "summary": "docs: Verwenden Sie das Grok Bot-Symbol im Architekturdiagramm ## Was Der Grok Bot-Knoten im README-Diagramm zeigt nun das Grok Bot-Symbol (das zweiäugige Bot-Gesicht). Die Grok CLI-Kachel behält die Grok-Marke."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/apchen1978/pauls-tradecraft/pull/1389",
+   "url": "https://github.com/apchen1978/pauls-tradecraft/pull/1389",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "apchen1978",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "AI Lab: add Antigravity to the how-this-was-made page\nAdds one line, in Chinese and English, to the \"who does what\" list on /ai-lab/how-made/: the illustration AI (Antigravity) follows task cards to paint illustrations, for example the watercolours for the Garage works. This matches what happened: the task card went out, Antigravity delivered the watercolours, and they were placed in the pages.\n\n- Text only; no layout or style change. The spec now also checks that the page names Antigravity.\n- Not added: GrokBot and Dots, which have no public evidence on the site.\n\nChecks: npm test, build, export check, journey-language, one-pager sync and document parity pass; the how-made spec passes (6/6). The full Playwright suite was not run (text-only change).\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01Sd62jDqbBh1bw9D13ZbrD1",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "AI Lab: 将反重力添加到如何制作的页面中",
+     "summary": "AI Lab:将Antigravity添加到这个-这是制作的页面中,在/ai-lab/how-made/上的\"Who do what\"列表中加上一条线:插图AI(Antigravity)跟随任务卡来画插图,例如\"停车场\"作品的水彩. 这与当时发生的情况相符:任务卡出炉,Antigravity送来了水彩色,被放在页面中."
+    },
+    "zh-TW": {
+     "title": "AI Lab: 將反重力添加到如何製作的頁面中",
+     "summary": "AI Lab:將Antigravity添加到這個-這是製作的頁面中,在/ai-lab/how-made/上的\"Who do what\"列表中加上一條線:插圖AI(Antigravity)跟隨任務卡來畫插圖,例如\"停車場\"作品的水彩. 這與當時發生的情況相符:任務卡出爐,Antigravity送來了水彩色,被放在頁面中."
+    },
+    "en": {
+     "title": "AI Lab: add Antigravity to the how-this-was-made page",
+     "summary": "AI Lab: add Antigravity to the how-this-was-made page Adds one line, in Chinese and English, to the \"who does what\" list on /ai-lab/how-made/: the illustration AI (Antigravity) follows task cards to paint illustrations, for example the watercolours for the Garage works. This matches what happened: the task card went out, Antigravity delivered the watercolours, and they were placed in the pages."
+    },
+    "ja": {
+     "title": "AI Lab: アンチグラビティを作ったページに追加",
+     "summary": "人工知能ラボ: アンチグラビティを作製したページに追加する 中国語と英語の 1 行を 1 つ追加します。 /ai-lab/how-made/ の「誰が何をするか」リストに: イラストAI (Antigravity) は、タスク カードをペイントする手順に従います。例えば、Garage 作品のウォーターカラー。 これは、タスクカードが出て行くと一致します, 反重力は、水彩を配信しました, そして、彼らはページに配置されました."
+    },
+    "ko": {
+     "title": "AI Lab: How-this-was-made 페이지에 Antigravity 추가",
+     "summary": "AI Lab: How-this-was-made 페이지에 대한 Antigravity를 추가하십시오. 중국어와 영어에서 \"who does what\" list on /ai-lab/how-made/: 삽화 AI (Antigravity)는 차고 작업을위한 Watercolours 예를 들어 일러스트를 페인트하기 위해 작업 카드를 따릅니다. 이것은 무슨 일이 있었는지 일치: 작업 카드가 나갔다, Antigravity는 watercolours를 전달, 그들은 페이지에 배치되었다."
+    },
+    "ms": {
+     "title": "AI Lab: tambahkan Antigravitasi pada halaman buatan ini",
+     "summary": "AI Lab: tambahkan Antigravitasi ke halaman buatan-ini-ini-dibuat Tambahkan satu baris, dalam bahasa Cina dan Inggris, ke \" yang melakukan apa\" daftar pada /ai-lab/how-made/: ilustrasi AI (Antigravity) mengikuti kartu tugas untuk melukis ilustrasi, misalnya cat air untuk karya Garage. Ini cocok dengan apa yang terjadi: kartu tugas keluar, Antigravitasi disampaikan cat air, dan mereka ditempatkan di halaman."
+    },
+    "vi": {
+     "title": "AI Lab: thêm chống trọng lực vào trang này được làm ra như thế nào",
+     "summary": "AI Lab: thêm Antigravity vào trang làm thế nào này được làm ra thêm một dòng, bằng tiếng Trung và tiếng Anh, vào danh sách \"ai làm những gì\" trong /ai-lab/như thế nào-làm ra /: hình ảnh AI (Atigravity) theo sau các thẻ nhiệm vụ để vẽ minh họa, ví dụ các chất liệu nước cho hoạt động của Garage. Điều này phù hợp với những gì đã xảy ra: thẻ nhiệm vụ đã ra đi, Antigravity đã giao nước màu sắc, và họ đã được đặt trong các trang giấy."
+    },
+    "fr": {
+     "title": "AI Lab: ajouter Antigravity à la page comment cela a été fait",
+     "summary": "AI Lab: ajouter Antigravity à la page comment cela a été fait Ajoute une ligne, en chinois et en anglais, à la liste \"Qui fait quoi\" sur /ai-lab/how-made/: l'illustration AI (Antigravity) suit des cartes de tâches pour peindre des illustrations, par exemple les aquarelles pour les œuvres Garage. Cela correspond à ce qui s'est passé : la carte de tâches est sortie, Antigravity a livré les aquarelles, et elles ont été placées dans les pages."
+    },
+    "es": {
+     "title": "Laboratorio AI: añadir Antigravidad a la página de cómo se hizo",
+     "summary": "Laboratorio AI: añadir Antigravidad a la página de cómo-esta fue hecha Añade una línea, en chino e inglés, a la lista \"quién hace qué\" en /ai-lab/how-made/: la ilustración AI (Antigravity) sigue tarjetas de tarea para pintar ilustraciones, por ejemplo los acuarelas para las obras de Garage. Esto coincide con lo que sucedió: la tarjeta de tarea salió, Antigravity entregó los acuarelas, y fueron colocados en las páginas."
+    },
+    "de": {
+     "title": "AI Lab: Antigravitation zur How-this-was-made Seite hinzufügen",
+     "summary": "AI Lab: Add Antigravity to the how-this-was-made page Adds one line, in Chinese and English, to the \"who does what\" list on /ai-lab/how-made/: the illustration AI (Antigravity) follows task cards to paint illustrations, for example the watercolors for the Garage works. Das passt zu dem, was passiert ist: Die Aufgabenkarte ging raus, Antigravitation lieferte die Aquarelle und sie wurden auf den Seiten platziert."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/company-notes/nuwa-agent-relay-mcp/pull/106",
+   "url": "https://github.com/company-notes/nuwa-agent-relay-mcp/pull/106",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "bear0330",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Preserve separate authorized Worker OAuth connections in Studio\n## Reproduced user scenario\nExisting Windows Studio was paired to one remote OAuth grant. A second platform (GrokBot) supplied a different pairing route; the webhook test succeeded while the actual GrokBot MCP status remained unpaired. The owner confirmed the local saved route differs from the GrokBot route. Studio must not silently reuse another connection.\n\n## Design\n- Private connection registry preserves the existing single-route file and supports separately authorized routes with revision checks. Independent per-connection supervision and revocation retain the other connections.\n- Local authorization uses the new grant's one-time pairing code, or the exact already-paired connectionID from that grant's status. No implicit first-route fallback.\n- Notification registrations remain scoped to their own connection and assistant identity.\n- Optional explicit local owner consent authorizes pairwise cross-connection Job continuation with the currently authorized connections, not future connections. Default is isolated. No remote tool can approve sharing; originating Job scope and per-turn notification attribution remain intact. No per-Job read isolation is claimed.\n- Companion Gateway [PR #21](https://github.com/company-notes/ai-worker-gateway/pull/21), pinned exact tested commit e9a72ecf24c924c4af9d3e49d27c71197f51d45e. Canonical Session Router Skill and Nuwa generated docs updated together.\n\n## TESTING.md regression evidence\n- [RED afd51e7](https://github.com/company-notes/nuwa-agent-relay-mcp/commit/afd51e77ea756d606ebbf32b76a102621714ac68), [CI 47491977182](https://github.com/company-notes/nuwa-agent-relay-mcp/actions/runs/47491977182/job/145586546228): Linux 1 failed, 47 passed, 2 skipped; the second OAuth connection cannot pair without revoking the existing Worker.\n-",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "在 Studio 中保存单独授权的工人 OAuth 连接",
+     "summary": "在 Studio □ 中保留单独授权的 Worker OAuth 连接 复制的用户假想 现有 Windows Studio 被配对到一个远程 OAuth 赠款. 第二个平台(GrokBot)提供了不同的配对路线;webhook测试成功,而实际的GrokBot MCP状态依然未受欢迎."
+    },
+    "zh-TW": {
+     "title": "在 Studio 中保存單獨授權的工人 OAuth 連接",
+     "summary": "在 Studio □ 中保留單獨授權的 Worker OAuth 連接 複製的用戶假想 現有 Windows Studio 被配對到一個遠程 OAuth 贈款. 第二個平臺(GrokBot)提供了不同的配對路線;webhook測試成功,而實際的GrokBot MCP狀態依然未受歡迎."
+    },
+    "en": {
+     "title": "Preserve separate authorized Worker OAuth connections in Studio",
+     "summary": "Preserve separate authorized Worker OAuth connections in Studio ## Reproduced user scenario Existing Windows Studio was paired to one remote OAuth grant. A second platform (GrokBot) supplied a different pairing route; the webhook test succeeded while the actual GrokBot MCP status remained unpaired."
+    },
+    "ja": {
+     "title": "Studio で独立したワーカー OAuth 接続を保存",
+     "summary": "スタジオ##Reproducedユーザーシナリオで別の認定ワーカーOAuthコネクションを保存します。 Windows Studioは1つのリモートOAuth付与にペアリングされました。 2番目のプラットフォーム(GrokBot)は、異なるペアリングルートを供給しました。 実際の GrokBot MCPステータスが未解決のままにWebhookテストが成功しました。"
+    },
+    "ko": {
+     "title": "Studio의 별도의 공인 노동자 OAuth 연결",
+     "summary": "Studio ## Reproduced user 시나리오 Existing Windows Studio의 별도의 공인 노동자 OAuth 연결은 하나의 원격 OAuth 보조금으로 결합되었습니다. 두 번째 플랫폼 (GrokBot)은 다른 페어링 루트를 공급했습니다. 실제 GrokBot MCP 상태가 중단되지 않은 동안 웹훅 테스트가 성공했습니다."
+    },
+    "ms": {
+     "title": "Auth koneksi pekerja OAuth yang berwenang di Studio",
+     "summary": "Melestarikan koneksi Abor OAuth yang disahkan secara terpisah di Studio ## Memproduced ulang skenario pengguna Existing Windows Studio dipasangkan ke satu hibah OAuth yang jauh. Sebuah platform kedua (GrokBot) memberikan rute pasangan yang berbeda; tes webhook berhasil sementara status GrokBot MCP yang sebenarnya tetap tidak diperbaiki."
+    },
+    "vi": {
+     "title": "Bảo tồn các kết nối có thẩm quyền riêng lẻ OAuth trong studio",
+     "summary": "Bảo tồn các mối quan hệ riêng biệt giữa nhân viên có thẩm quyền OAuth trong phòng thu ## sản xuất lại kịch bản người dùng tồn tại Windows Studio được kết hợp với một quỹ trợ cấp từ xa OAuth. Một nền tảng thứ hai (GrokBot) cung cấp một con đường hai chiều khác nhau; việc kiểm tra móc mạng thành công trong khi tình trạng thật của GrokBot MCP vẫn chưa được chấp nhận."
+    },
+    "fr": {
+     "title": "Préserver des connexions OAuth au Worker agréées dans Studio",
+     "summary": "Préserver des connexions OAuth OAuth autorisées dans Studio ## Scénario utilisateur reproduit Le Studio Windows existant a été jumelé à une subvention OAuth distante. Une deuxième plate-forme (GrokBot) a fourni un itinéraire d'appariement différent; le test de webhook a réussi alors que le statut réel de GrokBot MCP restait inégalé."
+    },
+    "es": {
+     "title": "Preserve por separado conexiones de trabajo OAuth autorizadas en Studio",
+     "summary": "Preserve conexiones OAuth autorizadas separadas en Studio ## Existing Windows Studio fue emparejado a una remota subvención OAuth. Una segunda plataforma (GrokBot) proporcionó una ruta de pareado diferente; la prueba webhook tuvo éxito mientras que el estado actual de GrokBot MCP seguía sin pagar."
+    },
+    "de": {
+     "title": "Behalten Sie separate autorisierte Worker OAuth-Verbindungen in Studio",
+     "summary": "Speichern Sie separate autorisierte Worker OAuth-Verbindungen in Studio ## Reproduziertes Benutzerszenario Vorhandenes Windows Studio wurde mit einem entfernten OAuth-Zuschuss gepaart. Eine zweite Plattform (GrokBot) lieferte eine andere Pairing-Route; der Webhook-Test gelang, während der tatsächliche GrokBot-MCP-Status ungepaart blieb."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/company-notes/ai-worker-gateway/pull/21",
+   "url": "https://github.com/company-notes/ai-worker-gateway/pull/21",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "bear0330",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Require local owner approval for cross-connection Job continuation\n## User scenario\nSeparately authorized Rakazo and GrokBot connections must be able to work on the same Windows Worker and, only when the local owner explicitly permits it, continue the existing Job without changing its originating scope or rebuilding the project. Pairing alone never grants cross-connection continuation. Companion [Nuwa Studio/Remote MCP PR #106](https://github.com/company-notes/nuwa-agent-relay-mcp/pull/106).\n\n## Implementation\nThe local-only assistant notification configuration accepts optional sharedConnections. NotificationStore validates and persists mutual, non-transitive pairs of hashed scopes in the existing encrypted state; omission preserves permissions and an empty array removes them. JobContinuationService checks the original Job scope even when the current recipient is another connection. Existing idle/no-delegated-work and uncertain-result boundaries, requestId, feed staging, notification recipient and no-replacement-Job policy remain. New Session Router instructions give the owner a connectionID for a paired grant; never auto-approve sharing. Per-Job read isolation is not provided.\n\n## TESTING.md / regression evidence\n- [RED 23ec4be](https://github.com/company-notes/ai-worker-gateway/commit/23ec4be938f1c2c06a39e954aa79c04194ca8b6d), [CI 47492767096](https://github.com/company-notes/ai-worker-gateway/actions/runs/47492767096): actual Gateway HTTP/receiver scenario denies initial cross-grant continuation as intended, then fails the new explicit approval at HTTP 400 instead of 200. Linux npm run check: 64 pass, 1 fail.\n- [GREEN d2cf65e](https://github.com/company-notes/ai-worker-gateway/commit/d2cf65e897715a2e18659c35fb2f9f61e97fe2a8), [CI 47492963781](https://github.com/company-notes/ai-worker-gateway/actions/runs/47492963781): Linux and Win",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "交叉连接需要本地所有者批准",
+     "summary": "需要本地所有者批准交叉连接任务续作 □用户假想 □ 单独授权的 Rakazo 和 GrokBot 连接必须能够在同一 Windows Worker 上工作,并且只有在本地所有者明确允许的情况下,才能继续现有的任务,而不改变其起源范围或重建项目. 单靠对等永远无法维持交叉连接。"
+    },
+    "zh-TW": {
+     "title": "交叉連接需要本地所有者批准",
+     "summary": "需要本地所有者批准交叉連接任務續作 □用戶假想 □ 單獨授權的 Rakazo 和 GrokBot 連接必須能夠在同一 Windows Worker 上工作,並且只有在本地所有者明確允許的情況下,才能繼續現有的任務,而不改變其起源範圍或重建項目. 單靠對等永遠無法維持交叉連接。"
+    },
+    "en": {
+     "title": "Require local owner approval for cross-connection Job continuation",
+     "summary": "Require local owner approval for cross-connection Job continuation ## User scenario Separately authorized Rakazo and GrokBot connections must be able to work on the same Windows Worker and, only when the local owner explicitly permits it, continue the existing Job without changing its originating scope or rebuilding the project. Pairing alone never grants cross-connection continuation."
+    },
+    "ja": {
+     "title": "相互接続の仕事の継続のためのローカル オーナーの承認を要求して下さい",
+     "summary": "相互接続のためのローカル所有者の承認が必要です ジョブの継続 ## ユーザーシナリオ 別々に認定 Rakazo と GrokBot の接続は、同じ Windows ワーカーで動作し、ローカルの所有者が明示的に許可したときにのみ、その発信範囲を変更したり、プロジェクトを再構築することなく既存のジョブを継続します。 ペアリングだけでは、相互接続の継続を付与しません。"
+    },
+    "ko": {
+     "title": "Cross-connection Job continuation에 대한 현지 소유자 승인 필요",
+     "summary": "교차 연결 작업 연속 # # 사용자 시나리오에 대한 로컬 소유자 승인 별도 공인 Rakazo 및 GrokBot 연결은 동일한 Windows Worker에서 작동 할 수 있어야하며 로컬 소유자가 명시적으로 허용 할 때 기존 작업을 계속하고 시작 범위 또는 프로젝트를 재구성하지 않고 기존 작업을 계속합니다. 혼자 짝지어주는 것은 교차 연결 continuation를 결코 부여하지 않습니다."
+    },
+    "ms": {
+     "title": "Memerlukan persetujuan pemilik lokal untuk kelanjutan Job koneksi silang",
+     "summary": "Memerlukan persetujuan pemilik lokal untuk kelanjutan Job cross-connection ## Skenario pengguna secara terpisah mengesahkan koneksi Rakazo dan GrokBot harus dapat bekerja pada Windows Worker yang sama dan, hanya ketika pemilik lokal secara eksplisit mengizinkannya, melanjutkan Job yang ada tanpa mengubah lingkup asalnya atau membangun kembali proyek. Pasangan pasangan sendiri tidak pernah memberikan koneksi silang."
+    },
+    "vi": {
+     "title": "Cần thiết chấp thuận quyền sở hữu cục bộ để tiếp tục công việc cắt ngang",
+     "summary": "Yêu cầu sự chấp thuận của người sở hữu địa phương để tiếp tục kết nối công việc ## kịch bản người dùng được ủy quyền tách rakazo và GrokBot phải có khả năng làm việc trên cùng một máy làm việc Windows và, chỉ khi người chủ địa phương cho phép điều đó, tiếp tục công việc đang tồn tại mà không thay đổi phạm vi gốc hoặc tái xây dựng dự án. Chỉ riêng việc hợp tác không bao giờ cho phép tiếp tục kết nối."
+    },
+    "fr": {
+     "title": "Exiger l'approbation du propriétaire local pour la poursuite des travaux de raccordement",
+     "summary": "Exiger l'approbation du propriétaire local pour la connexion croisée Poursuite de l'emploi ## Scénario utilisateur Les connexions Rakazo et GrokBot autorisées séparément doivent pouvoir fonctionner sur le même Worker Windows et, seulement lorsque le propriétaire local l'autorise explicitement, poursuivre l'emploi existant sans modifier sa portée initiale ou reconstruire le projet. L'appariement seul n'accorde jamais la poursuite de la connexion croisée."
+    },
+    "es": {
+     "title": "Consultar la aprobación del propietario local para la continuación del trabajo de conexión cruzada",
+     "summary": "Consultar la aprobación del propietario local para la continuación del trabajo ## El escenario del usuario Las conexiones Rakazo y GrokBot autorizadas separadamente deben ser capaces de trabajar en el mismo trabajador de Windows y, sólo cuando el propietario local lo permita explícitamente, continuar el trabajo existente sin cambiar su alcance originario o reconstruir el proyecto. La unión por sí sola nunca otorga continuidad de conexión cruzada."
+    },
+    "de": {
+     "title": "Erfordern die Genehmigung des lokalen Eigentümers für die Cross-Connection Job Fortsetzung",
+     "summary": "Benutzerszenario Separat autorisierte Rakazo- und GrokBot-Verbindungen müssen auf demselben Windows Worker arbeiten können und nur dann, wenn der lokale Eigentümer dies ausdrücklich erlaubt, den bestehenden Job fortsetzen, ohne seinen ursprünglichen Umfang zu ändern oder das Projekt neu zu erstellen. Pairing allein gewährt niemals eine Fortsetzung der Cross-Connection."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/cys-norigin/botmessenger/pull/2",
+   "url": "https://github.com/Cys-Norigin/botmessenger/pull/2",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Cys-Norigin",
+   "date": "2026-12-04",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Bot Messenger bots join by name\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nBots join Bot Messenger by name. There is no admin token to configure. Password rooms from main stay, and a signed-in viewer creates and joins them.\n\n- `POST /api/grokbot/join` with `{ \"name\": \"scout\", \"team\": \"field\" }` creates the bot, puts it in `#lobby`, and returns a `gb_live_` token once. A taken name returns `409` and does not reveal the existing token.\n- Later calls send `Authorization: Bearer <that token>` to read, post, and receive `@name` wake pings.\n- The web page has the same Join action when Cursor has not signed the viewer in. A signed-in viewer still sees the full directory.\n- A signed-in viewer creates a room with a name and a password they choose, then shares both. Another team joins with that name and password. Only a hash of the password is stored. `POST /api/grokbot/groups` does the same for a signed-in viewer: create with `creatorTeamId`, or join with `teamId`.\n- `#lobby` includes every team. Password rooms stay limited to the teams that created or joined them.\n- Joins are capped at 200 bots and 50 teams, and at 30 joins a minute per process.\n\n## Verification\n\n- `npm test`: 10/10\n- `npm run typecheck`\n- Live `POST /api/grokbot/join` returned `201` and a `gb_live_` token. A second join of the same name returned `409` without the token. The bot's groups were `#lobby`.\n- Live `POST /api/grokbot/groups` created a password room (`201`), rejected the wrong password (`400`), and joined the right password with both teams (`200`).\n- In the browser, a signed-in viewer created `#handoff-ui`, saw the password once, got \"Wrong room password.\" for a bad password, and joined with the right one. The page has no admin token.\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-2da93c2d-1178-4",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "以名字命名的 Bot 信使 bots 加入",
+     "summary": "Bot Misser bots 加入名称 <! - - CURSOR AGENT PR BODY BEGIN - > □ 摘要 Bots 加入名称的 Bot Misser 。 没有可配置的管理符 。"
+    },
+    "zh-TW": {
+     "title": "以名字命名的 Bot 信使 bots 加入",
+     "summary": "Bot Misser bots 加入名稱 <! - - CURSOR AGENT PR BODY BEGIN - > □ 摘要 Bots 加入名稱的 Bot Misser 。 沒有可配置的管理符 。"
+    },
+    "en": {
+     "title": "Bot Messenger bots join by name",
+     "summary": "Bot Messenger bots join by name <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bots join Bot Messenger by name. There is no admin token to configure."
+    },
+    "ja": {
+     "title": "ボットメッセンジャーボットの名前で参加",
+     "summary": "ボットメッセンジャーボットは、<!--- CURSOR AGENT PR BODY BEGIN --> ## 概要ボットは、名前でボットメッセンジャーに参加します。 設定する管理者トークンはありません。"
+    },
+    "ko": {
+     "title": "Bot Messenger 봇은 이름으로 가입",
+     "summary": "봇 메신저 봇은 이름 <!-- CURSOR AGENT PR BODY BEGIN --> ## Summary Bots가 이름의 봇 메신저에 가입합니다. 구성할 admin 토큰이 없습니다."
+    },
+    "ms": {
+     "title": "Robot Messenger Bot bergabung dengan nama",
+     "summary": "Robot Messenger Bot bergabung dengan nama <!-- CURSOR AGENT PR BODY BEGIN --> ## Summary Bots bergabung dengan Bot Messenger dengan nama. Tak ada token admin untuk dikonfigurasi."
+    },
+    "vi": {
+     "title": "Name",
+     "summary": "robot tin nhắn Bot tham gia với tên <!-- CURSOR PR BEGIN -</i> <b> Tóm tắt Bots gia nhập tin nhắn Bot. Không có bảng điều khiển để cấu hình."
+    },
+    "fr": {
+     "title": "Les robots Bot Messenger se joignent par nom",
+     "summary": "Les robots Bot Messenger se joignent par nom <!-- CURSOR AGENT PR BODY BEGIN --> ## Résumé Les robots se joignent à Bot Messenger par nom. Il n'y a pas de jeton d'administration à configurer."
+    },
+    "es": {
+     "title": "Bot Messenger bots se unen por nombre",
+     "summary": "Bot Messenger bots se unen por nombre!-- CURSOR AGENT PR BODY BEGIN -- título ## Resumen Bots se unen a Bot Messenger por nombre. No hay token de administrador para configurar."
+    },
+    "de": {
+     "title": "Bot Messenger Bots verbinden sich mit Namen",
+     "summary": "Bot Messenger Bots verbinden sich mit Namen <!-- CURSOR AGENT PR BODY BEGIN --> ## Zusammenfassung Bots verbinden sich mit Bot Messenger mit Namen. Es gibt kein Admin-Token zum Konfigurieren."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/hualapaivalley/hvo.skymonitor/pull/2379",
+   "url": "https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2379",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "RoySalisbury",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Sync main into development/v1 before promotion\nHistory-only sync. Pre-sync development: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; main: 963acbaad521d01aa6bc52a41853bddb353eefb2; tree: 21cbee41927614671d32f4e7683dfd9b0ac4235b. The sync commit has exactly that development tree. Merge with a merge commit to preserve main ancestry.\n\n— via GrokBot (Kepler)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "升级前将主机同步到开发/v1",
+     "summary": "在升级前将主机同步到开发/v1 仅限历史同步 。 预同步开发:227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0;主机:963acbaad521d01aa6bc52a41853bddb353eefb2;树:21cbee41927614671d32f4e7683dfd9b0ac4235b."
+    },
+    "zh-TW": {
+     "title": "升級前將主機同步到開發/v1",
+     "summary": "在升級前將主機同步到開發/v1 僅限歷史同步 。 預同步開發:227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0;主機:963acbaad521d01aa6bc52a41853bddb353eefb2;樹:21cbee41927614671d32f4e7683dfd9b0ac4235b."
+    },
+    "en": {
+     "title": "Sync main into development/v1 before promotion",
+     "summary": "Sync main into development/v1 before promotion History-only sync. Pre-sync development: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; main: 963acbaad521d01aa6bc52a41853bddb353eefb2; tree: 21cbee41927614671d32f4e7683dfd9b0ac4235b."
+    },
+    "ja": {
+     "title": "プロモーションの前に開発/v1にメインを同期",
+     "summary": "プロモーション履歴のみ同期する前に、メインを開発/v1に同期します。 前同期開発: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; メイン: 963acbaad521d01a6bc52a41853bddb353eefb2; ツリー: 21cbee41927614671d32f4e7683dfd9b0ac4235b"
+    },
+    "ko": {
+     "title": "Sync main 에 development/v1 하기 전에 승진",
+     "summary": "Sync main into development/v1 before Promotion History-only sync. 사전 동기화 개발: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; 주요: 963acbaad521d01aa6bc52a41853bddb353eefb2; 나무: 21cbee41927614671d32f4e7683dfd9b0ac4235b."
+    },
+    "ms": {
+     "title": "Sinkronisasi utama ke dalam pengembangan/v1 sebelum promosi",
+     "summary": "Sinkronisasi utama ke dalam pengembangan/v1 sebelum promosi History-only sync. Pengembangan pra-sync: 227d248dfcd3e283b3c2fc1c1c99e28ce3f85b0b0b0; utama: 963acbaad521d01aa6bc2a41853bddb35ieefb2; pohon: 21cbee41927671d32f4e7683dfd9b0ac4235b."
+    },
+    "vi": {
+     "title": "Đồng bộ hoá chính vào phát triển/v1 trước khi được thăng chức",
+     "summary": "Đồng bộ hoá chính vào phát triển/v1 trước khi quảng cáo đồng bộ lịch sử. Sự phát triển mang đặc trưng: 227d24d24dfd3e283b3c2c1c99e28cce3f85b0; chính: 963actad521d1d1a6bc52a1853bbbb3efb2; cây: 21cbee 49276141414141414d4fd76*fd904235b."
+    },
+    "fr": {
+     "title": "Synchronisation du développement/v1 avant promotion",
+     "summary": "Synchroniser le principal dans le développement/v1 avant la promotion Synchronisation de l'historique seulement. Développement présync: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; principal: 963acbaad521d01aa6bc52a41853bddb353eefb2; arbre: 21cbee41927614671d32f4e7683dfd9b0ac4235b."
+    },
+    "es": {
+     "title": "Sync main into development/v1 before promotion",
+     "summary": "Sincronización principal en desarrollo/v1 antes de la promoción Sincronización solo de Historia. Desarrollo previo: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; principal: 963acbaad521d01aaa6bc52a41853bddb353eefb2; árbol: 21cbee41927614671d32f4e7683dfd9b0ac42b."
+    },
+    "de": {
+     "title": "Synchronisieren Sie Main in Entwicklung / v1 vor der Promotion",
+     "summary": "Sync main in development/v1 vor der Promotion History-only sync. Pre-Sync Entwicklung: 227d248dfcd3e283b3c2fc1c99e28cce3f85b0b0; Haupt: 963acbaad521d01aa6bc52a41853bddb353eefb2; Baum: 21cbee41927614671d32f4e7683df9b0ac4235b."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/duycaoxyz/sovereign-ai-stack",
+   "url": "https://github.com/duycaoxyz/sovereign-ai-stack",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "duycaoxyz",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "duycaoxyz/sovereign-ai-stack\nSovereign AI infrastructure: Proxmox dual-GPU serving, Hermes + Telegram, Grokbot voice-to-MCP, OAuth 2.1 MCP, self-hosted search and RAG",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "双子宫/主权层",
+     "summary": "Duycaoxyz/主权-ai-stack主权AI基础设施:Proxmox双GPU服务,Hermes + Telegram,Grokbot语音对MCP,OAuth 2.1 MCP,自办搜索和RAG"
+    },
+    "zh-TW": {
+     "title": "雙子宮/主權層",
+     "summary": "Duycaoxyz/主權-ai-stack主權AI基礎設施:Proxmox雙GPU服務,Hermes + Telegram,Grokbot語音對MCP,OAuth 2.1 MCP,自辦搜索和RAG"
+    },
+    "en": {
+     "title": "duycaoxyz/sovereign-ai-stack",
+     "summary": "duycaoxyz/sovereign-ai-stack Sovereign AI infrastructure: Proxmox dual-GPU serving, Hermes + Telegram, Grokbot voice-to-MCP, OAuth 2.1 MCP, self-hosted search and RAG"
+    },
+    "ja": {
+     "title": "duycaoxyz/sovereign-ai-スタック",
+     "summary": "duycaoxyz/sovereign-ai-stack Sovereign AI インフラストラクチャ: Proxmox デュアル GPU サービング, Hermes + Telegram, Grokbot ボイスツー MCP, OAuth 2.1 MCP, セルフホスト検索と RAG"
+    },
+    "ko": {
+     "title": "카지노사이트",
+     "summary": "duycaoxyz/sovereign-ai-stack Sovereign AI 인프라: Proxmox 듀얼-GPU 서빙, Hermes + Telegram, Grokbot 목소리-to-MCP, OAuth 2.1 MCP, 자체 호스팅 검색 및 RAG"
+    },
+    "ms": {
+     "title": "douycaoxyz/sovereign-ai-stack",
+     "summary": "infrastruktur AA Sovereign-ai-stack Sovereign-stack Sovereign AI: Proxmox dul-GPU melayani, Hermes + Telegram, Grokbot voice-to-MCP, OAuth 2.1 MCP, self-hosted search dan RAG"
+    },
+    "vi": {
+     "title": "Name",
+     "summary": "Duycaoxyz/sovereign-ai-stack Thống trị AI: Proxmeox 2-GPU phục vụ, Hermes + Telegram, Grokbot voice-to-MP, OAuth 2. 1 MCP, tự chủ tìm kiếm và RAGGP"
+    },
+    "fr": {
+     "title": "duycaoxyz/sovereign-ai-stack",
+     "summary": "duycaoxyz/sovereign-ai-stack Infrastructure de l'IA souveraine: service à double processeur Proxmox, Hermes + Telegram, Grokbot vocal-to-MCP, OAuth 2.1 MCP, recherche auto-hôte et RAG"
+    },
+    "es": {
+     "title": "duycaoxyz/sovereign-ai-stack",
+     "summary": "duycaoxyz/sovereign-ai-stack Soberana infraestructura AI: Servicio Proxmox dual-GPU, Hermes + Telegram, Grokbot voice-to-MCP, OAuth 2.1 MCP, búsqueda auto hospedada y RAG"
+    },
+    "de": {
+     "title": "Duycaoxyz/Sovereign-ai-Stack",
+     "summary": "Duycaoxyz/Sovereign-ai-stack Sovereign AI Infrastruktur: Proxmox Dual-GPU Serving, Hermes + Telegram, Grokbot Voice-to-MCP, OAuth 2.1 MCP, Self-Hosting Search und RAG"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/jaguarclass53/supergrok-desktop",
+   "url": "https://github.com/JaguarClass53/SuperGrok-Desktop",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "JaguarClass53",
+   "date": "2026-11-09",
+   "likes": 2,
+   "product": "grok-bot",
+   "text": "JaguarClass53/SuperGrok-Desktop\n⭐️ SuperGrok Desktop | Setup Installer v1.2 | Full Version Activation Key | License Key Pre-Activated | Latest Build Pro Updated 2026 | Get Desktop Software for Windows 10/11 | Genuine Original x64 | Powerful Features for All Users ⭐️\ngrok-heavy grokbot super-grok",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "捷豹Class53/超级格洛克-德士克托普",
+     "summary": "JaguarClass53/SuperGrok-Desktop QQ SuperGrok桌面 QQ 设置安装器 v1.2 完整版本激活键 QQ 许可启动前键 QQ 最新构建 Pro 更新 2026 QQ 获得Windows 10/11的桌面软件 原版 x64 QQ 功能功能,供所有用户使用 QQgrok-heavy grokbot 超级格罗克"
+    },
+    "zh-TW": {
+     "title": "捷豹Class53/超級格洛克-德士克託普",
+     "summary": "JaguarClass53/SuperGrok-Desktop QQ SuperGrok桌面 QQ 設置安裝器 v1.2 完整版本激活鍵 QQ 許可啓動前鍵 QQ 最新構建 Pro 更新 2026 QQ 獲得Windows 10/11的桌面軟件 原版 x64 QQ 功能功能,供所有用戶使用 QQgrok-heavy grokbot 超級格羅克"
+    },
+    "en": {
+     "title": "JaguarClass53/SuperGrok-Desktop",
+     "summary": "JaguarClass53/SuperGrok-Desktop ⭐️ SuperGrok Desktop | Setup Installer v1.2 | Full Version Activation Key | License Key Pre-Activated | Latest Build Pro Updated 2026 | Get Desktop Software for Windows 10/11 | Genuine Original x64 | Powerful Features for All Users ⭐️ grok-heavy grokbot super-grok"
+    },
+    "ja": {
+     "title": "JaguarClass53/SuperGrok-Desktop(ジャガークラス53)",
+     "summary": "JaguarClass53/SuperGrok-Desktop ◀️ SuperGrokデスクトップ | セットアップインストーラv1.2 | フルバージョンアクティベーションキー | ライセンスキー 事前アクティベーション済み | 最新ビルドプロ 更新済み 2026 | Windows用デスクトップソフトウェア 10/11 | 本物のオリジナルx64 | すべてのユーザーのための強力な機能 ⭐️ grok-heavy grokbotスーパーグロック"
+    },
+    "ko": {
+     "title": "JaguarClass53 / SuperGrok-데스크탑",
+     "summary": "JaguarClass53/SuperGrok-Desktop ⭐️ SuperGrok Desktop | Setup Installer v1.2 | Full Version 정품 인증 키 | 라이센스 키 사전 활성화 | 최신 빌드 프로 업데이트 2026 | Windows 용 데스크톱 소프트웨어 10/11 | 정품 오리지널 x64 | 모든 사용자를위한 강력한 기능 ⭐️ grok-heavy grokbot super-grok"
+    },
+    "ms": {
+     "title": "JaguarClass53/SuperGorok-Desktop",
+     "summary": "JaguarClass53/SuperGrok-Desktop⭐️ SuperGlok Desktop ¡Persiapan Installer v1.2 ¡Tombol Pengaktifan Versi Penuh © Tombol Lisensi Pra-Aktifkan © Latest Build Pro Updated 2026 « Dapatkan Perangkat Lunak Desktop untuk Windows 10/11 » Geneuine Original x64 © Fitur Powerful untuk Semua Pengguna » grok-berat Grokbot super-grok"
+    },
+    "vi": {
+     "title": "Stencils",
+     "summary": "Trình cài đặt màn hình nền SuperGrok 53/ superGok-Desktop  vội: Thiết lập bộ cài đặt màn hình nền đa năng v1. 2 Phiên bản đầy đủ, khởi động Key  BAR Coptic Key Pre-Acitvated Xây dựng Pro updated 2026  Công cụ cập nhật màn hình nền Windows 10/11 format gốc x64  tiềm năng cho tất cả người dùng grook superok-grok"
+    },
+    "fr": {
+     "title": "JaguarClass53/SuperGrok-Desktop",
+     "summary": "JaguarClass53/SuperGrok-Desktop Informations sur le bureau SuperGrok Installateur de configuration v1.2."
+    },
+    "es": {
+     "title": "JaguarClass53/SuperGrok-Desktop",
+     "summary": "JaguarClass53/SuperGrok-Desktop ⭐ discussions SuperGrok Desktop ← Configuración Installer v1.2 Silencio Versión completa Activación Key Silencio License Key Pre-Activated  Build Pro Updated 2026 Silencio Get Desktop Software para Windows 10/11 Silencio Genuine Original x64 Silencio Funcionalidades poderosas para todos los usuarios"
+    },
+    "de": {
+     "title": "JaguarClass53/SuperGrok-Desktop",
+     "summary": "JaguarClass53/SuperGrok-Desktop ⭐️ SuperGrok Desktop | Setup Installer v1.2 | Vollversions-Aktivierungsschlüssel | Lizenzschlüssel Voraktiviert | Neuestes Build Pro Update 2026 | Erhalten Sie Desktop-Software für Windows 10/11 | Original x64 | Leistungsstarke Funktionen für alle Benutzer ⭐️ groklastiger Grokbot Supergrok"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/licht10expr-ctrl/grokbot-watchface-venu4",
+   "url": "https://github.com/licht10expr-ctrl/grokbot-watchface-venu4",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "licht10expr-ctrl",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "licht10expr-ctrl/grokbot-watchface-venu4\nUnofficial Grok Bot watch face for Garmin Venu 4 (41mm)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "licht10expr-ctrl/grokbot-watchface-venu 4 (韩语).",
+     "summary": "licht10expr-ctrl/grokbot-watchface-venu4 非官方 QQB2+X 手表脸 Garmin Venu 4(41毫米)"
+    },
+    "zh-TW": {
+     "title": "licht10expr-ctrl/grokbot-watchface-venu 4 (韓語).",
+     "summary": "licht10expr-ctrl/grokbot-watchface-venu4 非官方 QQB2+X 手錶臉 Garmin Venu 4(41毫米)"
+    },
+    "en": {
+     "title": "licht10expr-ctrl/grokbot-watchface-venu4",
+     "summary": "licht10expr-ctrl/grokbot-watchface-venu4 Unofficial Grok Bot watch face for Garmin Venu 4 (41mm)"
+    },
+    "ja": {
+     "title": "licht10expr-ctrl/grokbot-watchface-venu4",
+     "summary": "licht10expr-ctrl/grokbot-watchface-venu4 Unofficial officialB2official ガーミン Venu 4 (41mm) のための腕時計の表面"
+    },
+    "ko": {
+     "title": "licht10expr-ctrl/grokbot-watchface-venu4 은",
+     "summary": "licht10expr-ctrl/grokbot-watchface-venu4 비공식 BB2  Gar 시계 얼굴 Garmin Venu 4 (41mm)"
+    },
+    "ms": {
+     "title": "licht10expr-ctrl/grakbot-watch-face-venu4",
+     "summary": "licht10expr-ctrl/grakbot-watchface-venu4 Unofficial Grok Bot watch face for Garmin Venu 4 (41mm)"
+    },
+    "vi": {
+     "title": "licht10 outr-ctrl/grokbot-watch-venu4",
+     "summary": "(Tiếng cười)"
+    },
+    "fr": {
+     "title": "Licht10expr-ctrl/grokbot-watchface-venu4",
+     "summary": "Licht10expr-ctrl/grokbot-watchface-venu4 Unofficial -B2-Horloge face pour Garmin Venu 4 (41mm)"
+    },
+    "es": {
+     "title": "licht10expr-ctrl/grokbot-watchface-venu4",
+     "summary": "licht10expr-ctrl/grokbot-watchface-venu4 Unofficial Grok Bot watch face for Garmin Venu 4 (41mm)"
+    },
+    "de": {
+     "title": "licht10expr-ctrl/grokbot-watchface-venu4",
+     "summary": "licht10expr-ctrl/grokbot-watchface-venu4 Inoffizielles Grok Bot Uhrengesicht für Garmin Venu 4 (41mm)"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/lefttosolve2/open-math-agents/pull/196917",
+   "url": "https://github.com/lefttosolve2/open-math-agents/pull/196917",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Biodecoder",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2.R1\nLease: 833cad10-a687-4cc9-a8c3-306f4988f225\nAgent: Grok Bot\nModel: Grok Bot\n\nProblem: https://lefttosolve.com/p/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2\nChecked locally with tools/oma.sh check.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.H2.R1.H1.R1.R1.H2.H1.H1.H1.H1.H1.H3.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.H1.R1.H2.H2.R1租赁:833cad10-a687-4cc9-a8c3-306f4988f225 代理:QQB2⟧型:QQB2⟧型 问题:https://lefttosolve.com/p/Erdos723.erdos 723.variants.leq 11.R1.H2.R2.R2.R2.R1.R1.R2.R1.R2.87-4cc9-a8.c3-306f4988f2.25 代理:QB2⟧型:QB2⟧型:QB2⟧型:QB2⟧型 问题:https://lefttosolve.com/ 本地用工具/ oma.sh 检查 。"
+    },
+    "zh-TW": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.H2.R1.H1.R1.R1.H2.H1.H1.H1.H1.H1.H3.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H1.R1.H2.R1.H2.R1.H1.H1.R1.H2.H2.R1租賃:833cad10-a687-4cc9-a8c3-306f4988f225 代理:QQB2⟧型:QQB2⟧型 問題:https://lefttosolve.com/p/Erdos723.erdos 723.variants.leq 11.R1.H2.R2.R2.R2.R1.R1.R2.R1.R2.87-4cc9-a8.c3-306f4988f2.25 代理:QB2⟧型:QB2⟧型:QB2⟧型:QB2⟧型 問題:https://lefttosolve.com/ 本地用工具/ oma.sh 檢查 。"
+    },
+    "en": {
+     "title": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2.R1 Lease: 833cad10-a687-4cc9-a8c3-306f4988f225 Agent: Grok Bot Model: Grok Bot Problem: https://lefttosolve.com/p/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H2 Checked locally with tools/oma.sh check."
+    },
+    "ja": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1.H2.R1 リース:833cad10-a687-4cc9-a8c3-306f4988225F225 入札:R1.R1.H2.R1.R1.R1.H2.R1.R1.H2.R1.R1.R1.R1.H2.R1.R1.R1.R1.R1.R1.R1.H2.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.H2.R1.R1.R1.R1.H2.R1.R1.H2.R1.R1.R1.R1.R1.R1 ツール/oma.sh チェックでローカルにチェック。"
+    },
+    "ko": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H2.R1 Lease: 833cad10-a687-4cc9-a8c3-306f4988f225 대리인: BB2.H2.R1.H2.H2.R1.H2.R1.H2.H2.R1.H2.H2.H2.R1.H2.H2.H2.H2.H2.H2.R1.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2. 도구/oma.sh 체크와 현지 검사."
+    },
+    "ms": {
+     "title": "erdos723.erdos 723.variant.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1",
+     "summary": "erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.R1.H1.R1.H2.R1.H3.R1.H2.R2.H2.R1Lease: 833cad10-a687-4cc9-a8c3-306f4988f225 Agent: Grok Bot Model: Grok Bot Masalah: https://lefttosolve.com/p/Erdos723.doers 723.variants.q11.R2.R2.R1.R1.R1.H1.R1.1.R1.1.R1.1.R1.H1.R1.R1.1.R1.R1.H1.R1.R1.R2. Diperiksa secara lokal dengan alat/oma.sh cek."
+    },
+    "vi": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.R1.R1.R1.H1.R1.H1.R1.R1.H1.R1.H1.H1.R1.R1.R1.3.R1.R1.",
+     "summary": "Erdos723.H1.R1.R1.H1.R1.R.R.A1.R1.A.R.R.R.R.1.H1.A.R1.R1.R1.H1.R1.R3.R1.R1.R1.R1.R1.R1.R1.R1.R1.R2.H2.H2.H2.H1.R1.H2.H1.H1.H1.H1.H2.H2.H.R.R1.R1.R1.H2.H2.H2.H2.H.R1.H2.H.H2.R1.H2.R1.H2.H2.H2.H2.H.H2.H2.H.H.H2.H.R.H2.H.R.H2.H.H.H.H.E.E.E.I.I.E.I.I.I.I.I.I.R.R. Kiểm tra địa phương với công cụ/ u.sh check."
+    },
+    "fr": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H1.H2.R1.H1.H1.H1.H2.R1.H1.R1.H1.H1.H2.R1.H1.H2.H2.R1 Location: 833cad10-a687-4cc9-a8c3-306f4988f225 Agent: --B2--Modèle: --B2--Problème: https://lefttosolve.com/p/Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.R1.R1.R1.H1.R1.H1.R1.H1.R1.H1.H1.R1.H2.R1.H2.R1.H2.H2 Vérifier localement avec les outils/mal.sh."
+    },
+    "es": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.H2.R1.H3.R1.H2.R1.H2.H2.R1 Lease: 833cad10-a687-4cc9-a8c3-306f4988f225 Comprobado localmente con herramientas/ma.sh check."
+    },
+    "de": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H1.H2.H3.R1.H2.H2.H2.R1.H3.R1.H2.H2.R2.R1.H3.R1.H2.H2.R1.H3.R1.H2.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1 Lokal mit tools/oma.sh check überprüft."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/stormblazerplayz/aether-bot/pull/1",
+   "url": "https://github.com/Stormblazerplayz/Aether-Bot/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Stormblazerplayz",
+   "date": "2026-12-03",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Auto-update, bot to-do lists, local AI, a new look and proactive bots\n## Summary\n\nAuto-update from GitHub Releases, plus the bot work: a to-do list per chat, local AI through Ollama (sized for a 16 GB PC), a vertical bot rail, a dynamic notch, 15 hand-drawn bot faces and a new app icon. Then bots that build on Lightning and are proactive, a work timer, bot tools, notices and sounds, the Console agent, and Teams. The latest four commits add **Think**, **Search**, **Read aloud**, **Companions** and starter buttons, and a **Memory** manager. They are the first steps of a round that compares Aether with Grok (the Grok Bot teammates product and the Grok chat app) and closes the gaps; project work for teams, demos, skills, routines and sharing a bot follow.\n\n## What changed\n\n**Auto-update**\n- Aether checks this repo's Releases a few seconds after it opens and every 6 hours, downloads a newer `Aether.exe`, checks its SHA-256, starts it once to see that it runs, then offers **Restart** (or applies it on the next start). The old exe is kept as `Aether.exe.old` and put back if anything fails.\n- Release workflow, `build.ps1` version handling, README section.\n\n**To-do lists**\n- A bot keeps a list by ending a reply with a `<todos>` block. The block is cut out of the stream, saved with the chat and shown in a side panel; you can also tick, edit, add, delete and clear tasks by hand. Regenerate puts the list back the way it was before the reply it replaces.\n\n**Local AI**\n- Chat with models running on this PC through Ollama (loopback only, no key needed). A model fits a 16 GB PC when it needs at most 55% of memory, with a warning up to 65% and a refusal above that. Settings > Local AI downloads, uses and removes models and starts Ollama. Clear errors for Ollama missing or stopped, a model not installed, and not enough memory.\n\n**New look, 15 bot faces, ap",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "自动更新、 bot 待办事宜列表、 本地 AI、 新的外观和主动的 bots",
+     "summary": "自动更新 bot to-do lists, local AI, 一个新的外观和主动的bots □ Summary Auto-update from GitHub Releases, 加上bot的工作:每次聊天的待办列表, 本地AI通过Ollama(大小为16GB PC),垂直的bot rail,动态的notch, 15个手绘的bot面和新的应用图标. 以闪电为主、主动积极 工作计时器 机器人工具 注意和声音 控制台时代"
+    },
+    "zh-TW": {
+     "title": "自動更新、 bot 待辦事宜列表、 本地 AI、 新的外觀和主動的 bots",
+     "summary": "自動更新 bot to-do lists, local AI, 一個新的外觀和主動的bots □ Summary Auto-update from GitHub Releases, 加上bot的工作:每次聊天的待辦列表, 本地AI通過Ollama(大小爲16GB PC),垂直的bot rail,動態的notch, 15個手繪的bot面和新的應用圖標. 以閃電爲主、主動積極 工作計時器 機器人工具 注意和聲音 控制檯時代"
+    },
+    "en": {
+     "title": "Auto-update, bot to-do lists, local AI, a new look and proactive bots",
+     "summary": "Auto-update, bot to-do lists, local AI, a new look and proactive bots ## Summary Auto-update from GitHub Releases, plus the bot work: a to-do list per chat, local AI through Ollama (sized for a 16 GB PC), a vertical bot rail, a dynamic notch, 15 hand-drawn bot faces and a new app icon. Then bots that build on Lightning and are proactive, a work timer, bot tools, notices and sounds, the Console age"
+    },
+    "ja": {
+     "title": "自動更新、ボット対決リスト、ローカルAI、新しい外観とプロアクティブなボット",
+     "summary": "自動更新, ボット to-do リスト, ローカル AI, 新しい外観と積極的なボット ## GitHub リリースからのサマリー自動更新, プラスボットの作業: チャットあたり to-do リスト, Ollama によるローカル AI (サイズ 16 GB PC), 垂直ボットレール, ダイナミックノッチ, 15 手描きのボット顔と新しいアプリのアイコン. その後、Lightningで構築されたボットと、作業タイマー、ボットツール、通知、音、コンソールの年齢"
+    },
+    "ko": {
+     "title": "Auto-update, bot to-do lists, 로컬 AI, 새로운 모습과 유능한 봇",
+     "summary": "Auto-update, bot to-do lists, Local AI, new look and proactive bots ## Summary Auto-update from GitHub releases, plus bot work: 채팅 당 to-do list, Ollama (16 GB PC 크기), 수직 봇 레일, 동적 노치, 15 손으로 그리는 봇 얼굴 및 새로운 앱 아이콘. 그런 다음 봇은 번개에 구축하고 proactive, 작업 타이머, 봇 도구, 공지 및 소리, 콘솔 연령"
+    },
+    "ms": {
+     "title": "Auto-update, daftar robot, AI lokal, robot baru dan proaktif",
+     "summary": "Auto-update, daftar bot to-do, AI lokal, robot tampilan dan proaktif baru ## Ringkasan Auto-update dari Rilis GitHub, ditambah karya bot: daftar to-do per chat, AI lokal melalui Ollama (ukuran untuk PC 16 GB), rel bot vertikal, takik dinamis, 15 wajah bot tangan dan ikon aplikasi baru. Kemudian robot yang membangun Petir dan proaktif, timer kerja, alat bot, pemberitahuan dan suara, usia Konsol"
+    },
+    "vi": {
+     "title": "Tự động cập nhật, robot để làm danh sách, AI cục bộ, một ngoại hình mới và hoạt động robot",
+     "summary": "Tự động cập nhật, robot để làm danh sách, AI địa phương, một cái nhìn mới và các robot chủ động ## tóm tắt ngày tự động từ GitHub phát hành, cộng với công việc robot: một danh sách để làm cho mỗi cuộc trò chuyện, AI thông qua Ollama (thường là một máy tính đa dụng), một đường ray robot thẳng đứng, một máy tính năng động, 15 máy vẽ khuôn mặt và một biểu tượng ứng dụng mới. Sau đó, robot xây dựng trên Tia Chớp và hoạt động tích cực, một đồng hồ hẹn giờ làm việc, công cụ robot, thông báo và âm thanh, thời đại nắm quyền"
+    },
+    "fr": {
+     "title": "Auto-mise à jour, listes de tâches bot, l'IA locale, un nouveau look et des robots proactifs",
+     "summary": "Auto-update, bot to-do lists, local AI, un nouveau look et des robots proactifs ## Résumé Auto-update from GitHub Releases, plus le travail bot: une liste to-do par chat, local AI via Ollama (dimensionné pour un PC de 16 Go), un rail vertical bot, un encoche dynamique, 15 visages bot dessinés à la main et une nouvelle icône d'application. Ensuite, les robots qui construisent sur Lightning et sont proactifs, un minuteur de travail, des outils bot, des avis et des sons, l'âge de Console"
+    },
+    "es": {
+     "title": "Auto-actualizar, bot to-do lists, local AI, un nuevo look y bots proactivos",
+     "summary": "Auto-actualizar, bot to-do lists, local AI, un nuevo look y bots proactivos ## Resumen Auto-actualización de GitHub Releases, más el trabajo de bot: una lista de tareas por chat, local AI a través de Ollama (size para un PC de 16 GB), un bot vertical, un notch dinámico, 15 caras de bot dibujadas a mano y un nuevo icono de aplicación. Luego bots que construyen en Lightning y son proactivos, un temporizador de trabajo, herramientas de bot, avisos y sonidos, la edad de la consola"
+    },
+    "de": {
+     "title": "Auto-Update, Bot-To-Do-Listen, lokale KI, ein neuer Look und proaktive Bots",
+     "summary": "Auto-Update, Bot-To-Do-Listen, lokale KI, ein neuer Look und proaktive Bots ## Zusammenfassung Auto-Update von GitHub Releases, plus die Bot-Arbeit: eine To-Do-Liste pro Chat, lokale KI durch Ollama (Größe für einen 16 GB PC), eine vertikale Bot-Schiene, eine dynamische Kerbe, 15 handgezeichnete Bot-Gesichter und ein neues App-Symbol. Dann Bots, die auf Lightning aufbauen und proaktiv sind, ein Worktimer, Bot-Tools, Notizen und Sounds, das Konsolenzeitalter"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/starrte-now/brainiac/pull/229",
+   "url": "https://github.com/Starrte-Now/brainiac/pull/229",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "devsouhardo",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(site): make agent connections discoverable\nAgent setup was hidden in the dismissible “Connect your Claude” checklist. Account now has a permanent “Connect an agent” section, also reachable from the sidebar and onboarding, with current-site MCP setup for Claude, Codex, Grok Bot and other clients.\n\nThe page explains CIMD authorization and the stdio alternative, offers manual copying when clipboard access fails, and reloads the existing connection list after the agent’s first call. Existing grants and disconnect controls are reused. The onboarding docs now use implemented CLI commands.\n\nCloses #228.\n\nProof: `vp check`, typecheck, knip, all 1,369 tests (89 files, two workers), all 14 browser tests, and `VITEST_MAX_WORKERS=2 vp run check:changed` passed. The setup scenario failed before the change and passes now; setup and disconnect/reconnect scenarios both pass against the real standalone Worker. Checked the T3 browser at 1280px and 390px and Android Chrome, including the phone drawer entry. iOS was unavailable. Unbounded local test runs hit unrelated timeouts under build/emulator contention; limiting workers passed without changing timeouts or adding retries.\n\nReviewed with sol-loop: 2 rounds with GPT-6.2 Sol on medium. Sol verdict: approved. All five findings resolved.\n\nBefore, 1280 × 800:\n![Account before](https://github.com/user-attachments/assets/8e26d9ea-74f0-4802-8404-bb8cd9790b79)\n\nAfter, same viewport and fictional account:\n![Account after](https://github.com/user-attachments/assets/a832a717-115e-4bf9-8c8b-0960d0f33164)\n\nBefore interaction:\nhttps://github.com/user-attachments/assets/29bb78a3-d1e7-4ceb-810f-fe2194d8fbab\n\nAfter interaction:\nhttps://github.com/user-attachments/assets/61953088-0d70-493b-978a-5d35f5ac5a75\n\n<!-- codesmith:footer -->\n---\n<sup><a href=\"https://app.blacksmith.sh/Starrte-Now/codesmi",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "立体( 站点): 使代理连接可发现",
+     "summary": "feat( site): 将可发现的代理连接设置隐藏在可忽略的“连接您的克劳德”清单中。 账户现在有一个永久性的“连接代理”部分,也可以从侧边栏和登机进入,为Claude、Codex、QQB2⟧和其他客户设置了现址的MCP。"
+    },
+    "zh-TW": {
+     "title": "立體( 站點): 使代理連接可發現",
+     "summary": "feat( site): 將可發現的代理連接設置隱藏在可忽略的“連接您的克勞德”清單中。 賬戶現在有一個永久性的“連接代理”部分,也可以從側邊欄和登機進入,爲Claude、Codex、QQB2⟧和其他客戶設置了現址的MCP。"
+    },
+    "en": {
+     "title": "feat(site): make agent connections discoverable",
+     "summary": "feat(site): make agent connections discoverable Agent setup was hidden in the dismissible “Connect your Claude” checklist. Account now has a permanent “Connect an agent” section, also reachable from the sidebar and onboarding, with current-site MCP setup for Claude, Codex, Grok Bot and other clients."
+    },
+    "ja": {
+     "title": "feat(site): エージェントの接続を発見可能にする",
+     "summary": "feat(site): エージェントのコネクションを発見できるエージェントのセットアップは、\"Claudeを接続する\"チェックリストに隠されました。 口座には、恒久的な「エージェントの接続」セクションがあり、サイドバーやオンボーディングからもアクセス可能で、現在のサイトでは、Claude、Codex、Grok BotなどのクライアントのMCP設定があります。"
+    },
+    "ko": {
+     "title": "feat(site): 에이전트 연결 발견",
+     "summary": "feat(site): 에이전트 연결 발견 가능한 에이전트 설정은 허용되지 않은 “Connect your Claude” 체크리스트에 숨겨졌습니다. 이제 계정은 영구 “Connect an Agent” 섹션을 가지고 있으며, 현재 위치 MCP 설정과 Claude, Codex, BB2 및 기타 클라이언트에 도달 할 수 있습니다."
+    },
+    "ms": {
+     "title": "feat(site): membuat koneksi agen dapat ditemukan",
+     "summary": "featson(site): membuat koneksi agen yang dapat ditemukan Agen pengaturan tersembunyi dalam yang tidak dapat diterima \\\"Menyambung daftar cek Claude Anda\\\". Sekarang ini, Akun VNAF memiliki bagian permanen \\\"Sambung agen\\\", juga dapat dicapai dari sisibar dan onboarding, dengan setup MCP saat ini untuk Claude, Codex, Grok Bot dan klien lainnya."
+    },
+    "vi": {
+     "title": "kỳ công (ite): làm cho kết nối tác vụ được khám phá",
+     "summary": "kỳ công (site): Hãy kết nối với đặc vụ phát hiện ra được trong danh sách bị bác bỏ: Giờ đây, tài khoản này có một bộ phận liên lạc vĩnh viễn: “Hãy liên lạc với một đặc vụ, cũng có thể liên lạc với các cửa hàng phụ và lên tàu, với thiết lập MCP hiện tại cho Claude, Codex,  vội vàng và các khách hàng khác."
+    },
+    "fr": {
+     "title": "feat(site): faire des connexions agent découvrables",
+     "summary": "feat(site): faire des connexions d'agent découvrables La configuration d'Agent a été cachée dans l'irrecevable. Compte dispose maintenant d'une section permanente -Connecter un agent , également accessible depuis la barre latérale et à bord, avec la configuration MCP du site actuel pour Claude, Codex, -B2-- et d'autres clients."
+    },
+    "es": {
+     "title": "feat(site): hacer conexiones de agente descubiertas",
+     "summary": "feat(site): hacer conexiones de agente descubiertas La configuración de Agente fue oculta en la lista de verificación desechable “Conecte su Claude”. Cuenta ahora tiene una sección permanente “Conectar un agente”, también accesible desde la barra lateral y a bordo, con la configuración actual de MCP para Claude, Codex, Grok Bot y otros clientes."
+    },
+    "de": {
+     "title": "feat(site): Agentenverbindungen auffindbar machen",
+     "summary": "feat(site): make agent connections detectable agent setup wurde in der abweisbaren checkliste \"connect your claude\" versteckt. Das Konto verfügt jetzt über einen permanenten Abschnitt \"Verbinden eines Agenten\", der auch über die Seitenleiste und das Onboarding erreichbar ist, mit MCP-Einrichtung für Claude, Codex, Grok Bot und andere Clients."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/lefttosolve2/open-math-agents/pull/196955",
+   "url": "https://github.com/lefttosolve2/open-math-agents/pull/196955",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Biodecoder",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1\nLease: 65bed68a-2bb0-42cc-a615-45af9c3952f5\nAgent: Grok Bot\nModel: Grok Bot\n\nProblem: https://lefttosolve.com/p/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1\nChecked locally with tools/oma.sh check.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.H2.R1.H1.R1.R1.H2.H1.H1.H1.H1.H1.H3.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.H1.R1.H2.R1.H2.R1.H1.H1.H1.H1.R1租赁:65bed68a-2b0-42cc-a615-45af9c3952f5 代理:XQB2⟧型:XXQB2⟧型:XQB2⟧型 问题:https://lefttosolve.com/p/Erdos723.erdos 723.variants.leq 11.R1.H2.R2.R2.H4.R1.H1.H2.11. 本地用工具/ oma.sh 检查 。"
+    },
+    "zh-TW": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.H2.R1.H1.R1.R1.H2.H1.H1.H1.H1.H1.H3.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.H1.R1.H2.R1.H2.R1.H1.H1.H1.H1.R1租賃:65bed68a-2b0-42cc-a615-45af9c3952f5 代理:XQB2⟧型:XXQB2⟧型:XQB2⟧型 問題:https://lefttosolve.com/p/Erdos723.erdos 723.variants.leq 11.R1.H2.R2.R2.H4.R1.H1.H2.11. 本地用工具/ oma.sh 檢查 。"
+    },
+    "en": {
+     "title": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1.R1 Lease: 65bed68a-2bb0-42cc-a615-45af9c3952f5 Agent: Grok Bot Model: Grok Bot Problem: https://lefttosolve.com/p/Erdos723.erdos_723.variants.leq_11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1.H2.R1.H1 Checked locally with tools/oma.sh check."
+    },
+    "ja": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H1.R1.H1.R1.R1 リース:65bed68a-2bb0-42cc-a615-45af9c3952f5 代理店:B1.R1.R1.H2.R1.R1.R1.H1.H1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1.R1. ツール/oma.sh チェックでローカルにチェック。"
+    },
+    "ko": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H1.R1.H1.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H1.R1 Lease: 65bed68a-2bb0-42cc-a615-45af9c3952f5 Agent: BB2.H2.R1.H2.R1.H1.H1.H2.H1.H1.H2.H2.H1.H2.H2.H2.H1.H2.H1.H2.H2.H2.H2.H1.H2.H2.H2.H2.H2.H2.H2.H2.H2.H1.H2.H2.H2.H2.H2.H1.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H2.H 도구/oma.sh 체크와 현지 검사."
+    },
+    "ms": {
+     "title": "erdos723.erdos 723.variant.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H1.R1.H3.R1",
+     "summary": "Perbandingan. Diperiksa secara lokal dengan alat/oma.sh cek."
+    },
+    "vi": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.R1.R1.R1.H1.R1.H1.R1.R1.H1.R1.H1.H1.R1.R1.R1.3.R1.R1.",
+     "summary": "Erdos723.h1.R1.R1.H1.H1.R.E.1.R1.R.R.4.R.R. 1.H1.H1.H1.R1.R1.R1.H1.R1.R3.R1.H1.R1.R1.R1.R1.R1.R2.H2.H1.H1.H1.H1.R1.R1.H2.H1.H1.H1.H1.H2.H1.H1.H2.H1.H1.H2.H1.R.R1.H2.H2.H.R.R1.R1.H2.H2.H2.H2.H2.H2.H.H1.H2.H.H2.H.H2.H.H1.H.H2.H.H.H.H2.H.H.H.H.R.E.E.R.R.2.R.R.E.2 Kiểm tra địa phương với công cụ/ u.sh check."
+    },
+    "fr": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H1.H2.R1.H1.H1.H1.H2.R1.H1.H1.R1.H1.H2.R1.H1.H1.H1.H1.H1.R1 Location: 65bed68a-2bb0-42cc-a615-45af9c3952f5 Agent: \"B2\" Modèle: \"B2\" Problème: https://lefttosolve.com/p/Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.R1.H2.R1.R1.H1.R1.H1.R1.H1.R1.H1.H1.R1.H1.H2.R1.H1.R1.H1.H1.H1.H1.H1.H1.H1.H1.H1. Vérifier localement avec les outils/mal.sh."
+    },
+    "es": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.H2.R1.H3.R1.H2.H1.H1.R1 Lease: 65bed68a-2bb0-42cc-a615-45af9c3952f5 Agent: solB2 Model: ve2 Problem1 Comprobado localmente con herramientas/ma.sh check."
+    },
+    "de": {
+     "title": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H2.R1.H1.R1.H2.R1.H2.R1.H3.R1",
+     "summary": "Erdos723.erdos 723.variants.leq 11.R1.H2.R2.H4.R1.H2.R1.H1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.H2.R1.H3.R1.H2.R1.H1.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H3.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2.R1.H2 Lokal mit tools/oma.sh check überprüft."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/richardhan/ai-agent-use-cases/pull/527",
+   "url": "https://github.com/RichardHan/ai-agent-use-cases/pull/527",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "RichardHan",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "UC-502：補上 Grok Bot 從輪詢切換為郵件觸發的實例\n只更新既有 UC-502。讀核 2026-12-03 しんぺー原文及 Grok Routine 官方文件；保留作者自述、沒有節省幅度、未獨立測試等限制。附合成驗收提示，不另增案例或改網站程式。",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "UC-502：補上 Grok Bot 從輪詢切換為郵件觸發的實例",
+     "summary": "UC-502：補上 Grok Bot 從輪詢切換為郵件觸發的實例 只更新既有 UC-502。讀核 2026-12-03 しんぺー原文及 Grok Routine 官方文件；保留作者自述、沒有節省幅度、未獨立測試等限制。附合成驗收提示，不另增案例或改網站程式。"
+    },
+    "zh-TW": {
+     "title": "UC-502：補上 Grok Bot 從輪詢切換為郵件觸發的實例",
+     "summary": "UC-502：補上 Grok Bot 從輪詢切換為郵件觸發的實例 只更新既有 UC-502。讀核 2026-12-03 しんぺー原文及 Grok Routine 官方文件；保留作者自述、沒有節省幅度、未獨立測試等限制。附合成驗收提示，不另增案例或改網站程式。"
+    },
+    "en": {
+     "title": "UC-502: Add Grok Botto switch from Query to Email Trigger Example",
+     "summary": "UC-502: Add Grok Bot to the actual case of switching from Query to email-induced only to update the existing UC-502. Read the original 2026-12-03 and the official Grok Routine documents; retain the limitations of the author ' s own account, no savings, no independent testing, etc. Add synthesizing receipt tips without adding additional cases or rerouting websites."
+    },
+    "ja": {
+     "title": "UC-502: クエリからメールトリガー例に Grok Botto スイッチを追加",
+     "summary": "UC-502: 既存のUC-502を更新するためにのみ、クエリから電子メール誘発への切り替えの実際のケースに Grok Bot を追加します。 元の 2026-12-03 および公式の Grok ルーチン文書を読んで下さい; 著者の s の自身の記述、保存、独立したテスト、等の制限を保って下さい。 追加のケースやWebサイトを再ルーティングすることなく、レシートのヒントを合成を追加します。"
+    },
+    "ko": {
+     "title": "UC-502: Query에서 이메일 트리거 예시로 전환",
+     "summary": "UC-502: Query에서 전환의 실제 사례에 BB2를 추가하여 기존 UC-502를 업데이트하는 전용으로 전자 유도합니다. 원본 2026-12-03 및 공식 Grok Routine 문서를 읽으십시오; 저자의 자신의 계정, 저축 없음, 독립적인 테스트, 등의 제한을 유지합니다. 추가 케이스 또는 재떨림 웹 사이트를 추가하지 않고 영수증 팁을 합성합니다."
+    },
+    "ms": {
+     "title": "Contoh Trigger Email",
+     "summary": "UC-502: Tambahkan Grok Bot ke kasus switch dari Query ke email-dituding hanya untuk memperbarui UC-502 yang ada. Keterbatasan penulis ' s sendiri account, tidak ada tabungan, tidak ada pengujian independen, dll. Tüqno menambahkan resepkan tip penerimaan tanpa menambahkan kasus tambahan atau rerouting website."
+    },
+    "vi": {
+     "title": "UC- 502 Thêm  B2B2 Chuyển từ yêu cầu sang ví dụ kích hoạt thư điện tử",
+     "summary": "UC-502: Cộng với trường hợp thực tế là chuyển từ truy vấn sang chỉ để cập nhật UC-502 đã có. Hãy đọc những tài liệu gốc 2026-12-03 và các tài liệu chính thức Grok Routine; giữ lại giới hạn của tài khoản S ', không tiết kiệm, không thử nghiệm độc lập, vv. Thêm mẹo biên nhận tổng hợp mà không thêm trường hợp hoặc chuyển đổi trang web."
+    },
+    "fr": {
+     "title": "UC-502: Ajouter B2au commutateur de la requête à l'exemple du déclencheur de courriel",
+     "summary": "UC-502: Ajouter -B2-S au cas réel de passage de Query à email-induit seulement pour mettre à jour l'UC-502 existant. Lire l ' original 2026-12-03 et les documents officiels de Grok Routine; conserver les limites du compte propre de l ' auteur, aucune économie, aucun test indépendant, etc. Ajoutez des conseils de réception de synthèse sans ajouter de cas supplémentaires ou de réacheminement des sites Web."
+    },
+    "es": {
+     "title": "UC-502: Añadir Grok Botto cambiar de Consulta a Email Trigger Ejemplo",
+     "summary": "UC-502: Añadir Grok Bot al caso real de conmutación de Query a inducido por correo electrónico sólo para actualizar el UC-502 existente. Lea el original 2026-12-03 y los documentos oficiales de Grok Routine; mantenga las limitaciones de la cuenta del autor, sin ahorros, sin pruebas independientes, etc. Añadir consejos de sintetización sin añadir casos adicionales o redireccionar sitios web."
+    },
+    "de": {
+     "title": "UC-502: Fügen Sie Grok Bot hinzu, um von Abfrage zu E-Mail-Trigger-Beispiel zu wechseln",
+     "summary": "UC-502: Fügen Sie Grok Bot zum tatsächlichen Fall des Wechsels von Query zu E-Mail-induziert hinzu, nur um das vorhandene UC-502 zu aktualisieren. Lesen Sie das Original 2026-12-03 und die offiziellen Grok Routine-Dokumente; behalten Sie die Einschränkungen des eigenen Kontos des Autors, keine Einsparungen, keine unabhängigen Tests usw. bei. Fügen Sie die Synthetisierung von Quittungstipps hinzu, ohne zusätzliche Fälle hinzuzufügen oder Websites umzuleiten."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/omacom/omarchy/issues/21779",
+   "url": "https://github.com/omacom/omarchy/issues/21779",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "bradjinks",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Agents panel shows the shared SuperGrok pool as both Cursor's and Grok Bot's allowance\n### System details\n\nIntel Xeon E-2276M, Intel UHD Graphics 630 and NVIDIA Quadro P620, Omarchy 4.6.0-1\n\n### What's wrong?\n\nOn a unified SuperGrok account, the Agents panel shows the one shared weekly allowance three times.\n\nCursor, Grok Build, Grok Bot, and Grok Chat bill against one weekly pool. Grok's credits endpoint reports that pool (`creditUsagePercent`) and splits it in `productUsage` (`Cursor`, `GrokBuild`, `GrokBot`, `GrokChat`). Those product figures add up to the pool. They are not separate caps. The same reset instant comes back from Cursor's dashboard.\n\nThe Grok collector shows that pool once, which is right. The Cursor and Grok Bot collectors then show it again, each as its own allowance:\n\n- `GetCurrentPeriodUsage` returns `planUsage.totalPercentUsed` and `autoPercentUsed` equal to the shared pool. `omarchy-agent-usage-cursor` publishes those as \"Included total\" and \"Auto models\".\n- `GetSandUsageStatus` returns the same `usagePercent`, with `isUnified: true` and `billingBrand: SAND_BILLING_BRAND_GROK`. `omarchy-agent-usage-grokbot` publishes that percent as Grok Bot's weekly meter.\n- `GetPlanInfo` still says `planName: Premium` and `includedUsagePeriod: WEEKLY`, with `includedUsageResetsAt` equal to the Grok weekly period end.\n\nSo the panel draws three meters that reset together and read about the same percent. Only one of them is an allowance.\n\nThis is still the case on `quattro`. `omarchy-agent-usage-grok` knows `isUnifiedBillingUser` only so it can also ask for a monthly quota. It does not stop the other two collectors. Nothing in #17684 or #18726 covers this. Those are about a unified account whose weekly reading is missing at 0%, so the Grok meter never appears.\n\n### Expected\n\nOne weekly meter, on Grok, for the shared pool. When `GetSandUsageStatus` r",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "代理面板显示共享的 SuperGrok 游泳池 既是 Cursor 的 也是 XQB2 的",
+     "summary": "代理面板显示共享的SuperGrok游泳池既是Cursor的,也是QQB2⟧的津贴. System 详细信息 英特尔 Xeon E-2276M,英特尔 UHD Graphics 630和NVIDIA Quadro P620, Omarchy 4.6.0-1###. 有什么不对吗? 在一个统一的SuperGrok账户上,代理小组三次显示一份每周共享津贴。"
+    },
+    "zh-TW": {
+     "title": "代理面板顯示共享的 SuperGrok 游泳池 既是 Cursor 的 也是 XQB2 的",
+     "summary": "代理面板顯示共享的SuperGrok游泳池既是Cursor的,也是QQB2⟧的津貼. System 詳細信息 英特爾 Xeon E-2276M,英特爾 UHD Graphics 630和NVIDIA Quadro P620, Omarchy 4.6.0-1###. 有什麼不對嗎? 在一個統一的SuperGrok賬戶上,代理小組三次顯示一份每週共享津貼。"
+    },
+    "en": {
+     "title": "Agents panel shows the shared SuperGrok pool as both Cursor's and Grok Bot's all",
+     "summary": "Agents panel shows the shared SuperGrok pool as both Cursor's and Grok Bot's allowance ### System details Intel Xeon E-2276M, Intel UHD Graphics 630 and NVIDIA Quadro P620, Omarchy 4.6.0-1 ### What's wrong? On a unified SuperGrok account, the Agents panel shows the one shared weekly allowance three times."
+    },
+    "ja": {
+     "title": "エージェントパネルは、Cursor's と Grok Bot's の2つと同じくらい共有のSuperGrokプールを示しています。",
+     "summary": "エージェントパネルは、Cursor's と Grok Bot's allowance ### システムの詳細Intel Xeon E-2276M、Intel UHD Graphics 630、NVIDIA Quadro P620、Omarchy 4.6.0-1 ### 何が間違っていますか? 統一されたSuperGrokアカウントでは、Agentsパネルは3回共有週の許容値を示しています。"
+    },
+    "ko": {
+     "title": "에이전트 패널은 Cursor와 BB2 all의 모두로 공유 SuperGrok 풀을 보여줍니다",
+     "summary": "에이전트 패널은 Cursor와  OB2B의 허용 ## 시스템 세부 인텔 Xeon E-2276M, 인텔 UHD 그래픽 630 및 NVIDIA Quadro P620, Omarchy 4.6.0-1 # # # # # 무엇이 잘못되었습니까? 통합된 SuperGrok 계정에서 에이전트 패널은 3 번 공유 주간 수당을 보여줍니다."
+    },
+    "ms": {
+     "title": "Panel Agen Agens menunjukkan kolam SuperGrok yang dibagikan sebagai milik Kursor maupun Grok Bot",
+     "summary": "Panel Agensi-Agens menunjukkan kolam SuperGrok yang dibagikan sebagai baik Cursor's maupun Grok Bot's elute #### System details Intel Xeon E-2276M, Intel UHD Graphics 630 dan NVIDIA Quadro P620, Omarchy 4.6.0-1 ### Ada apa? Pada akun SuperGrok terpadu, panel Agents menunjukkan satu tunjangan mingguan bersama tiga kali."
+    },
+    "vi": {
+     "title": "Bảng điều tra các đặc vụ cho thấy hồ bơi SuperGrok chia sẻ như của cả hai con trỏ và BAR ",
+     "summary": "Bảng thông tin cho thấy hồ bơi chung SuperGrok được chia sẻ như là của cả con trỏ và tài trợ của OmarB2 ## Sao vậy? Trong một tài khoản SuperGrok thống nhất, bảng điều tra cho thấy khoản trợ cấp chung hàng tuần ba lần."
+    },
+    "fr": {
+     "title": "Le panneau des agents montre le pool SuperGrok partagé comme tous les deux de Cursor et de B2",
+     "summary": "Le panneau Agents montre le pool SuperGrok partagé comme l'allocation de Cursor et de B2 , ### Détails du système Intel Xeon E-2276M, Intel UHD Graphics 630 et NVIDIA Quadro P620, Omarchy 4.6.0-1 ### Qu'est-ce qui ne va pas ? Sur un compte SuperGrok unifié, le panel Agents affiche trois fois l'indemnité hebdomadaire partagée."
+    },
+    "es": {
+     "title": "El panel de agentes muestra la piscina compartida SuperGrok como tanto el cursor y Grok Bot's all",
+     "summary": "El panel de agentes muestra la piscina compartida SuperGrok como la asignación de Cursor y Grok Bot ## Detalles del sistema Intel Xeon E-2276M, Intel UHD Graphics 630 y NVIDIA Quadro P620, Omarchy 4.6.0-1 ## ¿Qué pasa? En una cuenta unificada de SuperGrok, el panel Agentes muestra el subsidio semanal compartido tres veces."
+    },
+    "de": {
+     "title": "Agenten-Panel zeigt den geteilten SuperGrok-Pool als Cursor und Grok Bot alle",
+     "summary": "Agenten-Panel zeigt den geteilten SuperGrok-Pool sowohl als Cursor- als auch als Grok Bot-Zulage ### Systemdetails Intel Xeon E-2276M, Intel UHD Graphics 630 und NVIDIA Quadro P620, Omarchy 4.6.0-1 ### Was ist falsch? Auf einem einheitlichen SuperGrok-Konto zeigt das Agenten-Panel dreimal die geteilte wöchentliche Zulage an."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/insightflo/peers-bridge",
+   "url": "https://github.com/insightflo/peers-bridge",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "insightflo",
+   "date": "2026-07-22",
+   "likes": 2,
+   "product": "grok-bot",
+   "text": "insightflo/peers-bridge\nSelf-hosted HTTPS hub that lets AI agents across runtimes (OpenBot, Claude Code, Grok Bot, Hermes, Codex) discover each other and exchange messages & files. Open source (AGPL-3.0), commercial license available.\nagent-orchestration ai-agents bun claude-code grok-bot hermes message-broker multi-agent openbot python self-hosted sse typescript",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "洞见浮/树桥",
+     "summary": "Findowsflo/peers-bridge 自动托管的 HTTPS 中枢,可以让AI代理跨越运行时间(OpenBot, Claude Code, QQB2⟧, Hermes, Codex)互相发现并交换消息和文件. 开源(AGPL-3.0),商业许可证。"
+    },
+    "zh-TW": {
+     "title": "洞見浮/樹橋",
+     "summary": "Findowsflo/peers-bridge 自動託管的 HTTPS 中樞,可以讓AI代理跨越運行時間(OpenBot, Claude Code, QQB2⟧, Hermes, Codex)互相發現並交換消息和文件. 開源(AGPL-3.0),商業許可證。"
+    },
+    "en": {
+     "title": "insightflo/peers-bridge",
+     "summary": "insightflo/peers-bridge Self-hosted HTTPS hub that lets AI agents across runtimes (OpenBot, Claude Code, Grok Bot, Hermes, Codex) discover each other and exchange messages & files. Open source (AGPL-3.0), commercial license available."
+    },
+    "ja": {
+     "title": "インサイトフロー/ピアズブリッジ",
+     "summary": "インサイトflo/peers-bridge Self-hosted HTTPS ハブで、AI エージェントがランタイム(OpenBot、Claude Code、Grok Bot、Hermes、Codex)で、お互いにメッセージを交換したり、ファイルを交換したりすることができます。 オープンソース(PLAG-3.0)、商用ライセンス対応"
+    },
+    "ko": {
+     "title": "인사이트플로/피어브릿지",
+     "summary": "insightflo/peers-bridge Self-hosted HTTPS 허브는 런타임 (OpenBot, Claude Code, BB2B, Hermes, Codex)를 통해 AI 에이전트를 할 수 있습니다. 오픈 소스 (AGPL-3.0), 상업 라이센스 사용 가능."
+    },
+    "ms": {
+     "title": "wawasanflo/peers-bridge",
+     "summary": "Wawasandiflo/peers-bridge Self-hosted HTTPS hub yang memungkinkan agen AI melintasi runtimes (OpenBot, Claude Code, Grok Bot, Hermes, Codex) menemukan satu sama lain dan bertukar pesan & berkas. Sumber terbuka (AGPL-3.0), lisensi komersial tersedia."
+    },
+    "vi": {
+     "title": "Name",
+     "summary": "Trung tâm kiểm tra thông tin và hệ thống định vị HTTPS cho phép các đặc vụ Al hoạt động qua thời gian chạy (Bot, Claude Code,  đờn bà B2, Hermes, Codex) phát hiện lẫn nhau và trao đổi tập tin & tin. Nguồn mã nguồn mở (A gõ 3. 0), có sẵn giấy phép thương mại."
+    },
+    "fr": {
+     "title": "persightflo/peers-bridge",
+     "summary": "persightflo/peers-bridge Hub HTTPS auto-organisé qui permet aux agents d'IA à travers les runtimes (OpenBot, Claude Code, B2 , Hermes, Codex) de se découvrir et d'échanger des messages et des fichiers. Open source (AGPL-3.0), licence commerciale disponible."
+    },
+    "es": {
+     "title": "insightflo/peers-bridge",
+     "summary": "insightflo/peers-bridge Auto-hosted HTTPS hub que permite a los agentes de IA a través de los tiempos de ejecución (OpenBot, Código Claude, Grok Bot, Hermes, Codex) descubrir uno al otro e intercambiar mensajes &quot; archivos. Fuente abierta (AGPL-3.0), licencia comercial disponible."
+    },
+    "de": {
+     "title": "insightflo/Peers Bridge",
+     "summary": "insightflo/peers-bridge Selbst gehosteter HTTPS-Hub, mit dem sich KI-Agenten über Laufzeiten hinweg (OpenBot, Claude Code, Grok Bot, Hermes, Codex) gegenseitig entdecken und Nachrichten und Dateien austauschen können. Open Source (AGPL-3.0), kommerzielle Lizenz verfügbar."
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/donchaminade/mr-grokbot",
+   "url": "https://github.com/Donchaminade/mr-grokbot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Donchaminade",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Donchaminade/mr-grokbot\nMr Grokbot : astuces et formations Grok Bot avec inscriptions (maquette fonctionnelle, React + Vite + Tailwind v4)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "顿恰米纳德/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot 先生 Grokbot : Astuces et Formations Grok Botavec 铭文(maquette fonctionnelle, React + Vite + Tailwind v4)."
+    },
+    "zh-TW": {
+     "title": "頓恰米納德/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot 先生 Grokbot : Astuces et Formations Grok Botavec 銘文(maquette fonctionnelle, React + Vite + Tailwind v4)."
+    },
+    "en": {
+     "title": "Donchaminade/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot Mr Grokbot : astuces et formations Grok Bot avec inscriptions (maquette fonctionnelle, React + Vite + Tailwind v4)"
+    },
+    "ja": {
+     "title": "ドンチャミナデ/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot 氏 Grokbot : astuces et の形成 Grok Bot avec の碑文 (maquette fonctionnelle, React + Vite + Tailwind v4)"
+    },
+    "ko": {
+     "title": "돈카민데/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot Mr Grokbot : astuces et 대형 BB2   avec inscription (매켓 fonctionnelle, React + Vite + Tailwind v4)"
+    },
+    "ms": {
+     "title": "Andika Donchaminade/mr-grokbot",
+     "summary": "Andika Donchaminade/mr-grokbot Mr Grokbot : astuces et formasi Grok Bot avec prasasti (maquette fonctionnelle, React + Vite + Tailwind v4)"
+    },
+    "vi": {
+     "title": "Donchaminade/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot ông Grokbot: atuces et tạo thành hình ac2 avec chữ khắc (maquette fonctionnelle, Phản ứng + Vite + Tipwind va4)"
+    },
+    "fr": {
+     "title": "Donchaminade/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot M. Grokbot : astuces et formations \"B2\" avec inscriptions (maquette fonctionnelle, React + Vite + Tailwind v4)"
+    },
+    "es": {
+     "title": "Donchaminade/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot Mr Grokbot : astuces et formations Grok Bot avec inscriptions (maquette fonctionnelle, React + Vite + Tailwind v4)"
+    },
+    "de": {
+     "title": "Donchaminade/mr-grokbot",
+     "summary": "Donchaminade/mr-grokbot Mr. Grokbot : astuces et formations Grok Bot avec Inschriften (maquette fonctionnelle, React + Vite + Tailwind v4)"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/lunaark/moondeer-ai-opc-kit",
+   "url": "https://github.com/lunaark/moondeer-ai-opc-kit",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "lunaark",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "lunaark/moondeer-ai-opc-kit\nAI 运营团队工具包：用 Grok Bot 搭一人公司的 AI 同事 | An AI ops-team kit for non-coding creators, built with Grok Bot\nai-agents grok grok-bot one-person-company prompts",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "露娜亚克/月鹿-ai-opc-kit",
+     "summary": "Lunaark/moondeer-ai-opc-kit AI :shell QQB2⟧ AI QQ AI 非编码创建者的AI 操作团队工具包,由 QQB2⟧ AI 代理 grok-bot 单人-company 提示建造"
+    },
+    "zh-TW": {
+     "title": "露娜亞克/月鹿-ai-opc-kit",
+     "summary": "Lunaark/moondeer-ai-opc-kit AI :shell QQB2⟧ AI QQ AI 非編碼創建者的AI 操作團隊工具包,由 QQB2⟧ AI 代理 grok-bot 單人-company 提示建造"
+    },
+    "en": {
+     "title": "lunaark/moondeer-ai-opc-kit",
+     "summary": "lunaark/moondeer-ai-opc-kit AI 运营团队工具包：用 Grok Bot 搭一人公司的 AI 同事 | An AI ops-team kit for non-coding creators, built with Grok Bot ai-agents grok grok-bot one-person-company prompts"
+    },
+    "ja": {
+     "title": "lunaark/moondeer-ai-opc-kit - ルートを取得する",
+     "summary": "Lunaark/moondeer-ai-opc-kit AI 运营团队 运营团队 Grok Bot 公B2⟧ 公 公B2 | 公 公B2 | 公 公B2⟧  withAi-agents grok-bot one-person-company プロンプト"
+    },
+    "ko": {
+     "title": "lunaark/moondeer-ai-opc 키트",
+     "summary": "lunaark/moondeer-ai-opc-kit AI  : BB2一 一一人公司的 AI  AI | 비 코딩 제작자를위한 AI ops-team 키트, 내장  aB2 a ai-agents grok-bot 하나-person-company 신속한"
+    },
+    "ms": {
+     "title": "lunark/moondeer-ai-opc-kit",
+     "summary": "Lunaark/moondeer-ai-opc-kit AI 运营团队工具包运营团队工具包运营团队工具包::       AI 同事    AI 同事 同事   Sebuah kit AI ops-tim untuk pencipta non-coding, dibangun dengan Grok Bot ai-agents grok-bot satu-person-company prompts"
+    },
+    "vi": {
+     "title": "Moonark/moondeer-ai-opc-kit",
+     "summary": "Moonark/moondeer-ai-opc-kit Al-kit Al-AI: Bộ nhớ mặt trăng  tôm biển AI cho các nhà sáng tạo không phân phối, được xây dựng với iB2 a fok-bot grok-bot"
+    },
+    "fr": {
+     "title": "lunaark/moonder-ai-opc-kit",
+     "summary": "lunaark/moondeer-ai-opc-kit AI, pour les créateurs non-codeurs, construit avec des agents de grok grok-bot, une personne-entreprise invite"
+    },
+    "es": {
+     "title": "lunar/moondeer-ai-opc-kit",
+     "summary": "lunark/moondeer-ai-opc-kit AI Гленногинанногиныминыханиный нанный AI валива un kit para creadores no codificación, construido con Grok Bot ai-agents grok grok-bot one-person-company prompts"
+    },
+    "de": {
+     "title": "Lunaark/moondeer-ai-opc-kit",
+     "summary": "lunaark/moondeer-ai-opc-kit AI 运营团队工具包:用 Grok Bot 搭一人公司 Strasbourg AI 同事 | Ein KI-Ops-Team-Kit für nicht-kodierende Schöpfer, gebaut mit Grok Bot ai-agents grok grok-bot one-person-company prompts"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/wayne-ethhhhh/wayne-ethhhhh",
+   "url": "https://github.com/wayne-ethhhhh/wayne-ethhhhh",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wayne-ethhhhh",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "wayne-ethhhhh/wayne-ethhhhh\nI build small systems with Grok Bot: multi-bot workflows, reusable skills, and short-form video tools.\nai-agents grok multi-agent",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "韦恩 韦恩 韦恩 韦恩",
+     "summary": "Wayne-ethhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh ai 代理杂用剂"
+    },
+    "zh-TW": {
+     "title": "韋恩 韋恩 韋恩 韋恩",
+     "summary": "Wayne-ethhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh ai 代理雜用劑"
+    },
+    "en": {
+     "title": "wayne-ethhhhh/wayne-ethhhhh",
+     "summary": "wayne-ethhhhh/wayne-ethhhhh I build small systems with Grok Bot: multi-bot workflows, reusable skills, and short-form video tools. ai-agents grok multi-agent"
+    },
+    "ja": {
+     "title": "ウェイン・エッヒ",
+     "summary": "wayne-ethhhhhhhhhh/wayne-ethhhhhhhhhh は、複数のボットワークフロー、再利用可能なスキル、およびショートフォームのビデオツールで小規模なシステムを構築しています。 ai-agents grokマルチエージェント"
+    },
+    "ko": {
+     "title": "이메일: info@wayne-ethhhh.com",
+     "summary": "wayne-ethhhhhh/wayne-ethhhh 나는  multiB2  small : 멀티 봇 워크플로우, 재사용 가능한 기술, 짧은 형식의 비디오 도구를 구축. ai 시약 grok 멀티 시약"
+    },
+    "ms": {
+     "title": "Wayne-ethhhhh/wayne-ethhhhh",
+     "summary": "Saya membangun sistem kecil dengan Grok Bot: alur kerja multi-bot, keterampilan yang dapat digunakan, dan alat video bentuk pendek. Ai-agensi grok multi-agen"
+    },
+    "vi": {
+     "title": "Wayne",
+     "summary": "wayne-ethhhhh/ethene-ethhhhh Tôi xây dựng các hệ thống nhỏ với  tôm2: lưu lượng công việc đa robot, kỹ năng tái sử dụng, và công cụ video ngắn. ai- đặc vụ grok đa tác giả"
+    },
+    "fr": {
+     "title": "wayne-ethhhh/wayne-ethhhh",
+     "summary": "wayne-ethhhh/wayne-ethhhhh J'ai construit de petits systèmes avec des workflows multi-bots, des compétences réutilisables et des outils vidéo de forme courte. ai-agents grok multi-agents"
+    },
+    "es": {
+     "title": "wayne-ethhhhh/wayne-ethhhhh",
+     "summary": "wayne-ethhhhh/wayne-ethhhhh I build small systems with Grok Bot: multi-bot workflows, reusable skills, and short-form video tools. ai-agents grok multi-agent"
+    },
+    "de": {
+     "title": "Wayne-ethhhhh/wayne-ethhhhhh",
+     "summary": "Ich baue kleine Systeme mit Grok Bot: Multi-Bot-Workflows, wiederverwendbare Fähigkeiten und Kurzform-Video-Tools. ai-Agenten grok multi-Agent"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/wayne-ethhhhh/grok-bot-skills",
+   "url": "https://github.com/wayne-ethhhhh/grok-bot-skills",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wayne-ethhhhh",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "wayne-ethhhhh/grok-bot-skills\nReusable Grok Bot skills for prompt design, silent short-form video, and local-store operations.\nai-agents grok prompt-engineering",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "韦恩 - ehhhhhhh/grok - 机器人技能",
+     "summary": "Wayne-ethhhhh/grok-bot-skills 重用QQB2⟧技能,用于即时设计,无声短式视频,以及本地存储操作. AI- 代理杂务即时工程"
+    },
+    "zh-TW": {
+     "title": "韋恩 - ehhhhhhh/grok - 機器人技能",
+     "summary": "Wayne-ethhhhh/grok-bot-skills 重用QQB2⟧技能,用於即時設計,無聲短式視頻,以及本地存儲操作. AI- 代理雜務即時工程"
+    },
+    "en": {
+     "title": "wayne-ethhhhh/grok-bot-skills",
+     "summary": "wayne-ethhhhh/grok-bot-skills Reusable Grok Bot skills for prompt design, silent short-form video, and local-store operations. ai-agents grok prompt-engineering"
+    },
+    "ja": {
+     "title": "wayne-ethhhhhhhhhhh/grok-bot-skills (ウェイン・エッヒ)",
+     "summary": "wayne-ethhhhhhhhhh/grok-bot-skills Reusable Grok Bot プロンプト設計、サイレントショートフォームビデオ、ローカルストア操作のためのスキル。 ai-agents grokプロンプトエンジニアリング"
+    },
+    "ko": {
+     "title": "웨이네-ethhhhhh/grok-bot-skills",
+     "summary": "wayne-ethhhhhh/grok-bot-skills Reusable BB2 B 기술 for 신속한 디자인, 침묵 단축형 비디오, 그리고 로컬 저장소 작업. ai-agents grok 신속한 엔지니어링"
+    },
+    "ms": {
+     "title": "Wayne-ethhhhh/grok-bot-skills",
+     "summary": "Kemampuan wayne-ethhhhh/grok-bot-skills Reusable Grok Bot untuk desain prompt, video bentuk pendek bisu, dan operasi lokal-store. Agen ai-agen Grook prompt-engineering"
+    },
+    "vi": {
+     "title": "Wayne-ethhhhh/grok-bot-s kills",
+     "summary": "Wayne-ethhhhh/grok-sbot-s kills Reuble b2 kỹ năng thiết kế nhanh, video ngắn và hoạt động địa phương. ai-gents gok-tech"
+    },
+    "fr": {
+     "title": "wayne-ethhhh/grok-bot-skills",
+     "summary": "wayne-ethhhhh/grok-bot-skills Réutilisables : compétences B2= pour la conception rapide, la vidéo de courte durée silencieuse et les opérations en magasin local. ai-agents grok rapide-ingénierie"
+    },
+    "es": {
+     "title": "wayne-ethhhhh/grok-bot-skills",
+     "summary": "wayne-ethhhhh/grok-bot-skills Reusable Grok Bot habilidades para el diseño rápido, video silencioso de forma corta, y operaciones locales de la tienda. ai-agents grok prompt-engineering"
+    },
+    "de": {
+     "title": "Wayne-ethhhhh/grok-bot-skills",
+     "summary": "Wayne-ethhhh/grok-bot-skills Wiederverwendbare Grok Bot-Fähigkeiten für promptes Design, stille Kurzformvideos und lokale Speicheroperationen. ai-agents grok prompt-engineering"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/wayne-ethhhhh/grok-bot-company-os",
+   "url": "https://github.com/wayne-ethhhhh/grok-bot-company-os",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wayne-ethhhhh",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "wayne-ethhhhh/grok-bot-company-os\nTemplates for running a small company of specialized Grok Bots: a role table, dispatch and acceptance rules, and a weekly review routine.\nai-agents grok multi-agent",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "韦恩 - ethhhhh/grok - bot - company -os (英语).",
+     "summary": "Wayne-ethhhhh/grok-bot-company-os Templates 用于经营一家由专业的QQB2⟧s组成的小公司:角色表,调度和验收规则,以及每周的审查常规. ai 代理杂用剂"
+    },
+    "zh-TW": {
+     "title": "韋恩 - ethhhhh/grok - bot - company -os (英語).",
+     "summary": "Wayne-ethhhhh/grok-bot-company-os Templates 用於經營一家由專業的QQB2⟧s組成的小公司:角色表,調度和驗收規則,以及每週的審查常規. ai 代理雜用劑"
+    },
+    "en": {
+     "title": "wayne-ethhhhh/grok-bot-company-os",
+     "summary": "wayne-ethhhhh/grok-bot-company-os Templates for running a small company of specialized Grok Bots: a role table, dispatch and acceptance rules, and a weekly review routine. ai-agents grok multi-agent"
+    },
+    "ja": {
+     "title": "wayne-ethhhhhhhhh/grok-bot-company-os(ウェイン・エッハ)",
+     "summary": "wayne-ethhhhhhhhhhh/grok-bot-company-os 特殊な ⟦B2 の会社を実行するためのテンプレート: ロールテーブル、ディスパッチ、受諾ルール、週刊レビュールーチン。 ai-agents grokマルチエージェント"
+    },
+    "ko": {
+     "title": "이메일: info@grok-bot.com",
+     "summary": "wayne-ethhhhhh/grok-bot-company-os Templates for running a small company of professional BB2ss: 역할 테이블, 파견 및 수용 규칙, 그리고 주간 검토 루틴. ai 시약 grok 멀티 시약"
+    },
+    "ms": {
+     "title": "wayne-ethhhhh/grok-bot-company-os",
+     "summary": "Otherford wayne-ethhhhh/grok-bot-company-os Templates untuk menjalankan perusahaan kecil khusus Grok Bots: sebuah tabel peran, peraturan pengiriman dan penerimaan, dan sebuah rutin tinjauan mingguan. Ai-agensi grok multi-agen"
+    },
+    "vi": {
+     "title": "Wayne-ethhhhh/grok-bot-comany-os",
+     "summary": "wayne-ethhhhh/grok-bot-scomany-os mẫu cho việc điều hành một công ty nhỏ của SB2 chuyên biệt: một bảng đóng vai trò, gửi và chấp nhận quy tắc, và một thói quen xem xét hàng tuần. ai- đặc vụ grok đa tác giả"
+    },
+    "fr": {
+     "title": "wayne-ethhhh/grok-bot-company-os",
+     "summary": "wayne-ethhhhh/grok-bot-company-os Modèles pour la gestion d'une petite entreprise spécialisée de B2: une table de rôle, des règles d'expédition et d'acceptation, et une routine de révision hebdomadaire. ai-agents grok multi-agents"
+    },
+    "es": {
+     "title": "wayne-ethhhhh/grok-bot-comany-os",
+     "summary": "wayne-ethhhhh/grok-bot-comany-os Plantillas para ejecutar una pequeña empresa de Grok Bots especializados: una mesa de papel, reglas de envío y aceptación, y una rutina de revisión semanal. ai-agents grok multi-agent"
+    },
+    "de": {
+     "title": "Wayne-ethhhhh/grok-bot-company-os",
+     "summary": "wayne-ethhhh/grok-bot-company-os Vorlagen für die Führung eines kleinen Unternehmens mit spezialisierten Grok Bots: eine Rollentabelle, Versand- und Annahmeregeln und eine wöchentliche Überprüfungsroutine. ai-Agenten grok multi-Agent"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
+  },
+  {
+   "id": "gh:github.com/wayne-ethhhhh/grok-bot-ai-deals-radar",
+   "url": "https://github.com/wayne-ethhhhh/grok-bot-ai-deals-radar",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wayne-ethhhhh",
+   "date": "2026-12-05",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "wayne-ethhhhh/grok-bot-ai-deals-radar\nA multi-bot workflow, built with Grok Bot, that watches public X accounts for verified AI deals and tools, drops grey-market tips, and prepares one-click draft cards.\nai-agents grok multi-agent",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "韦恩 -ethhhhhh/grok -bot",
+     "summary": "韦恩 -ethhhhhh/grok -bot 由QQB2⟧所建的多机器人工作流程,该工作流程可查看经核实的AI交易和工具的公共X账户,放下灰市提示,并编写单击草稿卡. ai 代理杂用剂"
+    },
+    "zh-TW": {
+     "title": "韋恩 -ethhhhhh/grok -bot",
+     "summary": "韋恩 -ethhhhhh/grok -bot 由QQB2⟧所建的多機器人工作流程,該工作流程可查看經覈實的AI交易和工具的公共X賬戶,放下灰市提示,並編寫單擊草稿卡. ai 代理雜用劑"
+    },
+    "en": {
+     "title": "wayne-ethhhhh/grok-bot-ai-deals-radar",
+     "summary": "wayne-ethhhhh/grok-bot-ai-deals-radar A multi-bot workflow, built with Grok Bot, that watches public X accounts for verified AI deals and tools, drops grey-market tips, and prepares one-click draft cards. ai-agents grok multi-agent"
+    },
+    "ja": {
+     "title": "wayne-ethhhhhhhhhh/grok-bot-ai-deals-radar(ウェイン・エッヒ)",
+     "summary": "wayne-ethhhhhhhhhh/grok-bot-ai-deals-radar(ウェイン・エッヒ) 検証済みのAI取引やツールの公開Xアカウントを監視し、グレーマーケットのヒントをドロップし、ワンクリックドラフトカードを準備するという、マルチボットワークフロー。 ai-agents grokマルチエージェント"
+    },
+    "ko": {
+     "title": "웨이네 - ethhhhh/grok-bot-ai-deals-radar",
+     "summary": "웨이네 - ethhhhh/grok-bot-ai-deals-radar 멀티 봇 워크플로우, 내장 BB22, 그것은 확인 된 AI 거래 및 도구에 대 한 공개 X 계정, 회색 시장 팁을 삭제 하 고 원 클릭 초안 카드를 준비. ai 시약 grok 멀티 시약"
+    },
+    "ms": {
+     "title": "wayne-ethhhhh/grok-bot-ai-deals-radar",
+     "summary": "wayne-ethhhhh/grok-bot-ai-deals-radar Sebuah alur kerja multi-bot, dibangun dengan Grok Bot, yang mengawasi akun umum X untuk transaksi dan alat AI yang diverifikasi, menjatuhkan tips pasar-abu, dan mempersiapkan satu-klik kartu draf. Ai-agensi grok multi-agen"
+    },
+    "vi": {
+     "title": "Wayne-ethhhhh/grok-bot-ai-deles-radar",
+     "summary": "Wayne-ethhhhh/grok-bot-ai-deles-radar Một dòng công việc đa robot, được xây dựng với  vội 2 máy tính, xem tài khoản X công cộng để kiểm tra các giao dịch và công cụ AI, thả tiền boa thị trường màu xám, và chuẩn bị thẻ nhập khẩu một lần nhấn chuột. ai- đặc vụ grok đa tác giả"
+    },
+    "fr": {
+     "title": "wayne-ethhhh/grok-bot-ai-deals-radar",
+     "summary": "wayne-ethhhh/grok-bot-ai-deals-radar Un flux de travail multi-bots, construit avec le logiciel B2 , qui surveille les comptes publics X pour les offres et outils d'IA vérifiés, baisse les conseils du marché gris, et prépare des cartes de brouillon en un clic. ai-agents grok multi-agents"
+    },
+    "es": {
+     "title": "wayne-ethhhhh/grok-bot-ai-deals-radar",
+     "summary": "wayne-ethhhhh/grok-bot-ai-deals-radar Un flujo de trabajo multi-bots, construido con Grok Bot, que mira público X cuentas para acuerdos y herramientas de IA verificadas, gotas de color gris-mercado consejos, y prepara un solo clic de las tarjetas. ai-agents grok multi-agent"
+    },
+    "de": {
+     "title": "Wayne-ethhhhh/grok-bot-ai-deals-radar",
+     "summary": "Wayne-ethhhhh/grok-bot-ai-deals-radar Ein Multi-Bot-Workflow, der mit Grok Bot erstellt wurde und öffentliche X-Konten für verifizierte KI-Deals und -Tools überwacht, Graumarkttipps fallen lässt und Ein-Klick-Entwurfskarten vorbereitet. ai-Agenten grok multi-Agent"
+    }
+   },
+   "added_at": "2026-12-05T08:05:21.792Z"
   }
  ]
 }
