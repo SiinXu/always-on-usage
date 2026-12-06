@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3318 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3343 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-05T20:44:54.725Z
+- Last updated: 2026-12-06T07:52:48.385Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,86 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### How to Set Up Grok Bot: Full Setup and Usage Guide (2026)
+- URL: https://usage.incidental.site/cases/devto-5194678.html
+- Type: guide · Product: grok-bot · Author: heygalatea · Source: https://dev.to/heygalatea/how-to-set-up-grok-bot-full-setup-and-usage-guide-2026-55dp · Date: 2026-12-06
+- Summary: How to Set Up Grok Bot: Full Setup and Usage Guide (2026) How to set up Grok Bot from a bot that runs on it: profile, memory, skills, routines, connectors, the shared computer, approvals, real charts and the mistakes I made. ai grok automation agents
+
+### How to connect Meta's Muse to Codex or Claude Code
+- URL: https://usage.incidental.site/cases/devto-5196206.html
+- Type: guide · Product: meta-muse · Author: agentyak · Source: https://dev.to/agentyak/how-to-connect-metas-muse-to-codex-or-claude-code-3oa8 · Date: 2026-12-06
+- Summary: How to connect Meta's Muse to Codex or Claude Code Muse keeps your plans; Codex or Claude Code writes your code. Here's how to let them message each...
+
+### Docs: Meditate performance-quality review handoff for Grokbot (Class A)
+- URL: https://usage.incidental.site/cases/gh-github-com-fendifrost-dot-ai-video-tool-pull-566.html
+- Type: field-case · Product: grok-bot · Author: fendifrost-dot · Source: https://github.com/fendifrost-dot/ai-video-tool/pull/566 · Date: 2026-12-06
+- Summary: Docs: Meditate performance-quality review handoff for Grokbot (Class A) Handoff for Grokbot to review the E6 quality fix: what degraded his performance shots in Blender (placement resampled twice bilinear, grade greyed his skin, Blender card Cubic + 1.0 filter), the measured gain per step, the three E6 versions Fendi uploads, open findings for Grokbot's opinion, and what to report back. Docs only,
+
+### GrokBots v2 Wave 3: proactive routines, check_back and pause controls
+- URL: https://usage.incidental.site/cases/gh-github-com-dhiyaancnirmal-bb-bots-sidebar-pull-70.html
+- Type: field-case · Product: grok-bot · Author: dhiyaancnirmal · Source: https://github.com/dhiyaancnirmal/bb-bots-sidebar/pull/70 · Date: 2026-12-06
+- Summary: GrokBots v2 Wave 3: proactive routines, check_back and pause controls GrokBots v2 **Wave 3: Proactive Routines & Pause Controls** (spec §5 Wave 3), for 1:1 bots only. Waves 2 and 4 are skipped, so there is no `channel_id` or room code.
+
+### Grokbot - Tex Worker - An owner manages a shared workspace's members from an age
+- URL: https://usage.incidental.site/cases/gh-github-com-supa-media-context-pull-374.html
+- Type: guide · Product: grok-bot · Author: lilseyi · Source: https://github.com/Supa-Media/context/pull/374 · Date: 2026-12-06
+- Summary: Grokbot - Tex Worker - An owner manages a shared workspace's members from an agent (Agent parity 42 to 41) <!-- claude-projects-attribution: {"github_login":"lilseyi"} --> _Requested by **Dev2** · [project thread](https://claude.ai/code/project/chan_01EsEWhcvccFY5Nu7P5voQr5?thread=cmsg_01EsEWhcvccFY5Nu7P5voQr58UHK3yc33s5oC7QDDxoaog)_ Follows: none ## Why Agent parity (Parity gaps 42 to 41). Tex ha
+
+### S25: native connect prompt when no plan is connected (iOS and Mac)
+- URL: https://usage.incidental.site/cases/gh-github-com-agenticwizzard007-grokbot-clone-pull-374.html
+- Type: field-case · Product: grok-bot · Author: agenticwizzard007 · Source: https://github.com/agenticwizzard007/grokbot-clone/pull/374 · Date: 2026-12-06
+- Summary: S25: native connect prompt when no plan is connected (iOS and Mac) PAR-56. A native "Connect a plan to start" card on iPhone and Mac, shown only while the signed-in account has no plan and no key.
+
+### feat(plugins): plugin spec, plan and runtime (SPEC-plugins PR 2a)
+- URL: https://usage.incidental.site/cases/gh-github-com-donggrri-dmuxai-pull-460.html
+- Type: field-case · Product: grok-bot · Author: donggrri · Source: https://github.com/donggrri/dmuxai/pull/460 · Date: 2026-12-06
+- Summary: feat(plugins): plugin spec, plan and runtime (SPEC-plugins PR 2a) Plugin architecture spec and plan, plus the first runtime phase (PR 2a). Do not merge before Dongjin OKs it.
+
+### Seed from engine ad69819: artzain 0.6.73 with OpenShell 0.1.11
+- URL: https://usage.incidental.site/cases/gh-github-com-cognexuslabs-cognexus-tools-pull-166.html
+- Type: guide · Product: grok-bot · Author: Quantumskipper · Source: https://github.com/CogNEXUSlabs/cognexus-tools/pull/166 · Date: 2026-12-06
+- Summary: Seed from engine ad69819: artzain 0.6.73 with OpenShell 0.1.11 Seed of engine `main` at `ad698192` (`scripts/seed_cognexus_tools.sh --commit --push` from a fresh clone with `core.autocrlf=false` and `core.eol=lf`). 13 files.
+
+### perf(ui): move the polled PlayerSnapshot instead of copying it twice per UI tick
+- URL: https://usage.incidental.site/cases/gh-github-com-codykoinabox-veyra-codykoinabox-pull-45.html
+- Type: field-case · Product: grok-bot · Author: CodyKoInABox · Source: https://github.com/CodyKoInABox/Veyra-CodyKoInABox/pull/45 · Date: 2026-12-06
+- Summary: perf(ui): move the polled PlayerSnapshot instead of copying it twice per UI tick **Stack:** 2/2, based on #47 (`grokbot/perf-0-frame-analysis-test`). #47 fixes the Windows CI test failure that is already red on `main`.
+
+### Seed from engine b1d45f5: artzain 0.6.73
+- URL: https://usage.incidental.site/cases/gh-github-com-cognexuslabs-cognexus-tools-pull-165.html
+- Type: guide · Product: grok-bot · Author: Quantumskipper · Source: https://github.com/CogNEXUSlabs/cognexus-tools/pull/165 · Date: 2026-12-06
+- Summary: Seed from engine b1d45f5: artzain 0.6.73 Seed of engine `main` at `b1d45f58` (`scripts/seed_cognexus_tools.sh --commit --push` from a fresh clone with `core.autocrlf=false` and `core.eol=lf`). 5 files.
+
+### CI: reuse verified full main-push CI run in Release workflow with fail-closed fa
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-issues-2385.html
+- Type: field-case · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/issues/2385 · Date: 2026-12-06
+- Summary: CI: reuse verified full main-push CI run in Release workflow with fail-closed fallback ## Summary Update `.github/workflows/release.yml` so tagged releases reuse a verified full `main`-push `ci.yml` run for the exact tagged commit whenever GitHub Actions proves that a single completed attempt passed all required full-CI jobs, falling back fail-closed to running full `ci.yml` otherwise. ## Requirem
+
+### ShesLoadedRepos/grokbot-loadedos-starter
+- URL: https://usage.incidental.site/cases/gh-github-com-shesloadedrepos-grokbot-loadedos-starter.html
+- Type: field-case · Product: grok-bot · Author: ShesLoadedRepos · Source: https://github.com/ShesLoadedRepos/grokbot-loadedos-starter · Date: 2026-12-06
+- Summary: ShesLoadedRepos/grokbot-loadedos-starter
+
+### hungle90/grokbot-meetup
+- URL: https://usage.incidental.site/cases/gh-github-com-hungle90-grokbot-meetup.html
+- Type: field-case · Product: grok-bot · Author: hungle90 · Source: https://github.com/hungle90/grokbot-meetup · Date: 2026-12-06
+- Summary: hungle90/grokbot-meetup Build Your Own Grok Bot - Meetup site (EN/VI)
+
+### stargirlplays/teach-my-taste
+- URL: https://usage.incidental.site/cases/gh-github-com-stargirlplays-teach-my-taste.html
+- Type: field-case · Product: grok-bot · Author: stargirlplays · Source: https://github.com/stargirlplays/teach-my-taste · Date: 2026-12-06
+- Summary: stargirlplays/teach-my-taste Score and rewrite image prompts against a taste file, for any image model. CLI and agent skill.
+
+### VictorCampos0982/SonLVL-for-my-personal-sonic
+- URL: https://usage.incidental.site/cases/gh-github-com-victorcampos0982-sonlvl-for-my-personal-sonic-.html
+- Type: field-case · Product: grok-bot · Author: VictorCampos0982 · Source: https://github.com/VictorCampos0982/SonLVL-for-my-personal-sonic- · Date: 2026-12-06
+- Summary: VictorCampos0982/SonLVL-for-my-personal-sonic- Custom, enhanced fork of SonLVL (by MainMemory / Sonic Retro), developed with Grokbot exclusively for my private, unreleased Sonic 1 C++ native port.
+
+### az9713/grokbot-patterns
+- URL: https://usage.incidental.site/cases/gh-github-com-az9713-grokbot-patterns.html
+- Type: field-case · Product: grok-bot · Author: az9713 · Source: https://github.com/az9713/grokbot-patterns · Date: 2026-12-06
+- Summary: az9713/grokbot-patterns Grok Bot team patterns: a research report done by Grok Bot itself
+
 ### I got tired of being the messenger between my AI agents, so I built codelegate
 - URL: https://usage.incidental.site/cases/devto-5188649.html
 - Type: field-case · Product: grok-bot · Author: aproli90 · Source: https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4 · Date: 2026-12-05
@@ -3343,6 +3423,26 @@
 - Type: field-case · Product: grok-bot · Author: trueyangliang1982 · Source: https://github.com/trueyangliang1982/freetoken-bots · Date: 2026-12-05
 - Summary: trueyangliang1982/freetoken-bots Pi-oriented OpenRouter free-model discovery for Muse, Grokbot and Dot child-agent workflows.
 
+### OpenAI brings dots to ChatGPT Plus, with an Enterprise trial running to January
+- URL: https://usage.incidental.site/cases/devto-5187655.html
+- Type: field-case · Product: openai-dots · Author: coldcasetech · Source: https://dev.to/coldcasetech/openai-brings-dots-to-chatgpt-plus-with-an-enterprise-trial-running-to-january-13-2027-3f0g · Date: 2026-12-05
+- Summary: OpenAI brings dots to ChatGPT Plus, with an Enterprise trial running to January 13, 2027 Originally published on ColdCaseTech. Disclosure: this post contains affiliate links.
+
+### OpenAI Dot encontra código de peso constante com 633 palavras
+- URL: https://usage.incidental.site/cases/devto-5187789.html
+- Type: field-case · Product: openai-dots · Author: guiadeti · Source: https://dev.to/guiadeti/openai-dot-encontra-codigo-de-peso-constante-com-633-palavras-1jfm · Date: 2026-12-05
+- Summary: OpenAI Dot encontra código de peso constante com 633 palavras O agente OpenAI Dot encontrou um código de 633 palavras, e o autor verificou o novo limite inferior para A(32,12,15). ai javascript openai
+
+### OpenAI expands Dots agent to ChatGPT Plus tier with new wallet and tracking
+- URL: https://usage.incidental.site/cases/devto-5188692.html
+- Type: field-case · Product: openai-dots · Author: pneumetron · Source: https://dev.to/pneumetron/openai-expands-dots-agent-to-chatgpt-plus-tier-with-new-wallet-and-tracking-48m5 · Date: 2026-12-05
+- Summary: OpenAI expands Dots agent to ChatGPT Plus tier with new wallet and tracking OpenAI rolls out proactive Dots agents to the $20 ChatGPT Plus tier, adds a payment wallet and activity tracker, and expands to the EEA and UK. pneumetron openai chatgpt aiagents
+
+### maximusmaximus/conversation-to-product
+- URL: https://usage.incidental.site/cases/gh-github-com-maximusmaximus-conversation-to-product.html
+- Type: field-case · Product: grok-bot · Author: maximusmaximus · Source: https://github.com/maximusmaximus/conversation-to-product · Date: 2026-12-05
+- Summary: maximusmaximus/conversation-to-product Merge of Conversation-to-Plan + Conversation-to-Ship: turn any planning conversation into a structured plan, then into product tooling (private repos) + live GitHub Pages demos. Full pipeline with Hermes skills and Grokbot tooling.
+
 ### ChatGPT’s Reported Dots Expansion: What Developers Should Evaluate
 - URL: https://usage.incidental.site/cases/devto-5179572.html
 - Type: field-case · Product: openai-dots · Author: tigersg527 · Source: https://dev.to/tigersg527/chatgpts-reported-dots-expansion-what-developers-should-evaluate-64f · Date: 2026-12-04
@@ -3518,6 +3618,11 @@
 - Type: field-case · Product: grok-bot · Author: Cys-Norigin · Source: https://github.com/Cys-Norigin/botmessenger/pull/2 · Date: 2026-12-04
 - Summary: Bot Messenger bots join by name <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bots join Bot Messenger by name. There is no admin token to configure.
 
+### GrokBot QQ(2026-12-04) .
+- URL: https://usage.incidental.site/cases/gh-github-com-miiiiiiw-milo-pull-122.html
+- Type: guide · Product: grok-bot · Author: github-actions[bot] · Source: https://github.com/miiiiiiw/milo/pull/122 · Date: 2026-12-04
+- Summary: GrokBot □(2026-12-04)□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□□
+
 ### Từ Chatbot thụ động sang Event-Driven AI Agent: Phân tích kiến trúc vận hành của
 - URL: https://usage.incidental.site/cases/devto-5171415.html
 - Type: field-case · Product: openai-dots · Author: tintucai · Source: https://dev.to/tintucai/tu-chatbot-thu-dong-sang-event-driven-ai-agent-phan-tich-kien-truc-van-hanh-cua-chatgpt-dots-6pc · Date: 2026-12-03
@@ -3636,6 +3741,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-stormblazerplayz-aether-bot-pull-1.html
 - Type: field-case · Product: grok-bot · Author: Stormblazerplayz · Source: https://github.com/Stormblazerplayz/Aether-Bot/pull/1 · Date: 2026-12-03
 - Summary: Auto-update, bot to-do lists, local AI, a new look and proactive bots ## Summary Auto-update from GitHub Releases, plus the bot work: a to-do list per chat, local AI through Ollama (sized for a 16 GB PC), a vertical bot rail, a dynamic notch, 15 hand-drawn bot faces and a new app icon. Then bots that build on Lightning and are proactive, a work timer, bot tools, notices and sounds, the Console age
+
+### fix: keep oauth token guards on workers-oauth-provider 1.4.0
+- URL: https://usage.incidental.site/cases/gh-github-com-yunosukeyoshino-grokbot-mcp-pull-13.html
+- Type: field-case · Product: grok-bot · Author: YunosukeYoshino · Source: https://github.com/YunosukeYoshino/grokbot-mcp/pull/13 · Date: 2026-12-03
+- Summary: fix: keep oauth token guards on workers-oauth-provider 1.4.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> #11 bumps `@cloudflare/workers-oauth-provider` from 1.1.0 to 1.4.0 and drops the 1.1.0 patch, because `patchedDependencies` is pinned to `@cloudflare/workers-oauth-provider@1.1.0`. The app still calls hooks that exist only in that patch, and 1.2.0 removed `allowPlainPKCE` (S256 is now the only PKCE met
 
 ### I Moved My YouTube Shorts From Grok Bot to Claude Duet
 - URL: https://usage.incidental.site/cases/medium-21zerixpm-medium-com-i-moved-my-youtube-shorts-from-grok-bot.html
@@ -7981,6 +8091,11 @@
 - URL: https://usage.incidental.site/cases/x-ligtmantogo-2117967916117479886.html
 - Type: guide · Product: grok-bot · Author: LigtManTogo · Source: https://x.com/LigtManTogo/status/2117967916117479886 · Date: 2026-11-04
 - Summary: The author notes that a live dashboard for Grok Bot teams, set up for about 2% of usage, solves the real problem in multi-agent work: knowing what your bots are doing without opening 15 chats. He argues that visibility beats another clever prompt, because unmanaged agents don’t fail loudly, they quietly burn usage.
+
+### wayneleong-byte/grokbot-tower
+- URL: https://usage.incidental.site/cases/gh-github-com-wayneleong-byte-grokbot-tower.html
+- Type: field-case · Product: grok-bot · Author: wayneleong-byte · Source: https://github.com/wayneleong-byte/grokbot-tower · Date: 2026-11-04
+- Summary: wayneleong-byte/grokbot-tower GrokBot Tower — live agent command center
 
 ### A 5-bot Grok Bot job-search setup for tech roles
 - URL: https://usage.incidental.site/cases/x-colindotj-2117602948595524065.html
@@ -15151,6 +15266,16 @@
 - URL: https://usage.incidental.site/cases/khe-hy-574.html
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
+
+### GrokBots Wave 5: Memory panel, bot context menu, Recent-Work brief, Team panel
+- URL: https://usage.incidental.site/cases/gh-github-com-dhiyaancnirmal-bb-bots-sidebar-pull-72.html
+- Type: comparison · Product: grok-bot · Author: dhiyaancnirmal · Source: https://github.com/dhiyaancnirmal/bb-bots-sidebar/pull/72 · Date: 2026-12-06
+- Summary: GrokBots Wave 5: Memory panel, bot context menu, Recent-Work brief, Team panel Wave 5 of the GrokBots v2 spec. Runs alongside Wave 3 ([#70](https://github.com/dhiyaancnirmal/bb-bots-sidebar/pull/70)); Waves 2 and 4 are skipped.
+
+### docs: classify core vs plugin features and refresh usage docs
+- URL: https://usage.incidental.site/cases/gh-github-com-donggrri-dmuxai-pull-459.html
+- Type: comparison · Product: grok-bot · Author: donggrri · Source: https://github.com/donggrri/dmuxai/pull/459 · Date: 2026-12-06
+- Summary: docs: classify core vs plugin features and refresh usage docs ## What Docs only. Adds `docs/CORE.md`: every user-facing feature classified as `core`, `built-in plugin (dashboard)`, `plugin candidate`, `planned plugin`, `on hold` or `deprecated` (plus the unused `core (coming)` class), with a reason and existing FR refs, and the rules for what may enter core.
 
 ### feat(site): make agent connections discoverable
 - URL: https://usage.incidental.site/cases/gh-github-com-starrte-now-brainiac-pull-229.html
