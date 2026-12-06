@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-05"
+  "fetched_at": "2026-12-06"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-05"
+  "fetched_at": "2026-12-06"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-05"
+  "fetched_at": "2026-12-06"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-05"
+  "fetched_at": "2026-12-06"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -13820,5 +13820,332 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-05"
+ },
+ "https://github.com/fendifrost-dot/ai-video-tool/pull/566": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/dhiyaancnirmal/bb-bots-sidebar/pull/72": {
+  "text": "Requires BB 0.51.0 or newer (Plugin SDK 0.6.216). Conversation menus and archive buttons use BB's native thread actions, including confirmation, Undo, and actions from other plugins. Rows follow native titles, links, draft indicators, plugin statuses, and keyboard shortcuts. Provider session options from the native new conversation composer are preserved when starting a bot conversation.",
+  "media": [],
+  "outline": [
+   "Owner: new ordinary project conversations default to this bot.",
+   "Member: an explicitly selected bot, or a fork or handoff of a bot's",
+   "Existing conversations and main pointers never move. Ownership does not capture",
+   "Releasing ownership keeps membership. Leaving also releases ownership, without",
+   "memory_update: append, supersede, replace or remove one entry in",
+   "memory_read: a file's current text, or a day's log with day.",
+   "memory_log: one line in today's work log.",
+   "memory_search: plain-text search across MEMORY.md, topics, the archive and logs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/dhiyaancnirmal/bb-bots-sidebar/pull/70": {
+  "text": "Requires BB 0.51.0 or newer (Plugin SDK 0.6.216). Conversation menus and archive buttons use BB's native thread actions, including confirmation, Undo, and actions from other plugins. Rows follow native titles, links, draft indicators, plugin statuses, and keyboard shortcuts. Provider session options from the native new conversation composer are preserved when starting a bot conversation.",
+  "media": [],
+  "outline": [
+   "Owner: new ordinary project conversations default to this bot.",
+   "Member: an explicitly selected bot, or a fork or handoff of a bot's",
+   "Existing conversations and main pointers never move. Ownership does not capture",
+   "Releasing ownership keeps membership. Leaving also releases ownership, without",
+   "memory_update: append, supersede, replace or remove one entry in",
+   "memory_read: a file's current text, or a day's log with day.",
+   "memory_log: one line in today's work log.",
+   "memory_search: plain-text search across MEMORY.md, topics, the archive and logs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/Supa-Media/context/pull/374": {
+  "text": "**Free your context. Share your context.**",
+  "media": [],
+  "outline": [
+   "Plain files are canonical. Markdown you can open in Obsidian, grep, or",
+   "Your storage keeps its native shape. Tenancy is bucket-level: we never",
+   "The gateway is portable. apps/mcp is a self-contained Cloudflare Worker.",
+   "Indexes are disposable. Search caches and embeddings are derivatives that",
+   "save_session, an action of write the agent calls when it finishes. What it does is",
+   "A session-end hook, for when the agent does not call it:",
+   "The app — one Expo codebase that is the UI on web, iOS, Android and,",
+   "Meetings — the desktop app notices a meeting and records it without a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/agenticwizzard007/grokbot-clone/pull/374": {
+  "text": "Swarm by Swarms.so: AI teammates with computer use, connected apps, memory, and voice. Built with official model CLIs and APIs, Orgo, and Composio.",
+  "media": [],
+  "outline": [
+   "Give every Bot a role. Set its instructions, appearance, thinking effort, skills, and memories. Make one your primary point of contact.",
+   "Put it to work on a computer. Bots browse websites in a Chrome browser on your own PC, or use a full Linux desktop with a shell through Orgo. Watch live, tak…",
+   "Recover from interruptions. Bots inspect unfamiliar screens and try available authenticated routes. Browser recovery bounds repeated ineffective actions and …",
+   "Connect your apps. Google sign-in and app connections run through Composio. Read actions run automatically; Composio write actions pause for approval, with a…",
+   "Add custom MCP tools. In Settings → MCP servers, connect a remote HTTP/SSE server (with a token, custom headers or OAuth sign-in), test its tools, and choose…",
+   "Build a team from chat. Tell your primary Bot what a new teammate should own. It creates a permanent Bot with a focused brief, identity, AGENTS.md, resources…",
+   "Keep work moving. Schedule routines, react to app events, and let your primary Bot check in proactively.",
+   "Keep context. Bots retain durable memories, recall earlier facts, and compact long conversations."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/donggrri/dmuxai/pull/459": {
+  "text": "One terminal. Multiple AI coding agents.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/donggrri/dmuxai/HEAD/docs/images/tui.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/donggrri/dmuxai/HEAD/docs/images/web-dashboard.png"
+   }
+  ],
+  "outline": [
+   "The printed line can remain in terminal scrollback, tmux or screen logs,",
+   "When a token is present, opening the URL in a browser can store it in",
+   "Redact ?token=… before sharing logs, screenshots, or bug reports.",
+   "Save: /remember  in the TUI (project note), or",
+   "Approve: agents can only *propose* notes. Review them with /memory,",
+   "MCP: dmuxai mcp-memory is a stdio MCP server with memory_search,",
+   "dmuxai runs — second column of id, status, created_at_ms (this",
+   "dmuxai runs list — status column abandoned, error_kind column"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/donggrri/dmuxai/pull/460": {
+  "text": "One terminal. Multiple AI coding agents.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/donggrri/dmuxai/HEAD/docs/images/tui.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/donggrri/dmuxai/HEAD/docs/images/web-dashboard.png"
+   }
+  ],
+  "outline": [
+   "The printed line can remain in terminal scrollback, tmux or screen logs,",
+   "When a token is present, opening the URL in a browser can store it in",
+   "Redact ?token=… before sharing logs, screenshots, or bug reports.",
+   "Save: /remember  in the TUI (project note), or",
+   "Approve: agents can only *propose* notes. Review them with /memory,",
+   "MCP: dmuxai mcp-memory is a stdio MCP server with memory_search,",
+   "dmuxai runs — second column of id, status, created_at_ms (this",
+   "dmuxai runs list — status column abandoned, error_kind column"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/YunosukeYoshino/grokbot-mcp/pull/13": {
+  "text": "**English** | 日本語",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://deploy.workers.cloudflare.com/button"
+   }
+  ],
+  "outline": [
+   "callback_url is /callbacks/{run_id}/{token}, where token is HMAC-SHA256(CALLBACK_SIGNING_SECRET, run_id). The Worker verifies it before reading the body or w…",
+   "POST {\"answer\": \"...\"} to callback_url. If run_id is included it must match the URL, otherwise 400 run_id_mismatch.",
+   "The answer is extracted in the order answer → message → content → text → output → result; if none is present, the whole body as JSON becomes answer_text.",
+   "Register a GitHub OAuth App with the Authorization callback URL https:///oauth/github/callback.",
+   "Set the app's Client ID, its Client Secret, and the numeric GitHub user ID allowed to use this bridge (gh api user --jq .id):",
+   "Add https:///mcp as a Remote MCP server in ChatGPT, dot, or another client and complete the GitHub sign-in/consent flow. The Worker publishes OAuth metadata …",
+   "Set the User-Agent explicitly. Python-urllib's default UA is blocked by Cloudflare with 1010 (403) before reaching the Worker.",
+   "The first callback to arrive finalizes the answer (later ones get 409). A probe POST would become the answer."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/CogNEXUSlabs/cognexus-tools/pull/166": {
+  "text": "Client SDKs for the ArtzAIn decision engine, made by CogNEXUS Labs.",
+  "media": [],
+  "outline": [
+   "Create an Open account, then run artzain login to write a key to",
+   "Get allow, deny, or review from the hosted engine, already sealed",
+   "Open Account, Event Logs in the dashboard, and group work with the",
+   "Export an evidence bundle with artzain audit export --profile eu-ai-act",
+   "Need a longer retention window, more volume, or the compliance bundles?",
+   "ArtzAIn Decision — POST /api/v1/decisions with Allow / Review / Deny outputs. HTTP 503 fails closed. review is a third output, not an n8n Wait node.",
+   "ArtzAIn Envelope — POST /api/v1/envelope/v1/chat/completions with an envelope credential (cnxe_…). Not the Decision API.",
+   "Python: push tag python-v (must match version in python/src/artzain/init.py; pyproject.toml reads it from there). Publishes through a PyPI Trusted Publisher …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/CodyKoInABox/Veyra-CodyKoInABox/pull/45": {
+  "text": "----------",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/CodyKoInABox/Veyra-CodyKoInABox/HEAD/assets/veyra-2.0.0-promo.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/CodyKoInABox/Veyra-CodyKoInABox/HEAD/docs/images/2.0.0/professional-mode.png"
+   }
+  ],
+  "outline": [
+   "Source: PlayStation 5, 1080p60, into a Razer Ripsaw (2016). Headphones stay on the PS5. This fork does not use PC audio.",
+   "PC: Windows 10, Intel Core i9-9900K (8 cores, 16 threads), 32 GB DDR4-2400, NVIDIA GeForce RTX 4060 Ti 8 GB.",
+   "Display: ASUS VG27AQ5A, 2560×1440, 200 Hz, variable refresh.",
+   "Lowest delay first.",
+   "Performance headroom after that, so a higher-quality setting can be turned on with room left in the frame.",
+   "Browse… to the original install's veyra_qml_ui.exe. PresentMon is found on PATH or next to the program, or pick it with Browse…. Without it, only CPU, memory…",
+   "Open original, stop the capture in this window, open the same input there, then Measure. The start delay (10 s by default) gives you time to bring the origin…",
+   "Close the original, open the same input here, then Measure this build, and go back to the picture during the countdown."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/CogNEXUSlabs/cognexus-tools/pull/165": {
+  "text": "Client SDKs for the ArtzAIn decision engine, made by CogNEXUS Labs.",
+  "media": [],
+  "outline": [
+   "Create an Open account, then run artzain login to write a key to",
+   "Get allow, deny, or review from the hosted engine, already sealed",
+   "Open Account, Event Logs in the dashboard, and group work with the",
+   "Export an evidence bundle with artzain audit export --profile eu-ai-act",
+   "Need a longer retention window, more volume, or the compliance bundles?",
+   "ArtzAIn Decision — POST /api/v1/decisions with Allow / Review / Deny outputs. HTTP 503 fails closed. review is a third output, not an n8n Wait node.",
+   "ArtzAIn Envelope — POST /api/v1/envelope/v1/chat/completions with an envelope credential (cnxe_…). Not the Decision API.",
+   "Python: push tag python-v (must match version in python/src/artzain/init.py; pyproject.toml reads it from there). Publishes through a PyPI Trusted Publisher …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/miiiiiiw/milo/pull/122": {
+  "text": "工作與生活裡的筆記：做過、想過的事。網站：https://miiiiiiw.github.io/milo/",
+  "media": [],
+  "outline": [
+   "title：顯示的標題。省略時使用檔名。",
+   "description：首頁卡片上的一句話簡介。",
+   "keywords：標籤，以逗號分隔，可以被搜尋。",
+   "date：用於排序與時間軸，格式為 YYYY-MM-DD。省略時依序改用檔名開頭的日期、git 首次加入的日期。14 天內的頁面會顯示橘色圓點。",
+   "文字：分類 · 主題。分類是頁面所在資料夾在 folders.json 裡的中文名稱（如「技術筆記」「產品」「家庭」），主題是幾個字的關鍵詞，中英文都可以。例如 技術筆記 · Email Authentication、家庭 · 公托候補追蹤。",
+   "位置：頁面的第一個元素，緊接在  之前。距離視窗頂端：桌機 56px，手機（寬度 ≤ 560px）32px。和  的間距 12px。",
+   "寫法：使用 …，並把下面這段 CSS 貼在頁面主要  的最後面。顏色沿用頁面自己的次要文字色，不另外指定。",
+   "距頂位置要逐頁調整：每頁的外層結構不同，56px／32px 需要透過該頁最外層容器的 padding-top 達成。如果外層是 flex 並設了 gap，再用負的 margin-bottom 把間距補回 12px。完成後在桌機和手機寬度實際量一次。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/issues/2385": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/maximusmaximus/conversation-to-product": {
+  "text": "[](https://github.com/maximusmaximus/conversation-to-product/actions/workflows/ci.yml) [](https://github.com/maximusmaximus/conversation-to-product/actions/workflows/pages.yml) [](https://github.com/maximusmaximus/conversation-to-product/actions/workflows/dogfood.yml)",
+  "media": [],
+  "outline": [
+   "Live Portal (GitHub Pages) — interactive Conversation-to-Product launcher + live CI stats",
+   "Pair View — paste your CTP-XXXXXX pairing code to watch real-time progress",
+   "History — live searchable archive from Cloudflare D1",
+   "Public Share View — zero-leak public summary & demo showcase (visible only when enabled in Admin)",
+   "CI Pulse & Workflow PRs — live anonymized user signals, queued CI proposals, and workflow PRs",
+   "Admin Visibility Control Plane — revealed via the top-right Admin link when logged in as the repository owner; manages all global and per-project public visi…",
+   "Cloudflare Worker API: https://conversation-to-product-api.maxinfeld-artshow.workers.dev",
+   "Live MCP JSON-RPC Endpoint: https://conversation-to-product-api.maxinfeld-artshow.workers.dev/mcp"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/ShesLoadedRepos/grokbot-loadedos-starter": {
+  "text": "A ready-made, generic setup for running a small business with a **team of Grok Bots** connected to **LoadedOS**, a private suite of business apps. Paste this repo's link to each new bot and it knows its job, its skills, its rules, its routines, and how to use LoadedOS.",
+  "media": [],
+  "outline": [
+   "Create your first bots. In Grok Bot, make a new bot with +. Start with the Manager and Bookkeeping. Open bots/manager.md and paste the Profile name, Descript…",
+   "Give each bot the repo link. Send this to each new bot:",
+   "Make a team room. Create a Grok Bot group chat called {{TEAM_ROOM_NAME}} with you and all your bots. See team/how-the-team-works.md.",
+   "Connect LoadedOS. Follow loadedos/README.md: get an owner account, add your business, create an AI key, enter it in Grok Bot's masked secret field (never in …",
+   "Add connectors you want (Gmail, Calendar, Slack, Canva) when a bot asks. Say yes only to what you want. See connectors/README.md.",
+   "Say yes to a few routines, starting with the Manager's daily brief. Add more only when you feel the need.",
+   "Draft only. Bots prepare. You send, post and pay.",
+   "No paying, sending or approving without your OK, for that exact action."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/wayneleong-byte/grokbot-tower": {
+  "text": "Isometric command center for Oscar’s Grok Bot team.",
+  "media": [],
+  "outline": [
+   "Live: https://wayneleong-byte.github.io/grokbot-tower/",
+   "Roster / waiting / hold: from status.json (box snapshot)",
+   "Motion / spend / idle life: still simulated in the browser",
+   "cosId (2026-12-06): fddfa109-12f8-4377-b91e-047bf6358103"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/hungle90/grokbot-meetup": {
+  "text": "Bilingual (EN / VI) site for the Build Your Own Grok Bot meetup.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/stargirlplays/teach-my-taste": {
+  "text": "An agent skill and a command-line tool that check image prompts against your taste file and rewrite them for the image model you use. They also turn your corrections into new rules.",
+  "media": [],
+  "outline": [
+   "Describe only what a camera captures.",
+   "One fact per sentence.",
+   "Leave unwanted things out. Do not name them as negatives.",
+   "Describe light by its visible effect.",
+   "Name exact shades.",
+   "Every proposed rule quotes something you said or changed.",
+   "A reason you did not give is marked *inferred*.",
+   "If a rule already covers the point, the proposal tightens the existing line."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/VictorCampos0982/SonLVL-for-my-personal-sonic-": {
+  "text": "SonLVL - Custom Edition (Exclusive to My Private Sonic 1 C++ Port)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://github.com/user-attachments/assets/1437eba1-9312-4337-b51b-390283dcf58c"
+   },
+   {
+    "type": "photo",
+    "url": "https://github.com/user-attachments/assets/b33a9612-890c-4558-a5a5-1fdbba51d656"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
+ },
+ "https://github.com/az9713/grokbot-patterns": {
+  "text": "**Read the report:** Grok Bot teams: published best practices, anti-patterns, and the leanest setup",
+  "media": [],
+  "outline": [
+   "Bottom line",
+   "Anti-patterns",
+   "Routing and orchestration",
+   "Routines vs event listeners vs polling",
+   "Usage cost drivers",
+   "Team size",
+   "Adjacent guidance"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-06"
  }
 }
