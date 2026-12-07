@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-06"
+  "fetched_at": "2026-12-07"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-06"
+  "fetched_at": "2026-12-07"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-06"
+  "fetched_at": "2026-12-07"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-06"
+  "fetched_at": "2026-12-07"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -14507,5 +14507,293 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-06"
+ },
+ "https://github.com/JMacKenzie11/AiM-Higher/pull/715": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/JMacKenzie11/AiM-Higher/pull/713": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/TheWrongbet/grokbot-office/pull/1": {
+  "text": "A static floor plan for a fleet of assistants. It subscribes to a public ntfy.sh topic and draws whoever is on the roster. There is no build step. GitHub Pages can serve these files as they are.",
+  "media": [],
+  "outline": [
+   "GET https://ntfy.sh//json?poll=1&since=24h (ntfy keeps roughly the last 12 hours).",
+   "EventSource at https://ntfy.sh//sse, resumed with backoff after an error."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/marketcalls/openalgo/pull/2646": {
+  "text": "[](https://pepy.tech/projects/openalgo) [](https://pepy.tech/projects/openalgo) [](https://twitter.com/openalgoHQ) [](https://www.youtube.com/@openalgo) [](https://discord.com/invite/UPh7QPsNhP)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://img.youtube.com/vi/omI1fUCH2Ng/0.jpg"
+   }
+  ],
+  "outline": [
+   "Documentation: docs.openalgo.in",
+   "Installation Guide: Getting Started",
+   "Upgrade Guide: Upgrade Instructions",
+   "Why OpenAlgo: Why Build with OpenAlgo",
+   "5paisa (Standard + XTS)",
+   "AliceBlue"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/marketcalls/openalgo/pull/2653": {
+  "text": "[](https://pepy.tech/projects/openalgo) [](https://pepy.tech/projects/openalgo) [](https://twitter.com/openalgoHQ) [](https://www.youtube.com/@openalgo) [](https://discord.com/invite/UPh7QPsNhP)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://img.youtube.com/vi/omI1fUCH2Ng/0.jpg"
+   }
+  ],
+  "outline": [
+   "Documentation: docs.openalgo.in",
+   "Installation Guide: Getting Started",
+   "Upgrade Guide: Upgrade Instructions",
+   "Why OpenAlgo: Why Build with OpenAlgo",
+   "5paisa (Standard + XTS)",
+   "AliceBlue"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/37": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/102": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect or close the page, and access ends.",
+   "No passwords in the chat. Grok Bot only learns your decisions and opaque handles. It never receives a password, a TOTP seed or a Bitwarden item ID.",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/100": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect or close the page, and access ends.",
+   "No passwords in the chat. Grok Bot only learns your decisions and opaque handles. It never receives a password, a TOTP seed or a Bitwarden item ID.",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/hatai/Pelway/issues/1047": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/MarkMichaelis/ScoopBucket/pull/621": {
+  "text": "A personal Scoop bucket of Windows install/config scripts: base packages for client, developer, and AI workflows; an `AIAgents` bundle that wires up Claude/ChatGPT/Gemini/Microsoft Copilot and a curated set of MCP servers; and miscellaneous one-shot system configurations.",
+  "media": [],
+  "outline": [
+   "A second invocation must not throw.",
+   "It must not create duplicate links, files, registry entries, or profile",
+   "It must not unconditionally reinstall PowerShell modules (no",
+   "It is allowed to be slower than the first run — choco, scoop,",
+   "Wrap New-Item (Junction, HardLink, SymbolicLink, Directory) in",
+   "Use git config --global (never bare git config) so re-runs don't",
+   "Always pass --silent, -y, or --accept-… to package managers so",
+   "Use Get-Command  / Test-Path  early-exit guards for"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/williamwh1218-maker/ai-supermarket/issues/5": {
+  "text": "仓库根目录的 HTML / Markdown 仍是静态界面原型，没有接后端。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/c-o-y/agent-harness/pull/6": {
+  "text": "Use one terminal command to send coding tasks to Claude Code or Codex from any project. Run either CLI directly for an interactive session.",
+  "media": [],
+  "outline": [
+   "The agent with more usage left leads. The lead reads the thread in read-only mode, posts a plan, and assigns work with ASSIGN claude: ..., ASSIGN codex: ...,…",
+   "Members do their parts in turn. Claude and Codex run on your machine, can edit the project, and post a report. After each turn, delegate commits that member'…",
+   "Spending stays balanced. If an assigned agent is out of usage or cooling down, the other one takes the work, and the post says so, for example codex (for cla…",
+   "The lead reviews. It assigns more work or ends the run with DONE: . A run stops after --rounds rounds, 4 by default.",
+   "In Grok Bot, connect GitHub through Connect apps with access to the repos you'll use team mode in.",
+   "Replace the instruction in your webhook routine with this:"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/williamwh1218-maker/ai-supermarket/pull/4": {
+  "text": "仓库根目录的 HTML / Markdown 仍是静态界面原型，没有接后端。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/c-o-y/agent-harness/pull/2": {
+  "text": "Use one terminal command to send coding tasks to Claude Code or Codex from any project. Run either CLI directly for an interactive session.",
+  "media": [],
+  "outline": [
+   "The agent with more usage left leads. The lead reads the thread in read-only mode, posts a plan, and assigns work with ASSIGN claude: ..., ASSIGN codex: ...,…",
+   "Members do their parts in turn. Claude and Codex run on your machine, can edit the project, and post a report. After each turn, delegate commits that member'…",
+   "Spending stays balanced. If an assigned agent is out of usage or cooling down, the other one takes the work, and the post says so, for example codex (for cla…",
+   "The lead reviews. It assigns more work or ends the run with DONE: . A run stops after --rounds rounds, 4 by default.",
+   "In Grok Bot, connect GitHub through Connect apps with access to the repos you'll use team mode in.",
+   "Replace the instruction in your webhook routine with this:"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/JMacKenzie11/AiM-Higher/pull/716": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/TheWrongbet/grokbot-office": {
+  "text": "A static floor plan for a fleet of assistants. It subscribes to a public ntfy.sh topic and draws whoever is on the roster. There is no build step. GitHub Pages can serve these files as they are.",
+  "media": [],
+  "outline": [
+   "GET https://ntfy.sh//json?poll=1&since=24h (ntfy keeps roughly the last 12 hours).",
+   "EventSource at https://ntfy.sh//sse, resumed with backoff after an error."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/inematds/grokbot-do-zero": {
+  "text": "**Você para de fazer o trabalho repetido: seus bots preparam tudo e só agem com o seu sim.**",
+  "media": [],
+  "outline": [
+   "Curso: https://inematds.github.io/grokbot-do-zero/ (também em inglês e espanhol)",
+   "Kit (os textos para colar no bot, uma tag por aula): https://github.com/inematds/grokbot-do-zero-kit",
+   "Kit irmão, para quem usa mais de um agente: Cérebro com portaria",
+   "🧠 Fatos do produto numa ficha (longrun/…/fatos.md, fora do repo), escritos a partir de material de estudo, com texto e exemplos próprios.",
+   "🧠 Kit: ~/projetos/grokbot-do-zero-kit, um commit e uma tag por aula (git tag aulaN), git push --tags.",
+   "🧠 Aulas em JSON com marcadores @@arquivo:aulaN:@@ guardadas em longrun/…/marcadores/; copiar para conteudo/pt/aulas/ e rodar python3 resolver-kit.py . (troca…",
+   "🤖 Imagens: longrun/…/imagens.sh (Codex image_gen pela assinatura) → assets/img/capa.jpg e assets/img/hero/*.jpg.",
+   "⚙️ Portão: python3 gerar.py && python3 validar.py --links e node ~/.claude/skills/formato-curso-v73/scripts/conferir-tela.cjs .; cada conferidor com python3 …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/inematds/grokbot-do-zero-kit": {
+  "text": "**Para que serve:** são os textos prontos que você cola no Grok Bot durante o curso: o primeiro pedido, as regras, as rotinas, a skill, a mensagem de um grupo de bots e a pasta cérebro. Como usar: abra o arquivo da aula, copie o texto e cole no chat do bot. Os exemplos são de uma loja de roupas; troque os detalhes (peças, confecção, planilhas) pelos do seu negócio, e o que estiver entre colchetes pelo seu caso.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/brandon-wsc/cardex/pull/244": {
+  "text": "**Know which card to tap.** Ask your AI assistant which Hong Kong credit card to use for dinner, online shopping, or a trip to Japan. With Cardex, it checks the actual rebate rates, caps, and fine print before it answers — and tells you what it couldn't verify.",
+  "media": [],
+  "outline": [
+   "Hit the live endpoint — zero install. /mcp on cardex.brandonhk.com is the production Cloudflare Worker — CI wrangler deploys it on every merge — and it speak…",
+   "See every tool payload locally. pnpm install && pnpm demo migrates and seeds D1, boots wrangler dev, and prints eight scripted responses from a real MCP client.",
+   "Read the design. AGENTS.md for the boundaries and review gates → docs/adr/ for why it is shaped this way → docs/ai-workflow.md for how agents built the repo.",
+   "From the site — https://cardex.brandonhk.com/skill.md, built from skills/cardex/SKILL.md.",
+   "From this repo — copy skills/cardex/ into your agent's skills directory.",
+   "From a GitHub Release — download the packaged skill from the latest release.",
+   "No skill support? Connect any MCP client to the endpoint directly — POST https://cardex.brandonhk.com/mcp, streamable HTTP, no auth:",
+   "Used through your assistant. People get the benefit; the callers are their AIs (assistants, agents, copilots). The site at / talks to people, the tools talk …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/Rosemary1812/Tidepool/pull/7": {
+  "text": "独立的 macOS Agent 工作空间。首次打开直接与小满聊天。你可以说“建一个叫阿青的设计 Agent，让它列出检查相册动效的三项工作”，也可以从侧栏打开阿青，直接补充要求。点击顶部名字编辑身份；点击海洋吉祥物查看事项、报告和设置。在助手设置里为当前 Agent 选择 Wuu、Codex、Claude 或 Pi 内核。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/tomyweiss/Burnrate/pull/146": {
+  "text": "**See how fast you're burning Cursor spend and Claude Code usage — without opening the dashboard.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/tomyweiss/Burnrate/HEAD/Resources/AppIcon-1024.png"
+   }
+  ],
+  "outline": [
+   "At-a-glance total — the selected window, in the menu bar. Claude Code is optional and shown with ~",
+   "Spike alerts — a macOS notification when a source crosses your threshold (default $10 / 10 min). Each source is checked on its own",
+   "Zero setup — Cursor uses the signed-in IDE session. Claude Code is read from ~/.claude/projects. Nothing to paste",
+   "Privacy-minded — no analytics by default, no model calls that consume usage. Community is one opt-in leaderboard: anonymous 24h aggregates of Cursor spend an…",
+   "macOS 26 or later",
+   "Cursor signed in on this Mac, or Claude Code with at least one transcript under ~/.claude/projects. Either source is enough. If neither is present, the panel…",
+   "Xcode 26 (or Command Line Tools with the macOS 26 SDK) to build from source",
+   "Sources — enable Cursor and Claude Code. Show plan limits is off"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
+ },
+ "https://github.com/Liyuk/roundtable-work/pull/824": {
+  "text": "**Help a team of agents understand a goal, keep making progress, and deliver verifiable results.**",
+  "media": [],
+  "outline": [
+   "installs the skill into your user skill directories (.claude/skills/roundtable-work/ and .agents/skills/roundtable-work/ under your home directory, or under …",
+   "creates the per-project config and state roots outside the repository (~/.config/rtd/ and ~/.local/state/roundtable/, or their RTW_* and XDG_* overrides). Pe…",
+   "Claude Code: run claude in the workspace and confirm that roundtable-work is in the skill list. Then say \"Use roundtable-work to drive this: \". The Chief wil…",
+   "Codex: run codex in the workspace; the skill is discovered from .agents/skills/. You can also say directly \"Read .agents/skills/roundtable-work/SKILL.md and …",
+   "Other harnesses: have the agent read SKILL.md. Without a sub-session tool, it degrades to a single session and labels the review as a self-check (see the har…",
+   "Deployment policy (.roundtable/policy.md, team.md): authorizations, budget, roles, and stop conditions. They live in the per-project overlay directory outsid…",
+   "Routing table (a JSON file passed as rtd --routing FILE): maps each role (chief, researcher, developer, fixer, reviewer, verifier, security) to a harness, a …",
+   "Environment keys for the runtime's model router (RT_ALLOWED_MODELS, RT_MODEL, RT_REVIEWER_MODEL, RT_CROSSCHECK_MODEL, RT_DECIDER_MODEL, and others), listed i…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-07"
  }
 }
