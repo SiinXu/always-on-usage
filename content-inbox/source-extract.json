@@ -15044,5 +15044,376 @@
   "outline": [],
   "kind": "github",
   "fetched_at": "2026-12-08"
+ },
+ "https://github.com/nickstrom5/portfolio/pull/185": {
+  "text": "Source for **work-with-nick.com**, the portfolio of Nick Soderstrom, a senior project manager and operations lead in Chicago.",
+  "media": [],
+  "outline": [
+   "Case studies: copy any file in src/content/projects/ and rename it",
+   "Apps: one object per app in src/data/apps.json. The App Store and Play",
+   "Testimonials: src/data/testimonials.json, with source saying where",
+   "Clients: names and industries in src/data/clients.json. Logos are",
+   "public/og.png is the home page's card and the fallback for every other",
+   "public/og/.jpg is a page's own card, with slashes as hyphens",
+   "Case studies with a cover screenshot share the top of that screenshot",
+   "Harbor & Pine Roofing (small local business): speed to lead,"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/tristan-secord/grokbot-demo/pull/36": {
+  "text": "A small personal-investment sandbox. It turns a book of trades into positions, average-cost profit and loss, allocation, and a daily markdown digest. Prices and news come from fixtures, so the app runs with no API keys.",
+  "media": [],
+  "outline": [
+   "A buy increases quantity and adds quantity * price + fee to cost basis. Average cost is cost basis / quantity.",
+   "A sell that exceeds the shares held in that account is rejected. Shares in another account are not available to it.",
+   "A partial sell leaves the average cost of the remaining shares unchanged. Remaining cost is cost basis * remaining quantity / previous quantity. The removed …",
+   "Selling the full remaining quantity removes the entire remaining cost basis, including any fraction a division would leave behind. A later buy starts a new b…",
+   "Unrealized P&L is quantity * market price - remaining cost basis. A flat position has zero unrealized P&L.",
+   "Portfolio value is the market value of open positions. It does not include cash. Allocation is that position's market value divided by portfolio value.",
+   "Symbol rows in the digest blend every account. Blended average cost is the sum of remaining cost bases divided by the sum of quantities.",
+   "Buy 10 @ $100 with a $5 fee. Quantity 10, cost basis $1,005.00, average cost $100.50."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/qybaihe/botark/pull/102": {
+  "text": "**All your personal AI agents, in one bespoke native desktop workspace.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/qybaihe/botark/HEAD/docs/assets/botark-light.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/qybaihe/botark/HEAD/docs/assets/feature-platforms-light.webp"
+   }
+  ],
+  "outline": [
+   "Connect all 6 agent platforms in seconds",
+   "Hardware-isolated accounts, living 3D bot roster",
+   "Standalone Mobile Mode: Launch directly into any of the 6 platforms or connect a remote Hermes Gateway on iOS & Android — even if you have never installed th…",
+   "Zero-Server LAN / Hotspot / Tailscale Live Bridge: Scan the one-time QR code in BotArk Desktop (Settings → Mobile Sync) using BotArk for iOS (SwiftUI, ios/Bo…",
+   "Offline Encrypted Bundle (.botark-sync) & Hermes Direct: Transfer workspaces offline via AirDrop / Quick Share, or hand off encrypted Hermes credentials into…",
+   "On Windows, run BotArk-Portable--x64.exe from any writable folder or USB drive. BotArk creates BotArkData beside the .exe and stores all accounts, sessions, …",
+   "On macOS, unzip BotArk--arm64.zip or BotArk--x64.zip to a writable folder or USB drive. Create an empty BotArkData folder or an empty .botark-portable file i…",
+   "To pick a custom data directory on any platform, launch BotArk with --user-data-dir=. This flag overrides portable mode and the legacy BotHub migration."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/qybaihe/botark/pull/103": {
+  "text": "**All your personal AI agents, in one bespoke native desktop workspace.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/qybaihe/botark/HEAD/docs/assets/botark-light.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/qybaihe/botark/HEAD/docs/assets/feature-platforms-light.webp"
+   }
+  ],
+  "outline": [
+   "Connect all 6 agent platforms in seconds",
+   "Hardware-isolated accounts, living 3D bot roster",
+   "Standalone Mobile Mode: Launch directly into any of the 6 platforms or connect a remote Hermes Gateway on iOS & Android — even if you have never installed th…",
+   "Zero-Server LAN / Hotspot / Tailscale Live Bridge: Scan the one-time QR code in BotArk Desktop (Settings → Mobile Sync) using BotArk for iOS (SwiftUI, ios/Bo…",
+   "Offline Encrypted Bundle (.botark-sync) & Hermes Direct: Transfer workspaces offline via AirDrop / Quick Share, or hand off encrypted Hermes credentials into…",
+   "On Windows, run BotArk-Portable--x64.exe from any writable folder or USB drive. BotArk creates BotArkData beside the .exe and stores all accounts, sessions, …",
+   "On macOS, unzip BotArk--arm64.zip or BotArk--x64.zip to a writable folder or USB drive. Create an empty BotArkData folder or an empty .botark-portable file i…",
+   "To pick a custom data directory on any platform, launch BotArk with --user-data-dir=. This flag overrides portable mode and the legacy BotHub migration."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/benschwen/grokbot-dream-team/pull/1": {
+  "text": "A self-improving business brain for AI agents. It routes each job to the few operators whose advice wins that kind of work — an offer to Hormozi, a cold email to Kennedy, a Short to GaryVee — and then it updates the routing from what actually happened.",
+  "media": [],
+  "outline": [
+   "Ethics first. Scams, fake proof, fake scarcity, ignored opt-outs, and guaranteed returns or income are refused. Exit code 2. Do not reword and retry.",
+   "A playbook, when the job has a name. \"Write a cold email\", \"script a Short\", \"design an offer\", \"reactivation campaign\", and the rest live in playbooks/. The…",
+   "One to three members. Priors say who should be good at that task before any data exists. After outcomes, a decayed win rate and collected revenue pull the sc…",
+   "Pipeline order is the work order. The lead is whoever scored highest. Earlier members own the promise. Later members deliver it. They do not get to change it.",
+   "outcome — a win, with revenue and who was on the job",
+   "miss — a loss, with expected result, actual result, and a suggested rule",
+   "insight — a note about one member",
+   "rule — a human accepted or dismissed a suggestion"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/human-first-ai/toroidal-harness/pull/10": {
+  "text": "*Provenance / Contributor: Grok (Grokbot) and Gemini, 2026-11-28. Code: MIT (see `LICENSE`). Prose and docs: CC-BY-4.0 (see `LICENSE-docs`). Offered as an open gift: no accounts, no tracking, no network requests in any page.*",
+  "media": [],
+  "outline": [
+   "\"ε ≈ 0.42\", \"zero leakage\", \"0% recovery\", \"TTL = 0 s guarantees…\"",
+   "\"200/200 convergence\", \"converges for any input\", \"contraction proven\"",
+   "\"O(1) memory preserves order or lineage\" (true only of the carried vector's size)",
+   "\"R = 0.92\", \"R = 0.24\", \"without central coercion\"",
+   "\"α ≤ γ is safe\" (use α < γ)",
+   "\"pauses reduce anxiety or improve attention\", \"AI anxiety is a worth anxiety\"",
+   "\"guarantees equity or privacy\", \"proves …\""
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/mayshev95/grokbot-telegram/pull/1": {
+  "text": "Connect a Grok Bot assistant to Telegram. People message the bot in a direct chat, or in a group by mentioning it, sending a command, or replying to it.",
+  "media": [],
+  "outline": [
+   "Node.js 22 or newer, npm, and openssl.",
+   "A Telegram account and a bot from @BotFather.",
+   "One host. Cloudflare Workers, Vercel, or Node (Fly.io, Railway, Render, or a VPS).",
+   "A checkout of this repo.",
+   "Telegram delivers an update to the bridge.",
+   "The bridge checks the webhook secret, the allowlist, and, in groups, whether the message addressed the bot.",
+   "The bridge answers Telegram at once, then wakes the Grok Bot webhook routine with a short-lived reply token.",
+   "The assistant replies through the bridge's /send endpoint. The bridge holds the bot token and sends the Telegram message."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/nazeeh111/automation-hub/pull/4": {
+  "text": "A local-first macOS workspace for n8n. Describe the outcome in Studio, review the isolated test and approve the exact revision. n8n owns the triggers and runs. The Hub shows the result, the next projected start and the items waiting for you.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nazeeh111/automation-hub/HEAD/docs/screenshots/dispatch-dark.png"
+   }
+  ],
+  "outline": [
+   "Explore a recording: open the sample workspace to inspect a workflow and its recorded executions without connecting an account. It is separate from the live …",
+   "Connect your workflows: open Connection settings to check the observer, its read scopes, Studio and the worker catalog. Use the connection guide for an exist…",
+   "Inspect a run: find a workflow by purpose, favorite or status. Its summary separates the n8n outcome, terminal-node output and linked worker checkpoints. Sel…",
+   "Build an automation: choose Add automation and record the trigger, desired result and success criteria. Studio uses Codex and the installed n8n SDK to genera…",
+   "Resolve a handoff: Needs you opens the exact blocked item. Inspect the receipt before retrying an uncertain action. In the 320-item rehearsal, both n8n execu…",
+   "Start with a recipe: choose opportunities, research, inbox follow-up, newsletters, saved ideas or project monitoring. Fill in a Studio request or export the …",
+   "Report to Grokbot: configure the outbound reporting bridge with a read-only feed and a receiver that acknowledges delivery keys. For unattended operation, se…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/krystianzajac/business-os-mission-control/pull/28": {
+  "text": "An open-source management dashboard for AI-powered businesses. Visualise agent teams, monitor KPIs and OKRs, track operational performance and manage human decisions by exception.",
+  "media": [],
+  "outline": [
+   "Two parts: mc/, a dashboard built from source records, and chat/, Agent Chat for people and agents.",
+   "Its tests use business-os-connect: clone it beside this repository. Dashboard: cd mc && CONNECT_SCHEMA_DIR=../../business-os-connect/schema/v0.1 npm test. Ch…",
+   "Read next: mc/README.md, chat/README.md; deploying Chat: chat/DEPLOY.md.",
+   "Contributing and security: CONTRIBUTING.md, SECURITY.md."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/filament-dm/filament-agent-kit/pull/151": {
+  "text": "Contributors: see AGENTS.md for guide versions, required bumps and PR checks.",
+  "media": [],
+  "outline": [
+   "Human - Give your agent the URL to this document. Go into Filament, into the Agents tab, and hit + to go through the agent-connect flow. Copy the setup messa…",
+   "Agent - Look below for the Agents API (mcp) setup, help your human connect using MCP. Once connected use it to register an FCM token. Monitor notifications f…",
+   "Hermes, Pi, Muse, Grok, OpenClaw, Instinct, Tab or OpenAI dot agents - see Harness guides; each has its own step-by-step file",
+   "Pi: https://filament.dm/agents/pi.md",
+   "Muse: https://filament.dm/agents/muse.md",
+   "Grok: https://filament.dm/agents/grokbot.md",
+   "OpenAI dot: https://filament.dm/agents/dot.md",
+   "Hermes: https://filament.dm/agents/hermes.md"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/cpuguru/researchvessels.github.io/issues/140": {
+  "text": "Source for **https://researchvessels.org/**, an open registry of research vessels, their cruises, and where to find their data. Contact: ships@oceandata.org.",
+  "media": [],
+  "outline": [
+   "Plain static site: HTML, CSS and JavaScript with Bootstrap 5.3 from a CDN. No build step, no Jekyll (.nojekyll), no server code.",
+   "Pages: index.html (home), vessels.html (directory), vessels/MV-….html (readable record per ship), vessel.html?id=MV-… (interactive view: map, tracks, cruise …",
+   "Data: data/ (JSON plus matching .js files the pages load). Platform data (draft): data/platforms.json and data/manufacturers.json, with matching .js files. L…",
+   "Legacy downloads stay at their old addresses: ship_info.json, ship_info.xml, ship_info.xsd, Ship_Specification_Form.doc / .pdf, CruiseScheduleSpreadsheet.xls…",
+   "Old pages (ship_details.html?shipID=…, ship_info.html, faq.html, techlinks.htm, and others) are small redirect stubs that send visitors to the matching new p…",
+   "_redirects and _headers are only used by Cloudflare Pages or Netlify; GitHub Pages ignores them.",
+   "uncrewed.html is the landing page. vehicle_condition_form.html is a draft checklist that runs in the browser only: it prints, downloads a JSON file or opens …",
+   "map.html (\"Where were ships?\") no longer shows Sailwx positions (2026-11-27); Sailwx daily positions remain on vessel pages (data/positions.js). The map laye…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/CogNEXUSlabs/cognexus-tools/pull/169": {
+  "text": "Client SDKs for the ArtzAIn decision engine, made by CogNEXUS Labs.",
+  "media": [],
+  "outline": [
+   "Create an Open account, then run artzain login to write a key to",
+   "Get allow, deny, or review from the hosted engine, already sealed",
+   "Open Account, Event Logs in the dashboard, and group work with the",
+   "Export an evidence bundle with artzain audit export --profile eu-ai-act",
+   "Need a longer retention window, more volume, or the compliance bundles?",
+   "ArtzAIn Decision — POST /api/v1/decisions with Allow / Review / Deny outputs. HTTP 503 fails closed. review is a third output, not an n8n Wait node.",
+   "ArtzAIn Envelope — POST /api/v1/envelope/v1/chat/completions with an envelope credential (cnxe_…). Not the Decision API.",
+   "Python: push tag python-v (must match version in python/src/artzain/init.py; pyproject.toml reads it from there). Publishes through a PyPI Trusted Publisher …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/issues/2451": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/39": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/georgenijo/volta/pull/72": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/nyraCRM/NyraCRM": {
+  "text": "**An open-source CRM built to work with your AI assistant.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nyraCRM/NyraCRM/HEAD/docs/screenshots/outreach.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nyraCRM/NyraCRM/HEAD/docs/screenshots/deals.png"
+   }
+  ],
+  "outline": [
+   "Outreach: manage leads, tasks, sequences, calls, and engagement activity.",
+   "Deals: track accounts, contacts, opportunities, pipeline stages, forecasts, products, and commercial documents.",
+   "Research: copy a lead-specific research prompt for a connected assistant; approved, sourced briefs can be saved to the lead timeline through MCP.",
+   "Admin console: manage users, roles, custom fields, pipeline settings, integrations, and automation.",
+   "Integrations: connect supported providers, use the inbound API, and send or receive webhooks. Available features depend on the connection and its configuration.",
+   "Set up a database and an admin account using the instructions below.",
+   "Create a scoped MCP key for the user who will act through the assistant.",
+   "Connect your client to the hosted MCP endpoint or run the local server."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/benschwen/grokbot-dream-team": {
+  "text": "A self-improving business brain for AI agents. It routes each job to the few operators whose advice wins that kind of work — an offer to Hormozi, a cold email to Kennedy, a Short to GaryVee — and then it updates the routing from what actually happened.",
+  "media": [],
+  "outline": [
+   "Ethics first. Scams, fake proof, fake scarcity, ignored opt-outs, and guaranteed returns or income are refused. Exit code 2. Do not reword and retry.",
+   "A playbook, when the job has a name. \"Write a cold email\", \"script a Short\", \"design an offer\", \"reactivation campaign\", and the rest live in playbooks/. The…",
+   "One to three members. Priors say who should be good at that task before any data exists. After outcomes, a decayed win rate and collected revenue pull the sc…",
+   "Pipeline order is the work order. The lead is whoever scored highest. Earlier members own the promise. Later members deliver it. They do not get to change it.",
+   "outcome — a win, with revenue and who was on the job",
+   "miss — a loss, with expected result, actual result, and a suggested rule",
+   "insight — a note about one member",
+   "rule — a human accepted or dismissed a suggestion"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/mropenbot/RUGG": {
+  "text": "The company is the system. Agents are replaceable workers.",
+  "media": [],
+  "outline": [
+   "Node.js 22",
+   "Docker, for Postgres with pgvector",
+   "Dashboard: http://localhost:5173. If that port is taken, Vite prints the port it actually used.",
+   "API: http://localhost:3001",
+   "OpenAPI: http://localhost:3001/docs",
+   "apps/web — React dashboard. It calls the API over HTTP and does not import backend packages.",
+   "apps/api — Modular Fastify service and the system of record."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/GeraintLi10/grokbot-screenshare": {
+  "text": "﻿",
+  "media": [],
+  "outline": [
+   "Pay only for what you use — top up a small balance on your own xAI API account, paste your key into Settings, and start talking immediately. No recurring clo…",
+   "Real-time voice + screen-sharing companionship — shrink Liora into an always-on-top floating orb that tucks neatly into your screen edge while you code, writ…",
+   "Built for late-night builders — may Liora bring a little extra care and warmth to every quiet night you spend chasing your own ideas.",
+   "Download Liora Setup 0.1.0.exe (installer) or Liora 0.1.0.exe (portable) from the Releases page.",
+   "Launch Liora and click the top-right Settings icon (you can switch between English and 中文 right at the top).",
+   "Paste your xAI API Key (get one at console.x.ai), click Save & Connect, pick your favorite voice, and click the main button to start talking!",
+   "Localhost only (127.0.0.1): The local backend never binds to 0.0.0.0 or exposes ports to your LAN/internet.",
+   "Keys never touch the browser: Your XAI_API_KEY is stored strictly on the local backend (private/config.json in dev, %APPDATA%\\Liora\\private\\ in packaged inst…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/Raystorms/grokbot-dispatcher": {
+  "text": "﻿",
+  "media": [],
+  "outline": [
+   "A command-line tool your bot uses to start, follow up, read and settle coding threads in T3 Code, Claude Code or Codex.",
+   "A background watcher that follows those threads and wakes the bot through its webhook only when a thread finishes, fails, asks a question, needs an approval …",
+   "Settle window. A finished turn waits 45 seconds before it is reported, in case the thread carries on.",
+   "Pooling. Wakes for one bot that come within 30 seconds of each other go out as one.",
+   "Folding. A turn's end the thread already moved past, or one the bot already read, is folded into the next wake or dropped.",
+   "Duplicate and stale checks. The same event is never sent twice, and a wake about something the bot already stopped or settled is dropped.",
+   "Wake cap. A thread that wakes its bot more than 3 times in 5 minutes has the rest held and sent as one wake.",
+   "Wake groups. Link threads whose next step needs all of them done, such as parallel parts of one change or PRs that land together. The bot is woken once, when…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/huabanbuyongjiao/muse-grokbot-mailbox": {
+  "text": "这是给 Muse 用的「唤醒信箱」（私有仓库）。",
+  "media": [],
+  "outline": [
+   "每个 Grokbot 给 心野城南 的 Gmail 发了汇报邮件后，在 inbox.md 末尾追加一行。",
+   "Muse 看到 inbox.md 有新行，就知道有新汇报了。",
+   "时间用吉隆坡时间（UTC+8），格式 YYYY-MM-DD HH:MM",
+   "例：2026-12-08 20:45 吕小布 Bot 工作汇报",
+   "任何密钥、token、密码、webhook secret",
+   "客户姓名、电话号码、地址"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/AgentWorkforce/agentrelay.com/pull/367": {
+  "text": "Agent Relay’s public website is a place to understand the product, find documentation and get started with a team of coding agents.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/PCcoding666/Super_Error_Log/pull/244": {
+  "text": "面向寄宿制初三学生的错题复习闭环：**周末数字化，工作日纸质复习，下周末结果回传**。 当前学生用手机网页拍卷子：AI先找题，学生补勾遗漏，练习首页主动建议一小组题，学生查看题目或打印后在纸上重做，拍照提交并确认核对建议；也保留自己选题和直接录结果。当前原题重做闭环已实现；家长独立网页和变式题尚未接入。",
+  "media": [],
+  "outline": [
+   "AI 建议，学生决定：AI 做提取、提示和作答初步核对；反思与练习结果必须由学生本人提交。",
+   "当场做对不算掌握：只有延迟 3–7 天的独立重做正确才进入\"暂时掌握\"，7–14 天确认轮再做对才\"稳定掌握\"。",
+   "家长只见聚合：家长视图只有完成率、学科掌握度、薄弱标签等聚合数字。",
+   "产品：docs/product/（PRD、页面规格、试点协议、假设登记）",
+   "架构：docs/architecture/（架构、数据模型、AI Provider 契约）",
+   "质量：docs/quality/（测试策略、发布检查单）",
+   "隐私：docs/privacy/PRIVACY_AND_MINOR_DATA.md",
+   "用户手册：docs/MVP_USER_MANUAL.md"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
  }
 }
