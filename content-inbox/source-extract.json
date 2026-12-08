@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-07"
+  "fetched_at": "2026-12-08"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-07"
+  "fetched_at": "2026-12-08"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-07"
+  "fetched_at": "2026-12-08"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-07"
+  "fetched_at": "2026-12-08"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -14795,5 +14795,254 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-07"
+ },
+ "https://github.com/NUSLCC/grokbot-robot-manipulation/pull/12": {
+  "text": "Headless kit to install, train and evaluate recent robot-manipulation methods (VLAs, imitation learning, RL) on one workstation, with Isaac Lab 3.0, LeRobot, openpi and ManiSkill.",
+  "media": [],
+  "outline": [
+   "Isaac Lab 3.0 upgraded and validated",
+   "Mimic 86% (43/50)",
+   "ManiSkill PushCube 100%",
+   "Isaac Lift mean reward 23.5",
+   "Diffusion PushT 42% (50 eval episodes)",
+   "ACT aloha 30% (10 eval episodes)",
+   "π0.5 LIBERO 97.0% (400 episodes)",
+   "SmolVLA LIBERO 83.0% (400 episodes, re-plan every 10 steps, dedicated MuJoCo 3.3.2 env)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/38": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/microsoft/winget-pkgs/pull/499459": {
+  "text": "[](https://gitter.im/Microsoft/winget-pkgs) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=12) [](https://www.githubstatus.com) [](https://status.dev.azure.com/)",
+  "media": [],
+  "outline": [
+   "Authoring a manifest",
+   "Testing a manifest",
+   "First-time contributor checklist",
+   "Submitting a manifest",
+   "Requesting a new package",
+   "Requesting a new package version"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/pull/2432": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/TUARAN/tuaran-home-page/pull/855": {
+  "text": "> 取意《红楼梦》第五回“游幻境指迷十二钗，饮仙醪曲演红楼梦”。梦中叙事为串联改写，册中判词与曲文据原著摘录。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/hatai/Pelway/issues/1067": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/hatai/Pelway/issues/1066": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/DoubleDipCode/grokbot-t3-bridge/pull/19": {
+  "text": "Connect Grok Bot agents to plain Claude Code, plain Codex CLI, or T3 Code (source) and get woken up when a coding thread finishes, instead of polling it.",
+  "media": [],
+  "outline": [
+   "T3 Code: start, track, read, and nudge threads through T3 MCP.",
+   "Plain Claude Code: start with claude or claude -p;",
+   "Plain Codex CLI: start with codex or codex exec;",
+   "Google Antigravity CLI (agy), plain or run by T3 Code: Stop and",
+   "Connect T3 Code to Grok Bot. Turn on T3 Connect remote access in T3 Code, then add T3's remote MCP as a connector in Grok Bot and authorize it with OAuth. De…",
+   "Install the hook on the machine that runs T3 Code:",
+   "Trust the hook in Codex. Run codex, type /hooks, and trust the \"Notifying Grok Bot\" hook. Trust the PermissionRequest one as well. Claude Code has no trust s…",
+   "Create a webhook routine per bot, named \"T3 callback\", using templates/routine-prompt.md as its prompt. In Grok Bot, copy its URL and Authorization header fr…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/hatai/Pelway/pull/1052": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/gkietle/grokbot-bridge/pull/10": {
+  "text": "A Paseo plugin for Grok routines. Every agent on a Paseo daemon can message one external bot, such as a Grok routine that supervises your agents, through a single webhook. The bot answers into the agent through its own Paseo MCP connection.",
+  "media": [],
+  "outline": [
+   "An agent gets one tool, grokbot_send, once the bridge can send: it is enabled, an https webhook URL is saved, and a key is saved for that URL. Background hel…",
+   "The plugin adds who sent the message (agent id, title, role label, workspace id) and an opaque message id, and POSTs it as JSON to the bot's webhook.",
+   "When the agent asks for an answer, the bot answers with Paseo's send_agent_prompt. The first line of the answer is grokbot-bridge re .",
+   "No agent needs its own link, key or setup: one webhook serves the whole daemon.",
+   "Requirements",
+   "Set up both sides"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/TUARAN/tuaran-home-page/issues/854": {
+  "text": "> 取意《红楼梦》第五回“游幻境指迷十二钗，饮仙醪曲演红楼梦”。梦中叙事为串联改写，册中判词与曲文据原著摘录。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/23Step/23step/pull/108": {
+  "text": "[](https://github.com/23Step/23step/actions/workflows/ci.yml) [](LICENSE) [](#self-hosted-server-docker) [](https://open.23step.com) [](https://23step.com)",
+  "media": [],
+  "outline": [
+   "Visual replay of agent runs: Capture prompts, thinking traces, tool calls, shell commands, and browser clicks/screenshots (with click reticles and DOM boundi…",
+   "Local-only storage: Runs as a ~15 MB static Go binary bound to 127.0.0.1:8787, storing plain SQLite (~/.local/share/23step/local/index.db) and PNG files on l…",
+   "Search and context sharing across harnesses: Search sessions across supported coding agents in one local index, and expose a local keyless MCP server (http:/…",
+   "Live supervision & optional desktop HUD: Watch active runs over SSE, add mid-run steering pins, enable optional prompt progress tracking, and run the optiona…",
+   "Privacy controls built in: Scrub secrets and PII offline (23step redact), exclude repositories with .23stepignore, pause recording anytime (23step pause), ex…",
+   "Bundled hooks & standard OTLP: Coding-agent lifecycle hooks are embedded inside the signed 23step binary, and /v1/traces and /v1/logs decode protobuf and hex…",
+   "Keep data inside your network: Every prompt, thinking trace, diff, command output, and browser screenshot stays on your Docker host, VPN, or private VPC. The…",
+   "Simple to start, ready to scale: Starts as a single container with no required environment variables — embedded SQLite (meta.db), a /data media volume, auto-…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/DoubleDipCode/grokbot-t3-bridge/pull/18": {
+  "text": "Connect Grok Bot agents to plain Claude Code, plain Codex CLI, or T3 Code (source) and get woken up when a coding thread finishes, instead of polling it.",
+  "media": [],
+  "outline": [
+   "T3 Code: start, track, read, and nudge threads through T3 MCP.",
+   "Plain Claude Code: start with claude or claude -p;",
+   "Plain Codex CLI: start with codex or codex exec;",
+   "Google Antigravity CLI (agy), plain or run by T3 Code: Stop and",
+   "Connect T3 Code to Grok Bot. Turn on T3 Connect remote access in T3 Code, then add T3's remote MCP as a connector in Grok Bot and authorize it with OAuth. De…",
+   "Install the hook on the machine that runs T3 Code:",
+   "Trust the hook in Codex. Run codex, type /hooks, and trust the \"Notifying Grok Bot\" hook. Trust the PermissionRequest one as well. Claude Code has no trust s…",
+   "Create a webhook routine per bot, named \"T3 callback\", using templates/routine-prompt.md as its prompt. In Grok Bot, copy its URL and Authorization header fr…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/entireio/cli/pull/3298": {
+  "text": "Entire is a Git forge built for agent–human collaboration. This CLI is how you and your agents use Entire from the terminal — anything you do on entire.com, you can do here:",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/entireio/cli/HEAD/github/assets/gh-repo-cover.png"
+   }
+  ],
+  "outline": [
+   "Distributed Git hosting — host repositories on Entire's Git-compatible server, or mirror your GitHub ones, and replicate them in regions around the world for…",
+   "Trails — instead of reviewing a diff, get a heads-up display for every change, with customizable evals that agents score on every push. → Trails",
+   "Continuous memory — capture every agent session as a checkpoint linked to your commits; entire-brain combines them with entire-graph's code map into project …",
+   "Quick Start",
+   "Repositories & Git Hosting",
+   "Agent Sessions"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/olwig/pkgbuilds/issues/135": {
+  "text": "Personal Arch Linux PKGBUILDs — modified, improved and new packages I use.",
+  "media": [],
+  "outline": [
+   "grok-build-bin: AUR",
+   "grok-build",
+   "grok-build-git: AUR",
+   "grok-bot-bin: AUR",
+   "cosmic-ext-applet-privacy-indicator: AUR",
+   "cosmic-ext-applet-gh-notifications-git: AUR",
+   "Root (workflows, scripts, actions, etc.) → MIT",
+   "Each package folder → 0BSD (as prescribed by Arch Linux for PKGBUILDs)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/007darkmatter5/Couchbox/issues/33": {
+  "text": "A small restart. The box boots straight into a full-screen tile launcher. There are three tiles, **Status**, **Settings** and **Store**, plus **Games** once it has been installed from the Store (PCs only). Status shows the hardware report. Settings is a menu (Updates, Network, Help improve Couchbox, Parental PIN, and Install to this PC when it is offered) that asks for a parental PIN first. Back, Esc, or the controller's B button goes back one level (Updates or Network, then the Settings menu, then the tiles; Status goes straight back to the tiles).",
+  "media": [],
+  "outline": [
+   "Keyboard: arrow keys, Enter, Esc",
+   "Xbox-style controller: d-pad or left stick, A to select, B to go back",
+   "GPU vendor and driver, and an honest video path: Intel Quick Sync on a PC that has a working VA-API driver, \"no VA-API\" on a Raspberry Pi (vc4/v3d), \"virtual…",
+   "HDMI audio, TV sound (0.6.15: one plain sentence, see \"Sound firmware (PCs)\" below), game controllers, network (default route, reachability, DNS), kernel, Me…",
+   "A Details section with the raw output: DRM cards, kernel command line, loaded modules, sound cards, input devices, addresses and routes, resolver status, USB…",
+   "/var/lib/couchbox/diagnostics/latest.txt and a timestamped copy, couchbox-diag-.txt, on the data partition. The directory is 0755 and the files 0644, owned b…",
+   "One more copy at the top of the boot partition, couchbox-diagnostics.txt: /boot/firmware/ on a Pi (LABEL=BOOT) and /boot/ on a PC (LABEL=ESP), so the report …",
+   "couchbox-diag-boot.service writes a report about 8 seconds after boot, once the data partition is mounted and udev has run."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/rhotonenterprises-cmd/Claud-Grokbot-Chatgpt-Communication": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-08"
+ },
+ "https://github.com/alexbranning/grokbot": {
+  "text": "",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-08"
  }
 }
