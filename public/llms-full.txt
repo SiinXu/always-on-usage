@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3418 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3443 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-08T02:22:19.720Z
+- Last updated: 2026-12-08T18:48:05.448Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3213,6 +3213,106 @@
 - Type: field-case · Product: grok-bot · Author: rhotonenterprises-cmd · Source: https://github.com/rhotonenterprises-cmd/Claud-Grokbot-Chatgpt-Communication · Date: 2026-12-08
 - Summary: rhotonenterprises-cmd/Claud-Grokbot-Chatgpt-Communication This is a way for platforms to communicate with each other.
 
+### ChatGPT Dots là gì? Cách kết nối API của riêng bạn với chúng
+- URL: https://usage.incidental.site/cases/devto-5211950.html
+- Type: field-case · Product: openai-dots · Author: sebbasstian · Source: https://dev.to/sebbasstian/chatgpt-dots-la-gi-cach-ket-noi-api-cua-rieng-ban-voi-chung-opj · Date: 2026-12-08
+- Summary: ChatGPT Dots là gì? Cách kết nối API của riêng bạn với chúng ChatGPT Dots là gì và cách kết nối API của bạn với chúng ChatGPT dots là các agent cá nhân...
+
+### Europe, Muse, and the daunting Question ?
+- URL: https://usage.incidental.site/cases/devto-5216807.html
+- Type: field-case · Product: meta-muse · Author: kavita_dhole_ef50bc355689 · Source: https://dev.to/kavita_dhole_ef50bc355689/europe-muse-and-the-daunting-question--5a3j · Date: 2026-12-08
+- Summary: Europe, Muse, and the daunting Question ? Meta's Muse arrived in the EU on 7 December.
+
+### About: a small Credentials card with four Grok University badges
+- URL: https://usage.incidental.site/cases/gh-github-com-nickstrom5-portfolio-pull-185.html
+- Type: field-case · Product: grok-bot · Author: nickstrom5 · Source: https://github.com/nickstrom5/portfolio/pull/185 · Date: 2026-12-08
+- Summary: About: a small Credentials card with four Grok University badges Adds the four Grok University badges to the About page, as a small card under Skills. ## What changes - **About sidebar:** a new "Credentials" card with one line of context ("Grok University (SpaceXSI), December 2026.
+
+### Orca POC: Terraform for a self-hosted Orca server
+- URL: https://usage.incidental.site/cases/gh-github-com-tristan-secord-grokbot-demo-pull-36.html
+- Type: field-case · Product: grok-bot · Author: tristan-secord · Source: https://github.com/tristan-secord/grokbot-demo/pull/36 · Date: 2026-12-08
+- Summary: Orca POC: Terraform for a self-hosted Orca server Terraform for **one self-hosted Orca server** (open-source agent orchestrator, https://github.com/stablyai/orca, MIT) in `spaces-poc-513618` / `us-central1`, so we can try recreating our GrokBot bots in Orca. It is its own root module in `infra/orca-poc/`, applied and destroyed independently of `infra/harness/`.
+
+### feat(grok): typed GrokBotService RPC helpers (0.78.1)
+- URL: https://usage.incidental.site/cases/gh-github-com-qybaihe-botark-pull-102.html
+- Type: field-case · Product: grok-bot · Author: hughesyadaddy · Source: https://github.com/qybaihe/botark/pull/102 · Date: 2026-12-08
+- Summary: feat(grok): typed GrokBotService RPC helpers (0.78.1) ## Summary Add a typed layer over the GrokBot-named subset of the GrokBotService methods extracted from the real Grok Bot.app 0.78.1 bundle (332 of the 414 methods that build exposes). ## What changed - `docs/grokbot-protocol/samples/grokbot_service_methods.txt`: the 332-method GrokBot-named subset extracted from `app.asar` `proto.cjs`.
+
+### feat(grok): parse agent avatar fields (avatar_url/avatar_version)
+- URL: https://usage.incidental.site/cases/gh-github-com-qybaihe-botark-pull-103.html
+- Type: field-case · Product: grok-bot · Author: hughesyadaddy · Source: https://github.com/qybaihe/botark/pull/103 · Date: 2026-12-08
+- Summary: feat(grok): parse agent avatar fields (avatar_url/avatar_version) ## Summary Parse the real Grok agent avatar fields from the roster (`avatar_url` / `avatar_version`, proto fields 9 and 8 on `GrokBotAgent`). ## What changed - `mapAgent` reads `avatar_url` / `avatarUrl` and `avatar_version` / `avatarVersion` into `GrokAgentSummary.avatarUrl/avatarVersion` (parse-only; nothing consumes them yet).
+
+### Screen-to-Room beta 0.5: round 2 bug and privacy fixes (review, do not merge)
+- URL: https://usage.incidental.site/cases/gh-github-com-human-first-ai-toroidal-harness-pull-10.html
+- Type: field-case · Product: grok-bot · Author: alexgaard787 · Source: https://github.com/human-first-ai/toroidal-harness/pull/10 · Date: 2026-12-08
+- Summary: Screen-to-Room beta 0.5: round 2 bug and privacy fixes (review, do not merge) Beta 0.5 fix pass for Screen-to-Room: the bugs and privacy issues from tester round 2. **No new features.** Plan delete is the one small addition: it removes a single plan and offers undo, for cleaning up duplicates.
+
+### chore: snapshot live Cloudflare Worker into artifacts
+- URL: https://usage.incidental.site/cases/gh-github-com-mayshev95-grokbot-telegram-pull-1.html
+- Type: field-case · Product: grok-bot · Author: mayshev95 · Source: https://github.com/mayshev95/grokbot-telegram/pull/1 · Date: 2026-12-08
+- Summary: chore: snapshot live Cloudflare Worker into artifacts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Downloaded the currently deployed Cloudflare Worker `grokbot-telegram` (live version `0154bdcf-6116-4262-b6b0-eeb15219b4d8`) via the Workers content API. - Saved the bundled `worker.js` plus safe metadata under `artifacts/cloudflare-worker/`.
+
+### Rebuild Automation Hub as a local macOS n8n workspace
+- URL: https://usage.incidental.site/cases/gh-github-com-nazeeh111-automation-hub-pull-4.html
+- Type: guide · Product: grok-bot · Author: nazeeh111 · Source: https://github.com/nazeeh111/automation-hub/pull/4 · Date: 2026-12-08
+- Summary: Rebuild Automation Hub as a local macOS n8n workspace Automation-only macOS workspace for agent-authored n8n workflows. n8n owns schedules and execution; the Hub shows observed results, current/published/executed graphs and exact worker handoffs.
+
+### Chat: own messages dark, theirs light grey; agent photos set by the owner; one b
+- URL: https://usage.incidental.site/cases/gh-github-com-krystianzajac-business-os-mission-control-pull-28.html
+- Type: field-case · Product: grok-bot · Author: ai-business-os-engineering[bot] · Source: https://github.com/krystianzajac/business-os-mission-control/pull/28 · Date: 2026-12-08
+- Summary: Chat: own messages dark, theirs light grey; agent photos set by the owner; one bar to write in Stacked on #26 (base `chat/final-label`). Merge #26 first.
+
+### Explain SmartWake in every agent guide and llms.txt
+- URL: https://usage.incidental.site/cases/gh-github-com-filament-dm-filament-agent-kit-pull-151.html
+- Type: guide · Product: grok-bot · Author: awwaiid · Source: https://github.com/filament-dm/filament-agent-kit/pull/151 · Date: 2026-12-08
+- Summary: Explain SmartWake in every agent guide and llms.txt Every agent-facing doc now says what SmartWake is: Filament annotates each message, per agent, with whom it is for — explicitly by @-mention, implicitly from the conversation — and wakes an agent on both. It also says trust annotations (prompt-injection and privacy flags) are coming.
+
+### Scoping: international research vessel fleets, phased plan (no extraction starte
+- URL: https://usage.incidental.site/cases/gh-github-com-cpuguru-researchvessels-github-io-issues-140.html
+- Type: field-case · Product: grok-bot · Author: cpuguru · Source: https://github.com/cpuguru/researchvessels.github.io/issues/140 · Date: 2026-12-08
+- Summary: Scoping: international research vessel fleets, phased plan (no extraction started) **Scope of this issue:** scoping only. Nothing was extracted in bulk, no registry file was changed, no PR was opened, no one was contacted.
+
+### Seed from engine 7c904dc: artzain 0.6.74, and the limits type on a vote
+- URL: https://usage.incidental.site/cases/gh-github-com-cognexuslabs-cognexus-tools-pull-169.html
+- Type: field-case · Product: grok-bot · Author: Quantumskipper · Source: https://github.com/CogNEXUSlabs/cognexus-tools/pull/169 · Date: 2026-12-08
+- Summary: Seed from engine 7c904dc: artzain 0.6.74, and the limits type on a vote Seed of engine `main` at `7c904dcc` (`scripts/seed_cognexus_tools.sh --commit` from a fresh clone with `core.autocrlf=false` and `core.eol=lf`, then the branch pushed). 8 files.
+
+### Silo retention sweep expires nothing that its preview lists as eligible
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-issues-2451.html
+- Type: field-case · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/issues/2451 · Date: 2026-12-08
+- Summary: Silo retention sweep expires nothing that its preview lists as eligible ## Problem On a beta.1 install under disk pressure, the supported lifecycle Silo retention API was used to expire the oldest capture products. - The preview / dry-run (1-day maxAge for AnnotatedPreview, Combined, Preview, Calibrated and raw, with allowLastCopyExpiry) listed about 37 GiB of `expire-role` candidates.
+
+### [rationale] 에이전트 흔적 2026-12-09
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-39.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/39 · Date: 2026-12-08
+- Summary: [rationale] 에이전트 흔적 2026-12-09 # 에이전트 흔적 20261209-00 (KST 2026-12-09T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@7491f893: 커밋 1h=0 / 24h=0, index.lock={'present': True, 'age_h': 33.1, 'size': 0}, 이유 누락 24h=None%, note 커버리지=None% - 백업: 전체 42 (1h 0, 24h 0), 이유 누락 전체=4.8% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 14.9분, verdict {'DONE':
+
+### Tesla agent control: feasibility study and MCP prototype
+- URL: https://usage.incidental.site/cases/gh-github-com-georgenijo-volta-pull-72.html
+- Type: field-case · Product: grok-bot · Author: georgenijo · Source: https://github.com/georgenijo/volta/pull/72 · Date: 2026-12-08
+- Summary: Tesla agent control: feasibility study and MCP prototype ## Summary This PR answers whether Grok Bot agents can control the car, and how. **Verdict: feasible, with no Tessie subscription and no new Tesla client.** Volta's `commander` stack already has: - the registered Fleet API app and the hosted public key; - OAuth with PKCE, with tokens encrypted at rest; - the official signing proxy; - an allo
+
+### nyraCRM/NyraCRM
+- URL: https://usage.incidental.site/cases/gh-github-com-nyracrm-nyracrm.html
+- Type: field-case · Product: grok-bot · Author: nyraCRM · Source: https://github.com/nyraCRM/NyraCRM · Date: 2026-12-08
+- Summary: nyraCRM/NyraCRM MCP-First CRM. Created for salespersons by a salesperson.
+
+### mropenbot/RUGG
+- URL: https://usage.incidental.site/cases/gh-github-com-mropenbot-rugg.html
+- Type: field-case · Product: grok-bot · Author: mropenbot · Source: https://github.com/mropenbot/RUGG · Date: 2026-12-08
+- Summary: mropenbot/RUGG agents ai grokbot llm openbot os
+
+### GeraintLi10/grokbot-screenshare
+- URL: https://usage.incidental.site/cases/gh-github-com-geraintli10-grokbot-screenshare.html
+- Type: field-case · Product: grok-bot · Author: GeraintLi10 · Source: https://github.com/GeraintLi10/grokbot-screenshare · Date: 2026-12-08
+- Summary: GeraintLi10/grokbot-screenshare A lightweight, open-source real-time voice & screen-sharing desktop companion powered by xAI Grok Voice. ai-companion desktop-app electron grok grok-voice screen-sharing typescript voice-assistant xai
+
+### huabanbuyongjiao/muse-grokbot-mailbox
+- URL: https://usage.incidental.site/cases/gh-github-com-huabanbuyongjiao-muse-grokbot-mailbox.html
+- Type: field-case · Product: grok-bot · Author: huabanbuyongjiao · Source: https://github.com/huabanbuyongjiao/muse-grokbot-mailbox · Date: 2026-12-08
+- Summary: huabanbuyongjiao/muse-grokbot-mailbox Wake-up mailbox for Muse (private)
+
 ### The $50 Grok Bot "Pay for Yourself or Die" Setup: Full Guide, Real Costs and the
 - URL: https://usage.incidental.site/cases/medium-medium-com-jashambaliya1-the-50-grok-bot-pay-for-yourself-or.html
 - Type: guide · Product: grok-bot · Author: Jash Ambaliya · Source: https://medium.com/@jashambaliya1/the-50-grok-bot-pay-for-yourself-or-die-setup-full-guide-real-costs-and-the-catch-6f885017b873 · Date: 2026-12-07
@@ -3792,6 +3892,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-maximusmaximus-conversation-to-product.html
 - Type: field-case · Product: grok-bot · Author: maximusmaximus · Source: https://github.com/maximusmaximus/conversation-to-product · Date: 2026-12-05
 - Summary: maximusmaximus/conversation-to-product Merge of Conversation-to-Plan + Conversation-to-Ship: turn any planning conversation into a structured plan, then into product tooling (private repos) + live GitHub Pages demos. Full pipeline with Hermes skills and Grokbot tooling.
+
+### benschwen/grokbot-dream-team
+- URL: https://usage.incidental.site/cases/gh-github-com-benschwen-grokbot-dream-team.html
+- Type: field-case · Product: grok-bot · Author: benschwen · Source: https://github.com/benschwen/grokbot-dream-team · Date: 2026-12-05
+- Summary: benschwen/grokbot-dream-team One revenue desk. Eight skills.
 
 ### ChatGPT’s Reported Dots Expansion: What Developers Should Evaluate
 - URL: https://usage.incidental.site/cases/devto-5179572.html
@@ -9701,6 +9806,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-bhoot-biswas-listsnap.html
 - Type: field-case · Product: meta-muse · Author: bhoot-biswas · Source: https://github.com/bhoot-biswas/listsnap · Date: 2026-10-27
 - Summary: The GitHub project listsnap turns a product photo into a WooCommerce draft, studio photos and an Instagram post, in English and Bangla. It is built with Meta Muse Spark, SAM 3.1 and Muse Image.
+
+### Raystorms/grokbot-dispatcher
+- URL: https://usage.incidental.site/cases/gh-github-com-raystorms-grokbot-dispatcher.html
+- Type: field-case · Product: grok-bot · Author: Raystorms · Source: https://github.com/Raystorms/grokbot-dispatcher · Date: 2026-10-27
+- Summary: Raystorms/grokbot-dispatcher Let your Grok Bot drive T3 Code agents and get woken when they're done. Community project, not affiliated with xAI or T3.
 
 ### Grok Bot as the content editor for three accounts
 - URL: https://usage.incidental.site/cases/x-claysinjr-2114696986146537944.html
@@ -15616,6 +15726,21 @@
 - URL: https://usage.incidental.site/cases/khe-hy-574.html
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
+
+### Turn the desk into a self-improving business brain
+- URL: https://usage.incidental.site/cases/gh-github-com-benschwen-grokbot-dream-team-pull-1.html
+- Type: comparison · Product: grok-bot · Author: benschwen · Source: https://github.com/benschwen/grokbot-dream-team/pull/1 · Date: 2026-12-08
+- Summary: Turn the desk into a self-improving business brain <!-- CURSOR_AGENT_PR_BODY_BEGIN --> The desk now routes each job to the one to three members whose advice wins that kind of work, writes a lean playbook prompt, and updates the routing from recorded outcomes. ## How to use it ```bash node cli.mjs prompt "Write a cold email asking for a meeting" node cli.mjs feedback --loss --revenue 0 \ --task "Wr
+
+### Add provider-pair connection guides and SEO/GEO coverage
+- URL: https://usage.incidental.site/cases/gh-github-com-agentworkforce-agentrelay-com-pull-367.html
+- Type: comparison · Product: grok-bot · Author: khaliqgant · Source: https://github.com/AgentWorkforce/agentrelay.com/pull/367 · Date: 2026-12-08
+- Summary: Add provider-pair connection guides and SEO/GEO coverage Searches such as “connect Muse to Grok Bot,” “connect Claude to Muse,” and “connect Copilot to Grok Bot” had individual client setup guides but no dedicated pair guide. Add `/connect-agents` and all 28 pairs among eight documented clients, with setup for both sides, delivery limitations, a distinct example workflow, and a round-trip check.
+
+### docs(agents): rewrite agent-facing docs in English and align team workflow (#239
+- URL: https://usage.incidental.site/cases/gh-github-com-pccoding666-super-error-log-pull-244.html
+- Type: comparison · Product: grok-bot · Author: PCcoding666 · Source: https://github.com/PCcoding666/Super_Error_Log/pull/244 · Date: 2026-12-08
+- Summary: docs: -facing docs, (#239) #239 QQ , Yes -facing docs ** **, Yes (2026-12-09), 2026 10 High risk QX vs ‘PUBLIC' , webhook/workflow inter
 
 ### GrokBots Wave 5: Memory panel, bot context menu, Recent-Work brief, Team panel
 - URL: https://usage.incidental.site/cases/gh-github-com-dhiyaancnirmal-bb-bots-sidebar-pull-72.html
