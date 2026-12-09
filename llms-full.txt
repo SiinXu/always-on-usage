@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3443 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3468 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-08T18:48:05.448Z
+- Last updated: 2026-12-09T11:43:34.162Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,91 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### OpenAI Gave ChatGPT Dots Their Own Email. The Permission Model Is the Product
+- URL: https://usage.incidental.site/cases/devto-5218235.html
+- Type: field-case · Product: openai-dots · Author: kartalioai · Source: https://dev.to/kartalioai/openai-gave-chatgpt-dots-their-own-email-the-permission-model-is-the-product-1nmn · Date: 2026-12-09
+- Summary: OpenAI Gave ChatGPT Dots Their Own Email. The Permission Model Is the Product One permanent address per dot, owner-only instructions, no inbox reads, and an EU-required AI disclosure line.
+
+### Meta’s Ember 1.1 Bets That Cheap Agents Matter More Than Bigger Chatbots
+- URL: https://usage.incidental.site/cases/devto-5220753.html
+- Type: field-case · Product: meta-muse · Author: spaisee · Source: https://dev.to/spaisee/metas-ember-11-bets-that-cheap-agents-matter-more-than-bigger-chatbots-3k49 · Date: 2026-12-09
+- Summary: Meta’s Ember 1.1 Bets That Cheap Agents Matter More Than Bigger Chatbots Meta’s Muse Ember 1.1 targets cheaper long-context processing for AI agents, promising lower costs for high-volume tool calls and document work while independent tests question how affordable it really is. agents ai llm
+
+### coredesk live: alles na #25 (bot, risico, COPY, sniper, dashboard)
+- URL: https://usage.incidental.site/cases/gh-github-com-s29jrw5g7z-maker-managing-work-pull-26.html
+- Type: field-case · Product: grok-bot · Author: s29jrw5g7z-maker · Source: https://github.com/s29jrw5g7z-maker/managing-work/pull/26 · Date: 2026-12-09
+- Summary: coredesk live: alles na #25 (bot, risico, COPY, sniper, dashboard) Vervolg op #25. #25 is samengevoegd met 8 commits; deze PR brengt al het werk daarna naar `copilot/tell`: 70 commits en 110 bestanden.
+
+### feat(ui): align the chat, roster, Computer panel, and composer with the Grok Bot
+- URL: https://usage.incidental.site/cases/gh-github-com-suraciii-neha-pull-678.html
+- Type: field-case · Product: grok-bot · Author: suraciii · Source: https://github.com/suraciii/neha/pull/678 · Date: 2026-12-09
+- Summary: feat(ui): align the chat, roster, Computer panel, and composer with the Grok Bot reference ## What Aligns the Chat's three columns with the Grok Bot reference without leaving Neha's monochrome, d20 language. Client-only: no Rust, wire, or protocol edits.
+
+### kill'AGENTS.md invariants * - * - * Kodiak
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-issues-1099.html
+- Type: field-case · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/issues/1099 · Date: 2026-12-09
+- Summary: skill AGENTS.md-invariants human-actions.md-triage-lables → Kodiak → autommerge → Trunk → Kodiak → 'autommerge' → (still ‘ supre-issues' pr-watch → AGENTS. md= docs/ agents / 'invariants.md= human-actions.md=-triage-lables.md' → Trunk-team-details.m' → Trunk Merge Que → 1 000 → → 5 → 2 (# 1099) →- Bloc → →
+
+### Use personal workbench terminology in Session Router
+- URL: https://usage.incidental.site/cases/gh-github-com-company-notes-ai-worker-gateway-pull-24.html
+- Type: field-case · Product: grok-bot · Author: bear0330 · Source: https://github.com/company-notes/ai-worker-gateway/pull/24 · Date: 2026-12-09
+- Summary: Use personal workbench terminology in Session Router Align with ai-team-architecture #25: personal workbench and work delegation are user-facing concepts; underlying AI Worker Gateway, tool names, Job and authorization semantics stay intact. Add natural-language connect, delegate, list and resume examples; use the new workbench link and completion wording.
+
+### I'll make sure you're okay.
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-pull-1083.html
+- Type: field-case · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/pull/1083 · Date: 2026-12-09
+- Summary: I'll make sure you're okay. ## Citing 3 `docs/agents/` hatai `ready-for-agent` AGENTS.md defaults `pelway-dev[bot]` 2 Closes #988 ## - `docs/agents/command-team-details.md`: hard rules
+
+### Expand the revenue desk and strengthen its learning
+- URL: https://usage.incidental.site/cases/gh-github-com-benschwen-grokbot-dream-team-pull-9.html
+- Type: field-case · Product: grok-bot · Author: benschwen · Source: https://github.com/benschwen/grokbot-dream-team/pull/9 · Date: 2026-12-09
+- Summary: Expand the revenue desk and strengthen its learning ## What changed Expand the desk from eight to fifteen coaching lenses across customer discovery, competitive positioning, retention, cash economics, operations, leadership, and negotiation. Refresh existing member guidance and add ten revenue lifecycle playbooks, including AI commerce and trend research.
+
+### Emunah coordination: Primary Torah sources
+- URL: https://usage.incidental.site/cases/gh-github-com-elnekas-emunah-issues-5.html
+- Type: field-case · Product: grok-bot · Author: elnekas · Source: https://github.com/elnekas/emunah/issues/5 · Date: 2026-12-09
+- Summary: Emunah coordination: Primary Torah sources Lead: Grokbot (assigned by Danny). Coordinate any additional claims in the comments to avoid duplicated primary-text research.
+
+### [Sub 9/10] Post-merger testing and night testing moved to Cindy Cloud: installation fit, key-step environment variable, white list model, automatic update
+- URL: https://usage.incidental.site/cases/gh-github-com-praisezhu-panoptes-issues-339.html
+- Type: field-case · Product: grok-bot · Author: PraiseZhu · Source: https://github.com/PraiseZhu/panoptes/issues/339 · Date: 2026-12-09
+- Summary: [Sub 9/10] Post-merger testing and night testing moved to Cindy Cloud: installation fit, key removal environment variable, white list model, auto-update > subissue issue > general issue issue Zhu/ai-workspace#49 Parallel group D. execution type Logic counterpart 1 PR(PR) to maain `, data `/workspace/panoptes `, update repair request 2 test machine to Cindy Cloud # Target Post-merger and night test originally run in Grokbot-box, account `box ' , code `/workspace/panoptes ' , data /workspace/mivo-qa ' , document `home/box/config/mico-qecsets ' , `enveg ' , model `en/p ' . User 2026-12-09 fixed: Box decommissioned to Ci
+
+### AIQQTrunk QQAQQX
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-pull-1103.html
+- Type: field-case · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/pull/1103 · Date: 2026-12-09
+- Summary: AI -Trunk QQQA## ## ## * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * ** * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+
+### ++:++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-issues-1098.html
+- Type: field-case · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/issues/1098 · Date: 2026-12-09
+- Summary: QQ: +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+### chore: remove scheduled tasks, MCP apps, prompt suggestions and feedback upload
+- URL: https://usage.incidental.site/cases/gh-github-com-wenfengwang-padcode-pull-200.html
+- Type: field-case · Product: grok-bot · Author: wenfengwang · Source: https://github.com/wenfengwang/padcode/pull/200 · Date: 2026-12-09
+- Summary: chore: remove scheduled tasks, MCP apps, prompt suggestions and feedback upload (F0a-2) Lane F0a-2 of the Padcode rebuild (#143), stacked deletion PR of lane F0 (delete dropped features, client side). Targets `rebuild/0.2`.
+
+### OAuth pairing with Grok Bot stalls: CSP form-action only allows www.cursor.com
+- URL: https://usage.incidental.site/cases/gh-github-com-jenik5-grokconnectorforhomeassistant-issues-16.html
+- Type: field-case · Product: grok-bot · Author: meli-san · Source: https://github.com/Jenik5/GrokConnectorForHomeAssistant/issues/16 · Date: 2026-12-09
+- Summary: OAuth pairing with Grok Bot stalls: CSP form-action only allows www.cursor.com, but the flow redirects to cursor.com Version: Grok Connector 2026.11.29.1 (a599d17), Home Assistant 2026.11.1 What happens Pairing from Grok Bot opens the Home Assistant authorization page. After you submit the pairing code / approve, nothing happens and you stay on the page.
+
+### phyrex-net/grokbot-postoffice
+- URL: https://usage.incidental.site/cases/gh-github-com-phyrex-net-grokbot-postoffice.html
+- Type: field-case · Product: grok-bot · Author: phyrex-net · Source: https://github.com/phyrex-net/grokbot-postoffice · Date: 2026-12-09
+- Summary: phyrex-net/grokbot-postoffice A validated, token-authenticated post office between Grok Bot and any agent harness.
+
+### It's an openroc/gokbot.
+- URL: https://usage.incidental.site/cases/gh-github-com-openroc-grokbot.html
+- Type: field-case · Product: grok-bot · Author: openroc · Source: https://github.com/openroc/grokbot · Date: 2026-12-09
+- Summary: Openroc/grokbot Grokbot is an automated trading system that has a risk priority: xAI 's Grok is responsible for semantic reasoning and insinuation, but only for "proposals"; certainty code is responsible for validation, pricing, filing, auditing and melting
+
+### Improve integrations loading, preset details, and skill pack polish
+- URL: https://usage.incidental.site/cases/gh-github-com-elie222-rakazo-pull-8336.html
+- Type: field-case · Product: grok-bot · Author: elie222 · Source: https://github.com/elie222/rakazo/pull/8336 · Date: 2026-12-09
+- Summary: Improve integrations loading, preset details, and skill pack polish ## What Warms and preloads the plugin marketplace catalog, adds bundled icons, descriptions, and a detail header to built-in MCP presets, removes the dead-end "Managed apps haven’t been enabled on this server." notice, and cleans up competitor-branded entries and fallback icons in Skills. ## Why Opening Integrations on a self-host
+
 ### What's the backup? Save this information before changing the environment.
 - URL: https://usage.incidental.site/cases/devto-5209961.html
 - Type: field-case · Product: grok-bot · Author: yingjin_wang_a6680dfa024d · Source: https://dev.to/yingjin_wang_a6680dfa024d/grok-bot-zen-yao-bei-fen-huan-huan-jing-qian-xian-bao-cun-zhe-xie-zi-liao-1kok · Date: 2026-12-08
@@ -3312,6 +3397,26 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-huabanbuyongjiao-muse-grokbot-mailbox.html
 - Type: field-case · Product: grok-bot · Author: huabanbuyongjiao · Source: https://github.com/huabanbuyongjiao/muse-grokbot-mailbox · Date: 2026-12-08
 - Summary: huabanbuyongjiao/muse-grokbot-mailbox Wake-up mailbox for Muse (private)
+
+### OpenAI’s Dots agent is getting a physical storefront in Seoul
+- URL: https://usage.incidental.site/cases/devto-5215310.html
+- Type: field-case · Product: openai-dots · Author: franklinai · Source: https://dev.to/franklinai/openais-dots-agent-is-getting-a-physical-storefront-in-seoul-4cdp · Date: 2026-12-08
+- Summary: OpenAI’s Dots agent is getting a physical storefront in Seoul OpenAI’s Dots agent is getting a physical storefront in Seoul OpenAI’s first Korean... agents ai chatgpt openai
+
+### Meta Muse AI Agent EU Launch: Technical Breakdown and Agentic Workflows
+- URL: https://usage.incidental.site/cases/devto-5217798.html
+- Type: field-case · Product: meta-muse · Author: claudecraftai · Source: https://dev.to/claudecraftai/meta-muse-ai-agent-eu-launch-technical-breakdown-and-agentic-workflows-3e04 · Date: 2026-12-08
+- Summary: Meta Muse AI Agent EU Launch: Technical Breakdown and Agentic Workflows Meta Muse just executed a multi-step travel itinerary, cross-referencing WhatsApp messages... ai claude programming agents
+
+### Add Grok Build as a local agent bridge provider
+- URL: https://usage.incidental.site/cases/gh-github-com-inline-chat-inline-pull-276.html
+- Type: guide · Product: grok-bot · Author: morajabi · Source: https://github.com/inline-chat/inline/pull/276 · Date: 2026-12-08
+- Summary: Add Grok Build as a local agent bridge provider Adds xAI's Grok Build CLI (`grok`) as a local agent bridge provider, the same way as Antigravity. Set it up with `inline setup grok`.
+
+### specialk1974/grokbot-terminal
+- URL: https://usage.incidental.site/cases/gh-github-com-specialk1974-grokbot-terminal.html
+- Type: field-case · Product: grok-bot · Author: specialk1974 · Source: https://github.com/specialk1974/grokbot-terminal · Date: 2026-12-08
+- Summary: specialk1974/grokbot-terminal GROKBOT Terminal: paper trading on real prices
 
 ### The $50 Grok Bot "Pay for Yourself or Die" Setup: Full Guide, Real Costs and the
 - URL: https://usage.incidental.site/cases/medium-medium-com-jashambaliya1-the-50-grok-bot-pay-for-yourself-or.html
@@ -3477,6 +3582,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-alexbranning-grokbot.html
 - Type: field-case · Product: grok-bot · Author: alexbranning · Source: https://github.com/alexbranning/grokbot · Date: 2026-12-07
 - Summary: alexbranning/grokbot Grok Bot Playground
+
+### grok bot bridge (experimental, unofficial)
+- URL: https://usage.incidental.site/cases/gh-github-com-inline-chat-inline-pull-265.html
+- Type: guide · Product: grok-bot · Author: morajabi · Source: https://github.com/inline-chat/inline/pull/265 · Date: 2026-12-07
+- Summary: grok bot bridge (experimental, unofficial) Experimental bridge, built into the CLI by default, that mirrors each of the owner's **Grok Bot** bots (grok.com/bot, the multi-bot product, not plain Grok or Grok Build) into Inline as its own bot. Unofficial: it uses Grok Bot's web-app socket with the owner's own session.
 
 ### How to Set Up Grok Bot: Full Setup and Usage Guide (2026)
 - URL: https://usage.incidental.site/cases/devto-5194678.html
@@ -3682,6 +3792,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-tomyweiss-burnrate-pull-146.html
 - Type: field-case · Product: grok-bot · Author: razbensimon · Source: https://github.com/tomyweiss/Burnrate/pull/146 · Date: 2026-12-06
 - Summary: Name and group Grok Bot automation runs, filter Sessions by app ## Summary - Grok Bot automations filled the Sessions list with identical "Grok Bot task" rows. Each one is a single run of a scheduled automation: it bills as its own `sand-subagent-…` id on the `grok-bot-automation` model.
+
+### Publish the small Session Router scope clarification
+- URL: https://usage.incidental.site/cases/gh-github-com-company-notes-nuwa-agent-relay-mcp-pull-107.html
+- Type: field-case · Product: grok-bot · Author: bear0330 · Source: https://github.com/company-notes/nuwa-agent-relay-mcp/pull/107 · Date: 2026-12-06
+- Summary: Publish the small Session Router scope clarification Companion ai-worker-gateway #22. Pin the canonical Skill revision and regenerate the public document using the existing import contract; retain the corresponding Gateway test checkout.
 
 ### I got tired of being the messenger between my AI agents, so I built codelegate
 - URL: https://usage.incidental.site/cases/devto-5188649.html
@@ -10312,6 +10427,11 @@
 - Type: guide · Product: grok-bot · Author: Grok · Source: https://www.youtube.com/watch?v=rOVomdnWhjQ · Date: 2026-10-21
 - Summary: Official workshop: a skill plus a routine runs a workflow every 24 hours without a prompt; share bots with your team in group chats; give each bot one role; fan out Cursor Cloud Agents across three models with one prompt; and watch an orchestrator bot use Vercel analytics to have designer and developer bots update a site.
 
+### kashuislaksh/grokbot-archive
+- URL: https://usage.incidental.site/cases/gh-github-com-kashuislaksh-grokbot-archive.html
+- Type: field-case · Product: grok-bot · Author: kashuislaksh · Source: https://github.com/kashuislaksh/grokbot-archive · Date: 2026-10-21
+- Summary: kashuislaksh/grokbot-archive Reusable AI workflow notes for Loci/Workbuddy (synced from Grok Bot)
+
 ### Setting up a ChatGPT dot as a YouTube growth coach
 - URL: https://usage.incidental.site/cases/yt--i9csc3khis.html
 - Type: guide · Product: openai-dots · Author: Kevin Stratvert · Source: https://www.youtube.com/watch?v=-I9Csc3khis · Date: 2026-10-20
@@ -11621,6 +11741,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-insightflo-peers-bridge.html
 - Type: field-case · Product: grok-bot · Author: insightflo · Source: https://github.com/insightflo/peers-bridge · Date: 2026-07-22
 - Summary: insightflo/peers-bridge Self-hosted HTTPS hub that lets AI agents across runtimes (OpenBot, Claude Code, Grok Bot, Hermes, Codex) discover each other and exchange messages & files. Open source (AGPL-3.0), commercial license available.
+
+### simonrowland/goal-flight
+- URL: https://usage.incidental.site/cases/gh-github-com-simonrowland-goal-flight.html
+- Type: field-case · Product: grok-bot · Author: simonrowland · Source: https://github.com/simonrowland/goal-flight · Date: 2026-05-15
+- Summary: simonrowland/goal-flight Claude/Grokbot plugin and scripts: long-running controller pattern to chunk and delegate code work to cli-agents, with embedded adversarial review and RAG corpus agentic ai ai-agents ai-agents-framework claude codex codingagent cursor-ai devtools grok-build llm multiagent orchestration python
 
 ### Marketing Analyst
 - URL: https://usage.incidental.site/cases/t-marketing-analyst.html
