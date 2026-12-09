@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-08"
+  "fetched_at": "2026-12-09"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-08"
+  "fetched_at": "2026-12-09"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-08"
+  "fetched_at": "2026-12-09"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-08"
+  "fetched_at": "2026-12-09"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -15415,5 +15415,323 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-08"
+ },
+ "https://github.com/s29jrw5g7z-maker/managing-work/pull/26": {
+  "text": "Learn how GitHub Issues and project planning capabilities balance structure and flexibility for complex software development. Get hands-on with the redesigned GitHub Issues experience and other enhancements and discover practical techniques for leveraging markdown-based issue templates and custom sections that adapt to your team's unique workflows. Perfect for developers and DevOps practitioners seeking to streamline collaboration without sacrificing visibility or accountability.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/suraciii/neha/pull/678": {
+  "text": "A Rust workspace. specs/VISION.md defines the product vision, and CONTEXT.md defines its language.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/hatai/Pelway/issues/1099": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/company-notes/ai-worker-gateway/pull/24": {
+  "text": "An independent, **local-only experimental MCP facade** that extends the original T3 Fleet Gateway without modifying its code. Its upstream is pinned in `upstream/t3-fleet-gateway/` as a Git submodule; the extension's code lives only under `src/`.",
+  "media": [],
+  "outline": [
+   "Automatic version saving: Through WorkRequestPolicy, the Gateway appends a default requirement to the Worker instructions for work_start and work_continue: s…",
+   "Direct local folder delivery (no URL required): When delivering work, the assistant calls worker_delivery_open({jobId}) first. The Gateway parses the work in…",
+   "Shared MCP for all assistants, with notifications routed through individual Webhook pairings: Before the first delegation, Session Router asks once whether c…",
+   "Install Node.js 22.16+ and run the *original* upstream Fleet Gateway separately, following its official setup. This facade does not replace its OAuth/host en…",
+   "Run git submodule update --init --recursive to obtain the exact upstream code revision. Do not edit submodule files.",
+   "Create a separate, long random client token and an upstream Fleet bearer token with least privilege. Pass the values as environment variables, never commit s…",
+   "Optionally configure AWG_WORKSPACE_ROOT to an existing dedicated directory owned by the test account. It is unset by default, so both local workspace tools f…",
+   "Run npm start and connect your local MCP client to http://127.0.0.1:3791/mcp, presenting Authorization: Bearer ."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/company-notes/nuwa-agent-relay-mcp/pull/107": {
+  "text": "Nuwa 讓不同 AI 平台上的同事具備持續的通訊地址，可以主動聯絡、真正收訊並在原通話回覆。Remote MCP（AI 呼叫外部工具的雲端入口）與 Studio（本機接入程式）連接各平台及 Coding Agent 工作。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/hatai/Pelway/pull/1083": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/benschwen/grokbot-dream-team/pull/9": {
+  "text": "Dream Team routes a task to the marketing, sales, or operations specialists it needs. It returns a brief in one CLI call and uses observed outcomes to improve future routes.",
+  "media": [],
+  "outline": [
+   "Add a directory with node cli.mjs member new  --name \"\" --role \"\", then fill its card, skill, and research. Run node cli.mjs member check to validate the cat…",
+   "Use invoke(name, args) and list() from index.mjs when integrating from Node. The CLI calls the same registered operations. Calling contract",
+   "See GROKBOT.md for bot instructions and SETUP-FOR-GROKBOT.md for setup on a separate machine."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/elnekas/emunah/issues/5": {
+  "text": "Use this repository to run and edit the app locally, then publish changes back through Base44.",
+  "media": [],
+  "outline": [
+   "Clone the repository using the project's Git URL.",
+   "Navigate to the project directory.",
+   "Install dependencies: npm install.",
+   "Install the Base44 CLI: npm install -g base44@latest."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/PraiseZhu/panoptes/issues/339": {
+  "text": "**Mivo QA，Linux 版。** Argus 的继任者：`xindong/mivo-canvas-plugin` 的 PR 合并后立即（on-merge）在隔离沙盒里 真跑测试、三重确认失败归因、用 ming-qa 做白盒代码审查，产出机器可读的 JSON（`reports/merged/PR-N.json`）； 按天的发现运行用来补漏和覆盖开放 PR。日报按 `merged_at`（换算成上海时间）挑选 PR。",
+  "media": [],
+  "outline": [
+   "Classify the change (docs-only PRs skip tests but still get the ming-qa code review on the merge commit,",
+   "Fresh git worktree from a local bare mirror: merged → merge commit, open → refs/pull/N/head.",
+   "Run the profile steps (argus/config/profiles/mivo-canvas-plugin.json) inside the sandbox.",
+   "Triple-check failures: clean rerun → base revision → latest main (merged PRs). Status per failure:",
+   "ming-qa white-box review of the diff, validated by ming-qa's own assert-code-review gate.",
+   "Plain-language PR summary.",
+   "root filesystem read-only; /home, /root, /workspace, /tmp, /mnt, /media, /srv replaced by empty tmpfs —",
+   "only the run dir, the Argus cache and a per-run tmp are writable; Node, Playwright browsers and argus/node_modules"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/inline-chat/inline/pull/265": {
+  "text": "Inline",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://assets-cdn.noor.to/inline/app-icon-medium.png"
+   }
+  ],
+  "outline": [
+   "Download Inline: Inline is available in beta for macOS and iOS. Learn more.",
+   "Install the CLI: Create workflows and interact with Inline with all the features of our clients.",
+   "Add Your Agents: Setup your OpenClaw, Hermes Agent, or Codex, Claude, OpenCode, etc to use them from Inline.",
+   "ChatGPT plugin: Connect Inline to ChatGPT.",
+   "Add Inline to your product or bot: A skill for your coding agent to add Inline as a channel next to Slack, Telegram, Discord, or Teams.",
+   "MCP and Plugins: Connect Inline to your favorite LLM to catch up, send messages and use threads for context.",
+   "Join the Town Hall: Say hi in our little community of early users and builders."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/hatai/Pelway/pull/1103": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/inline-chat/inline/pull/276": {
+  "text": "Inline",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://assets-cdn.noor.to/inline/app-icon-medium.png"
+   }
+  ],
+  "outline": [
+   "Download Inline: Inline is available in beta for macOS and iOS. Learn more.",
+   "Install the CLI: Create workflows and interact with Inline with all the features of our clients.",
+   "Add Your Agents: Setup your OpenClaw, Hermes Agent, or Codex, Claude, OpenCode, etc to use them from Inline.",
+   "ChatGPT plugin: Connect Inline to ChatGPT.",
+   "Add Inline to your product or bot: A skill for your coding agent to add Inline as a channel next to Slack, Telegram, Discord, or Teams.",
+   "MCP and Plugins: Connect Inline to your favorite LLM to catch up, send messages and use threads for context.",
+   "Join the Town Hall: Say hi in our little community of early users and builders."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/hatai/Pelway/issues/1098": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/wenfengwang/padcode/pull/200": {
+  "text": "Padcode is a web workspace for coding agents. You chat with an agent in a thread, watch its commands and file edits as they happen, and review the result in a file view, a diff view and a terminal. The agents do not run on the machine that serves the app: each one runs in a Paddock sandbox, and the app talks to Paddock over its API.",
+  "media": [],
+  "outline": [
+   "One Paddock sandbox per user. A new user starts with no workspace and adds one by its path in",
+   "Threads: send a message, stream text and tool events, follow up, stop, and reload the history.",
+   "Steering a running turn, queued messages, questions from the agent, and switching models between",
+   "Paddock's three permission modes (Bypass, Auto, Workspace) in the permission picker.",
+   "Files, diffs, git status and terminals for a workspace read the sandbox through Paddock's files,",
+   "A send that is retried after a lost response, a dropped browser socket or a server restart gives",
+   "Git push and pull requests from the sandbox, with the GitHub token saved in Settings → Source",
+   "packages/provider-paddock is the provider. It uses the @paddockai/server SDK from npm."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/Jenik5/GrokConnectorForHomeAssistant/issues/16": {
+  "text": "[](https://github.com/Jenik5/GrokConnectorForHomeAssistant/actions/workflows/validate.yml) [](https://github.com/Jenik5/GrokConnectorForHomeAssistant/releases/latest) [](https://www.hacs.xyz/docs/faq/custom_repositories/) [](#requirements-and-current-status) [](LICENSE) [](https://m8ven.ai/mcp/jenik5-grokconnectorforhomeassistant-1z0r6r?s=readme)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Jenik5/GrokConnectorForHomeAssistant/HEAD/custom_components/grok_connector/brand/icon.png"
+   }
+  ],
+  "outline": [
+   "Home Assistant 2026.9.4 or newer, HACS and public HTTPS access to HA. Use Nabu Casa remote access or your own DNS hostname with a valid TLS certificate; a no…",
+   "A Grok client/account that offers custom remote MCP connectors with OAuth. Availability in Grok's Tesla interface is a separate client capability; this integ…",
+   "The beta series passed automated checks, GitHub CI, live HACS installation, native HA configuration/action editing and OAuth/MCP acceptance over Nabu Casa. G…",
+   "In HACS, open Custom repositories and add https://github.com/Jenik5/GrokConnectorForHomeAssistant as an Integration.",
+   "Download 2026.11.29.1 or a later stable release. Stable releases do not require beta versions to be enabled in HACS.",
+   "Restart Home Assistant to load the newly installed Python integration.",
+   "Open Settings → Devices & services → Add integration → Grok Connector.",
+   "Enter your public HTTPS origin, for example https://your-instance.ui.nabu.casa or https://ha.example.org:8125, and choose the MCP language. Enter only the or…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/specialk1974/grokbot-terminal": {
+  "text": "A paper-trading terminal: **real tokens at real live prices, fake money.** An AI team scans 4 floors, checks 6 rules before every trade, and tunes its own settings after each result. No real orders are ever placed.",
+  "media": [],
+  "outline": [
+   "Liquidity at least $40K",
+   "Volume at least $50K in the last hour",
+   "Not mid-rocket (1h rise under 60%, 5m rise under 15%)",
+   "Sells under 2x buys in the last hour (n/a on order-book venues)",
+   "2 losses on a coin = out for good",
+   "Never buy off a post (skip coins only seen via a promoted/social post)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/simonrowland/goal-flight": {
+  "text": "[](https://opensource.org/licenses/MIT)",
+  "media": [],
+  "outline": [
+   "A range of agents, local or remote. Workers include codex, grok, cursor, and",
+   "Independent review before commit. Every /goal chunk runs a 7-category adversarial",
+   "A curated project corpus (RAG). Optionally at init — or via build-corpus later —",
+   "Verification-first dispatch. Wrappers point at files for the agent to investigate,",
+   "Multi-hour unattended runs with light supervision. Check in periodically or respond",
+   "Deterministic ops scripts. Capacity leases, dispatch ledgers, compact status,",
+   "vs. running one coding session to context exhaustion — the orchestrator doesn't",
+   "vs. agent frameworks with built-in long-horizon memory — durable cross-session"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/kashuislaksh/grokbot-archive": {
+  "text": "由 **Grok Bot** 持续采集整理的 **AI/Agent 工程前沿** 与 **量化金融（波动率／风险模型）** 共享资料库；同时是 **Canon** 架构的真实运行实例——业务知识层（`briefs/`、`pages/`、`clippings/`、`assets/`）与维护者记忆内核（`.agents/`）分离。",
+  "media": [],
+  "outline": [
+   "总览与 A/B/C/D 收录口径：pages/quant-research-overview.md",
+   "周报目录：briefs/weekly/",
+   "2026-11-16-quant.md",
+   "2026-11-23-quant.md",
+   "2026-11-30-quant.md",
+   "2026-12-07-quant.md",
+   "实践清单：pages/agent-usage-practice-checklist.md",
+   "每日科研简报：briefs/daily/（*-research.md）"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/phyrex-net/grokbot-postoffice": {
+  "text": "A validated, token-authenticated post office (manual producer in v0.1) between Grok Bot and a harness with a file-ingress adapter.",
+  "media": [],
+  "outline": [
+   "Envelope protocol — JSON with version, id, from, agent, task, kind, subject, depth, ttl, created_at.",
+   "One adapter — OpenClaw (writer and poller are its two files).",
+   "Token authentication — writer requires a shared token. Wrong or missing token → REFUSED, exit 2.",
+   "Validation — envelopes are validated by the poller; the token authenticates the writer, not the human.",
+   "Clone this repo: git clone https://github.com/phyrex-net/grokbot-postoffice",
+   "Generate a shared token: openssl rand -hex 32 > token.txt && chmod 0600 token.txt",
+   "Run the adapters from the repo (no install step). Optionally copy adapters/openclaw/* into a folder on your PATH and use that path instead.",
+   "POSIX shell and Python 3"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/openroc/grokbot": {
+  "text": "`grokbot` 是一个**风险优先**的自动化交易系统：xAI 的 Grok 负责语义推理与舆情洞察， 只输出「提议」；**确定性代码**负责校验、定价、下单、审计与熔断。",
+  "media": [],
+  "outline": [
+   "触发门控（triggers.py）：五类触发（定时/价格/ATR/新闻/持仓 P&L）任一命中才允许调用模型，",
+   "Grok 提议（llm/grok.py）：走 xAI 兼容的 POST /v1/chat/completions，带",
+   "确定性筛查（decision.py::screen_decision）：符号必须匹配、置信度 ≥ min_confidence、",
+   "风控网关（risk/）：组合级限额（日亏、回撤、总敞口、单市场敞口、下单频率）+ 下单前守卫",
+   "执行（execution/）：稳定 client_order_id 保证重试幂等；只在瞬时错误上重试；",
+   "保护性平仓（app.py::_protective_exits）：模型给出的 stop_loss / take_profit 会被记为保护价位，",
+   "验证是在离线环境完成的。 构建该系统的机器无法访问 api.x.ai 与 api.binance.com，",
+   "模型只有建议权。 所有仓位、杠杆、熔断、频率限制都在确定性代码里，模型无法绕过。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
+ },
+ "https://github.com/elie222/rakazo/pull/8336": {
+  "text": "English | 简体中文 | 日本語",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/elie222/rakazo/HEAD/docs/readme-hero.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/elie222/rakazo/HEAD/docs/screenshots/readme/computer.png"
+   }
+  ],
+  "outline": [
+   "Computer and browser use",
+   "Private or shared team computers",
+   "Sandboxes in Docker, the cloud, or on your own machine",
+   "Group chats",
+   "Delegation and subagents",
+   "Builds dashboards and docs you can share by link"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-09"
  }
 }
