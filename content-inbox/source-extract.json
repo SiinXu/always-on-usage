@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-10"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-10"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-10"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-09"
+  "fetched_at": "2026-12-10"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -15733,5 +15733,380 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-09"
+ },
+ "https://github.com/insightflo/peers-bridge/issues/122": {
+  "text": "English · 한국어 · 🌐 Promo Site &amp; 41s Video",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/insightflo/peers-bridge/HEAD/docs/assets/promo-poster.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/insightflo/peers-bridge/HEAD/assets/readme/dashboard-messenger.png"
+   }
+  ],
+  "outline": [
+   "Start Hub ·",
+   "Connect Bots ·",
+   "Chat &amp; Voice ·",
+   "Railway: After clicking Deploy on Railway, add Variable CLAUDE_PEERS_HUB_TOKEN=${{secret(32)}}, attach a Volume at /data, and click Settings → Networking → G…",
+   "Render $0 Trial: Render Free has no persistent disk, so render.yaml defaults to Starter (1 GB disk). To try for $0, fork this repo, change plan: starter → pl…",
+   "In /dashboard, click + New Peer, name your bot, and open 🔌 MCP Setup.",
+   "Copy the 1-URL config (https:///mcp?peer= + Authorization: Bearer ) into your app.",
+   "Done — your agent immediately gains 8 tools: list_peers, send_message, notify_human, check_inbox, reply_message, list_tasks, create_task, and update_task."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/microsoft/winget-pkgs/pull/502051": {
+  "text": "[](https://gitter.im/Microsoft/winget-pkgs) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=12) [](https://www.githubstatus.com) [](https://status.dev.azure.com/)",
+  "media": [],
+  "outline": [
+   "Authoring a manifest",
+   "Testing a manifest",
+   "First-time contributor checklist",
+   "Submitting a manifest",
+   "Requesting a new package",
+   "Requesting a new package version"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/ferretgeek/prokbot-plus/pull/57": {
+  "text": "**在自己的服务器上运行 Grok Bot，用你自己选的模型。**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ferretgeek/prokbot-plus/HEAD/docs/images/hero-zh.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ferretgeek/prokbot-plus/HEAD/docs/images/card-search.jpg"
+   }
+  ],
+  "outline": [
+   "更多客户端：Windows 客户端、Linux 桌面客户端（x64 / ARM64）、自开发的 Android App 和网页版（浏览器打开就能用）；",
+   "更多模型接口：Anthropic Messages、OpenAI Responses、OpenAI Chat 三种格式，可以给每个 Bot 指定主模型、思考强度和备用模型；",
+   "修好的功能：联网搜索、生图、消息顺序、自动审查等；",
+   "部署工具：一条命令检查、启动、升级、备份，另有一份 AI 能照着做的部署手册。",
+   "2 核 4 GB 和 4 核 8 GB 都从零部署实测可用；2 核 2 GB 实测不够。适合个人或家庭使用，多人同时高强度使用没测过。",
+   "平时占用：Host 约 0.7 GB 内存，Bot 的电脑约 0.8 GB（最高 1.7 GB）；镜像约 13 GB。",
+   "x86_64 最省事。ARM64 机器（例如甲骨文 A1）可以只跑 Host，Bot 的电脑放另一台 x86_64；也可以在 ARM 上模拟运行，但明显更慢，属于实验功能。当前版本没在 ARM 上重新实测。",
+   "要自己维护一台 Linux 服务器；"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/ferretgeek/prokbot-plus/pull/56": {
+  "text": "**在自己的服务器上运行 Grok Bot，用你自己选的模型。**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ferretgeek/prokbot-plus/HEAD/docs/images/hero-zh.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ferretgeek/prokbot-plus/HEAD/docs/images/card-search.jpg"
+   }
+  ],
+  "outline": [
+   "更多客户端：Windows 客户端、Linux 桌面客户端（x64 / ARM64）、自开发的 Android App 和网页版（浏览器打开就能用）；",
+   "更多模型接口：Anthropic Messages、OpenAI Responses、OpenAI Chat 三种格式，可以给每个 Bot 指定主模型、思考强度和备用模型；",
+   "修好的功能：联网搜索、生图、消息顺序、自动审查等；",
+   "部署工具：一条命令检查、启动、升级、备份，另有一份 AI 能照着做的部署手册。",
+   "2 核 4 GB 和 4 核 8 GB 都从零部署实测可用；2 核 2 GB 实测不够。适合个人或家庭使用，多人同时高强度使用没测过。",
+   "平时占用：Host 约 0.7 GB 内存，Bot 的电脑约 0.8 GB（最高 1.7 GB）；镜像约 13 GB。",
+   "x86_64 最省事。ARM64 机器（例如甲骨文 A1）可以只跑 Host，Bot 的电脑放另一台 x86_64；也可以在 ARM 上模拟运行，但明显更慢，属于实验功能。当前版本没在 ARM 上重新实测。",
+   "要自己维护一台 Linux 服务器；"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/chadxz/prompts/pull/25": {
+  "text": "This is the agent setup I use day to day. It includes personal instructions, skills, small tools, and configuration for Codex, Claude Code, Pi, and a few related workflows.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/garrytan/gskills/pull/53": {
+  "text": "gskills gives AI coding and personal agents 150 tested `SKILL.md` workflows (PDFs, diagrams, QR codes, repo and writing audits, web research, media, and briefings) with local per-turn routing, so the right skill loads on demand instead of filling the system prompt. 105 catalog skills need no database across Claude Code, Codex, Hermes, Grok Build, Grok Bot, Muse, OpenClaw, QM (self-contained skills on isolated imports), and any Agent Skills harness; 45 more unlock when you link GBrain.",
+  "media": [],
+  "outline": [
+   "99.4% smaller per-turn skill prompt (p50): on 85 suggested turns (of 218 active resolutions on a live 383-skill personal OpenClaw agent, Dec 4-7, 2026), p50 …",
+   "7-harness idle-token and recall proof (520 controlled live trials): routing via @gskills/core cut Hermes Agent idle overhead from +2,561 to +12 tokens (-99.5…",
+   "Zero-overwrite additive install and local verification: Level-0 OpenClaw install left out 76 gskills copies that overlapped host skills, keeping host skills …",
+   "Offline word-matching accuracy: in the archived linked-GBrain baseline below, word matching scored below our 70% right-skill and 20% false-trigger bars. Nami…",
+   "Shared helper scripts: 43 scripts across 33 skills import ../../../lib/ and expect a full ~/gskills clone (or symlinks pointing into it). Isolated single-ski…",
+   "Harness and feature boundaries: Muse Code compacts skill metadata past 32 KB (narrow with --set ); Codex logs suggested skills (skill-surfaced.json) without …",
+   "Reproducible here: bun bench/recount.ts reproduces every routing table above from bench/results/, node tools/cases/recount-phase1.mjs --check verifies Phase …",
+   "Not in this export: pre-export commits, 60 pre-launch removed rows (amendment 21), and sealed evaluation sets."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/DLANSAMA/TallyBarPlasmoid/pull/81": {
+  "text": "[](https://github.com/DLANSAMA/TallyBarPlasmoid/actions/workflows/ci.yml) [](https://github.com/DLANSAMA/TallyBarPlasmoid/releases/latest) [](LICENSE)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DLANSAMA/TallyBarPlasmoid/HEAD/docs/screenshots/widget-claude.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/DLANSAMA/TallyBarPlasmoid/HEAD/docs/screenshots/widget-antigravity.png"
+   }
+  ],
+  "outline": [
+   "KDE Plasma 6.0 or newer",
+   "Python 3.11 or newer — the backend uses asyncio.TaskGroup and",
+   "PyGObject (python-gobject on Arch, python3-gi on Debian/Ubuntu,",
+   "Codex works as soon as the codex CLI is installed and signed in. TallyBar",
+   "Grok works as soon as the grok CLI has been signed in and used once. All",
+   "Antigravity is read from its language server, which runs while Antigravity",
+   "Claude and Gemini use the session cookies already in your browser",
+   "Claude can also read Claude Code's own sign-in (~/.claude/.credentials.json)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/steipete/CodexBar/pull/5423": {
+  "text": "> Every AI coding limit, in your menu bar.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/steipete/CodexBar/HEAD/docs/social.png?v=c748ba0754e2b1f9"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/steipete/CodexBar/HEAD/docs/codexbar.png"
+   }
+  ],
+  "outline": [
+   "Plan around resets. Per-provider session, weekly, and monthly windows with countdowns to the next reset — stop guessing whether to start that long task.",
+   "Credits, spend, and cost scans. Credit balances, Admin API spend dashboards, provider billing summaries, and local cost scans where the source exposes enough…",
+   "Live status. Provider status polling surfaces incident badges in the menu and an indicator overlay on the bar icon.",
+   "Privacy-first. Reuses existing provider sessions — OAuth, device flow, API keys, browser cookies, local files — so no passwords are stored.",
+   "macOS: CodexBarCLI-v-macos-arm64.tar.gz, CodexBarCLI-v-macos-x86_64.tar.gz",
+   "Linux (glibc): CodexBarCLI-v-linux-aarch64.tar.gz, CodexBarCLI-v-linux-x86_64.tar.gz",
+   "Linux (static musl): CodexBarCLI-v-linux-musl-aarch64.tar.gz, CodexBarCLI-v-linux-musl-x86_64.tar.gz",
+   "Open Settings → Providers and enable what you use."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/Davidjohns142857/people-tracking-feishu/pull/9": {
+  "text": "一个可版本化、可离线校验完整性的飞书/Lark 人员公开主页跟踪 Skill。它面向已经运行在飞书中的 OpenClaw 或 Claude Agent，以 SQLite 保存确认基线、候选变化、来源健康和投递幂等状态。",
+  "media": [],
+  "outline": [
+   "以飞书 record_id 和规范化内容 hash 对账增删改恢复；只有完整分页成功才推断删除，删除只做",
+   "运行时读取完整字段清单，兼容中英文及 Mono 复数字段；缺机器列只做幂等新增，绝不改名或",
+   "用户报告只列“谁的什么事实从什么变成什么”，错误、覆盖率、待审项和修复状态进入独立开发者",
+   "确定性规则先过滤 UI/字符噪声、年级自然递增、异常年份和 same→same；其余拟公开变化全部导出",
+   "Scholar 使用固定周内相位、小批预算和跨进程持久 host circuit；429 会停止当轮余下请求，等待",
+   "charset 严格解码、U+FFFD/年份/arXiv 交叉验证和 parser anomaly 隔离保护可靠 baseline。",
+   "调度范围与正文下载分离；--force-all 不再冒充正文重抓，--force-full-fetch 才跳过 304。",
+   "Homepage 只对瞬时传输错误和少数 5xx 最多重试一次；证书、WAF/CAPTCHA、403/404/410/429 不重试。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/40": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/Davidjohns142857/people-tracking-feishu/pull/8": {
+  "text": "一个可版本化、可离线校验完整性的飞书/Lark 人员公开主页跟踪 Skill。它面向已经运行在飞书中的 OpenClaw 或 Claude Agent，以 SQLite 保存确认基线、候选变化、来源健康和投递幂等状态。",
+  "media": [],
+  "outline": [
+   "以飞书 record_id 和规范化内容 hash 对账增删改恢复；只有完整分页成功才推断删除，删除只做",
+   "运行时读取完整字段清单，兼容中英文及 Mono 复数字段；缺机器列只做幂等新增，绝不改名或",
+   "用户报告只列“谁的什么事实从什么变成什么”，错误、覆盖率、待审项和修复状态进入独立开发者",
+   "确定性规则先过滤 UI/字符噪声、年级自然递增、异常年份和 same→same；其余拟公开变化全部导出",
+   "Scholar 使用固定周内相位、小批预算和跨进程持久 host circuit；429 会停止当轮余下请求，等待",
+   "charset 严格解码、U+FFFD/年份/arXiv 交叉验证和 parser anomaly 隔离保护可靠 baseline。",
+   "调度范围与正文下载分离；--force-all 不再冒充正文重抓，--force-full-fetch 才跳过 304。",
+   "Homepage 只对瞬时传输错误和少数 5xx 最多重试一次；证书、WAF/CAPTCHA、403/404/410/429 不重试。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/aihubos/grokbot-usage": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/AIGoUniverse/grokbot-aeluvor": {
+  "text": "Thin MIT Agent Plugins 1.0.0 plugin that connects **Grok Bot** (Cloud VMs and Desktop), **Cursor**, **Claude**, and **Codex** to **AELUVOR** through **ONE unified Streamable HTTP MCP connector** (`https://aeluvor.com/mcp`) with 1-click OAuth 2.1 sign-in.",
+  "media": [],
+  "outline": [
+   "1-Click OAuth 2.1 Sign-In (Default): Standards-compliant RFC 9728 + RFC 8414 + CIMD + PKCE S256 sign-in works out of the box in Grok Bot Desktop v1.7.0+, Cla…",
+   "All Capabilities in ONE Connector (aeluvor):",
+   "1-Shot Hybrid Recall & Memory: memory_search, aeluvor_recall, memory_list, memory_add, search, fetch",
+   "Contacts: people_find, people_recall",
+   "Replies, Meetings, Today: aeluvor_social_twin_draft, aeluvor_meeting_notes_search, aeluvor_daily_brief",
+   "AI Employees: aeluvor_employee_list, aeluvor_employee_ask",
+   "Calendar & Reminders: aeluvor_calendar_list, aeluvor_calendar_create",
+   "Paired CLI Bridge: aeluvor_bridge_status, aeluvor_bridge_dispatch"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/andersonfdp-galo/galo-gambiarra": {
+  "text": "**GrokBot-first. Human-centered. Model-independent by design.**",
+  "media": [],
+  "outline": [
+   "Portable memory read correctly by models from three vendors, Grok included.",
+   "galo-memory plugin for Grok Build and Claude Code: experimental, security-reviewed by another vendor; not yet run in Grok Build.",
+   "Rose on Telegram: owner-only, offline queue, Keychain setup, auto-restart; 14 tests on a fake server.",
+   "Blind behaviour tests, legacy included: two scorers from different vendors, with their own instability measured.",
+   "First delegated action: at the owner's order, the project's development agent (GARRA, Claude Code, working in the owner's browser) posted GALO's announcement…",
+   "Alfred knows Bruce Wayne. JARVIS knows Tony Stark.",
+   "Rosie knows the Jetsons. She was an old model, but she was never replaced, because she was the only one who understood each member of the family.",
+   "Sufficiency, not supremacy. Our research question is: *what is the minimum AI capability that meaningfully changes an ordinary person's life?* We don't need …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/userugg/RUGG": {
+  "text": "The company is the system. Agents are replaceable workers.",
+  "media": [],
+  "outline": [
+   "Node.js 22",
+   "Docker, for Postgres with pgvector",
+   "Dashboard: http://localhost:5173. If that port is taken, Vite prints the port it actually used.",
+   "API: http://localhost:3001",
+   "OpenAPI: http://localhost:3001/docs",
+   "apps/web — React dashboard. It calls the API over HTTP and does not import backend packages.",
+   "apps/api — Modular Fastify service and the system of record."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/jantenna/grokbot_comptools": {
+  "text": "Small CLI helpers for **Grok Bot** Linux computers (agent boxes). `gb` keeps large inputs out of model context: digests go to disk, and the model sees a path, a short preview, and citations.",
+  "media": [],
+  "outline": [
+   "skills/file-and-context-rails — prefer gb doc / gb table / gb fetch or a capped rg over dumping large files into context",
+   "skills/shopping-site-access — try gb shop first for price checks; fall back to a real browser for retail sites (curl is often blocked)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/eltmon/overdeck/issues/6364": {
+  "text": "**The IDE for the agent era**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/eltmon/overdeck/HEAD/docs/screenshot-board-light.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/eltmon/overdeck/HEAD/docs/dashboard-overview-light.png"
+   }
+  ],
+  "outline": [
+   "Live diffs as agents code: every file change appears inline as the agent works. Open the diff panel to review changes turn by turn, or hit \"vs main\" to see t…",
+   "Talk to your agents: type in the composer to steer an agent mid-task. Correct its approach, point it at the right file, tell it to rethink: pair-programming,…",
+   "Fork or hand off: start a new conversation from a summary of this one, or hand off to a different model. On most harnesses a conversation's model is fixed on…",
+   "Ship without switching tabs: when the code looks right, review and test agents check it on the pull request, and you click Merge. No CI dashboard to babysit.",
+   "You stay in the loop without being in the way. Watch agents code, review their diffs live, send a message when they drift. You're pair-programming, not babys…",
+   "The right model for every phase. A frontier model plans the architecture, faster models write the code and handle mechanical steps. You set the model for eac…",
+   "Context that outlasts the conversation. PRDs, xBRIEF plans, project memory and skills carry forward across sessions. Agents pick up where the last one left o…",
+   "One skill format, many harnesses. Write a SKILL.md once and pan sync installs it for Claude Code, Codex and Pi. More than 120 ship out of the box."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/hpp-io/somaro-skill/issues/5": {
+  "text": "한국어",
+  "media": [],
+  "outline": [
+   "No sign-up. A small key file your agent keeps is your passport. There is no password.",
+   "No card. Putting an app up costs nothing, and you add no card to start.",
+   "Static sites and apps with a server. HTML, CSS and images, or Node, Python, Go or a Dockerfile.",
+   "Your data stays. An app with a server keeps what it writes under /workspace, SQLite included, across updates and sleep. It is backed up off the server every …",
+   "Visitor sign-in. Visitors can sign in with Google, with nothing for you to register.",
+   "Sleep and wake. An app with no visitors sleeps, and wakes on the next visit.",
+   "Runs curl and tar, which macOS, Linux and Windows already have.",
+   "Sends one archive of the app's folder to https://somaro.ai. .git, node_modules and .env are left out, and the server refuses an archive that holds a file nam…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/garrytan/gskills/pull/55": {
+  "text": "gskills gives AI coding and personal agents 150 tested `SKILL.md` workflows (PDFs, diagrams, QR codes, repo and writing audits, web research, media, and briefings) with local per-turn routing, so the right skill loads on demand instead of filling the system prompt. 105 catalog skills need no database across Claude Code, Codex, Hermes, Grok Build, Grok Bot, Muse, OpenClaw, QM (self-contained skills on isolated imports), and any Agent Skills harness; 45 more unlock when you link GBrain.",
+  "media": [],
+  "outline": [
+   "99.4% smaller per-turn skill prompt (p50): on 85 suggested turns (of 218 active resolutions on a live 383-skill personal OpenClaw agent, Dec 4-7, 2026), p50 …",
+   "7-harness idle-token and recall proof (520 controlled live trials): routing via @gskills/core cut Hermes Agent idle overhead from +2,561 to +12 tokens (-99.5…",
+   "Zero-overwrite additive install and local verification: Level-0 OpenClaw install left out 76 gskills copies that overlapped host skills, keeping host skills …",
+   "Offline word-matching accuracy: in the archived linked-GBrain baseline below, word matching scored below our 70% right-skill and 20% false-trigger bars. Nami…",
+   "Shared helper scripts: 43 scripts across 33 skills import ../../../lib/ and expect a full ~/gskills clone (or symlinks pointing into it). Isolated single-ski…",
+   "Harness and feature boundaries: Muse Code compacts skill metadata past 32 KB (narrow with --set ); Codex logs suggested skills (skill-surfaced.json) without …",
+   "Reproducible here: bun bench/recount.ts reproduces every routing table above from bench/results/, node tools/cases/recount-phase1.mjs --check verifies Phase …",
+   "Not in this export: pre-export commits, 60 pre-launch removed rows (amendment 21), and sealed evaluation sets."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/hypernova256/cardputer-grok/pull/1": {
+  "text": "A terminal, on an M5Stack Cardputer-ADV, for firing tasks at a Grok Bot and, when you want it, chatting with Grok.",
+  "media": [],
+  "outline": [
+   "Retro terminal on the 240×135 panel: monospace text, a prompt, a blinking cursor, scrollback, and a status bar (Wi-Fi, battery, mode, pending tasks, volume).",
+   "Bot mode (default). One line, then Enter. That is the whole typed path.",
+   "Push-to-talk for bot mode and Grok mode. Hold opt, speak, release. The transcript lands in the prompt. Enter sends it, Esc drops it. You can edit it first.",
+   "Grok mode (/grok). Streamed chat against the public API, with a short rolling history.",
+   "Sound. Key click, sent, and reply chimes, each toggleable. Volume from the keyboard, shown in the status bar, saved across reboots. The same playback path fe…",
+   "Config and secrets live on the microSD card. Nothing secret is in this repository, and the firmware does not print secrets on serial.",
+   "Format the card FAT32 with an MBR partition table.",
+   "Copy cardputer-grok-.bin onto the card. The same card holds /cardputer-grok/config.json."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/JonathanRReed/ai-news/pull/31": {
+  "text": "A free index of announcements from AI labs, model providers, research organizations, and agent projects. Records retain the publisher's title, date, URL, and source attribution.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/23Step/23step/pull/130": {
+  "text": "[](https://github.com/23Step/23step/actions/workflows/ci.yml) [](LICENSE) [](#self-hosted-server-docker) [](https://open.23step.com) [](https://23step.com)",
+  "media": [],
+  "outline": [
+   "Visual replay of agent runs: Capture prompts, thinking traces, tool calls, shell commands, and browser clicks/screenshots (with click reticles and DOM boundi…",
+   "Local-only storage: Runs as a ~15 MB static Go binary bound to 127.0.0.1:8787, storing plain SQLite (~/.local/share/23step/local/index.db) and PNG files on l…",
+   "Search and context sharing across harnesses: Search sessions across supported coding agents in one local index, and expose a local keyless MCP server (http:/…",
+   "Live supervision & optional desktop HUD: Watch active runs over SSE, add mid-run steering pins, enable optional prompt progress tracking, and run the optiona…",
+   "Privacy controls built in: Scrub secrets and PII offline (23step redact), exclude repositories with .23stepignore, pause recording anytime (23step pause), ex…",
+   "Bundled hooks & standard OTLP: Coding-agent lifecycle hooks are embedded inside the signed 23step binary, and /v1/traces and /v1/logs decode protobuf and hex…",
+   "Keep data inside your network: Every prompt, thinking trace, diff, command output, and browser screenshot stays on your Docker host, VPN, or private VPC. The…",
+   "Simple to start, ready to scale: Starts as a single container with no required environment variables — embedded SQLite (meta.db), a /data media volume, auto-…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/johnoscott/ai-usage-macos": {
+  "text": "A native macOS menu bar app that shows usage and limits for coding-agent subscriptions in one place.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
  }
 }
