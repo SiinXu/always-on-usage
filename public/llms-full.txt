@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3493 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3518 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-10T03:22:58.850Z
+- Last updated: 2026-12-10T23:05:02.283Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3213,6 +3213,96 @@
 - Type: field-case · Product: grok-bot · Author: KonradJanica · Source: https://github.com/23Step/23step/pull/130 · Date: 2026-12-10
 - Summary: fix(reconcile,grokbot): fix send-message parsing, live widget hang, local action cards, and misfiled run cleanup ## Summary - Fix inverted `send-message` direction in `cli/pkg/reconcile/grokbot.go`: Grok Bot's `send-message` entries are always bot-authored output (`t<N>s<M>` / `tbs<M>`), while human prompts are `kind: "message", role: "user"` without `fromAgent`. - Group multi-message follow-ups w
 
+### OpenAI's "Dots" AI Agent Can Now Call Businesses and Wait on Hold For You—Here's
+- URL: https://usage.incidental.site/cases/devto-5230791.html
+- Type: field-case · Product: openai-dots · Author: sodhuumendsanaaoss · Source: https://dev.to/sodhuumendsanaaoss/openais-dots-ai-agent-can-now-call-businesses-and-wait-on-hold-for-you-heres-whats-happening-1650 · Date: 2026-12-10
+- Summary: OpenAI's "Dots" AI Agent Can Now Call Businesses and Wait on Hold For You—Here's What's Happening Under the Hood Calling a bank, insurance provider, or airline and listening to "Your call is very important to us,... ai openai voiceai technews
+
+### Is Grok Bot Free? What You Pay, and 5 Jobs to Try
+- URL: https://usage.incidental.site/cases/medium-medium-com-riseandriches111-is-grok-bot-free-what-you-pay-an.html
+- Type: field-case · Product: grok-bot · Author: LuckyG · Source: https://medium.com/@riseandriches111/is-grok-bot-free-what-you-pay-and-5-jobs-to-try-dbf779e8f45c · Date: 2026-12-10
+- Summary: Is Grok Bot Free? What You Pay, and 5 Jobs to Try
+
+### 0x0104ea40: cSPSpaceToolData::Clone
+- URL: https://usage.incidental.site/cases/gh-github-com-noahbpeterson-spore-decomp-pull-1180.html
+- Type: field-case · Product: grok-bot · Author: Skyro468 · Source: https://github.com/NoahBPeterson/spore-decomp/pull/1180 · Date: 2026-12-10
+- Summary: 0x0104ea40: cSPSpaceToolData::Clone ## Functions - `0x0104ea40` `cSPSpaceToolData_s0104_e060::Clone`: matched (was 1 byte off: the second null test jumped to `mov eax,esi` instead of straight to `pop esi`) ## Model or tool Grok Bot (AI assistant), using `tools/contrib/check.py` and `docs/codegen.md`. ## Other changes None outside this function.
+
+### bot: retire one-organism in favour of live-engine
+- URL: https://usage.incidental.site/cases/gh-github-com-p10ns11y-plugins-pull-82.html
+- Type: field-case · Product: grok-bot · Author: p10ns11y · Source: https://github.com/p10ns11y/plugins/pull/82 · Date: 2026-12-10
+- Summary: bot: retire one-organism in favour of live-engine Retires the `one-organism` skill from bot/, which duplicates the live-engine plugin. - Deletes `bot/one-organism/`.
+
+### ci: tell the owner's bot of each pull request event
+- URL: https://usage.incidental.site/cases/gh-github-com-sc30gsw-osechi-ui-pull-180.html
+- Type: field-case · Product: grok-bot · Author: sc30gsw · Source: https://github.com/sc30gsw/osechi-ui/pull/180 · Date: 2026-12-10
+- Summary: ci: Yes <!--claude-project-atrification: {"github login":"sc30gsw"} - > **KAITO** [ ](https://claude.ai/code/project/chan 019ntedZduUz8UcQiJLtxpFA?thread=cmsg 019ntedZduUz8UcQiJLtxpFA9Zjho7VXVm5cEXHmQ3AC25) ## ## ####docs######### ###
+
+### docs: finalize Grokbots handoff with Start here issue
+- URL: https://usage.incidental.site/cases/gh-github-com-fato07-llm-prompt-injection-test-pack-pull-19.html
+- Type: field-case · Product: grok-bot · Author: Fato07 · Source: https://github.com/Fato07/llm-prompt-injection-test-pack/pull/19 · Date: 2026-12-10
+- Summary: docs: finalize Grokbots handoff with Start here issue ## Summary Records the pinned Start here issue and removes it from launch gaps. Remaining gaps: 90-second demo and five technical reviewers.
+
+### ENG-67: Lock down other bots: no web tools, least privilege
+- URL: https://usage.incidental.site/cases/gh-github-com-tristan-secord-grokbot-demo-pull-58.html
+- Type: field-case · Product: grok-bot · Author: tristan-secord · Source: https://github.com/tristan-secord/grokbot-demo/pull/58 · Date: 2026-12-10
+- Summary: ENG-67: Lock down other bots: no web tools, least privilege ## Ticket https://linear.app/tristan-secord/issue/ENG-67/lock-down-other-bots-no-web-tools-least-privilege ## Summary Only the Researcher should be able to browse the web. Web tools run on Anthropic's side, so the VM firewall cannot block them; each bot's `.claude/settings.json` has to.
+
+### Claude Duet: the router answers every chat itself
+- URL: https://usage.incidental.site/cases/gh-github-com-useswitchboard-switchboard-pull-28.html
+- Type: guide · Product: grok-bot · Author: aviyam181199 · Source: https://github.com/useswitchboard/switchboard/pull/28 · Date: 2026-12-10
+- Summary: Claude Duet: the router answers every chat itself ## What this changes Adds Claude Duet as an agent. A Duet channel can't create sessions, so `router_setup` with `agent: "duet"` turns on the router's **solo mode**.
+
+### C2 rolling low-batch: Silo archive store lock/tests, qualification resilience lo
+- URL: https://usage.incidental.site/cases/gh-github-com-hualapaivalley-hvo-skymonitor-issues-2483.html
+- Type: field-case · Product: grok-bot · Author: RoySalisbury · Source: https://github.com/HualapaiValley/HVO.SkyMonitor/issues/2483 · Date: 2026-12-10
+- Summary: C2 rolling low-batch: Silo archive store lock/tests, qualification resilience lows, and SiloStorageStatus tooltip test ## Rolling C2 Non-Blocking Low Batch (6 items) Collected from Dual-CLEAN reviews of PR #2481 and PR #2482: 1. **PR #2481 (Opus L1) — `SiloArchiveStore.cs:146` lock scope:** Narrow the lock scope around in-flight profile verification/cache handling in `SiloArchiveStore.cs` to avoid
+
+### Close pre-MVP verification and integration gaps
+- URL: https://usage.incidental.site/cases/gh-github-com-kousukekikuchi1984-delegist-pull-9.html
+- Type: field-case · Product: grok-bot · Author: kousukekikuchi1984 · Source: https://github.com/kousukekikuchi1984/Delegist/pull/9 · Date: 2026-12-10
+- Summary: Close pre-MVP verification and integration gaps ## Changes - Run formal verification on every pull request with read-only contents access and checkout credential persistence disabled. Preserve filtered push and manual runs, pinned dependencies, and the timeout.
+
+### fix(providers): keep a 429 or 5xx token refresh as an HTTP error (Kiro, Kimi, Gr
+- URL: https://usage.incidental.site/cases/gh-github-com-akitaonrails-ai-usagebar-pull-753.html
+- Type: field-case · Product: grok-bot · Author: viniciusdsandrade · Source: https://github.com/akitaonrails/ai-usagebar/pull/753 · Date: 2026-12-10
+- Summary: fix(providers): keep a 429 or 5xx token refresh as an HTTP error (Kiro, Kimi, Grok Bot) ## What this changes Kiro, Kimi and Grok Bot turned every failed token refresh that reached the endpoint into `AppError::Credentials` ("Run `kiro-cli login` again", "Run `kimi` and log in again", "sign in to the Grok Bot desktop app again"), a 429 or a 5xx included. A `Credentials` error is recorded with code 0
+
+### [rationale] 에이전트 흔적 2026-12-11
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-41.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/41 · Date: 2026-12-10
+- Summary: [rationale] 에이전트 흔적 2026-12-11 # 에이전트 흔적 20261211-00 (KST 2026-12-11T00:56:57+09:00) - git `codex/owned-runtime-browser-restart`@7491f893: 커밋 1h=0 / 24h=0, index.lock={'present': True, 'age_h': 81.1, 'size': 0}, 이유 누락 24h=None%, note 커버리지=None% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=5 (1h 0, 실행중 0), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 13.1분, verdict {'DONE':
+
+### chore(update): refresh extra-data pins (2026-12-10 22:52 UTC)
+- URL: https://usage.incidental.site/cases/gh-github-com-flatpark-flatpark-pull-1994.html
+- Type: field-case · Product: grok-bot · Author: github-actions[bot] · Source: https://github.com/flatpark/flatpark/pull/1994 · Date: 2026-12-10
+- Summary: chore(update): refresh extra-data pins (2026-12-10 22:52 UTC) Automated extra-data pin refresh — 2026-12-10 22:52 UTC **Updated apps:** - `ai.cchaha.ClaudeCodeHaha` - `ai.storyteller.photocraft` - `ai.storyteller.texturecraft` - `ai.unsloth.studio` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `app.voltius.Voltius` - `co.posit.positron` - `com.analog.LTspice` - `com.anthropic.ClaudeDesktop` - `com.au
+
+### grayslawson/exile-mcp
+- URL: https://usage.incidental.site/cases/gh-github-com-grayslawson-exile-mcp.html
+- Type: field-case · Product: grok-bot · Author: grayslawson · Source: https://github.com/grayslawson/exile-mcp · Date: 2026-12-10
+- Summary: grayslawson/exile-mcp Drop-in MIT Path of Exile 2 (1.0) intelligence engine for any AI agent — 29 MCP tools, CLI, OpenAPI 3.1 REST, Claude/Hermes/OpenClaw/Grokbot plugins, Docker, Nix & Helm ai-agent claude-code helm hermes mcp openclaw path-of-exile-2 poe2 typescript
+
+### stoyanovvK/grokbot-team
+- URL: https://usage.incidental.site/cases/gh-github-com-stoyanovvk-grokbot-team.html
+- Type: field-case · Product: grok-bot · Author: stoyanovvK · Source: https://github.com/stoyanovvK/grokbot-team · Date: 2026-12-10
+- Summary: stoyanovvK/grokbot-team 14 GrokBots that fix what breaks: memory, usage limits, speed, repeated mistakes. One paste each.
+
+### mrimpossible1/grokbot-spam-workflow
+- URL: https://usage.incidental.site/cases/gh-github-com-mrimpossible1-grokbot-spam-workflow.html
+- Type: field-case · Product: grok-bot · Author: mrimpossible1 · Source: https://github.com/mrimpossible1/grokbot-spam-workflow · Date: 2026-12-10
+- Summary: mrimpossible1/grokbot-spam-workflow Two 1-tap Apple Shortcuts + Grokbot AI workflow to capture, timestamp, and process spam voicemails & texts (12 Days of Shipmas Day 03)
+
+### wckdboy/Mia
+- URL: https://usage.incidental.site/cases/gh-github-com-wckdboy-mia.html
+- Type: field-case · Product: grok-bot · Author: wckdboy · Source: https://github.com/wckdboy/Mia · Date: 2026-12-10
+- Summary: wckdboy/Mia Mia - the fastest local voice companion for Apple silicon (MLX). ~250ms voice-to-voice, Grokbot tools, private by default.
+
+### leorrusso/opengym-grokbot-setup
+- URL: https://usage.incidental.site/cases/gh-github-com-leorrusso-opengym-grokbot-setup.html
+- Type: guide · Product: grok-bot · Author: leorrusso · Source: https://github.com/leorrusso/opengym-grokbot-setup · Date: 2026-12-10
+- Summary: leorrusso/opengym-grokbot-setup Setup notes for self-hosted openGym + its MCP server connected to a Grok Bot Personal Trainer agent, with generic migration scripts.
+
 ### OpenAI Gave ChatGPT Dots Their Own Email. The Permission Model Is the Product
 - URL: https://usage.incidental.site/cases/devto-5218235.html
 - Type: field-case · Product: openai-dots · Author: kartalioai · Source: https://dev.to/kartalioai/openai-gave-chatgpt-dots-their-own-email-the-permission-model-is-the-product-1nmn · Date: 2026-12-09
@@ -3527,6 +3617,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-userugg-rugg.html
 - Type: field-case · Product: grok-bot · Author: userugg · Source: https://github.com/userugg/RUGG · Date: 2026-12-08
 - Summary: userugg/RUGG agents ai grokbot llm openbot os
+
+### cpavlak/Grokbot
+- URL: https://usage.incidental.site/cases/gh-github-com-cpavlak-grokbot.html
+- Type: field-case · Product: grok-bot · Author: cpavlak · Source: https://github.com/cpavlak/Grokbot · Date: 2026-12-08
+- Summary: cpavlak/Grokbot Grokbot page data and assets for oddstocktrader.com
 
 ### The $50 Grok Bot "Pay for Yourself or Die" Setup: Full Guide, Real Costs and the
 - URL: https://usage.incidental.site/cases/medium-medium-com-jashambaliya1-the-50-grok-bot-pay-for-yourself-or.html
@@ -8791,6 +8886,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-wayneleong-byte-grokbot-tower.html
 - Type: field-case · Product: grok-bot · Author: wayneleong-byte · Source: https://github.com/wayneleong-byte/grokbot-tower · Date: 2026-11-04
 - Summary: wayneleong-byte/grokbot-tower GrokBot Tower — live agent command center
+
+### 4zhmv6zvj2-afk/essay-writer
+- URL: https://usage.incidental.site/cases/gh-github-com-4zhmv6zvj2-afk-essay-writer.html
+- Type: field-case · Product: grok-bot · Author: 4zhmv6zvj2-afk · Source: https://github.com/4zhmv6zvj2-afk/essay-writer · Date: 2026-11-04
+- Summary: 4zhmv6zvj2-afk/essay-writer Model-assisted university essay workflow for Essay Bot (MCP) — research packs to Word. Stable source release; maintenance limited to reported bugs.
 
 ### A 5-bot Grok Bot job-search setup for tech roles
 - URL: https://usage.incidental.site/cases/x-colindotj-2117602948595524065.html
@@ -15977,6 +16077,16 @@
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
 
+### Gemini Minis vs ChatGPT Dots: What a Proactive AI Agent Really Costs Per Seat Ov
+- URL: https://usage.incidental.site/cases/devto-5228321.html
+- Type: comparison · Product: openai-dots · Author: priceory · Source: https://dev.to/priceory/gemini-minis-vs-chatgpt-dots-what-a-proactive-ai-agent-really-costs-per-seat-over-3-years-1a3h · Date: 2026-12-10
+- Summary: Gemini Minis vs ChatGPT Dots: What a Proactive AI Agent Really Costs Per Seat Over 3 Years Verified Dec 2026 list prices for Google Workspace (Gemini Minis), ChatGPT Dots, Grok Bot and a $7/mo self-hosted agent stack, with 1, 5 and 10 seat TCO. ai openai googleworkspace productivity
+
+### fix(memory): redact save_memory before storage and sync
+- URL: https://usage.incidental.site/cases/gh-github-com-thedotmack-claude-mem-pull-7072.html
+- Type: comparison · Product: grok-bot · Author: maxmad64bis · Source: https://github.com/thedotmack/claude-mem/pull/7072 · Date: 2026-12-10
+- Summary: fix(memory): redact save_memory before storage and sync ## What changed Manually saved notes (`save_memory`) are now redacted before storage when `CLAUDE_MEM_REDACT_ENABLED=true`: the note text, an explicit title, metadata values and metadata keys are scanned with the existing auto-redaction patterns, so the stored note — and everything downstream of it (cloud sync, GrokBot index, Chroma, Notion)
+
 ### Turn the desk into a self-improving business brain
 - URL: https://usage.incidental.site/cases/gh-github-com-benschwen-grokbot-dream-team-pull-1.html
 - Type: comparison · Product: grok-bot · Author: benschwen · Source: https://github.com/benschwen/grokbot-dream-team/pull/1 · Date: 2026-12-08
@@ -17026,6 +17136,21 @@
 - URL: https://usage.incidental.site/cases/ray-fernando-s-clippy-cto-47.html
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
+
+### Running Out of Grok Bot Credits? How I Reinstalled Hermes Agent on Mac With Two
+- URL: https://usage.incidental.site/cases/medium-medium-com-gsangeryeee-running-out-of-grok-bot-credits-how-i.html
+- Type: quota-report · Product: grok-bot · Author: 42TechLabs · Source: https://medium.com/@gsangeryeee/running-out-of-grok-bot-credits-how-i-reinstalled-hermes-agent-on-mac-with-two-telegram-assistants-29b07a9f0147 · Date: 2026-12-10
+- Summary: Running Out of Grok Bot Credits? How I Reinstalled Hermes Agent on Mac With Two Telegram Assistants
+
+### A 429 or 5xx from the token endpoint asks to log in again and skips the 429 back
+- URL: https://usage.incidental.site/cases/gh-github-com-akitaonrails-ai-usagebar-issues-752.html
+- Type: quota-report · Product: grok-bot · Author: viniciusdsandrade · Source: https://github.com/akitaonrails/ai-usagebar/issues/752 · Date: 2026-12-10
+- Summary: A 429 or 5xx from the token endpoint asks to log in again and skips the 429 backoff (Kiro, Kimi, Grok Bot) ## Problem When the token endpoint answers 429 or a 5xx, Kiro, Kimi and Grok Bot report the login as gone, and the 429 does not arm the backoff: | Fetcher | Where | What a non-2xx refresh becomes | |---|---|---| | Kiro | `src/kiro/fetch.rs:402-413` | `AppError::Credentials`: "Kiro CLI token r
+
+### Add Grok Bot provider over Cursor Connect RPC
+- URL: https://usage.incidental.site/cases/gh-github-com-acking-you-liftgate-pull-79.html
+- Type: quota-report · Product: grok-bot · Author: acking-you · Source: https://github.com/acking-you/liftgate/pull/79 · Date: 2026-12-08
+- Summary: Add Grok Bot provider over Cursor Connect RPC Adds a Grok Bot provider (`grok-bot`, driver `grok_bot`). Liftgate reaches it the way the Grok Bot desktop app does: Cursor's `aiserver.v1.GrokBotService` over Connect RPC on `api2.cursor.sh` (the Grok Bot exception in AGENTS.md).
 
 ### devin review test results are safe and static.
 - URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-pull-1052.html
