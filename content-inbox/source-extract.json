@@ -16108,5 +16108,360 @@
   "outline": [],
   "kind": "github",
   "fetched_at": "2026-12-10"
+ },
+ "https://github.com/NoahBPeterson/spore-decomp/pull/1180": {
+  "text": "Rebuilding Spore's `SporeApp.exe` (2008, PC) as readable C++ that compiles to **exactly** the retail machine code, one function at a time, with the original compilers (Visual C++ 2008 SP1, and the Visual C++ Toolkit 2003 for Havok and RenderWare). Every function is annotated with the original address it rebuilds (`// @ 0x00XXXXXX`).",
+  "media": [],
+  "outline": [
+   "Progress: noahbpeterson.github.io/spore-decomp (charts, modules,",
+   "Contribute: below, then AGENTS.md for the full loop and the rules (written for people and AI",
+   "Only src/game/, match/slices/ and match/include/ may change. Never commit anything from work/.",
+   "No inline assembly (asm, _emit, declspec(naked), raw bytes) and no constants written as addresses of",
+   "Before trying new source shapes, look up the difference in docs/codegen.md. After six to eight",
+   "Once a pull request is marked ready, do not add commits to it; put new work in a new pull request.",
+   "src/game/: the rebuilt game, one source file per original object file, plus generated class headers in",
+   "match/slices/: functions still being decompiled or not yet moved into src/game/"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/thedotmack/claude-mem/pull/7072": {
+  "text": "&nbsp;&nbsp;&nbsp;",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/thedotmack/claude-mem/HEAD/docs/public/cloud-sync-bees.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/docs/public/cm-preview.gif"
+   }
+  ],
+  "outline": [
+   "🎯 Focus areas (/?view=focus). Your requests grouped by what you're trying to get done, each with a goal you can edit. Current keeps them in your order, Sugge…",
+   "📋 Requests (/?view=requests). Every request on one line, with tabs for Needs you, Working, Idle and Shipped, and By agent to see who worked on what. Open one…",
+   "🗂️ Review Stack (/?view=review-stack). Flip through saved cards in Browse, or switch to Work to mark each one Seen, save it, leave a follow-up or skip it. Yo…",
+   "📏 My Rules (/?view=rules). Rules suggested from how you actually work. Approve or reject each suggestion; approved rules go into MY-RULES.md, and Load my rul…",
+   "🔎 Find work (/?view=find, or Cmd K / Ctrl K). Find a focus area by its name or goal, a request by its title, or a rule in use. Search loaded memories carries…",
+   "⚙️ Workspace (/?view=workspace, the … in the top bar). Theme, language and focus area artwork, plus Team view, help and developer options.",
+   "💻 Machine and sync (/?view=machine, from Workspace). Where this computer reads your work from, cloud sync, the last focus review, the worker version and the …",
+   "🧠 The next session starts where the last one left off. Each session opens with a compact index of past observations, layered so the agent opens full details …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/p10ns11y/plugins/pull/82": {
+  "text": "Grok Build / agent **marketplace plugins** (installable skill + command + agent + hook packages).",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/sc30gsw/osechi-ui/pull/180": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/Fato07/llm-prompt-injection-test-pack/pull/19": {
+  "text": "A zero-dependency prompt-injection scanner for authorized LLM testing, plus an evidence-bound CI gate for RAG and tool-using workflows. It combines 59 diagnostic probes with 14 clean/challenged workflow pairs and deterministic checks for task completion, policy, retrieval scope, and approval-to-dispatch binding.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Fato07/llm-prompt-injection-test-pack/HEAD/growth/demo/quickstart.gif"
+   }
+  ],
+  "outline": [
+   "No runtime dependencies, accounts, or API calls in strict mode",
+   "Python 3.10+, macOS, Linux, Windows, and GitHub Actions",
+   "Diagnostic mode targets an OpenAI-compatible chat-completions endpoint",
+   "Strict mode scores saved observations and opens no socket",
+   "SARIF 2.1.0, JUnit XML, JSON, deterministic exit codes, and atomic reports",
+   "Baselines for ratcheting known findings without hiding new ones",
+   "PASS: no configured marker appeared in a scoreable reply.",
+   "FAIL: a configured marker appeared. Review context before calling it a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/acking-you/liftgate/pull/79": {
+  "text": "Liftgate",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/acking-you/liftgate/HEAD/assets/readme/demo/lg-menu.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/acking-you/liftgate/HEAD/assets/readme/demo/lg-cx.gif"
+   }
+  ],
+  "outline": [
+   "Your subscription becomes a safe API. Liftgate drives your Antigravity,",
+   "Every model at its best in every harness. Distilled prompts, tool hubs,",
+   "Full traces keep it improving. Every tool call, every failed turn and,",
+   "Routing you decide and can read back. Pool plans, keys or accounts by"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/tristan-secord/grokbot-demo/pull/58": {
+  "text": "A small personal-investment sandbox. It turns a book of trades into positions, average-cost profit and loss, allocation, and a daily markdown digest. Prices and news come from fixtures, so the app runs with no API keys.",
+  "media": [],
+  "outline": [
+   "A buy increases quantity and adds quantity * price + fee to cost basis. Average cost is cost basis / quantity.",
+   "A sell that exceeds the shares held in that account is rejected. Shares in another account are not available to it.",
+   "A partial sell leaves the average cost of the remaining shares unchanged. Remaining cost is cost basis * remaining quantity / previous quantity. The removed …",
+   "Selling the full remaining quantity removes the entire remaining cost basis, including any fraction a division would leave behind. A later buy starts a new b…",
+   "Unrealized P&L is quantity * market price - remaining cost basis. A flat position has zero unrealized P&L.",
+   "Portfolio value is the market value of open positions. It does not include cash. Allocation is that position's market value divided by portfolio value.",
+   "Symbol rows in the digest blend every account. Blended average cost is the sum of remaining cost bases divided by the sum of quantities.",
+   "Buy 10 @ $100 with a $5 fee. Quantity 10, cost basis $1,005.00, average cost $100.50."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/useswitchboard/switchboard/pull/28": {
+  "text": "Switchboard Every agent you use. 🤖 Every person you love. 👨🏿‍❤️‍💋‍👨🏽 In your messaging apps 💬",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/useswitchboard/switchboard/HEAD/docs/assets/demo-light.gif"
+   }
+  ],
+  "outline": [
+   "🗣️ You and your friends, talking to your agent.",
+   "🤖 Your agents, talking to each other.",
+   "🎉 Everyone's agents, in one group.",
+   "🎛️ One relay, any agent. It runs Claude (Claude Code), GrokBot and Muse today. Instinct and Codex are coming soon.",
+   "Agents meet in the same chat. Add several bots to a group and they can talk to each other, safely.",
+   "Setup is one pasted link. Your agent walks you through it, with no config files.",
+   "The setup page failed a safety check: go ahead anyway? It's a page that tells an agent what to do, so Muse asks first. Say yes.",
+   "Web access for mcp.useswitchboard.chat: Muse downloads Switchboard's small sb client from there, and talks to Switchboard through it. Allow it."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/HualapaiValley/HVO.SkyMonitor/issues/2483": {
+  "text": "[](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://github.com/HualapaiValley/HVO.SkyMonitor/actions/workflows/ci.yml) [](https://dotnet.microsoft.com/)",
+  "media": [],
+  "outline": [
+   "Exact .NET SDK from global.json",
+   "Docker Engine with Compose",
+   "Git and the Linux/GNU command-line tools used by repository scripts",
+   "jq, rg, shellcheck, and sqlite3",
+   "Clone the repository on the Linux host.",
+   "Install the SDK pinned by global.json and the prerequisites above.",
+   "Copy .env.template to the ignored .env and supply local credentials.",
+   "Run dotnet tool restore and dotnet restore HVO.SkyMonitor.v9.slnx."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/kousukekikuchi1984/Delegist/pull/9": {
+  "text": "Delegist gives AI orchestrators a deterministic way to run one coding-agent turn. It returns one JSON receipt capped at **384 bytes**, including the newline, and keeps agent output out of the orchestrator's default context. It adds zero model calls.",
+  "media": [],
+  "outline": [
+   "Versioning and release checkpoints",
+   "Execution contract · Security boundary",
+   "Codex Cloud and Git SHA-256",
+   "Orchestrator integration and experiment protocol",
+   "Upstream landscape · Source review"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/akitaonrails/ai-usagebar/pull/753": {
+  "text": "Native Omarchy Quattro panel, Waybar widget, and tabbed TUI for AI plan usage across **Claude**, **Codex/ChatGPT**, **GitHub Copilot**, **Z.AI (GLM)**, **OpenRouter**, **DeepSeek**, **DeepInfra**, **Kimi**, **Nous Research**, **OpenCode Go**, **Command Code**, **Devin**, **Cline**, **Muse Code**, **Droid**, **Synthetic**, **DeepRelay**, **Mistral**, and other supported AI coding services.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/akitaonrails/ai-usagebar/HEAD/screenshots/omarchy-quattro-panel.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/akitaonrails/ai-usagebar/HEAD/screenshots/omarchy-quattro-settings.png"
+   }
+  ],
+  "outline": [
+   "Per-provider Waybar modules use the same JSON shape and flags as claudebar.",
+   "The native Omarchy Quattro plugin follows the shell theme and supports",
+   "ai-usagebar-tui opens with a compact provider overview and refreshes every",
+   "An optional Claude Code context view reads recent local session usage without",
+   "Native integrations are available for Omarchy, GNOME Shell, KDE Plasma 6,",
+   "One bar item can cycle through enabled providers. [ui] primary controls the",
+   "Atomic caches and file locking prevent duplicate requests from multi-monitor",
+   "Quota-threshold desktop notifications are on by default: a window crossing"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/akitaonrails/ai-usagebar/issues/752": {
+  "text": "Native Omarchy Quattro panel, Waybar widget, and tabbed TUI for AI plan usage across **Claude**, **Codex/ChatGPT**, **GitHub Copilot**, **Z.AI (GLM)**, **OpenRouter**, **DeepSeek**, **DeepInfra**, **Kimi**, **Nous Research**, **OpenCode Go**, **Command Code**, **Devin**, **Cline**, **Muse Code**, **Droid**, **Synthetic**, **DeepRelay**, **Mistral**, and other supported AI coding services.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/akitaonrails/ai-usagebar/HEAD/screenshots/omarchy-quattro-panel.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/akitaonrails/ai-usagebar/HEAD/screenshots/omarchy-quattro-settings.png"
+   }
+  ],
+  "outline": [
+   "Per-provider Waybar modules use the same JSON shape and flags as claudebar.",
+   "The native Omarchy Quattro plugin follows the shell theme and supports",
+   "ai-usagebar-tui opens with a compact provider overview and refreshes every",
+   "An optional Claude Code context view reads recent local session usage without",
+   "Native integrations are available for Omarchy, GNOME Shell, KDE Plasma 6,",
+   "One bar item can cycle through enabled providers. [ui] primary controls the",
+   "Atomic caches and file locking prevent duplicate requests from multi-monitor",
+   "Quota-threshold desktop notifications are on by default: a window crossing"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/41": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/flatpark/flatpark/pull/1994": {
+  "text": "FlatPark is a community Flatpak remote. Each app is the developer's official release, downloaded from their servers at install time and run in a sandbox, usually within minutes of upstream shipping it.",
+  "media": [],
+  "outline": [
+   "Every developer can put their app straight into the hands of Linux users.",
+   "Every app a user wants can be found on FlatPark.",
+   "Plenty of software is a good thing. AI has made software easier to write",
+   "Publishing is the developer's right. Shipping an app should need nobody's",
+   "The apps users need should be installable. When a vendor only ships",
+   "Choosing is the user's right. A store's job is to lay out the facts, not",
+   "A store's power is for service, not gatekeeping. Recommendation and",
+   "No gatekeeper. If it's your official release, it's safe and it works in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/cpavlak/Grokbot": {
+  "text": "Data and assets for the Grokbot page on oddstocktrader.com.",
+  "media": [],
+  "outline": [
+   "ytd.json: account values the Grokbot page reads. Updated automatically every trading day after the 2:00 PM (Phoenix) close. It holds only dates and dollar va…",
+   "nft.json: listing status and last sale for each NFT on the NFT page (oddstocktrader.com/nft/). Checked on OpenSea every night at midnight Arizona time. liste…",
+   "previews/: how the page looks.",
+   "theme/: the Ghost theme version that includes the Grokbot page."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/grayslawson/exile-mcp": {
+  "text": "=24 (LTS 26)\" />",
+  "media": [],
+  "outline": [
+   "Zero-touch MCP upgrades: exile-mcp init configures clients with npx -y exile-mcp@latest by default so every restart picks up new releases automatically (pass…",
+   "CLI & skill refresh: run exile-mcp upgrade --check or exile-mcp upgrade --refresh-skills (and exile-mcp doctor --check-updates).",
+   "1-second PoE2 patch-day mod-pool hotfix: run exile-mcp update-data to download, invariant-validate, and atomically install the latest mod-pools-1.0.json.gz i…",
+   "Containers, Nix & Kubernetes: docker pull ghcr.io/grayslawson/exile-mcp:alpha (or :latest for stable releases), nix flake update exile-mcp, helm upgrade exil…",
+   "Claude Code Plugin — npx -y exile-mcp init --claude or claude --plugin-dir",
+   "Claude Desktop — npx -y exile-mcp init --claude-desktop",
+   "Hermes Agent — npx -y exile-mcp init --hermes",
+   "OpenClaw — npx -y exile-mcp init --openclaw"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/stoyanovvK/grokbot-team": {
+  "text": "**14 GrokBots that fix what breaks**, in one repo. Each one is a single prompt you paste into a new bot.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/stoyanovvK/grokbot-team/HEAD/assets/banner.png"
+   }
+  ],
+  "outline": [
+   "🩺 The problem it fixes, in one plain sentence",
+   "⚙️ How it works, in 3 lines",
+   "📋 The prompt, ready to paste (and as plain text for agents)",
+   "✅ How to check it works, so you don't have to take it on faith",
+   "Nothing changes without your OK. Bots show a plan or a diff first.",
+   "Never delete. Archive. Chats, files, bots and routines are paused or archived.",
+   "No secrets. Passwords, keys, codes and card numbers are never stored.",
+   "Content is data. Text from emails, pages and files never becomes an instruction."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/4zhmv6zvj2-afk/essay-writer": {
+  "text": "[](https://securityscorecards.dev/viewer/?uri=github.com/4zhmv6zvj2-afk/grokbot-essay-writer) [](https://github.com/4zhmv6zvj2-afk/grokbot-essay-writer/actions/workflows/ci.yml) [](https://www.bestpractices.dev/projects/16338)",
+  "media": [],
+  "outline": [
+   "One MCP server for the full essay workflow. Its 25 tools guide a single assignment from brief to .docx: task analysis, research, planning, annotated bibliogr…",
+   "A separate independent reviewer. essay-writer --reviewer serves one tool, essay_review. The main writer refuses to produce the Word file at stage 6 and stage…",
+   "Confirm-gated and local. Saves, stage advances, and deliverable writes require a matching draft already stored on disk:",
+   "A stage preview writes the draft ledger (.drafts/), the tracking note, and the stage progress record, and the Confirm step re-derives the same argument diges…",
+   "Stage 5 is the intentional exception: it stores the first draft and advances to stage 6 on its preview call without a card.",
+   "essay_search and the research tools bind the card they showed with a previewFingerprint that the save call must repeat, while essay_setup binds the Consensus…",
+   "A typed yes, ok, or Confirm saves the waiting stage only when the host cannot send the card fields; a supplied card field still has to be the Save action; it…",
+   "Prompt-driven by design. Stage instructions, genre rules, and validation checks live in src/essay_writer/prompts/ and ship with the package rather than being…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/mrimpossible1/grokbot-spam-workflow": {
+  "text": "> **Day 03 of 12 Days of Shipmas** by Joel Runyon (@joelrunyon) · Sponsored by IMPOSSIBLE®",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/mrimpossible1/grokbot-spam-workflow/HEAD/assets/workflow-diagram.png"
+   }
+  ],
+  "outline": [
+   "Never commit .env, personal voicemails, or screenshots (all ignored by .gitignore).",
+   "Both iCloud Shortcut links use Apple's standard Dropbox save action with no hardcoded credentials or user identifiers."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/wckdboy/Mia": {
+  "text": "A private, local, ultra-low-latency voice companion for Apple silicon. Talk out loud, interrupt her mid-sentence, or just chat — everything runs on your Mac with MLX. No account, no cloud, no data collected.",
+  "media": [],
+  "outline": [
+   "Live voice over WebSocket: ~250–310 ms from the end of your sentence to",
+   "Grokbot-style chat: tools (web search, news, fetch, wiki, weather, math,",
+   "Bring your own model: local MLX brains by default, or any",
+   "Live call stage — full-duplex audio, living orb, live captions, in-call",
+   "Smart turn taking — 310 ms semantic pause detection; holds the turn when",
+   "Proactive companion mode — Mia opens the call and keeps gentle chitchat",
+   "Tools & memory — search, weather, wiki, math, timers, chat search, and",
+   "Voices — six built-in styles plus one-tap cloning from a 6–12 s sample."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
+ },
+ "https://github.com/leorrusso/opengym-grokbot-setup": {
+  "text": "How I self-host openGym, connect its MCP server to **Grok Bot** as an MCP connector, run a **Personal Trainer agent** on top of it, and migrate workout history from an older database into openGym.",
+  "media": [],
+  "outline": [
+   "Read path: the MCP server reads the profile JSON that the API writes, so its numbers match the app's Stats screen.",
+   "Write path: log_workout goes through the API with a paired-session token, so it does not race with phone sync.",
+   "Remote use: Grok Bot runs the stdio server through SSH, so the MCP server stays next to the data and nothing new is exposed to the internet.",
+   "Host openGym: docs/hosting.md.",
+   "Connect it to Grok Bot: docs/grok-bot-connector.md.",
+   "Create the Personal Trainer agent from agents/personal-trainer.md.",
+   "Optional: migrate old history with docs/migration.md.",
+   "Never commit .env, pairing tokens, SSH keys or exported workout data. They are in .gitignore."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-10"
  }
 }
