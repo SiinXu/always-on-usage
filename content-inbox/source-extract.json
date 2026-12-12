@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-11"
+  "fetched_at": "2026-12-12"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-11"
+  "fetched_at": "2026-12-12"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-11"
+  "fetched_at": "2026-12-12"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-11"
+  "fetched_at": "2026-12-12"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -16834,5 +16834,400 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-11"
+ },
+ "https://github.com/gkietle/grokbot-bridge/issues/14": {
+  "text": "A Paseo plugin for Grok routines. Every agent on a Paseo daemon can message one external bot, such as a Grok routine that supervises your agents, through a single webhook. The bot answers into the agent through its own Paseo MCP connection.",
+  "media": [],
+  "outline": [
+   "An agent gets one tool, grokbot_send, once the bridge can send: it is enabled, an https webhook URL is saved, and a key is saved for that URL. Background hel…",
+   "The plugin adds who sent the message (agent id, title, role label, workspace id) and an opaque message id, and POSTs it as JSON to the bot's webhook.",
+   "When the agent asks for an answer, the bot answers with Paseo's send_agent_prompt. The first line of the answer is grokbot-bridge re .",
+   "No agent needs its own link, key or setup: one webhook serves the whole daemon.",
+   "Requirements",
+   "Set up both sides"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/elsa-workflows/elsa-foundation/issues/6852": {
+  "text": "`elsa-foundation` is the transitional Elsa 4 foundation workspace.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/elsa-workflows/elsa-foundation/HEAD/docs/assets/elsa-foundation-header.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/elsa-workflows/elsa-foundation/HEAD/website/docs/assets/elsa4/elsa4-04-designer_studio-7cb2f2c2_act-4.0.5-preview.png"
+   }
+  ],
+  "outline": [
+   "essentials/: built-in backend libraries, tests and build analyzers.",
+   "server/apps/: deployable backend hosts.",
+   "studio/: the Studio shell, shared UI, tests and frontend tooling.",
+   "extensions//: optional backend implementations, tests and Studio components where present.",
+   "Try Elsa 4: run Workbench and Studio from published Docker images.",
+   "Contribute to the server: follow the Elsa Foundation contribution guide.",
+   "Contribute to Studio: follow the Elsa Foundation Studio contribution guide.",
+   "The process entry point is server/apps/Elsa.Workbench.Host/Program.cs; which features it composes is decided by server/apps/Elsa.Workbench.Host/shells.json."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/elsa-workflows/elsa-foundation/issues/6883": {
+  "text": "`elsa-foundation` is the transitional Elsa 4 foundation workspace.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/elsa-workflows/elsa-foundation/HEAD/docs/assets/elsa-foundation-header.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/elsa-workflows/elsa-foundation/HEAD/website/docs/assets/elsa4/elsa4-04-designer_studio-7cb2f2c2_act-4.0.5-preview.png"
+   }
+  ],
+  "outline": [
+   "essentials/: built-in backend libraries, tests and build analyzers.",
+   "server/apps/: deployable backend hosts.",
+   "studio/: the Studio shell, shared UI, tests and frontend tooling.",
+   "extensions//: optional backend implementations, tests and Studio components where present.",
+   "Try Elsa 4: run Workbench and Studio from published Docker images.",
+   "Contribute to the server: follow the Elsa Foundation contribution guide.",
+   "Contribute to Studio: follow the Elsa Foundation Studio contribution guide.",
+   "The process entry point is server/apps/Elsa.Workbench.Host/Program.cs; which features it composes is decided by server/apps/Elsa.Workbench.Host/shells.json."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/Awannaphasch2016/org-brain/issues/515": {
+  "text": "Thirteen Eve agents: one per karant.ai step, plus a build reviewer and change control. Each opens a GitHub pull request. The model tools never merge. A merge happens only in the Slack gate, and only when a recorded human approval matches that pull request and commit.",
+  "media": [],
+  "outline": [
+   "Events and interactivity: https://wewebplus-software-factory.vercel.app/eve/specification/v1/slack",
+   "Health: https://wewebplus-software-factory.vercel.app/eve/specification/v1/health"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/Awannaphasch2016/org-brain/issues/510": {
+  "text": "Thirteen Eve agents: one per karant.ai step, plus a build reviewer and change control. Each opens a GitHub pull request. The model tools never merge. A merge happens only in the Slack gate, and only when a recorded human approval matches that pull request and commit.",
+  "media": [],
+  "outline": [
+   "Events and interactivity: https://wewebplus-software-factory.vercel.app/eve/specification/v1/slack",
+   "Health: https://wewebplus-software-factory.vercel.app/eve/specification/v1/health"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/struktured-labs/quintra/issues/921": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/frecagroup/Iklan-Freca/pull/9": {
+  "text": "Dashboard performa iklan Freca Group — **Next.js (App Router) + TypeScript + Tailwind v4 + Supabase**. Tampilan disamakan dengan web Absensi Freca (warna, font Inter, sidebar navy, kartu, tab bawah di HP). Bisa dipasang sebagai aplikasi (PWA, \"Add to Home Screen\") dengan nama **Freca Ads** dan ikon F merah.",
+  "media": [],
+  "outline": [
+   "Badge merah untuk produk dengan NPM  Kalau tabel sudah dibuat oleh VPS, file ini tetap aman: create table if not exists tidak mengubah tabel yang ada, lalu R…",
+   "Sign In / Providers → Email: aktif. Matikan Allow new users to sign up (supaya tidak ada yang bisa daftar sendiri).",
+   "Users → Add user → Create new user: isi email + password untuk tiap orang yang boleh melihat dashboard (centang *Auto Confirm User*).",
+   "URL Configuration → Site URL: isi URL Vercel (mis. https://iklan-freca.vercel.app).",
+   "Vercel → Add New… → Project → Import repo GitHub frecagroup/iklan-freca.",
+   "Framework: Next.js (terdeteksi otomatis). Build command & output biarkan default.",
+   "Environment Variables (Production + Preview):",
+   "Deploy. Setelah env diubah, lakukan Redeploy (env NEXT_PUBLIC_* dibaca saat build)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/struktured-labs/quintra/pull/939": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/42": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/NathanKrupa/OverSteward/pull/874": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/struktured-labs/quintra/pull/915": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/JiaCanZB/ai-media-ops": {
+  "text": "> 当前版本：`v0.0.6` ｜ 变更记录见 CHANGELOG.md ｜ 配套框架文档：",
+  "media": [],
+  "outline": [
+   "控制面中枢（app/hub/）：借鉴 DeepSeek Super-Agent 架构（Router-Worker、快慢路径分流、线程上下文直通、计算与状态分离、Watchdog 自动恢复），负责调度、状态机、任务队列、健康检查、自愈、熔断、预算护栏与风险闸门。",
+   "中枢三套 AI 工具（app/tools/）：GrokBot、Muse 与 DeepSeek 作为三套平级的全栈 AI 工具挂载在中枢核心位置上——不是分工，各自均支持全流程各环节，支持单选切换、互备降级与三工具对照赛马。",
+   "统一请求和结果。 调用方只传最小业务状态、问题类型和限定选项；适配器统一返回 value、可选 confidence、status（ok / uncertain / unavailable）、实际后端与模型版本。概率与置信度不可直接跨模型比较：用同一批人工标注样本分别校准，保留各自缺失的字段，不伪造分数。",
+   "同一任务只需一个主后端。 按环境选择 Laya 或 Jev。超时、服务不可用或响应无效时，只在数据允许且备用可用的前提下切一次；两边都不可用、低置信、拒答或规则冲突时交 Super-Agent 裁决。",
+   "先接一个小场景。 例如把「脚本摘录、分发平台、已有质检信号」交给判断层，在「继续质检、缺证据退回、上报最高层」里选一个。由代码校验返回值并执行路由；保留硬规则与发布权限限制。发往托管服务的字段先脱敏，不传密钥、订单联系信息或未获授权的素材。",
+   "上线前只记录建议。 对同一组标注样本比较误放率、人工复核率、延迟与成本；记录实际后端、版本、耗时与是否切换，不把原始敏感输入写进常规日志。",
+   "write 成功后状态回到 in_review，同时清空 qc_report_json、qc_by、qc_at 和 gate_decision。工具返回空白或非文本正文时保留原稿和原记录。",
+   "qc 要求模型返回布尔值 passed 和字符串数组 issues。只有 true、空问题列表且硬规则通过才算质检合格。字符串 \"false\"、字段缺失或结论与问题列表冲突均会被拦截。非阻断建议写入 suggestions。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/pjcoding/weixin-grokbot-bridge": {
+  "text": "[](https://x.com/JunPan712009)",
+  "media": [],
+  "outline": [
+   "零服务器：不需要 VPS、不需要电脑 24 小时开机、不需要本地常驻程序，也不需要模型 API Key。",
+   "桥接服务可运行在 Cloudflare Workers 免费版：只用 2 个 SQLite Durable Objects，不依赖 D1 / KV / R2 / Queue / Cron。",
+   "双向文字、图片、文件：微信 ↔ Grok Bot 都能收发文字、图片和文件。",
+   "消息驱动自动唤醒：微信收到你本人的消息后，Worker 通过签名 Webhook 通知 Grok Bot，无需定时轮询 Grok Bot。",
+   "主动推送：wechat_push 可把定时任务结果、提醒等主动发到你的微信（受微信协议窗口限制，见下文）。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/qianhaoq/dota2.ai/pull/734": {
+  "text": "[](https://github.com/qianhaoq/dota2.ai/actions/workflows/ci.yml) [](https://www.dota2.com/patches/7.42) [](https://www.npmjs.com/package/@qianhaoq/dsh-dota2ai) [](LICENSE)",
+  "media": [],
+  "outline": [
+   "Focused Homepage, Community Discussions & Live Usage Monitor: Lightweight landing page (/) with an interactive 0-network 2D tactical demo and 1-click MCP / C…",
+   "Hero Verdict, Progressive-Disclosure Playbook & Scannable War Room: Adaptive-scale match verdict with clickable clock jumps, 3D hero cutout, K/D/A, LH/DN, Ne…",
+   "Unified Turning Point, 3-Tab Tactical Workbench & Trace v6 Evidence: Minute-by-minute Gold Lead Curve + interactive Fight Strip + 5v5 Blueprint / 10 Players …",
+   "Zero-PII Cross-Match Player Coach, Agentic SSE Party Recap & Battle-Poster PNG: Diagnose your last 30 Standard PvP matches (Ranked & Normal All Pick; Turbo /…",
+   "What KDA hides: 16/16 teamfights attended, a +3,565 gold lead at 25:00, a clutch BKB-piercing Primal Roar on Phantom Assassin at 27:27 (3.4 s stun → kill at …",
+   "What the replay tools proved (immunity_windows on the 30:26–30:48 turning fight):",
+   "At 30:34, PA popped a 7-second Black King Bar 914 units away and dealt 8,524 hero damage while Dire's only BKB-piercing stun had 66 s left on cooldown (spent…",
+   "At 36:05 (death:beastmaster:9), Beastmaster died from 2,915 HP with Primal Roar ready and unused (3 deaths total with Roar available; only 4 of 10 Roars hit …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/brycejmurrin/f1-game/pull/11220": {
+  "text": "**Play live on GitHub Pages &rarr;**",
+  "media": [],
+  "outline": [
+   "Electric boost — hold BOOST to deploy battery energy; deployment tapers",
+   "Active Aero — in MANUAL, press Z (or AERO on screen) inside an",
+   "Overtake Mode — stay within one second of the car ahead at the circuit's",
+   "Pit stops & tyre wear — RACE SETTINGS › TYRE WEAR defaults to",
+   "Race control — yellow flags, virtual safety car, safety car and red flag",
+   "Manual gearbox (optional, SETTINGS › DRIVING AIDS › GEARS: MANUAL) — an",
+   "Five red lights, lights out. Real points (25-18-15-12-10-8-6-4-2-1).",
+   "Season — race the calendar in order with saved championship progress;"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/suraciii/neha/pull/821": {
+  "text": "Neha is a self-hosted workspace for working with Bots. You give a Bot work in a Chat or a Group the way you would give it to a teammate; it works on its own Computer and returns with a result. A Computer is either Hosted by the Deployment or Local to a machine you control. Bots remember how you work, keep running while you are away, and ask before the actions you fence.",
+  "media": [],
+  "outline": [
+   "Stable versions use YYYY.M.N, such as 2026.12.0.",
+   "Beta versions use YYYY.M.N-beta.K, such as 2026.12.0-beta.1.",
+   "Linux: neha-v-linux-x86_64.tar.gz and its .sha256 file, containing the neha binary and the built browser client.",
+   "Containers: ghcr.io/suraciii/neha-space, neha-supervisor, neha-worker, and neha-supervisor-k8s. A Stable release tags : and moves :latest when it is the newe…",
+   "Android: the signed Neha--release.apk and its android-latest.json update manifest.",
+   "Windows, Experimental: Neha-Setup-.exe, its .blockmap, and latest.yml.",
+   "The preview is a Beta. Some updates may require a data reset, and no downgrade is supported.",
+   "A Worker-backed Hosted Computer is container-isolated, not a VM, and Bots on one Computer share its Workspace."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/qianhaoq/dota2.ai/pull/725": {
+  "text": "[](https://github.com/qianhaoq/dota2.ai/actions/workflows/ci.yml) [](https://www.dota2.com/patches/7.42) [](https://www.npmjs.com/package/@qianhaoq/dsh-dota2ai) [](LICENSE)",
+  "media": [],
+  "outline": [
+   "Focused Homepage, Community Discussions & Live Usage Monitor: Lightweight landing page (/) with an interactive 0-network 2D tactical demo and 1-click MCP / C…",
+   "Hero Verdict, Progressive-Disclosure Playbook & Scannable War Room: Adaptive-scale match verdict with clickable clock jumps, 3D hero cutout, K/D/A, LH/DN, Ne…",
+   "Unified Turning Point, 3-Tab Tactical Workbench & Trace v6 Evidence: Minute-by-minute Gold Lead Curve + interactive Fight Strip + 5v5 Blueprint / 10 Players …",
+   "Zero-PII Cross-Match Player Coach, Agentic SSE Party Recap & Battle-Poster PNG: Diagnose your last 30 Standard PvP matches (Ranked & Normal All Pick; Turbo /…",
+   "What KDA hides: 16/16 teamfights attended, a +3,565 gold lead at 25:00, a clutch BKB-piercing Primal Roar on Phantom Assassin at 27:27 (3.4 s stun → kill at …",
+   "What the replay tools proved (immunity_windows on the 30:26–30:48 turning fight):",
+   "At 30:34, PA popped a 7-second Black King Bar 914 units away and dealt 8,524 hero damage while Dire's only BKB-piercing stun had 66 s left on cooldown (spent…",
+   "At 36:05 (death:beastmaster:9), Beastmaster died from 2,915 HP with Primal Roar ready and unused (3 deaths total with Roar available; only 4 of 10 Roars hit …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/luongnv89/freetokens/pull/904": {
+  "text": "[](docs/seo-runbook.md) [](docs/seo-baseline-2026-08-29.md)",
+  "media": [],
+  "outline": [
+   "Indie devs / hobbyist developers building side projects on free tiers who hunt for free AI API credits weekly.",
+   "AI content creators cycling through image/video/voice free trials.",
+   "DevRel/growth teams at smaller AI providers (future audience) who need developer acquisition channels.",
+   "Every offer lives as one YAML file: offers/.yaml",
+   "The build pipeline validates offer files, bundles the React app, and",
+   "Hosting is GitHub Pages; CI/CD runs validate → build → deploy on push to main",
+   "Create a new file in offers/ named after the offer slug, e.g. offers/my-provider-free-credits.yaml",
+   "Fill in the required fields (schema documented in docs/schema.md):"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/TensorBlock/awesome-mcp-servers/pull/9284": {
+  "text": "TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.",
+  "media": [],
+  "outline": [
+   "Add your server in the best docs/*.md category, or use the Add MCP server issue form.",
+   "Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.",
+   "After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.",
+   "For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add…",
+   "Claim your profile or send metadata fixes through the claim profile and metadata improvement forms. Valid profile claims and structured metadata updates gene…",
+   "Share your public MCP profile from https://www.tensorblock.co/mcp so users can inspect metadata, install configs, source links, and badges without reading th…",
+   "Add your server to the best category under Browse by Category, or use the Add MCP server issue form.",
+   "Improve your existing entry with install command, transport, auth requirements, supported clients, docs URL, license, endpoint, and tool details. Use the met…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/ricardocunha/botcarta": {
+  "text": "Interactive diagrams that explain how AI bots work. Click a node to read what it does and to open the source that proves it.",
+  "media": [],
+  "outline": [
+   "OpenBot, traced from its source code at one pinned commit.",
+   "Grok Bot, drawn from xAI's public pages.",
+   "Archify, the diagram renderer, at the commit pinned in package.json.",
+   "The files that the diagrams cite from each bot's repository, at the commit each diagram pins.",
+   "Each diagram is one JSON file in diagrams//, in Archify's diagram format. The file name ends with the diagram type, as in runtime.architecture.json.",
+   "Every node cites its evidence. A node cites lines in a repository at a pinned commit, or it names a public page. The build stops when a node cites nothing. A…",
+   "Archify lays out each page and draws the edges. The script in viewer/ then redraws every node as an icon.",
+   "Every page carries the Inter font for its node labels, so a diagram has the same layout on every computer."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/xfreeze2/agent-inbox": {
+  "text": "A live priority inbox for agent updates and a voice-to-task shortcut. React, Vite, TypeScript, Convex, ElevenLabs Scribe and Grok Bot.",
+  "media": [],
+  "outline": [
+   "Open Inbox. Review Now, Today, This week and FYI. Mark a sample card Done.",
+   "Open Notepad. Hold the iPhone Action Button and say “Plan a trip to Vietnam for five people.” Tap to stop. No agent name is needed.",
+   "Check the new note and the acknowledgement in Agent Bot Manager’s chat. Sent means accepted, not completed. The current routine acknowledges only. Other bots…",
+   "INGEST_SECRET: private random shared secret for both POST routes.",
+   "ELEVENLABS_API_KEY: requires Speech to Text permission.",
+   "TEST_BOT_WEBHOOK_URL and TEST_BOT_SENDER_KEY: existing configuration for Agent Bot Manager. All new voice requests forward { taskId, title, brief } to the ro…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/thedrpoyser/thai-local-service-fixer": {
+  "text": "A web app for travelers, digital nomads, and expats in Chiang Mai who need help with everyday errands: 90-day check-ins, English-speaking clinics, scooter rentals, AC repair, bills, and Thai addresses.",
+  "media": [],
+  "outline": [
+   "Describe the errand. The first preset is the 3-minute demo: a 3-day scooter to ride Pai, Doi Inthanon, or the Samoeng Loop. The other presets cover a 90-day …",
+   "Vetted matches and current rules. /api/search-providers calls Exa when EXA_API_KEY is set. Otherwise it serves a curated Chiang Mai shortlist and labels the …",
+   "Polite Thai voice note. /api/voice-note calls ElevenLabs (eleven_multilingual_v2) when ELEVENLABS_API_KEY is set and returns a playable MP3. Without a key, P…",
+   "Presets, providers, hours, and rule briefings live in lib/catalog.ts. Thai scripts live in lib/messages.ts.",
+   "Keep Demo Mode working with zero keys. Do not make a key required for npm run dev or npm run build.",
+   "Curated places are public desks (immigration, HomePro, Scooter Hub, Fleet CNX, CM Mediclinic, Chiang Mai Ram, Bangkok Hospital Chiang Mai). The rules panel i…",
+   "The 90-day copy tells people the Airport Road office, not the old Promenada desk.",
+   "Run npm run build before you push."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/lilygoose89/nomad-countries-index": {
+  "text": "**Live:** https://lilygoose89.github.io/nomad-countries-index/",
+  "media": [],
+  "outline": [
+   "Choose Your View: All, Visa, Banking, Business, Tax, Lifestyle and Context, Changeable Only, Fixed Only.",
+   "Set Your Priorities: weight sliders seeded with the published defaults; the URL hash carries your weights (Shared View banner when loaded). Rows with under 7…",
+   "Top Changes, Ranked on every country page: priority = gap to best peer × published weight × peers ahead, each as an action plan (Specific, Measurable, Eviden…",
+   "Community Weights on Convex (convex/): votes table, submitVote mutation (validates 0–100 weights for known factors), aggregate query (mean weights and vote c…",
+   "More data via Exa (pipeline/exa_context*.py): internet speed (Speedtest Global Index), Global Peace Index, health care and cost of living (Numbeo), PM2.5 (IQ…",
+   "Ranking of 12 countries, re-weighted by goal: Capture Tax Revenue, Boost Tourism Through Longer Stays, or Attract Builders and Founders.",
+   "Country pages: strengths, where it can do more, what it can't change quickly (fixed and slow factors), and a card per lever with status, source, options and …",
+   "Levers page: each lever, which goals it serves, and who uses it."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
+ },
+ "https://github.com/Possum007/critter-calendar-scripts": {
+  "text": "Four small Python scripts used by the Critter Calendar Grok Bot template:",
+  "media": [],
+  "outline": [
+   "care_dates.py works out due dates, expiry dates and reminder timing.",
+   "watch.py checks FDA animal and veterinary recalls and EDCC horse-disease alerts.",
+   "sitter_sheet.py builds a printable pet-sitter sheet from confirmed records.",
+   "costs.py keeps the pet roster and costs in whole cents and writes guarded CSV exports."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-12"
  }
 }
