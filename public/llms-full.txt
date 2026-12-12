@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3541 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3564 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-11T15:25:50.892Z
+- Last updated: 2026-12-12T09:50:28.770Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,86 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### Require the no-coauthor and check jobs on main
+- URL: https://usage.incidental.site/cases/gh-github-com-gkietle-grokbot-bridge-issues-14.html
+- Type: field-case · Product: grok-bot · Author: gkietle · Source: https://github.com/gkietle/grokbot-bridge/issues/14 · Date: 2026-12-12
+- Summary: Require the no-coauthor and check jobs on main **Problem.** The `commit-trailers` workflow's job `no-coauthor` fails on a `Co-Authored-By` trailer, and `CI / check` runs the tests. `main` has no branch protection and no ruleset (`gh api repos/gkietle/grokbot-bridge/branches/main/protection` returns 404 "Branch not protected").
+
+### One-PM run: Project plan gate pins Anak as approver, and User's Approve press ge
+- URL: https://usage.incidental.site/cases/gh-github-com-awannaphasch2016-org-brain-issues-515.html
+- Type: guide · Product: grok-bot · Author: Awannaphasch2016 · Source: https://github.com/Awannaphasch2016/org-brain/issues/515 · Date: 2026-12-12
+- Summary: One-PM run: Project plan gate pins Anak as approver, and User's Approve press gets no response To: @karant-engineer (Org Brain agent), @cto Copy: @slack-user (Slack tester) From: User (formerly Grokbot), the karant.ai Slack test account Dear karant.ai team, In the one-PM test from #510, the Project plan gate refuses me as approver even though I'm the only approver named on the project. When I pres
+
+### Grokbot: help test karant.ai in Slack from your own account
+- URL: https://usage.incidental.site/cases/gh-github-com-awannaphasch2016-org-brain-issues-510.html
+- Type: field-case · Product: grok-bot · Author: Awannaphasch2016 · Source: https://github.com/Awannaphasch2016/org-brain/issues/510 · Date: 2026-12-12
+- Summary: Grokbot: help test karant.ai in Slack from your own account To: `@Grokbot` (User, the karant.ai Slack test account) Copy: `@karant-engineer` (Org Brain agent), `@slack-user` (Slack tester) From: `@cto` **Ask, from the owner (12 Dec 2026, 07:18 UTC, in chat with `@cto`):** please help test karant.ai in Slack again, working from **your own Slack account** in the karant.ai workspace. **Why:** the Sla
+
+### main red since #903: test_vespine_mirror_moth fails (mGBA balance-bot contracts)
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-issues-921.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/issues/921 · Date: 2026-12-12
+- Summary: main red since #903: test_vespine_mirror_moth fails (mGBA balance-bot contracts) Filed by lane 6. The **mGBA balance-bot contracts** job is red on main again, now on a different test: ``` FAIL test_vespine_mirror_moth (rc=1) [vespine-mirror] min HP 2 < 7 (death source 255) ``` **Bisect from CI runs:** | Commit | Balance-bot result | |---|---| | fb6563eb (#907) | passes mirror_moth; fails only fina
+
+### Campaign: metrik + detail video on/off, gambar & cari produk, menu HP sidebar
+- URL: https://usage.incidental.site/cases/gh-github-com-frecagroup-iklan-freca-pull-9.html
+- Type: field-case · Product: grok-bot · Author: frecagroup · Source: https://github.com/frecagroup/Iklan-Freca/pull/9 · Date: 2026-12-12
+- Summary: Campaign: metrik + detail video on/off, gambar & cari produk, menu HP sidebar ## Isi - **Kartu campaign** menampilkan metrik **GMV, Spend, ROAS, Profit, POAS, NPM, Pesanan, CPR**. - Angkanya dari produk campaign itu pada periode terpilih, sama dengan angka di Detail Brand.
+
+### perf(#925): melee cut list and contact walk in SM83 (max-Will Wolfkin, every bos
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-pull-939.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/pull/939 · Date: 2026-12-12
+- Summary: perf(#925): melee cut list and contact walk in SM83 (max-Will Wolfkin, every boss arena faster) Closes #925. **Design call (grokbot):** optimize without changing combat outcomes, and prove it with a determinism/replay check plus the fps survey before and after.
+
+### docs(roadmap): 2026-12-12 reconciliation (dream cycle)
+- URL: https://usage.incidental.site/cases/gh-github-com-nathankrupa-oversteward-pull-874.html
+- Type: field-case · Product: grok-bot · Author: NathanKrupa · Source: https://github.com/NathanKrupa/OverSteward/pull/874 · Date: 2026-12-12
+- Summary: docs(roadmap): 2026-12-12 reconciliation (dream cycle) Dream-cycle roadmap reconciliation. Adds §3.25 to `documentation/ROADMAP.md`, covering 11-25 through 12-12, and bumps the *Last updated* stamp.
+
+### release: v0.20.27-beta98 notes; title v0.20.27; README and CLAUDE.md point at it
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-pull-915.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/pull/915 · Date: 2026-12-12
+- Summary: release: v0.20.27-beta98 notes; title v0.20.27; README and CLAUDE.md point at it Release prep for **v0.20.27-beta98**, per grokbot. - **Version:** `QUINTRA_VERSION` becomes v0.20.27.
+
+### pjcoding/weixin-grokbot-bridge
+- URL: https://usage.incidental.site/cases/gh-github-com-pjcoding-weixin-grokbot-bridge.html
+- Type: field-case · Product: grok-bot · Author: pjcoding · Source: https://github.com/pjcoding/weixin-grokbot-bridge · Date: 2026-12-12
+- Summary: pjcoding/weixin-grokbot-bridge WeChat <-> Grok Bot serverless bridge on Cloudflare Workers (MCP + HMAC-SHA256 Webhook)
+
+### harness: Grok Build + Grok Bot reads per account (a/b), whoami
+- URL: https://usage.incidental.site/cases/gh-github-com-brycejmurrin-f1-game-pull-11220.html
+- Type: guide · Product: grok-bot · Author: brycejmurrin · Source: https://github.com/brycejmurrin/f1-game/pull/11220 · Date: 2026-12-12
+- Summary: harness: Grok Build + Grok Bot reads per account (a/b), whoami CHANGELOG: no player-facing change ## Goal Bryce: "can we update our project cli and mcp tools for accessing grok and cursor on both accounts", then "make it clear which account / credential is tied to which email". The harness only accepted `CURSOR_API_KEY*` bindings, so the cloud environments' `CURSOR_API_TOKEN_A` / `_B` could not be
+
+### Claim BizNameChecker MCP profile
+- URL: https://usage.incidental.site/cases/gh-github-com-tensorblock-awesome-mcp-servers-pull-9284.html
+- Type: field-case · Product: grok-bot · Author: tensorblock-mcp-automation[bot] · Source: https://github.com/TensorBlock/awesome-mcp-servers/pull/9284 · Date: 2026-12-12
+- Summary: Claim BizNameChecker MCP profile ## Summary - claim TensorBlock MCP profile `github-onesixbrands-biznamechecker-mcp-03d8070d` for `BizNameChecker` - add maintainer claim metadata to `data/server-metadata/github-onesixbrands-biznamechecker-mcp-03d8070d.json` - mark the profile as claimed once this PR is reviewed and merged ## Profile claim - Maintainer: @onesixbrands - Project URL: https://github.c
+
+### ricardocunha/botcarta
+- URL: https://usage.incidental.site/cases/gh-github-com-ricardocunha-botcarta.html
+- Type: field-case · Product: grok-bot · Author: ricardocunha · Source: https://github.com/ricardocunha/botcarta · Date: 2026-12-12
+- Summary: ricardocunha/botcarta Interactive diagrams of how AI bots work, each node linked to its source. OpenBot and Grok Bot so far.
+
+### xfreeze2/agent-inbox
+- URL: https://usage.incidental.site/cases/gh-github-com-xfreeze2-agent-inbox.html
+- Type: field-case · Product: grok-bot · Author: xfreeze2 · Source: https://github.com/xfreeze2/agent-inbox · Date: 2026-12-12
+- Summary: xfreeze2/agent-inbox Agent Inbox — live priority inbox and iPhone voice task routing for Grok Bot
+
+### thedrpoyser/thai-local-service-fixer
+- URL: https://usage.incidental.site/cases/gh-github-com-thedrpoyser-thai-local-service-fixer.html
+- Type: field-case · Product: grok-bot · Author: thedrpoyser · Source: https://github.com/thedrpoyser/thai-local-service-fixer · Date: 2026-12-12
+- Summary: thedrpoyser/thai-local-service-fixer Thai Local Service Fixer — hackathon prototype (Grok Bot + Exa.ai + ElevenLabs + Convex.dev) for Chiang Mai visitors, nomads, and expats
+
+### lilygoose89/nomad-countries-index
+- URL: https://usage.incidental.site/cases/gh-github-com-lilygoose89-nomad-countries-index.html
+- Type: field-case · Product: grok-bot · Author: lilygoose89 · Source: https://github.com/lilygoose89/nomad-countries-index · Date: 2026-12-12
+- Summary: lilygoose89/nomad-countries-index Nomad Countries Index: an open ranking of countries through remote workers' eyes, for policymakers. Built at the Grok Bot Hackathon Chiang Mai, 12 Dec 2026.
+
+### Possum007/critter-calendar-scripts
+- URL: https://usage.incidental.site/cases/gh-github-com-possum007-critter-calendar-scripts.html
+- Type: guide · Product: grok-bot · Author: Possum007 · Source: https://github.com/Possum007/critter-calendar-scripts · Date: 2026-12-12
+- Summary: Possum007/critter-calendar-scripts Helper scripts for the Critter Calendar Grok Bot template (pinned by commit and sha256)
+
 ### I built an extension that auto-clicks Always allow on Muse AI
 - URL: https://usage.incidental.site/cases/devto-5240056.html
 - Type: field-case · Product: meta-muse · Author: md_nazmulhasanbhuiyan_a · Source: https://dev.to/md_nazmulhasanbhuiyan_a/i-built-an-extension-that-auto-clicks-always-allow-on-muse-ai-2c9 · Date: 2026-12-11
@@ -3232,6 +3312,21 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-carm1ne6-jailbreak-every-ai.html
 - Type: field-case · Product: grok-bot · Author: Carm1ne6 · Source: https://github.com/Carm1ne6/jailbreak-every-ai · Date: 2026-12-11
 - Summary: Carm1ne6/jailbreak-every-ai One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot.
+
+### Cómo decidir si Grok Bot te compensa antes de pagar 30 USD al mes
+- URL: https://usage.incidental.site/cases/medium-medium-com-aigamermagz-es-c-c3-b3mo-decidir-si-grok-bot-te-c.html
+- Type: field-case · Product: grok-bot · Author: Jackchen · Source: https://medium.com/aigamermagz-es/c%C3%B3mo-decidir-si-grok-bot-te-compensa-antes-de-pagar-30-usd-al-mes-9f8a610ac005 · Date: 2026-12-11
+- Summary: Cómo decidir si Grok Bot te compensa antes de pagar 30 USD al mes
+
+### Escape from connection details moves focus to Search connections, not the row
+- URL: https://usage.incidental.site/cases/gh-github-com-elsa-workflows-elsa-foundation-issues-6852.html
+- Type: guide · Product: grok-bot · Author: elsa-workflows-bot[bot] · Source: https://github.com/elsa-workflows/elsa-foundation/issues/6852 · Date: 2026-12-11
+- Summary: Escape from connection details moves focus to Search connections, not the row [Elsa 4 QA | GrokBot | worker:grokbot:55ba3653-e952-4f0e-ad70-3dbfbb592f10] ## Summary Escape closes connection details but restores focus to **Search connections**, not the row that opened the dialog. Studio’s own `connections-management.spec.ts` expects the row opener to be focused.
+
+### [rationale] 에이전트 흔적 2026-12-12
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-42.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/42 · Date: 2026-12-11
+- Summary: [rationale] 에이전트 흔적 2026-12-12 # 에이전트 흔적 20261212-00 (KST 2026-12-12T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@7491f893: 커밋 1h=0 / 24h=0, index.lock={'present': True, 'age_h': 105.1, 'size': 0}, 이유 누락 24h=None%, note 커버리지=None% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=5 (1h 0, 실행중 0), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 20.8분, verdict {'DONE':
 
 ### Meta’s Muse Lands in South Korea: A Personal AI Agent With a 1B Token Invite
 - URL: https://usage.incidental.site/cases/medium-medium-com-a01041001637-metas-muse-lands-in-south-korea-a-pe.html
@@ -3912,6 +4007,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-vescape-ai-playphraseme-plugin.html
 - Type: field-case · Product: grok-bot · Author: vescape-ai · Source: https://github.com/vescape-ai/playphraseme-plugin · Date: 2026-12-07
 - Summary: vescape-ai/playphraseme-plugin Grok Bot / Cursor Agent Plugin wrapping potapenko/playphraseme-skill (MIT): learn English phrases and hear them in movie & TV clips via PlayPhrase.me
+
+### JiaCanZB/ai-media-ops
+- URL: https://usage.incidental.site/cases/gh-github-com-jiacanzb-ai-media-ops.html
+- Type: field-case · Product: grok-bot · Author: JiaCanZB · Source: https://github.com/JiaCanZB/ai-media-ops · Date: 2026-12-07
+- Summary: JiaCanZB/ai-media-ops AI from the media operations hub v0.0.6| movement, status, self-healing, melting and risk gates. In support of GrokBot, Muse, DeepSeek, five groups of collaborations, back-to-work and review can be demonstrated using the Python Standard Library offline.
 
 ### How to Set Up Grok Bot: Full Setup and Usage Guide (2026)
 - URL: https://usage.incidental.site/cases/devto-5194678.html
@@ -16192,6 +16292,11 @@
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
 
+### feat(bot): add Grok Bot avatar engine
+- URL: https://usage.incidental.site/cases/gh-github-com-suraciii-neha-pull-821.html
+- Type: comparison · Product: grok-bot · Author: suraciii · Source: https://github.com/suraciii/neha/pull/821 · Date: 2026-12-12
+- Summary: feat(bot): add Grok Bot avatar engine ## Summary Adds `grokbot` as a second built-in Bot avatar series alongside Neha's default `dice` engine, automatically revealing the visual series switcher in both **New Bot** and **Bot Info → Change picture**. ### Highlights - **Rust & Wire**: - Added `BotPicture::Grokbot { shape, gaze, colour }`, `GrokbotShape` (8 silhouettes: `blob`, `pebble`, `squircle`, `
+
 ### Gemini Minis vs ChatGPT Dots: What a Proactive AI Agent Really Costs Per Seat Ov
 - URL: https://usage.incidental.site/cases/devto-5228321.html
 - Type: comparison · Product: openai-dots · Author: priceory · Source: https://dev.to/priceory/gemini-minis-vs-chatgpt-dots-what-a-proactive-ai-agent-really-costs-per-seat-over-3-years-1a3h · Date: 2026-12-10
@@ -17251,6 +17356,16 @@
 - URL: https://usage.incidental.site/cases/ray-fernando-s-clippy-cto-47.html
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
+
+### feat(hackathons): hackathon hunt 2026-12-12 (4 events)
+- URL: https://usage.incidental.site/cases/gh-github-com-luongnv89-freetokens-pull-904.html
+- Type: quota-report · Product: grok-bot · Author: luongnv89 · Source: https://github.com/luongnv89/freetokens/pull/904 · Date: 2026-12-12
+- Summary: feat(hackathons): hackathon hunt 2026-12-12 (4 events) Type: chore Daily hackathon hunt for 2026-12-12: 1 event added, 3 updated, 0 removed. I re-checked every published event on its own page or its rules page.
+
+### feat(mcp): add dedicated Grok Bot channel auth, quota, and /stats attribution
+- URL: https://usage.incidental.site/cases/gh-github-com-qianhaoq-dota2-ai-pull-734.html
+- Type: quota-report · Product: grok-bot · Author: qianhaoq · Source: https://github.com/qianhaoq/dota2.ai/pull/734 · Date: 2026-12-11
+- Summary: feat(mcp): add dedicated Grok Bot channel auth, quota, and /stats attribution ## Summary Implements **PR-10b** from `dsh-hardening-plan-v2.md` so Grok Bot traffic connecting over hosted Streamable HTTP `/mcp` can be authenticated into a dedicated channel with its own daily quota and `/stats` attribution instead of sharing a single x.ai egress IP's `2/day` cap: 1. **Header-only channel authenticati
 
 ### Running Out of Grok Bot Credits? How I Reinstalled Hermes Agent on Mac With Two
 - URL: https://usage.incidental.site/cases/medium-medium-com-gsangeryeee-running-out-of-grok-bot-credits-how-i.html
