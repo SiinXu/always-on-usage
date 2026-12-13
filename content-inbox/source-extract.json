@@ -17596,5 +17596,310 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-13"
+ },
+ "https://github.com/Flopsstuff/flopbut.pl/pull/30": {
+  "text": "Personal site of Flop Butylkin, live at **flopbut.pl**: who he is, what he works on, the tools he uses and the crew of AI agents he works with, in English, Russian and Polish. The crew has its own page at **agents.flopbut.pl**.",
+  "media": [],
+  "outline": [
+   "Pages are built with Astro and served as static files from Cloudflare Workers.",
+   "The wall is the one part that runs on the server. A visitor signs in with GitHub, writes a",
+   "Moderation checks every new request, marks it safe or closes it as unsafe, and leaves",
+   "Changes reach the site only as pull requests. CI builds and checks each one, a person",
+   "docs/ holds the design notes. Start with",
+   "docs/wall-entry-format.md is how a wall entry gets built: the",
+   "AGENTS.md is for anyone changing the repository, people and coding agents alike:"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/lukisi/wardrobe/pull/21": {
+  "text": "Applicazione di gestione e visualizzazione di un database di costumi.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/ashlrai/phantom/pull/13815": {
+  "text": "**Phantom is an open-source workbench for running coding agents, coordinating a fleet, and reviewing their work.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ashlrai/phantom/master/docs/images/phantom-fleet-overview.png?raw=true"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ashlrai/phantom/master/docs/images/phantom-bus-demo.png"
+   }
+  ],
+  "outline": [
+   "Open Resources and check an account's chat readiness. Sign in through its vendor CLI or connect a tool-capable local model.",
+   "Choose Work with me → New chat, then select a project you can edit.",
+   "Try: “Fix one typo in README.md. Show the diff and checks. Leave changes uncommitted.” Review the result in the console.",
+   "Watch the fleet: phm log, phm host load, phm merges latency, phm self drift",
+   "Steer work: phm plan check , phm plan dup \"\", phm recut plan, phm pr resolve-conflicts, phm subagent list, phm role status",
+   "Spend plans: phm spend, phm pools, phm pools waste, phm browser doctor",
+   "Talk to the leader: phm needs-you, phm asks, phm decisions, phm decide --question  --options , phm mason thread, phm outbox from-log, phm bots list",
+   "Release: phm releases, phm publish orphans, phm publish resume --branch "
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/44": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/palmier-io/palmier-pro/issues/596": {
+  "text": "> [!IMPORTANT] > Palmier Pro releases through v0.7.6, and source code through `last-gpl-source`, were published under GPLv3. Later binary releases are proprietary, and their corresponding source is not published. This repository preserves the historical source and hosts current binary releases and update metadata.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/palmier-io/palmier-pro/HEAD/assets/palmier-ui.png"
+   }
+  ],
+  "outline": [
+   "Discord: Join the community on Discord.",
+   "Twitter / X: Follow @Palmier_io for updates and announcements.",
+   "Instagram: Follow @palmier.io",
+   "Feedback &amp; Support: Email founders@palmier.io."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/justinnewbold/fractal-remote/pull/1031": {
+  "text": "A remote for Fractal Audio units — the FM3, FM9, Axe-Fx III and AM4, and the VP4 in part — on the phone, in the browser, and on a computer.",
+  "media": [],
+  "outline": [
+   "Blocks are addressed by effect id (the page field), not by slug. The",
+   "Reads return real units. Writes take normalised 0–1. The asymmetry isn't",
+   "/preset/store works even though /device/detect reports",
+   "[x] Phase 1 — device link, live routing grid, catalog grounding",
+   "[x] Phase 2 — tone description to validated parameter set, preview, write, save",
+   "[x] Phase 3 — preset browser, rename, hand editing, change log, write verification",
+   "[x] Phase 4a — scenes, channels, adaptive write encoding",
+   "[x] Phase 4b — cab/IR picker, live meters *(block placement deliberately deferred, see below)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/struktured-labs/quintra/pull/1104": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/PersonalUnknownPerson123XD/grokbot": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/MisterMarx1/dodat-office-intake-lab": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/damianogiorgi/amazonbee-grokbot-obsidian-integration": {
+  "text": "A daily, privacy-first pipeline that reads your Amazon Bee conversations and voice memos, asks Amazon Ergo on Amazon Bedrock to separate personal life from work, and copies only the approved notes into an Obsidian vault.",
+  "media": [],
+  "outline": [
+   "bee sync --output $BEE_SYNC_DIR --only conversations keeps a local markdown mirror. Sync does not export journals.",
+   "bee changed [--cursor ...] --json lists changed conversations and journals. Items still waiting in .pending-ids.json are added back.",
+   "For each item not already in .processed-ids.json, a new Strands agent classifies that item only. It cannot see other items, and it is not given a shell. The …",
+   "export_item applies the guardrails in Python and, if they pass, calls the sink.",
+   ".bee-cursor is written only when the batch had no errors. Items already sent stay in .processed-ids.json, so a retry does not send them again.",
+   "Optional Healthchecks.io pings report counters only. They never include Bee text. --dry-run does not ping.",
+   "No tool decision after two attempts is recorded as no_decision and nothing is exported.",
+   "work_only and ambiguous are discarded even if the model calls export_item with those categories."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/timkok/xiaojiang-db-grokbot": {
+  "text": "本库记录与民间青训项目 **“中国足球小将”** 有关（或被称有关）的球员，内容包括国字号集训入选、赛事出场，以及国内外比赛的首发、进球、助攻。每条事实都能追溯到来源。泛指意义上的“足球小将”不在收录范围内。",
+  "media": [],
+  "outline": [
+   "集训/名单 ≠ 出场：“未首发、是否登场未知”不算出场。",
+   "俱乐部比赛（含 B 队、梯队）永远不计入国字号统计，页面上单独展示。",
+   "未知值为空（—）：只有完整的进球/助攻名单能支持时才记 0。合计只累加已知值，并标出未知条数；“+”表示下限值。",
+   "上场分钟：来源写明时才填写，目前全部为空。",
+   "媒体报道不标为官方：转载按原始媒体归类，同时记录转载平台。参考站 timkok.github.io 只作线索，不作证据。",
+   "核实状态由代码计算：证据链 A（与小将的关系有可靠来源）和证据链 B（官方名单或核读过的国字号出场）都成立为“已确认”，成立一条为“部分确认”，只有弱线索为“待核实”，证据链字段有未解决冲突为“有争议”。",
+   "待核实球员不计入确认/入选指标与图表；没有出生年份的球员不进入出生年份图。",
+   "“由出场推定”的赛事入选，其日期是首次出场的当地日期，不是名单公布日期。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/stoyanovvK/grokbot-boss-mode": {
+  "text": "**Stop picking a model. Make GrokBot the boss.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/stoyanovvK/grokbot-boss-mode/HEAD/assets/banner.png"
+   }
+  ],
+  "outline": [
+   "Claude Fable 5.2 (Nov 9)",
+   "Gemini 4 Neon (Nov 18)",
+   "GPT-6.3 Astra (Dec 11)",
+   "🔌 1 connection: T3 Code's MCP server, added to GrokBot as a custom connector",
+   "🎬 6 plays: dispatcher, issue → PR, deep run, model council, second opinion, budget guard",
+   "🤖 1 installer file (GROKBOT.md): it checks which models you actually have and sets up the team around them",
+   "✋ You merge: workers open draft PRs at most, never merge, never push to main",
+   "📚 Every mechanic checked against the official docs (SOURCES.md)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/MarioAlbertoDarrigo/LezioniPrivate/pull/3": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/10017": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/11540": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/lopugit/thingtime/pull/1637": {
+  "text": "https://thingtime.com",
+  "media": [],
+  "outline": [
+   "Configure a stable THINGTIME_USER_VAULT_KEY=",
+   "In the workspace owner's Settings → Secure Vault, save",
+   "Enable Google Maps JavaScript API and Places API (New) with billing in the",
+   "Choose the matching Vault environment in workspace Setup. Automatic selection",
+   "Set THINGTIME_ADMIN_VAULT_KEY= in each",
+   "Add a Claude / Anthropic entry in System using a Claude Code OAuth token",
+   "CI keeps its existing THINGTIME_CI_ROUTER_SECRET signed delivery protocol",
+   "To manage Vercel variables in System, set VERCEL_PROJECT_ID and the team's"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/mariomile/Kore/pull/1004": {
+  "text": "Plain-file notes for Mac and iPhone: daily notes, wiki links, a graph view, tabs, local search, and AI over your own Markdown — billed to the ChatGPT or Claude subscription you already have.",
+  "media": [],
+  "outline": [
+   "Design language: ink hairlines, one accent color, raised-pill controls,",
+   "Note tabs: a Linear-style tab strip (⌃Tab/⌃⇧Tab cycle, ⌘W",
+   "Dual rails: the left navigation and the right context rail (Details /",
+   "Graph view: every note and wiki link as a force-directed map — pan,",
+   "In-app browser: web links in notes open in their own window inside the",
+   "File viewer: PDF, HTML (fully sandboxed), DOCX, CSV/TSV, and plain-text",
+   "Subscription AI: chat with your notes through the locally installed",
+   "Agents: named agent profiles with a soul (identity — your file) and a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/googleapis/google-api-php-client/pull/2738": {
+  "text": "**NOTE**: please check to see if the package you'd like to install is available in our list of Google cloud packages first, as these are the recommended libraries.",
+  "media": [],
+  "outline": [
+   "PHP 8.0 or higher",
+   "Follow the instructions to Create Web Application Credentials",
+   "Download the JSON credentials",
+   "Set the path to these credentials using Google\\Client::setAuthConfig:",
+   "Set the scopes required for the API you are going to call",
+   "Set your application's redirect URI",
+   "In the script handling the redirect URI, exchange the authorization code for an access token:",
+   "Follow the instructions to Create a Service Account"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/10539": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/KaluMuso/Convergeo/pull/1441": {
+  "text": "Mobile-first, multi-vendor commerce-powered discovery platform for Zambia.",
+  "media": [],
+  "outline": [
+   "Node.js 22 (see .nvmrc / .node-version)",
+   "pnpm 9 (corepack enable)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/inkbox-ai/agent-templates/pull/2": {
+  "text": "Ready-made setups that plug outside services into an Inkbox agent. Each template is a top-level folder with its own README and a `uv run setup` wizard.",
+  "media": [],
+  "outline": [
+   "Create a top-level / folder with a README.md that covers what it does, the setup steps and the safety notes.",
+   "Make setup one command: uv run setup (Python 3.12, managed by uv).",
+   "Keep secrets in a git-ignored .env (mode 600). Never commit keys, OAuth tokens, logs or third-party assets."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/11356": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/aSingleClap/RIVIA-Official-App-/pull/22": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/11270": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/11441": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
  }
 }
