@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-12"
+  "fetched_at": "2026-12-13"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-12"
+  "fetched_at": "2026-12-13"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-12"
+  "fetched_at": "2026-12-13"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-12"
+  "fetched_at": "2026-12-13"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -17229,5 +17229,372 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-12"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/43": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/CarlosCaravanTsz/software-factory/issues/54": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/CarlosCaravanTsz/software-factory/issues/53": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/CarlosCaravanTsz/software-factory/issues/55": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/hatai/Pelway/pull/1161": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/CarlosCaravanTsz/software-factory/issues/57": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/struktured-labs/quintra/pull/1044": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/struktured-labs/quintra/pull/1043": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/struktured-labs/quintra/issues/1025": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/struktured-labs/quintra/pull/1033": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/damianvtran/local-operator/pull/5185": {
+  "text": "Local Operator",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/damianvtran/local-operator/HEAD/static/local-operator-icon-2-light-clear.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/damianvtran/local-operator/HEAD/static/team-run-hero-2x-light.webp"
+   }
+  ],
+  "outline": [
+   "a Chromium browser pane the agent can drive, with approval before it acts on a page;",
+   "a file canvas for markdown, code, HTML, images, PDFs, spreadsheets, audio and video;",
+   "pages for agents, teams, projects, schedules, the Agent Hub, the mesh and settings, behind a command palette.",
+   "Subagents fan parallel work out into background workers; a live dock",
+   "Roles are capability boundaries: a reviewer keeps read and test access",
+   "Teams are saved rosters (a manager plus members) with a *collaboration",
+   "/team   hands a request to a team; lop agents and",
+   "Wakes schedule future turns and persist; on macOS a wake supervisor fires"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/ClickClickNick/grokbot-templates": {
+  "text": "List of top Grok Bot template, directory, and marketplace sites.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/stoyanovvK/grokbot-forever-mode": {
+  "text": "**Astra works on one task for up to a day. This makes GrokBot work every day.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/stoyanovvK/grokbot-forever-mode/HEAD/assets/banner.png"
+   }
+  ],
+  "outline": [
+   "🖥️ a cloud computer whose files persist between tasks, so work can pick up where it stopped",
+   "⏰ routines that wake a Bot on a schedule (as often as every 5 minutes) or when something happens, *\"while your laptop is closed\"",
+   "🤝 several Bots working in parallel that hand work to each other",
+   "🧾 a weekly usage pool on your plan. With on-demand usage off, GrokBot stops when the pool runs out and picks up again when it resets.",
+   "♾️ 7 pieces, one folder each: a ready prompt and a short explainer",
+   "🌙 Night shift: 6 routines that work while you sleep, plus one morning report",
+   "🤖 1 installer file (GROKBOT.md) that your GrokBot follows on its own",
+   "✋ Nothing gets sent, bought, posted or deleted without your OK"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/ghumphr/grokbotchristmasdinner": {
+  "text": "A Grok Bot agent setup that plans a holiday meal for N guests within a budget, with a shared menu plus modified meals for each guest's dietary needs. A planner agent drafts, an independent reviewer agent critiques, the planner refines and self-reviews, then delivers a meal list, a priced ingredient list, and TheMealDB meal images.",
+  "media": [],
+  "outline": [
+   "skills/: reusable agent skills (SKILL.md). holiday-meal-planner is the end-to-end workflow; the others cover the TheMealDB API, group meal planning, and diet…",
+   "prompts/: the prompts used for intake, planner, reviewer, and refine/deliver steps (placeholders in {braces}).",
+   "mcp-server/: Python MCP server (stdio) exposing 13 tools. It reads the TheMealDB API key from 1Password via the 1Password Python SDK and a service account.",
+   "Launch: mcp-server/run.sh (no args).",
+   "Env: OP_SERVICE_ACCOUNT_TOKEN (1Password service account with read access to the vault). Optional: THEMEALDB_API_KEY, THEMEALDB_API_KEY_REF (default op://Hac…",
+   "Tools: onepassword_status, check_secret_reference, mealdb_status, search_meals, meals_by_first_letter, get_meal, random_meal, list_categories, list_areas, li…",
+   "Secrets are never returned: secret checks report only resolved and length."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/chuplung/grokbot-x-astra": {
+  "text": "👑 GrokBot gives the orders. GPT-6.3 Astra writes the code. Sentry error at 3am, red CI, a Linear ticket, a customer email: your GrokBot hears it, hands the code work to OpenAI's newest coding model through Codex, checks the result and wakes you up to a tested fix, not an alert. Runs on your ChatGPT plan. No API key.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/chuplung/grokbot-x-astra/HEAD/assets/grokbot-boss.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/chuplung/grokbot-x-astra/HEAD/assets/demo.gif"
+   }
+  ],
+  "outline": [
+   "🛰️ GrokBot listens. Built-in routine triggers for Sentry, PagerDuty, Linear, Slack, GitHub, email and schedules.",
+   "🧠 Astra 6.3 works. boss.py runs Codex with gpt-6.3-astra on the repo, in a sandbox, with one of 20 ready recipes.",
+   "✅ You approve. Astra 6.3 never commits, pushes, merges or posts. GrokBot shows you the diff and the test results, then opens a draft PR when you say yes.",
+   "A signal arrives: a GrokBot routine trigger, or a webhook to listen.py.",
+   "The event becomes a task: error text, ticket, log or email, plus the link.",
+   "boss.py run RECIPE hands it to GPT-6.3 Astra through codex exec, signed in with your ChatGPT account, inside Codex's sandbox.",
+   "Astra ends every run with the same report: DONE, CAUSE, FIX, TESTS.",
+   "GrokBot reads the diff and the report, tells you where it is, and opens a draft PR only when you say yes."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/Wynn014/kumpleto-ph": {
+  "text": "A multi-page, senior-friendly demo of **Kumpleto PH** (also known as Buildathon): a Taglish assistant for 13 Philippine government transactions — Passport, NBI Clearance, PhilSys National ID, Voter Registration, PSA Birth Certificate, LTO Driver's License, SSS, PhilHealth, Pag-IBIG, TIN, Postal ID, Police Clearance, and Barangay Clearance.",
+  "media": [],
+  "outline": [
+   "index.html — Home: title, tagline, and a large question box",
+   "chat.html — Usap: the conversation, qualifying questions, and the reply card",
+   "guide.html — Gabay: one-page guide (download as a PDF, or print)",
+   "uploads.html — Mga kopya: photo backups, thumbnails, and a backed-up vs missing bar (saved only on this device)",
+   "sabay.html — Sabay-sabay: pick two transactions and see a combined checklist, with shared items marked (pang-dalawa ✓)",
+   "about.html — Tungkol: a short 3-minute pitch",
+   "Body text is at least 18px; headings are at least 24px.",
+   "High contrast: dark text on light backgrounds, no light-gray-on-white (aiming for WCAG AA+)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/safrano9999/safrano9999-grokbot": {
+  "text": "Run Grok Bot on an isolated Wayland desktop using rootless Podman. GitHub Actions publishes the private x86-64 image `ghcr.io/safrano9999/safrano9999-grokbot:latest`. Each successful build also gets a fixed `YYYY.MM.N` tag. The counter starts at 1 each UTC calendar month. Both tags point to the same image, and new configurations use `latest`.",
+  "media": [],
+  "outline": [
+   "GROKBOT_MICROBIN_PUBLISH_PORT defaults to empty. Enter a host port to publish the service on 127.0.0.1. For example, port 18080 makes the list available at h…",
+   "GROKBOT_MICROBIN_STORAGE=tmpfs (also the default when empty) stores pastes and attachments on a separate tmpfs at /tmp/microbin. Stopping the container clear…",
+   "GROKBOT_MICROBIN_STORAGE=volume mounts the named volume grok-bot-microbin at /microbin. Switching back to tmpfs preserves the volume's contents."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/Atlas-Financal/Atlas-Financial/issues/2488": {
+  "text": "A password-protected household finance site built around a practical 90-day plan, with the historical analysis and interactive payoff and mortgage-renewal modelling behind it.",
+  "media": [],
+  "outline": [
+   "Fails closed. Without SITE_PASSWORD and SESSION_SECRET the server",
+   "data.json is served only to an authenticated session. It is not in the",
+   "GET /assistant/current is a separate read-only consumer. It is not unlocked",
+   "The household Talk page and its /talk/* routes were removed on 2026-11-11",
+   "POST /assistant/mcp exposes the incumbent packet as get_atlas_current,",
+   "OAuth login, consent, authorization-code + PKCE, client registration, token",
+   "Sessions are stateless HMAC-signed cookies — HttpOnly, SameSite=Lax, and",
+   "Login attempts are throttled to 8 per 15 minutes per IP."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/swk-tools/threebot/issues/353": {
+  "text": "Threebot",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/swk-tools/threebot/HEAD/docs/assets/hero.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/swk-tools/threebot/HEAD/web/public/welcome/img/create.webp"
+   }
+  ],
+  "outline": [
+   "Already run T3 Desktop or t3 serve? Pass threebot up --no-start-t3 so Threebot leaves your T3 service untouched (--no-install-t3 also skips downloading T3 Co…",
+   "VPS / container without systemd? threebot up automatically falls back to a detached t3 serve --no-browser, prints an SSH tunnel command, and gives copy-paste…",
+   "Stable & Nightly channels: Switch between Stable and opt-in Nightly daily builds in Settings → Updates or with threebot update --channel nightly|stable. Ever…",
+   "Phone & remote access: Open Settings → Remote access for one-click Tailscale (https://…ts.net), Cloudflare Tunnel (trycloudflare.com with password protection…",
+   "Privacy & telemetry: Localhost (127.0.0.1:3780) by default with zero cloud accounts. Optional anonymous usage stats are off by default and previewed verbatim…",
+   "Create starts a Bot, room or routine. You can also browse templates here. A new routine opens a draft for you to finish and send.",
+   "Work shows how many requests need you. Open it for Bot Map and, when enabled, Projects.",
+   "Select the conversation title for Details and Library. Open More there for Instructions, Computer and Memory. Sharing and opening the computer directly are i…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/Supa-Media/context/pull/737": {
+  "text": "**Free your context. Share your context.**",
+  "media": [],
+  "outline": [
+   "Plain files are canonical. Markdown you can open in Obsidian, grep, or",
+   "Your storage keeps its native shape. Tenancy is bucket-level: we never",
+   "The gateway is portable. apps/mcp is a self-contained Cloudflare Worker.",
+   "Indexes are disposable. Search caches and embeddings are derivatives that",
+   "save_session, an action of write the agent calls when it finishes. What it does is",
+   "A session-end hook, for when the agent does not call it:",
+   "The app — one Expo codebase that is the UI on web, iOS, Android and,",
+   "Meetings — the desktop app notices a meeting and records it without a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/nfstride1-ux/archery-calendar/pull/67": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/nfstride1-ux/archery-calendar/pull/68": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/jimmyhuangliyan/HLY_IndustryReport": {
+  "text": "每週Grok Bot產業資訊與報告",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
+ },
+ "https://github.com/nodemode-dev/formAT": {
+  "text": "FormAT",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nodemode-dev/formAT/HEAD/assets/app-icon/format-256.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nodemode-dev/formAT/HEAD/docs/images/format-hero.jpg"
+   }
+  ],
+  "outline": [
+   "Engine: Python 3.12 and FastAPI on 127.0.0.1:8490, with a store, an event stream and one module per command group.",
+   "Window: vanilla TypeScript and Vite, with inline SVG icons and no UI framework.",
+   "Desktop: Tauri 2 around the engine frozen with PyInstaller, so the app needs no Python or Node. It starts behind the family's splash and shows the window onc…",
+   "Tested: engine tests (the local guard, commands, approvals, chat tree, artifacts, the devices gate, MCP, migrations, versions, release profiles) and a window…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-13"
  }
 }
