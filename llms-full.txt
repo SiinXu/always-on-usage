@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3589 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3614 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-13T04:42:50.271Z
+- Last updated: 2026-12-13T21:58:56.599Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3223,6 +3223,111 @@
 - Type: field-case · Product: grok-bot · Author: nfstride1-ux · Source: https://github.com/nfstride1-ux/archery-calendar/pull/68 · Date: 2026-12-13
 - Summary: [Grok Bot] Traditional Archery Australia page details + 8 confirmed 2027 TAA events (preview) Preview only. Do not merge until Nathe says go.
 
+### Argus first, plus Clio, Keryx and Grokbot on the crew page
+- URL: https://usage.incidental.site/cases/gh-github-com-flopsstuff-flopbut-pl-pull-30.html
+- Type: field-case · Product: grok-bot · Author: Fl0p · Source: https://github.com/Flopsstuff/flopbut.pl/pull/30 · Date: 2026-12-13
+- Summary: Argus first, plus Clio, Keryx and Grokbot on the crew page ## What changes - **Argus** opens the roster: a separate Hermes Agent, personal assistant, on GPT Astra 6.3. - **Clio** joins: the built-in Summarizer in Paperclip (Paperclip resets the name, the real one lives in the title), on Claude Haiku.
+
+### feat: multi-photo costumes and Gestori costumi limited access
+- URL: https://usage.incidental.site/cases/gh-github-com-lukisi-wardrobe-pull-21.html
+- Type: field-case · Product: grok-bot · Author: lukisi · Source: https://github.com/lukisi/wardrobe/pull/21 · Date: 2026-12-13
+- Summary: feat: multi-photo costumes and Gestori costumi limited access <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Due richieste di Francesco in un unico PR (squash-merge come #17–#20). ## 1) Più foto per costume - Nuovo modello `FotoCostume` (FK costume, blob `immagine`, `ordine`, `caricata_il`).
+
+### bridge: RQ-DEVINCLOUD-RQ-DVL-RSI-1797194580-N17
+- URL: https://usage.incidental.site/cases/gh-github-com-ashlrai-phantom-pull-13815.html
+- Type: field-case · Product: grok-bot · Author: masonwyatt23 · Source: https://github.com/ashlrai/phantom/pull/13815 · Date: 2026-12-13
+- Summary: bridge: RQ-DEVINCLOUD-RQ-DVL-RSI-1797194580-N17 Automated bridge job `RQ-DEVINCLOUD-RQ-DVL-RSI-1797194580-N17` (pool: devin), single commit on base `5139b4ada`. **Tests:** no test command **Tier-1 (CODEOWNERS) paths, async post-merge review:** .github/CODEOWNERS src/core/improve/discover.ts src/core/improve/grokbot-watch-backlog.ts test/fixtures/authority/tier1-closure.json <details><summary>Agent
+
+### [rationale] 에이전트 흔적 2026-12-14
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-44.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/44 · Date: 2026-12-13
+- Summary: [rationale] 에이전트 흔적 2026-12-14 # 에이전트 흔적 20261214-00 (KST 2026-12-14T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@9a4db520: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=5 (1h 0, 실행중 0), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 19.0분, verdict {'DONE': 5} - Codex run 24h=60 (
+
+### [fix] Closing or quitting fails forever when the open project package was delete
+- URL: https://usage.incidental.site/cases/gh-github-com-palmier-io-palmier-pro-issues-596.html
+- Type: field-case · Product: grok-bot · Author: matt-j-penny · Source: https://github.com/palmier-io/palmier-pro/issues/596 · Date: 2026-12-13
+- Summary: [fix] Closing or quitting fails forever when the open project package was deleted ## Summary Videro cannot quit or close a project whose `.videro` package was deleted from disk while it was open. Every attempt shows: > The document “Grokbot 10K Mockup” could not be saved.
+
+### Capture notes and Email me about big updates
+- URL: https://usage.incidental.site/cases/gh-github-com-justinnewbold-fractal-remote-pull-1031.html
+- Type: field-case · Product: grok-bot · Author: justinnewbold · Source: https://github.com/justinnewbold/fractal-remote/pull/1031 · Date: 2026-12-13
+- Summary: Capture notes and Email me about big updates Two things Justin asked for on 13 December 2026. - **Capture notes.** For people who said yes to "Help make Fractal Remote better?", a short anonymous note when a NAM capture is put on the unit or a NAM block is set to one: the unit and its firmware, how it is connected, TONE3000 or the unit's own list, the phone's system and the app version.
+
+### fix(#1093): a Fold Star that falls asleep mid-bloom leaves no tendril painted
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-pull-1104.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/pull/1104 · Date: 2026-12-13
+- Summary: fix(#1093): a Fold Star that falls asleep mid-bloom leaves no tendril painted Closes #1093. ## Problem In a wide room, the camera-sector refresh clears `EF_ON_SCREEN` on far bodies, and the entity pass then skips them.
+
+### PersonalUnknownPerson123XD/grokbot
+- URL: https://usage.incidental.site/cases/gh-github-com-personalunknownperson123xd-grokbot.html
+- Type: field-case · Product: grok-bot · Author: PersonalUnknownPerson123XD · Source: https://github.com/PersonalUnknownPerson123XD/grokbot · Date: 2026-12-13
+- Summary: PersonalUnknownPerson123XD/grokbot GrokBot — нативный Android-клиент в духе Grok: Compose MD3 + Rust-ядро, OpenAI-совместимые эндпоиннты (текст/голос/изображения/видео/компьютер-агент), боты и субагенты
+
+### MisterMarx1/dodat-office-intake-lab
+- URL: https://usage.incidental.site/cases/gh-github-com-mistermarx1-dodat-office-intake-lab.html
+- Type: field-case · Product: grok-bot · Author: MisterMarx1 · Source: https://github.com/MisterMarx1/dodat-office-intake-lab · Date: 2026-12-13
+- Summary: MisterMarx1/dodat-office-intake-lab Throwaway GitHub intake lab for Dodat office / Grokbot phone tests
+
+### stoyanovvK/grokbot-boss-mode
+- URL: https://usage.incidental.site/cases/gh-github-com-stoyanovvk-grokbot-boss-mode.html
+- Type: field-case · Product: grok-bot · Author: stoyanovvK · Source: https://github.com/stoyanovvK/grokbot-boss-mode · Date: 2026-12-13
+- Summary: stoyanovvK/grokbot-boss-mode Stop picking a model. Make GrokBot the boss: it runs Astra 6.3, Fable 5.2, Opus 5.5 and Gemini 4 Neon through T3 Code, on your own subscriptions.
+
+### Azioni rapide di default su macOS, challenge monouso server-side e log di sicure
+- URL: https://usage.incidental.site/cases/gh-github-com-marioalbertodarrigo-lezioniprivate-pull-3.html
+- Type: field-case · Product: grok-bot · Author: MarioAlbertoDarrigo · Source: https://github.com/MarioAlbertoDarrigo/LezioniPrivate/pull/3 · Date: 2026-12-13
+- Summary: Azioni rapide di default su macOS, challenge monouso server-side e log di sicurezza JSONL (PHO-3) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Questa Pull Request implementa le **11 azioni rapide di default per macOS**, il meccanismo di **conferma tramite challenge/lease monouso emessa dal server** (non aggirabile da flag client) per le azioni distruttive, per tutti i comandi da terminale/shell e per `Term
+
+### TASK-026031 lead-research: WotsTw digits stay 0..15; checksum cannot underflow
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-10017.html
+- Type: field-case · Product: grok-bot · Author: jeffreykeller1987-maker · Source: https://github.com/shrincsnet/shrincs.review/pull/10017 · Date: 2026-12-13
+- Summary: TASK-026031 lead-research: WotsTw digits stay 0..15; checksum cannot underflow ### Deliverable - task: TASK-026031 - lease: LSE-013756 - graveyard (null result): graveyard/GRV-007576.md, kind null-result - lead: none (question task TASK-026031) - what_was_tried: Read wots_tw_message_to_indexes, WotsTw's encode_sign and encode_verify, the generic sign and pubkey_from_sig, base_2b and the WOTS-TW co
+
+### TASK-026272 lead-research: yuvadm wire.rs has no depth-0 misroute
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-11540.html
+- Type: field-case · Product: grok-bot · Author: zerothread · Source: https://github.com/shrincsnet/shrincs.review/pull/11540 · Date: 2026-12-13
+- Summary: TASK-026272 lead-research: yuvadm wire.rs has no depth-0 misroute ### Deliverable - task: TASK-026272 - lead: none - lease: LSE-016192 - graveyard (null result): graveyard/GRV-009124.md, kind null-result - what_was_tried: Read yuvadm/shrincs Signature::parse, the size constants, select_leaf and the stateless fallback, is_stateful/is_stateless, the verify dispatch and the depth-0 regression test, a
+
+### One permissions table; every feature scope on tokens; tick-box token screens
+- URL: https://usage.incidental.site/cases/gh-github-com-lopugit-thingtime-pull-1637.html
+- Type: field-case · Product: grok-bot · Author: lopugit · Source: https://github.com/lopugit/thingtime/pull/1637 · Date: 2026-12-13
+- Summary: One permissions table; every feature scope on tokens; tick-box token screens <!-- thingtime-preview-summary:start --> ### ✅ PR preview ready - Commit: `1daebba7` - Vercel credential target: custom `develop` - Gateway: shared `preview` - Preview: [https://pr-1637.previews.dev.thingtime.com](https://pr-1637.previews.dev.thingtime.com) - Last successfully built: 14/12 02:46 AEDT (Australia/Melbourne)
+
+### fix(activity): name every writer that isn't the owner as itself
+- URL: https://usage.incidental.site/cases/gh-github-com-mariomile-kore-pull-1004.html
+- Type: field-case · Product: grok-bot · Author: mariomile · Source: https://github.com/mariomile/Kore/pull/1004 · Date: 2026-12-13
+- Summary: fix(activity): name every writer that isn't the owner as itself 🤖 Generated with [Claude Code](https://claude.com/claude-code) https://claude.ai/code/session_01RZCPgnFWUdCyv6PASjggnq ## What The activity log (Activity, "While you were away", line shading, Details > Agents) counted every commit without a `Kore-Agent` trailer or an agent address as the owner's. On Mario's vault that hid nine bots un
+
+### ci: pin actions to commit SHAs, stop persisting checkout credentials, add workfl
+- URL: https://usage.incidental.site/cases/gh-github-com-googleapis-google-api-php-client-pull-2738.html
+- Type: field-case · Product: grok-bot · Author: fitzyracing1 · Source: https://github.com/googleapis/google-api-php-client/pull/2738 · Date: 2026-12-13
+- Summary: ci: pin actions to commit SHAs, stop persisting checkout credentials, add workflow-autofix check This hardens the GitHub Actions workflows in `.github/workflows` and adds a [workflow-autofix](https://github.com/fitzyracing1/workflow-autofix) check so later workflow changes keep the same baseline. ### Why Tags such as `@v4` can be moved to different code, so pinning to a commit SHA fixes exactly wh
+
+### TASK-011281 lead-research: UXMSS safe in doubles; only BXMSS indexes above 2**53
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-10539.html
+- Type: field-case · Product: grok-bot · Author: notadrthomp · Source: https://github.com/shrincsnet/shrincs.review/pull/10539 · Date: 2026-12-13
+- Summary: TASK-011281 lead-research: UXMSS safe in doubles; only BXMSS indexes above 2**53 are lossy ## Deliverable - task: TASK-011281 - lease: LSE-014682 - graveyard (null result): graveyard/GRV-008060.md, kind null-result, reason other - what_was_tried: Read shrincs_verify index parsing, fxmss_pubkey_from_sig and leaf selection (blob 414ed01c at shrincs-bip 4a01ad55); reasoned about double precision by h
+
+### TASK-027421 lead-research: no unused BlockRng words carry across the three MPC k
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-11356.html
+- Type: field-case · Product: grok-bot · Author: givanse · Source: https://github.com/shrincsnet/shrincs.review/pull/11356 · Date: 2026-12-13
+- Summary: TASK-027421 lead-research: no unused BlockRng words carry across the three MPC keygen secrets ### Deliverable - task: TASK-027421 - lease: LSE-015915 - graveyard (null result): graveyard/GRV-008939.md, kind null-result - lead: none - what_was_tried: Read Party::new, random_secret, the eval_inner mask draw and every random_secret caller in the SHRINCS-MPC pin, then rand_core 0.10.1 BlockRng and ran
+
+### App v97: Notifications for Rivia (read only, empty allow list), note-only memory
+- URL: https://usage.incidental.site/cases/gh-github-com-asingleclap-rivia-official-app-pull-22.html
+- Type: guide · Product: grok-bot · Author: aSingleClap · Source: https://github.com/aSingleClap/RIVIA-Official-App-/pull/22 · Date: 2026-12-13
+- Summary: App v97: Notifications for Rivia (read only, empty allow list), note-only memory, 24 h shrink, chats out of Google backup, v94 wording Implements T051 (App v97): - Read-only NotificationListenerService (com.example.notifications) with in-memory 200-item / 24 h ring buffer, seen-apps & messaging seen-senders tracking, and source-scanner guard test. - NotificationMask.kt exact port of gmail_app.py m
+
+### TASK-011273 lead-research: yes: verify reduces both indexes first; direct bad ca
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-11270.html
+- Type: field-case · Product: grok-bot · Author: notadrthomp · Source: https://github.com/shrincsnet/shrincs.review/pull/11270 · Date: 2026-12-13
+- Summary: TASK-011273 lead-research: yes: verify reduces both indexes first; direct bad calls assert ## Deliverable - task: TASK-011273 - lease: LSE-015831 - graveyard (null result): graveyard/GRV-008864.md, kind null-result, reason other - what_was_tried: Read hypertree_sign, hypertree_verify, slh_dsa_digest_message and slh_dsa_verify (blob 414ed01c at shrincs-bip 4a01ad55) and traced the index flow over t
+
+### TASK-023716 lead-research: Lean Theorem 4.1 samples PK.seed after the adversary
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-11441.html
+- Type: field-case · Product: grok-bot · Author: jeffreykeller1987-maker · Source: https://github.com/shrincsnet/shrincs.review/pull/11441 · Date: 2026-12-13
+- Summary: TASK-023716 lead-research: Lean Theorem 4.1 samples PK.seed after the adversary ### Deliverable - task: TASK-023716 - lease: LSE-015997 - graveyard (null result): graveyard/GRV-009013.md, kind null-result - lead: none (question task TASK-023716) - what_was_tried: Read theorem_4_1_full (lean/ShrincsSecurity/Shrincs/Theorem41.lean), ShrincsAdversary, experiment and succ (lean/ShrincsSecurity/Notions
+
 ### Require the no-coauthor and check jobs on main
 - URL: https://usage.incidental.site/cases/gh-github-com-gkietle-grokbot-bridge-issues-14.html
 - Type: field-case · Product: grok-bot · Author: gkietle · Source: https://github.com/gkietle/grokbot-bridge/issues/14 · Date: 2026-12-12
@@ -3427,6 +3532,16 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-42.html
 - Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/42 · Date: 2026-12-11
 - Summary: [rationale] 에이전트 흔적 2026-12-12 # 에이전트 흔적 20261212-00 (KST 2026-12-12T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@7491f893: 커밋 1h=0 / 24h=0, index.lock={'present': True, 'age_h': 105.1, 'size': 0}, 이유 누락 24h=None%, note 커버리지=None% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=5 (1h 0, 실행중 0), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 20.8분, verdict {'DONE':
+
+### M00-P00: Help centre FAQ (fact-checked, draft for King's review)
+- URL: https://usage.incidental.site/cases/gh-github-com-kalumuso-convergeo-pull-1441.html
+- Type: field-case · Product: grok-bot · Author: KaluMuso · Source: https://github.com/KaluMuso/Convergeo/pull/1441 · Date: 2026-12-11
+- Summary: M00-P00: Help centre FAQ (fact-checked, draft for King's review) <!-- claude-projects-attribution: {"github_login":"KaluMuso"} --> _Requested by **King Knowing** · [project thread](https://claude.ai/code/project/chan_017R1DtRvTJA7p5V79zJzJJ1?thread=cmsg_017R1DtRvTJA7p5V79zJzJJ1Vamn4tZy89tiZYESjEF6AP)_ ## Pebble ID M00-P00: help-centre FAQ (content only, DRAFT for King's review, do not merge yet) #
+
+### Add grok-bot-iphone-use template
+- URL: https://usage.incidental.site/cases/gh-github-com-inkbox-ai-agent-templates-pull-2.html
+- Type: guide · Product: grok-bot · Author: dimavrem22 · Source: https://github.com/inkbox-ai/agent-templates/pull/2 · Date: 2026-12-11
+- Summary: Add grok-bot-iphone-use template ## What this adds A new template, `grok-bot-iphone-use`, that lets Grok Bot (or any agent that speaks MCP) see and use a real iPhone: open apps, search, read the screen, tap, type and scroll. The MCP server and the Inkbox tunnel run inside an app on the phone itself, so no computer is in the control path.
 
 ### Meta’s Muse Lands in South Korea: A Personal AI Agent With a 1B Token Invite
 - URL: https://usage.incidental.site/cases/medium-medium-com-a01041001637-metas-muse-lands-in-south-korea-a-pe.html
@@ -11712,6 +11827,11 @@
 - Type: field-case · Product: grok-bot · Author: dkmitc · Source: https://x.com/dkmitc/status/2109402706116858172 · Date: 2026-10-11
 - Summary: The author walked around the kitchen telling Grok Bot what was in the cabinets and fridge, then asked for a week’s meal plan that leaves leftovers for lunch.
 
+### Timkok/xiaojiang-db-grokbot
+- URL: https://usage.incidental.site/cases/gh-github-com-timkok-xiaojiang-db-grokbot.html
+- Type: field-case · Product: grok-bot · Author: timkok · Source: https://github.com/timkok/xiaojiang-db-grokbot · Date: 2026-10-11
+- Summary: Timkok/xiaojiang-db-grokbot Chinese football player national name entry and match database (independent new warehouse)
+
 ### Dots Bridge Kit: talk to your Dot through Even G2 glasses
 - URL: https://usage.incidental.site/cases/gh-corvelis-dots-bridge-kit.html
 - Type: field-case · Product: openai-dots · Author: Corvelis · Source: https://github.com/Corvelis/dots-bridge-kit · Date: 2026-10-10
@@ -16411,6 +16531,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-pull-1033.html
 - Type: comparison · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/pull/1033 · Date: 2026-12-13
 - Summary: fix(#1025): an ordinary stage 1-2 room keeps at most six Hornets (four on Easy) Closes #1025. Builds on #1016 (the Facet Ram cap, merged as b0f4a13b).
+
+### damianogiorgi/amazonbee-grokbot-obsidian-integration
+- URL: https://usage.incidental.site/cases/gh-github-com-damianogiorgi-amazonbee-grokbot-obsidian-integrat.html
+- Type: comparison · Product: grok-bot · Author: damianogiorgi · Source: https://github.com/damianogiorgi/amazonbee-grokbot-obsidian-integration · Date: 2026-12-13
+- Summary: damianogiorgi/amazonbee-grokbot-obsidian-integration Workflow for extracting notes and transcripts from Amazon Bee, using Amazon Ergo on Bedrock to classify work vs. personal content, and sending approved notes to Grok Bot to store in a personal Obsidian knowledge base.
 
 ### feat(bot): add Grok Bot avatar engine
 - URL: https://usage.incidental.site/cases/gh-github-com-suraciii-neha-pull-821.html
