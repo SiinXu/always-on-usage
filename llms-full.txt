@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3564 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3589 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-12T09:50:28.770Z
+- Last updated: 2026-12-13T04:42:50.271Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,76 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### ¿Cómo sostiene Grok Bot al Orchestrator siempre activo de varios Projects?
+- URL: https://usage.incidental.site/cases/gh-github-com-carloscaravantsz-software-factory-issues-54.html
+- Type: field-case · Product: grok-bot · Author: CarlosCaravanTsz · Source: https://github.com/CarlosCaravanTsz/software-factory/issues/54 · Date: 2026-12-13
+- Summary: ¿Cómo sostiene Grok Bot al Orchestrator siempre activo de varios Projects? ## Question ¿Cómo sostiene Grok Bot al Orchestrator siempre activo de varios Projects a partir del incremento «Refinamiento y orquestación»?
+
+### ¿Puede un bot de Grok Bot atender varios Projects sin conservar contexto entre e
+- URL: https://usage.incidental.site/cases/gh-github-com-carloscaravantsz-software-factory-issues-53.html
+- Type: field-case · Product: grok-bot · Author: CarlosCaravanTsz · Source: https://github.com/CarlosCaravanTsz/software-factory/issues/53 · Date: 2026-12-13
+- Summary: ¿Puede un bot de Grok Bot atender varios Projects sin conservar contexto entre ellos? ## Question ¿Puede un mismo bot de Grok Bot atender a varios Projects de ESF sin que el contexto de uno llegue a otro?
+
+### Consejo de revisión · ¿Cómo aíslan y publican los veredictos otros proyectos?
+- URL: https://usage.incidental.site/cases/gh-github-com-carloscaravantsz-software-factory-issues-55.html
+- Type: field-case · Product: grok-bot · Author: CarlosCaravanTsz · Source: https://github.com/CarlosCaravanTsz/software-factory/issues/55 · Date: 2026-12-13
+- Summary: Consejo de revisión · ¿Cómo aíslan y publican los veredictos otros proyectos? ## Question ¿Cómo implementan hoy otros proyectos la revisión independiente de un mismo cambio por varios agentes o revisores y la publicación de sus resultados?
+
+### {\fn \fs22\bord1\shad0\3aHBE\4aH00\fscx67\fscy66\2cHFFFFFF\3cH808080} {\fn \fs22\bord1\shad0\3aHBE\4aH00\fscx67\fscy66\2cHFFFFFF\3cH808080} ...
+- URL: https://usage.incidental.site/cases/gh-github-com-hatai-pelway-pull-1161.html
+- Type: field-case · Product: grok-bot · Author: pelway-dev[bot] · Source: https://github.com/hatai/Pelway/pull/1161 · Date: 2026-12-13
+- Summary: =YTET - =
+
+### Consejo de revisión · ¿Qué aislamiento garantiza T3 Code entre revisores con acc
+- URL: https://usage.incidental.site/cases/gh-github-com-carloscaravantsz-software-factory-issues-57.html
+- Type: field-case · Product: grok-bot · Author: CarlosCaravanTsz · Source: https://github.com/CarlosCaravanTsz/software-factory/issues/57 · Date: 2026-12-13
+- Summary: Consejo de revisión · ¿Qué aislamiento garantiza T3 Code entre revisores con acceso total? ## Question Con T3 Code en modo Full access, ¿qué separación efectiva entre tres Runs impide que un Reviewer lea el veredicto de otro antes de entregar el suyo?
+
+### fix(#1029): dialog close and room changes keep the LCD on (black veil, not white
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-pull-1044.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/pull/1044 · Date: 2026-12-13
+- Summary: fix(#1029): dialog close and room changes keep the LCD on (black veil, not white) Closes #1029. Design call (grokbot): keep the LCD on during dialog close and room transitions, using vblank or chunked VRAM writes or a BG/palette blank instead of LCD off.
+
+### fix(#1034, #1035): Rime chamber shot-proof at its mouth; Rime-bearing QA seeds a
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-pull-1043.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/pull/1043 · Date: 2026-12-13
+- Summary: fix(#1034, #1035): Rime chamber shot-proof at its mouth; Rime-bearing QA seeds and a clean no-chamber skip Closes #1034. Closes #1035.
+
+### Stage 1 room 3 on Easy (Picsean) spawns 18 Hornets; the pilot stalls there (same
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-issues-1025.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/issues/1025 · Date: 2026-12-13
+- Summary: Stage 1 room 3 on Easy (Picsean) spawns 18 Hornets; the pilot stalls there (same on main) Found by lane1 while validating #1016: on Easy with Picsean, stage 1 room 3 holds 18 Hornets and no Rams, and the pilot bot stalls there. It reproduces on main 6df151d5, so #1016's Ram cap doesn't cause it.
+
+### feat(imports): preserve Grok Bot desktop snapshots and distinguish replay from h
+- URL: https://usage.incidental.site/cases/gh-github-com-damianvtran-local-operator-pull-5185.html
+- Type: guide · Product: grok-bot · Author: damianvtran · Source: https://github.com/damianvtran/local-operator/pull/5185 · Date: 2026-12-13
+- Summary: feat(imports): preserve Grok Bot desktop snapshots and distinguish replay from history ## Summary of Changes Add read-only Grok Bot desktop v1 transcript discovery on macOS/Linux and an optional staged-inbox override. Keys are identified before opening, identities account-scoped and opaque.
+
+### ClickClickNick/grokbot-templates
+- URL: https://usage.incidental.site/cases/gh-github-com-clickclicknick-grokbot-templates.html
+- Type: guide · Product: grok-bot · Author: ClickClickNick · Source: https://github.com/ClickClickNick/grokbot-templates · Date: 2026-12-13
+- Summary: ClickClickNick/grokbot-templates List of top Grok Bot template, directory, and marketplace sites.
+
+### Let the live browser sit beside chat in a resizable panel
+- URL: https://usage.incidental.site/cases/gh-github-com-swk-tools-threebot-issues-353.html
+- Type: field-case · Product: grok-bot · Author: closedesign · Source: https://github.com/swk-tools/threebot/issues/353 · Date: 2026-12-13
+- Summary: Let the live browser sit beside chat in a resizable panel When I open Computer to watch a Bot browse, the full-screen view covers the conversation. I want to keep reading and typing in chat while I watch the page change.
+
+### HOLD (Bug Basher QA): Text Tex handoff (preview) passes the email gate
+- URL: https://usage.incidental.site/cases/gh-github-com-supa-media-context-pull-737.html
+- Type: field-case · Product: grok-bot · Author: context-bots[bot] · Source: https://github.com/Supa-Media/context/pull/737 · Date: 2026-12-13
+- Summary: HOLD (Bug Basher QA): Text Tex handoff (preview) passes the email gate HOLD: Bug Basher QA at the head sha, then Grok Bot merges. Auto-merge stays off (Steve Jobs, t_8750).
+
+### [Grok Bot] Add Mountain Archers Xmas Fun Shoot, Sun 20 Dec 2026, NSW
+- URL: https://usage.incidental.site/cases/gh-github-com-nfstride1-ux-archery-calendar-pull-67.html
+- Type: field-case · Product: grok-bot · Author: nfstride1-ux · Source: https://github.com/nfstride1-ux/archery-calendar/pull/67 · Date: 2026-12-13
+- Summary: [Grok Bot] Add Mountain Archers Xmas Fun Shoot, Sun 20 Dec 2026, NSW Adds Mountain Archers' Xmas fun shoot (Sun 20 Dec 2026, Mount Victoria NSW, practice from 7:30 AM) as ad-mountain-archers-xmas-fun-2026-12-20, approved by the owner on 13 Dec 2026. - Date and practice time from the Archer's Diary NSW public calendar feed.
+
+### [Grok Bot] Traditional Archery Australia page details + 8 confirmed 2027 TAA eve
+- URL: https://usage.incidental.site/cases/gh-github-com-nfstride1-ux-archery-calendar-pull-68.html
+- Type: field-case · Product: grok-bot · Author: nfstride1-ux · Source: https://github.com/nfstride1-ux/archery-calendar/pull/68 · Date: 2026-12-13
+- Summary: [Grok Bot] Traditional Archery Australia page details + 8 confirmed 2027 TAA events (preview) Preview only. Do not merge until Nathe says go.
+
 ### Require the no-coauthor and check jobs on main
 - URL: https://usage.incidental.site/cases/gh-github-com-gkietle-grokbot-bridge-issues-14.html
 - Type: field-case · Product: grok-bot · Author: gkietle · Source: https://github.com/gkietle/grokbot-bridge/issues/14 · Date: 2026-12-12
@@ -3232,6 +3302,36 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-possum007-critter-calendar-scripts.html
 - Type: guide · Product: grok-bot · Author: Possum007 · Source: https://github.com/Possum007/critter-calendar-scripts · Date: 2026-12-12
 - Summary: Possum007/critter-calendar-scripts Helper scripts for the Critter Calendar Grok Bot template (pinned by commit and sha256)
+
+### How to Back Up Grok Bot So a Computer Swap Can't Wipe It
+- URL: https://usage.incidental.site/cases/devto-5250207.html
+- Type: guide · Product: grok-bot · Author: heygalatea · Source: https://dev.to/heygalatea/how-to-back-up-grok-bot-so-a-computer-swap-cant-wipe-it-22k8 · Date: 2026-12-12
+- Summary: How to Back Up Grok Bot So a Computer Swap Can't Wipe It How to back up a Grok Bot: what survived my computer swap, what vanished, and the five-step checklist and scripts that brought my setup back. ai grok automation backups
+
+### [rationale] 에이전트 흔적 2026-12-13
+- URL: https://usage.incidental.site/cases/gh-github-com-unlimitedabandonware-abandonwareai-issues-43.html
+- Type: field-case · Product: grok-bot · Author: UnlimitedAbandonWare · Source: https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/43 · Date: 2026-12-12
+- Summary: [rationale] 에이전트 흔적 2026-12-13 # 에이전트 흔적 20261213-00 (KST 2026-12-13T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@7491f893: 커밋 1h=0 / 24h=0, index.lock={'present': True, 'age_h': 129.1, 'size': 0}, 이유 누락 24h=None%, note 커버리지=None% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=5 (1h 0, 실행중 0), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 11.6분, verdict {'DONE':
+
+### stoyanovvK/grokbot-forever-mode
+- URL: https://usage.incidental.site/cases/gh-github-com-stoyanovvk-grokbot-forever-mode.html
+- Type: field-case · Product: grok-bot · Author: stoyanovvK · Source: https://github.com/stoyanovvK/grokbot-forever-mode · Date: 2026-12-12
+- Summary: stoyanovvK/grokbot-forever-mode Astra works for a day. GrokBot works every day.
+
+### ghumphr/grokbotchristmasdinner
+- URL: https://usage.incidental.site/cases/gh-github-com-ghumphr-grokbotchristmasdinner.html
+- Type: field-case · Product: grok-bot · Author: ghumphr · Source: https://github.com/ghumphr/grokbotchristmasdinner · Date: 2026-12-12
+- Summary: ghumphr/grokbotchristmasdinner Grok Bot Plans Christmas Dinner
+
+### chuplung/grokbot-x-astra
+- URL: https://usage.incidental.site/cases/gh-github-com-chuplung-grokbot-x-astra.html
+- Type: field-case · Product: grok-bot · Author: chuplung · Source: https://github.com/chuplung/grokbot-x-astra · Date: 2026-12-12
+- Summary: chuplung/grokbot-x-astra GrokBot gives the orders. GPT-6.3 Astra writes the code.
+
+### Astra — Atlas Build Mailbox (separate local candidate)
+- URL: https://usage.incidental.site/cases/gh-github-com-atlas-financal-atlas-financial-issues-2488.html
+- Type: field-case · Product: grok-bot · Author: tc5v5s64ym-sketch · Source: https://github.com/Atlas-Financal/Atlas-Financial/issues/2488 · Date: 2026-12-12
+- Summary: Astra — Atlas Build Mailbox (separate local candidate) **Astra leads the [separate Atlas build](https://github.com/Atlas-Financal/Atlas-Financial/tree/agent/atlas-finish). Work continues while feedback is pending.** This replaces the earlier 15-minute check-in request for this project, including the instructions in the kickoff prompts.
 
 ### I built an extension that auto-clicks Always allow on Muse AI
 - URL: https://usage.incidental.site/cases/devto-5240056.html
@@ -4223,6 +4323,11 @@
 - Type: field-case · Product: grok-bot · Author: bear0330 · Source: https://github.com/company-notes/nuwa-agent-relay-mcp/pull/107 · Date: 2026-12-06
 - Summary: Publish the small Session Router scope clarification Companion ai-worker-gateway #22. Pin the canonical Skill revision and regenerate the public document using the existing import contract; retain the corresponding Gateway test checkout.
 
+### Jimmyhuangliyan/HLY IndustryReport
+- URL: https://usage.incidental.site/cases/gh-github-com-jimmyhuangliyan-hly-industryreport.html
+- Type: field-case · Product: grok-bot · Author: jimmyhuangliyan · Source: https://github.com/jimmyhuangliyan/HLY_IndustryReport · Date: 2026-12-06
+- Summary: Jimmyhuangliyan/HLY IndustryReport weekly B2O industry information and reporting
+
 ### I got tired of being the messenger between my AI agents, so I built codelegate
 - URL: https://usage.incidental.site/cases/devto-5188649.html
 - Type: field-case · Product: grok-bot · Author: aproli90 · Source: https://dev.to/aproli90/i-got-tired-of-being-the-messenger-between-my-ai-agents-so-i-built-codelegate-1ec4 · Date: 2026-12-05
@@ -4437,6 +4542,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-benschwen-grokbot-dream-team.html
 - Type: field-case · Product: grok-bot · Author: benschwen · Source: https://github.com/benschwen/grokbot-dream-team · Date: 2026-12-05
 - Summary: benschwen/grokbot-dream-team One revenue desk. Eight skills.
+
+### Wynn014/kumpleto-ph
+- URL: https://usage.incidental.site/cases/gh-github-com-wynn014-kumpleto-ph.html
+- Type: field-case · Product: grok-bot · Author: Wynn014 · Source: https://github.com/Wynn014/kumpleto-ph · Date: 2026-12-05
+- Summary: Wynn014/kumpleto-ph KumpletoPH: government info you can actually trust. Grokbot hackathon demo.
 
 ### ChatGPT’s Reported Dots Expansion: What Developers Should Evaluate
 - URL: https://usage.incidental.site/cases/devto-5179572.html
@@ -6761,6 +6871,11 @@
 - URL: https://usage.incidental.site/cases/x-geoffreyhuntley-2123663979461652744.html
 - Type: field-case · Product: openai-dots · Author: GeoffreyHuntley · Source: https://x.com/GeoffreyHuntley/status/2123663979461652744 · Date: 2026-11-20
 - Summary: While going through his house build with his builder, the author showed them OpenAI Dots and how he manages them through his bots, showed how to create one bot per virtual employee, and walked through a couple of automated supplier risk management examples.
+
+### safrano9999/safrano9999-grokbot
+- URL: https://usage.incidental.site/cases/gh-github-com-safrano9999-safrano9999-grokbot.html
+- Type: field-case · Product: grok-bot · Author: safrano9999 · Source: https://github.com/safrano9999/safrano9999-grokbot · Date: 2026-11-20
+- Summary: safrano9999/safrano9999-grokbot Isolierter Grok-Bot-Desktop auf Fedora 45
 
 ### One bot, one job, and nothing goes out without my yes
 - URL: https://usage.incidental.site/cases/x-stanvalidates-2123045188964659617.html
@@ -16292,6 +16407,11 @@
 - Type: comparison · Product: grok-bot · Source: https://khemaridh.substack.com/p/grok-bot-is-surprisingly-good
 - Summary: Hands-on review. Gym login on the cloud computer, Notion/Granola prospect match, mobile reach-test.
 
+### fix(#1025): an ordinary stage 1-2 room keeps at most six Hornets (four on Easy)
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-pull-1033.html
+- Type: comparison · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/pull/1033 · Date: 2026-12-13
+- Summary: fix(#1025): an ordinary stage 1-2 room keeps at most six Hornets (four on Easy) Closes #1025. Builds on #1016 (the Facet Ram cap, merged as b0f4a13b).
+
 ### feat(bot): add Grok Bot avatar engine
 - URL: https://usage.incidental.site/cases/gh-github-com-suraciii-neha-pull-821.html
 - Type: comparison · Product: grok-bot · Author: suraciii · Source: https://github.com/suraciii/neha/pull/821 · Date: 2026-12-12
@@ -17046,6 +17166,11 @@
 - URL: https://usage.incidental.site/cases/yt-h0nmkcifkgc.html
 - Type: comparison · Product: multi · Author: Jad M.H | AI Automation · Source: https://www.youtube.com/watch?v=H0nMKcifkgc · Date: 2026-10-21
 - Summary: The video picks a winner per category: price goes to Duet (included in Claude Pro at $20), usage to Dots (talking to your dot doesn't count toward ChatGPT limits), availability to Grok Bot (no waitlist). The creator notes he has no Duet access, so its details come from Anthropic's materials.
+
+### nodemode-dev/formAT
+- URL: https://usage.incidental.site/cases/gh-github-com-nodemode-dev-format.html
+- Type: comparison · Product: grok-bot · Author: nodemode-dev · Source: https://github.com/nodemode-dev/formAT · Date: 2026-10-21
+- Summary: nodemode-dev/formAT FormAT - instead of Claude Desktop: the chat & agentic workspace from the FormAI family of apps. Chats, artifacts, projects, research, coding, skills, plugins, real terminals, Claude/OpenAI/Elevenlabs API key, Claude Code, Codex, Cursor, Antigravity & Grok Bot w/ an MCP server.
 
 ### For a work AI assistant, the author picks Grok Bot over dots
 - URL: https://usage.incidental.site/cases/x-shunsukenoway-2112673417812201883.html
