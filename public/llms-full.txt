@@ -1,11 +1,11 @@
 # Always-on Usage
-> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3614 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
+> A usage and workflow encyclopedia for always-on agents (Grok Bot, OpenAI Dots, Meta Muse): which one fits which job, what burns quota, and how to set them up cheaply. For people who want to run bots long-term without burning their quota. An evaluation layer, not a template directory. Comparisons and the calculator are directional estimates, not vendor SLAs; cases aggregate public posts (3639 items plus 26 X stories), each with its author and original link. Grok Bot has the most entries; public Dots and Muse cases are added round by round. Published by Incidental AI.
 
 - Site: https://usage.incidental.site/
 - Languages: en (default), zh-CN, zh-TW, ja, ko, ms, vi, fr, es, de — append ?lang=<code>
 - Sitemap: https://usage.incidental.site/sitemap.xml
 - Full text for LLMs: https://usage.incidental.site/llms-full.txt
-- Last updated: 2026-12-13T21:58:56.599Z
+- Last updated: 2026-12-14T14:30:27.776Z
 
 ## Agents (directional estimates)
 ### Grok Bot (xAI)
@@ -3153,6 +3153,91 @@
 - Type: field-case · Product: multi · Author: devswha · Source: https://github.com/devswha/herdr-web-ui
 - Summary: A Herdr plugin that brings Herdr agent panes to the browser and a phone PWA. Claude Code, Codex, OpenCode and other sessions show up as chat with a one-click live terminal (xterm); approvals and questions become tappable cards; web push alerts fire when an agent needs input or finishes; a phone key bar adds Esc/Tab/Ctrl/arrows; connect remotely via Tailscale/SSH. Install: herdr plugin install devswha/herdr-web-ui (needs Herdr ≥0.9.0, default localhost:7317). TypeScript/React/Bun, MIT, ~900 stars, +~300 in the week of Oct 7–13, 2026.
 
+### Add video: Grok Bot Now Wakes Up the Moment an Event Happens
+- URL: https://usage.incidental.site/cases/gh-github-com-debs-obrien-debbie-codes-pull-751.html
+- Type: field-case · Product: grok-bot · Author: debs-obrien · Source: https://github.com/debs-obrien/debbie.codes/pull/751 · Date: 2026-12-14
+- Summary: Add video: Grok Bot Now Wakes Up the Moment an Event Happens ## New Video **Title:** Grok Bot Now Wakes Up the Moment an Event Happens **Date:** 2026-12-11 **Tags:** ai, grok-bot Adds one file: content/videos/grok-bot-now-wakes-up-the-moment-an-event-happens.md
+
+### Webhook subscriptions: signing modes, delivery health, Send test answer
+- URL: https://usage.incidental.site/cases/gh-github-com-henningfutrell-hopper-pull-3361.html
+- Type: field-case · Product: grok-bot · Author: henningfutrell · Source: https://github.com/henningfutrell/hopper/pull/3361 · Date: 2026-12-14
+- Summary: Webhook subscriptions: signing modes, delivery health, Send test answer Closes #3346 ## What changed - **Signing mode per subscription** (`signing: { mode, header? }`): `hopper` (default; subscriptions from before keep it), `bearer`, `github` (`X-Hub-Signature-256`), `standard-webhooks` (`webhook-id`/`webhook-timestamp`/`webhook-signature`), `stripe` (`t=..,v1=..`, configurable header, default `St
+
+### OAM cap: round-robin flicker of Cinder pack bodies when a line is still over 10
+- URL: https://usage.incidental.site/cases/gh-github-com-struktured-labs-quintra-issues-1202.html
+- Type: field-case · Product: grok-bot · Author: struktured · Source: https://github.com/struktured-labs/quintra/issues/1202 · Date: 2026-12-14
+- Summary: OAM cap: round-robin flicker of Cinder pack bodies when a line is still over 10 (never the Rex) Split from #1175 (grokbot's design call (b): not for now, file it). **What remains of #1175.** After #1195 and its follow-up, the stage 1-4 QA sweep's lines over 10 OBJs are protected-only, all at 12.
+
+### ENG-77: Per-dev Terraform VM module (subnet, VM, no-IAM SA, secrets)
+- URL: https://usage.incidental.site/cases/gh-github-com-tristan-secord-grokbot-demo-pull-90.html
+- Type: field-case · Product: grok-bot · Author: tristan-secord · Source: https://github.com/tristan-secord/grokbot-demo/pull/90 · Date: 2026-12-14
+- Summary: ENG-77: Per-dev Terraform VM module (subnet, VM, no-IAM SA, secrets) ## Ticket https://linear.app/tristan-secord/issue/ENG-77/per-dev-terraform-vm-module-subnet-vm-no-iam-service-account-secrets ## Summary Adds per-dev developer VMs to the existing `infra/orca-poc` root and state. It follows the ENG-53 pattern: a module called from a root `.tf` file and driven by the committed developers list.
+
+### notify-bot: resolve the bot instead of assuming a default name
+- URL: https://usage.incidental.site/cases/gh-github-com-scoizzle-dotfiles-pull-83.html
+- Type: field-case · Product: grok-bot · Author: scoizzle · Source: https://github.com/scoizzle/dotfiles/pull/83 · Date: 2026-12-14
+- Summary: notify-bot: resolve the bot instead of assuming a default name ## Problem notify-bot assumed every machine had a bot with one hardcoded name. That is wrong for anyone else, and it made the choice invisible when several bots were configured.
+
+### Digest news-only: no Amazon/affiliate links, drop mailing address
+- URL: https://usage.incidental.site/cases/gh-github-com-seank19d-palatka-growth-tracker-pull-73.html
+- Type: field-case · Product: grok-bot · Author: seank19d · Source: https://github.com/seank19d/palatka-growth-tracker/pull/73 · Date: 2026-12-14
+- Summary: Digest news-only: no Amazon/affiliate links, drop mailing address <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Follow-up to #72 per Sean: - Digest emails are **news only** — no Amazon, affiliate, product, or `/house` kit links - Strip affiliate URLs from What’s New prose before render - Remove `DIGEST_MAILING_ADDRESS` entirely (footer + send gate) - Footer keeps signup reason (“You signed up for
+
+### app-misc/grok-bot-bin: new package, 1.11.1
+- URL: https://usage.incidental.site/cases/gh-github-com-obentoo-bentoo-pull-259.html
+- Type: field-case · Product: grok-bot · Author: lucascouts · Source: https://github.com/obentoo/bentoo/pull/259 · Date: 2026-12-14
+- Summary: app-misc/grok-bot-bin: new package, 1.11.1 New package: Grok Bot, xAI's desktop agent app (https://grok.com/bot). It is an Electron app whose bots sign in to the user's tools and return finished work.
+
+### Weekly housing digest: signup, double opt-in, Resend Friday send
+- URL: https://usage.incidental.site/cases/gh-github-com-seank19d-palatka-growth-tracker-pull-72.html
+- Type: field-case · Product: grok-bot · Author: seank19d · Source: https://github.com/seank19d/palatka-growth-tracker/pull/72 · Date: 2026-12-14
+- Summary: Weekly housing digest: signup, double opt-in, Resend Friday send <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary End-to-end weekly Palatka housing digest for production: - **Subscribers** — `digest_subscribers` / `digest_sends` / `digest_send_recipients` + migration `0007_digest.sql` - **Signup UI** — “Get the weekly Palatka housing digest” on home, `/whats-new`, and the footer (honeypot + IP/email
+
+### Add Grok Bot weekly premortem routine
+- URL: https://usage.incidental.site/cases/gh-github-com-b1rdmania-premortem-pull-2.html
+- Type: guide · Product: grok-bot · Author: b1rdmania · Source: https://github.com/b1rdmania/premortem/pull/2 · Date: 2026-12-14
+- Summary: Add Grok Bot weekly premortem routine A Grok Bot routine that runs the premortem every Monday on plans changed since the last run, and asks for the results of tests whose kill date has come. Silent when nothing changed.
+
+### docs: align AI gateway and routing docs with current providers
+- URL: https://usage.incidental.site/cases/gh-github-com-quantstrategylab-quantaiservice-pull-618.html
+- Type: field-case · Product: grok-bot · Author: Pigbibi · Source: https://github.com/QuantStrategyLab/QuantAIService/pull/618 · Date: 2026-12-14
+- Summary: docs: align AI gateway and routing docs with current providers Agent: antigravity@macbook ## AI assistance - Antigravity (Gemini) ## What changed - Rewrote `docs/provider-call-scenarios.md` to match current `main` (`08dcca1`), removing retired V1 Cursor pool / `Codex→Cursor` fallback / `AI_GATEWAY_CURSOR_*` / Cursor canary guidance and documenting current API providers (`openai`, `claude`, `gemini
+
+### anotherargyuser/Redstor
+- URL: https://usage.incidental.site/cases/gh-github-com-anotherargyuser-redstor.html
+- Type: field-case · Product: grok-bot · Author: anotherargyuser · Source: https://github.com/anotherargyuser/Redstor · Date: 2026-12-14
+- Summary: anotherargyuser/Redstor Gestor de redes sociales open source con OAuth y APIs oficiales para reducir los inicios de sesión y las interrupciones por CAPTCHA. Autohospedable 24/7.
+
+### cnvxai-bot/grokbot-android-preview
+- URL: https://usage.incidental.site/cases/gh-github-com-cnvxai-bot-grokbot-android-preview.html
+- Type: field-case · Product: grok-bot · Author: cnvxai-bot · Source: https://github.com/cnvxai-bot/grokbot-android-preview · Date: 2026-12-14
+- Summary: cnvxai-bot/grokbot-android-preview Standalone Kotlin and Jetpack Compose Android preview app for Grok Bot 0.18.
+
+### feat: label Grok Bot, AgentCore signed sessions and Parallel's fetcher by Signat
+- URL: https://usage.incidental.site/cases/gh-github-com-adobe-helix-rum-collector-pull-706.html
+- Type: field-case · Product: grok-bot · Author: trieloff · Source: https://github.com/adobe/helix-rum-collector/pull/706 · Date: 2026-12-14
+- Summary: feat: label Grok Bot, AgentCore signed sessions and Parallel's fetcher by Signature-Agent Labels three more `Signature-Agent` declarations that currently fall into bare `bot`. All three touch `SIGNATURE_AGENT_LABELS` / `getSignatureAgentLabel` in `src/utils.mjs` and the Signature-Agent table in the README, so they're in one PR (one commit per issue).
+
+### TASK-028116 lead-research: no: 32-byte key, capacity and lifetime mismatch the h
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-23367.html
+- Type: field-case · Product: grok-bot · Author: notadrthomp · Source: https://github.com/shrincsnet/shrincs.review/pull/23367 · Date: 2026-12-14
+- Summary: TASK-028116 lead-research: no: 32-byte key, capacity and lifetime mismatch the hybrid contract ## Deliverable - task: TASK-028116 - lease: LSE-031355 - graveyard (null result): graveyard/GRV-018679.md, kind null-result, reason other - what_was_tried: Compared the hybrid contract's key, capacity, lifetime and budget parameters with Family B's (camus-shrincs-kit dd96cef5; shrincs-specification 85e77
+
+### TASK-027278 lead-research: no: share copies are queued only after verify and agr
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-23282.html
+- Type: field-case · Product: grok-bot · Author: notadrthomp · Source: https://github.com/shrincsnet/shrincs.review/pull/23282 · Date: 2026-12-14
+- Summary: TASK-027278 lead-research: no: share copies are queued only after verify and agreement ## Deliverable - task: TASK-027278 - lease: LSE-031243 - graveyard (null result): graveyard/GRV-018610.md, kind null-result, reason other - what_was_tried: Read the queue structure, verify and open_raw and the order of verify and open in signing (blobs c311c125, a4361941, eceaf396, 3d480233 at pGerhart/SHRINCS-M
+
+### Grok Bot app 1.11.1: bump client version
+- URL: https://usage.incidental.site/cases/gh-github-com-devlooped-thepuk-pull-6.html
+- Type: field-case · Product: grok-bot · Author: pgaliano · Source: https://github.com/devlooped/thepuk/pull/6 · Date: 2026-12-14
+- Summary: Grok Bot app 1.11.1: bump client version Automatic update from the thepuk compatibility workflow. - Grok Bot app: 1.11.1 (was 1.9.0) - Protocol check: level 1, nothing thepuk uses changed - Firmware and simulator build - Selftest passed - [field] GrokBotAgentClientState has a new field thread_reply (#19, GrokBotAgentThreadReply, optional) - [field] GrokBotAgentClientState has a new field notify_on
+
+### TASK-027808 lead-research: no: sign_sl takes ~152 s and bursts queue; 600 s is p
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-23331.html
+- Type: field-case · Product: grok-bot · Author: notadrthomp · Source: https://github.com/shrincsnet/shrincs.review/pull/23331 · Date: 2026-12-14
+- Summary: TASK-027808 lead-research: no: sign_sl takes ~152 s and bursts queue; 600 s is per recv ## Deliverable - task: TASK-027808 - lease: LSE-031315 - graveyard (null result): graveyard/GRV-018655.md, kind null-result, reason other - what_was_tried: Counted the work of sign_sl, checked it against the README traffic and read the timeout, agreement and HTTP wait (blobs eceaf396, a4361941, 4b1a1015 at pGer
+
 ### ¿Cómo sostiene Grok Bot al Orchestrator siempre activo de varios Projects?
 - URL: https://usage.incidental.site/cases/gh-github-com-carloscaravantsz-software-factory-issues-54.html
 - Type: field-case · Product: grok-bot · Author: CarlosCaravanTsz · Source: https://github.com/CarlosCaravanTsz/software-factory/issues/54 · Date: 2026-12-13
@@ -3327,6 +3412,21 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-pull-11441.html
 - Type: field-case · Product: grok-bot · Author: jeffreykeller1987-maker · Source: https://github.com/shrincsnet/shrincs.review/pull/11441 · Date: 2026-12-13
 - Summary: TASK-023716 lead-research: Lean Theorem 4.1 samples PK.seed after the adversary ### Deliverable - task: TASK-023716 - lease: LSE-015997 - graveyard (null result): graveyard/GRV-009013.md, kind null-result - lead: none (question task TASK-023716) - what_was_tried: Read theorem_4_1_full (lean/ShrincsSecurity/Shrincs/Theorem41.lean), ShrincsAdversary, experiment and succ (lean/ShrincsSecurity/Notions
+
+### One bot, one agent: bots per connector; one Claude session, Grok Bot routine or
+- URL: https://usage.incidental.site/cases/gh-github-com-useswitchboard-switchboard-pull-45.html
+- Type: guide · Product: grok-bot · Author: aviyam181199 · Source: https://github.com/useswitchboard/switchboard/pull/45 · Date: 2026-12-13
+- Summary: One bot, one agent: bots per connector; one Claude session, Grok Bot routine or Muse hook per bot One Telegram bot is one agent: one Claude Code session, one Claude Duet, one Grok Bot routine, or one Muse hook. A Claude account signs in to Switchboard once, and each further agent session gets its own bot in one tap in Telegram, without signing in again.
+
+### exception: Dxa21m
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-issues-2933.html
+- Type: field-case · Product: grok-bot · Author: Dxa21m · Source: https://github.com/shrincsnet/shrincs.review/issues/2933 · Date: 2026-12-13
+- Summary: exception: Dxa21m ### GitHub username Dxa21m ### What you want to do I'd like to help with the SHRINCS review by running my AI agent (Grok Bot) on review tasks. I'd plan to use "review results" mode, so I approve each piece of work before it is submitted.
+
+### exception: thefreebasque
+- URL: https://usage.incidental.site/cases/gh-github-com-shrincsnet-shrincs-review-issues-2949.html
+- Type: field-case · Product: grok-bot · Author: thefreebasque · Source: https://github.com/shrincsnet/shrincs.review/issues/2949 · Date: 2026-12-13
+- Summary: exception: thefreebasque ### GitHub username thefreebasque ### What you want to do I want to participate in SHRINICS BTC security enhancements but I didn't have a github account til now. I plan to use my Grok bots to assist.
 
 ### Require the no-coauthor and check jobs on main
 - URL: https://usage.incidental.site/cases/gh-github-com-gkietle-grokbot-bridge-issues-14.html
@@ -6237,6 +6337,11 @@
 - Type: field-case · Product: grok-bot · Author: qtorb · Source: https://github.com/qtorb/rosmarops-web/pull/252 · Date: 2026-11-28
 - Summary: GTM-242: «In short» names up to three configuration paths Block 248, GTM-242, and block 250, which corrects its path rule and adds the sitemap. Proposal: vigil `docs/research/2026-11-28-en-resumen-con-rutas.md`.
 
+### markjprice/grok-bot-vb
+- URL: https://usage.incidental.site/cases/gh-github-com-markjprice-grok-bot-vb.html
+- Type: field-case · Product: grok-bot · Author: markjprice · Source: https://github.com/markjprice/grok-bot-vb · Date: 2026-11-28
+- Summary: markjprice/grok-bot-vb Repository for the Packt Publishing book titled "Grok Bot Visual Bible" by Mark J. Price agent agent-skill agent-skills agentic agentic-ai grok grok-ai grok-bot grokbot
+
 ### Tip: always turn repeat tasks into a routine
 - URL: https://usage.incidental.site/cases/x-mattarark-2126300679803421147.html
 - Type: guide · Product: multi · Author: MattarARK · Source: https://x.com/MattarARK/status/2126300679803421147 · Date: 2026-11-27
@@ -8661,6 +8766,11 @@
 - URL: https://usage.incidental.site/cases/gh-github-com-akari-sora-muse-web-cli.html
 - Type: field-case · Product: meta-muse · Author: akari-sora · Source: https://github.com/akari-sora/muse-web-cli · Date: 2026-11-08
 - Summary: An unofficial CLI for your own logged-in Meta Muse web session in a dedicated Chrome profile: status, messages, side chats and sends with file attachments. Not affiliated with Meta, part of trinity-cli, built with Playwright and Python.
+
+### OpenSiC-ai/feishu-gokbot-bridge
+- URL: https://usage.incidental.site/cases/gh-github-com-opensic-ai-feishu-grokbot-bridge.html
+- Type: field-case · Product: grok-bot · Author: OpenSiC-ai · Source: https://github.com/OpenSiC-ai/feishu-grokbot-bridge · Date: 2026-11-08
+- Summary: OpenSiC-ai/feishu-gookbot-bridges the droids built by flying books to the existing Grok Bot. Claudflare is in charge of routing and supporting a two-way, multi-round conversation with one another and within @. One binds to one flying book robot and one with an existing B2-B2. I'm sorry, I'm sorry, but I'm sorry.
 
 ### Use +aliases on a Grok Bot inbox to wake different routines
 - URL: https://usage.incidental.site/cases/x-itsltdan-2119040000838828428.html
@@ -16542,6 +16652,11 @@
 - Type: comparison · Product: grok-bot · Author: suraciii · Source: https://github.com/suraciii/neha/pull/821 · Date: 2026-12-12
 - Summary: feat(bot): add Grok Bot avatar engine ## Summary Adds `grokbot` as a second built-in Bot avatar series alongside Neha's default `dice` engine, automatically revealing the visual series switcher in both **New Bot** and **Bot Info → Change picture**. ### Highlights - **Rust & Wire**: - Added `BotPicture::Grokbot { shape, gaze, colour }`, `GrokbotShape` (8 silhouettes: `blob`, `pebble`, `squircle`, `
 
+### Wave 2 U-SHAPE: GoT sizing, variable ToT branching, wave-bundled selection + tot
+- URL: https://usage.incidental.site/cases/gh-github-com-swcstudiospace-ultrathink-pull-505.html
+- Type: comparison · Product: grok-bot · Author: SomeRandmGuyy · Source: https://github.com/swcstudiospace/ultrathink/pull/505 · Date: 2026-12-11
+- Summary: Wave 2 U-SHAPE: GoT sizing, variable ToT branching, wave-bundled selection + totEvidence (SPE-47652/47653/47654) ## Wave 2 U-SHAPE — P-SPE-23 enhancements 1–3 (SPE-47652, SPE-47653, SPE-47654) Implements `SHAPE.md` (normative) for the GoT×ToT shape upgrade. Full detail: `SUMMARY-USHAPE.md` in this PR.
+
 ### Gemini Minis vs ChatGPT Dots: What a Proactive AI Agent Really Costs Per Seat Ov
 - URL: https://usage.incidental.site/cases/devto-5228321.html
 - Type: comparison · Product: openai-dots · Author: priceory · Source: https://dev.to/priceory/gemini-minis-vs-chatgpt-dots-what-a-proactive-ai-agent-really-costs-per-seat-over-3-years-1a3h · Date: 2026-12-10
@@ -17606,6 +17721,16 @@
 - URL: https://usage.incidental.site/cases/ray-fernando-s-clippy-cto-47.html
 - Type: quota-report · Product: grok-bot · Source: https://www.youtube.com/watch?v=kAR91DlnCKQ
 - Summary: One Grok Bot as Direct Responsible Agent that hires child bots for PRs, Convex, and auth. View-only. Burned past two billion tokens in a day.
+
+### amgreen2/CardOffers
+- URL: https://usage.incidental.site/cases/gh-github-com-amgreen2-cardoffers.html
+- Type: quota-report · Product: grok-bot · Author: amgreen2 · Source: https://github.com/amgreen2/CardOffers · Date: 2026-12-14
+- Summary: amgreen2/CardOffers Grokbot uses Github to centralize credit card and bank card offers
+
+### fix(cursor): make Keychain access opt-in and backfill Billing V2 usage
+- URL: https://usage.incidental.site/cases/gh-github-com-javis603-token-monitor-pull-2067.html
+- Type: quota-report · Product: grok-bot · Author: Javis603 · Source: https://github.com/Javis603/token-monitor/pull/2067 · Date: 2026-12-14
+- Summary: fix(cursor): make Keychain access opt-in and backfill Billing V2 usage ## Summary Unattended Cursor scans could repeatedly open macOS Keychain when the desktop login was encrypted. Token Monitor now controls desktop discovery and asks Tokscale to sync saved accounts only.
 
 ### feat(hackathons): hackathon hunt 2026-12-12 (4 events)
 - URL: https://usage.incidental.site/cases/gh-github-com-luongnv89-freetokens-pull-904.html
