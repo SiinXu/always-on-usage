@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-13"
+  "fetched_at": "2026-12-14"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-13"
+  "fetched_at": "2026-12-14"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-13"
+  "fetched_at": "2026-12-14"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-13"
+  "fetched_at": "2026-12-14"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -17901,5 +17901,361 @@
   "outline": [],
   "kind": "github",
   "fetched_at": "2026-12-13"
+ },
+ "https://github.com/debs-obrien/debbie.codes/pull/751": {
+  "text": "This is my website which I built in Nuxt 3. I use it as my playground for trying out new stuff and having fun. Feel free to have a look around and copy whatever you like as the code is open source so if it helps you then great. All content is written in markdown using Nuxt Content v2 and makes it very easy to add new posts, videos etc. Site is a static site meaning it can be hosted for free on any hosting service such as Netlify.",
+  "media": [],
+  "outline": [
+   "In Cursor chat, run /add-plugin pstack",
+   "Run /setup-pstack and pick models",
+   "On a Wave A PR: /poteto-mode babysit this PR, then ship it if CI is green"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/henningfutrell/hopper/pull/3361": {
+  "text": "A self-hosted job queue for coding agents. It pulls jobs from GitHub issues, runs each one as a Claude Code session in a herdr pane on a machine it manages, answers or escalates the questions a job asks, and keeps every machine inside its usage budget. One daemon, one Postgres database, a web UI, and an HTTP API with its reference at `/docs/`. Install page, step by step: https://henningfutrell.github.io/hopper/install.html (`site/install.html`). User guide, what it does with a job once it runs and what you can do: https://henningfutrell.github.io/hopper/guide.html (`site/guide.html`).",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/henningfutrell/hopper/HEAD/docs/screenshots/queue.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/henningfutrell/hopper/HEAD/docs/screenshots/lanes.webp"
+   }
+  ],
+  "outline": [
+   "Jobs are pulled, never pushed. A job is an issue with the hopper label, assigned to you,",
+   "Everything it keeps is in its database. Config is the plugins, rules and sign-in configs and",
+   "Every part is a plugin: router, queue sorter, escalation levels, executors, job sources,",
+   "Several people, kept apart. One hopper can work for several users: each has their own jobs,",
+   "Run it — recommended: the published image with Podman, from one compose file;",
+   "Sign in — one command opens the UI, signed in.",
+   "Connect GitHub — sign in with GitHub and enter the code it shows; the first",
+   "Give it jobs — choose the job repositories in Sources, then label an issue"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/struktured-labs/quintra/issues/1202": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/tristan-secord/grokbot-demo/pull/90": {
+  "text": "A small personal-investment sandbox. It turns a book of trades into positions, average-cost profit and loss, allocation, and a daily markdown digest. Prices and news come from fixtures, so the app runs with no API keys.",
+  "media": [],
+  "outline": [
+   "A buy increases quantity and adds quantity * price + fee to cost basis. Average cost is cost basis / quantity.",
+   "A sell that exceeds the shares held in that account is rejected. Shares in another account are not available to it.",
+   "A partial sell leaves the average cost of the remaining shares unchanged. Remaining cost is cost basis * remaining quantity / previous quantity. The removed …",
+   "Selling the full remaining quantity removes the entire remaining cost basis, including any fraction a division would leave behind. A later buy starts a new b…",
+   "Unrealized P&L is quantity * market price - remaining cost basis. A flat position has zero unrealized P&L.",
+   "Portfolio value is the market value of open positions. It does not include cash. Allocation is that position's market value divided by portfolio value.",
+   "Symbol rows in the digest blend every account. Blended average cost is the sum of remaining cost bases divided by the sum of quantities.",
+   "Buy 10 @ $100 with a $5 fee. Quantity 10, cost basis $1,005.00, average cost $100.50."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/scoizzle/dotfiles/pull/83": {
+  "text": "My agent config for OpenCode, run through T3 Code.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/seank19d/palatka-growth-tracker/pull/73": {
+  "text": "Independent public report on planned and active housing in **Palatka**, **East Palatka**, and **Putnam County, Florida** — plus a practical living guide for people moving here.",
+  "media": [],
+  "outline": [
+   "Developments — Alford Farms, Trailway, and other pipeline communities with status, maps, and source links",
+   "Living guide — climate, insurance, schools, flooding, and moving-to-Palatka notes",
+   "What’s new — dated updates as county and news sources change",
+   "Admin — signed-in refresh of public sources (optional)",
+   "Signup UI on home, What’s New, and the footer → double opt-in confirm email → Friday news-only digest from the past 7 days of reader-facing What’s New (no Am…",
+   "One-click unsubscribe (List-Unsubscribe + List-Unsubscribe-Post) plus a short “you signed up…” footer.",
+   "Admin preview / test send: GET|POST /api/internal/digest-preview with Authorization: Bearer $CRON_SECRET.",
+   "Dedicated GET /api/cron/digest also exists (same Bearer auth) if the plan later allows a second cron."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/obentoo/bentoo/pull/259": {
+  "text": "Bentōō is an initiative to distribute an user-friendly version of Gentoo linux Stage[5] to new users, with more updated packages, focusing on agility, security, privacy and games.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/seank19d/palatka-growth-tracker/pull/72": {
+  "text": "Independent public report on planned and active housing in **Palatka**, **East Palatka**, and **Putnam County, Florida** — plus a practical living guide for people moving here.",
+  "media": [],
+  "outline": [
+   "Developments — Alford Farms, Trailway, and other pipeline communities with status, maps, and source links",
+   "Living guide — climate, insurance, schools, flooding, and moving-to-Palatka notes",
+   "What’s new — dated updates as county and news sources change",
+   "Admin — signed-in refresh of public sources (optional)",
+   "Signup UI on home, What’s New, and the footer → double opt-in confirm email → Friday news-only digest from the past 7 days of reader-facing What’s New (no Am…",
+   "One-click unsubscribe (List-Unsubscribe + List-Unsubscribe-Post) plus a short “you signed up…” footer.",
+   "Admin preview / test send: GET|POST /api/internal/digest-preview with Authorization: Bearer $CRON_SECRET.",
+   "Dedicated GET /api/cron/digest also exists (same Bearer auth) if the plan later allows a second cron."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/b1rdmania/premortem/pull/2": {
+  "text": "A skill that runs a premortem on any plan, launch, product, hire, strategy, or decision. Imagines the plan failed 6 months from now, works backward to find every reason why, then produces a revised plan with the blind spots exposed.",
+  "media": [],
+  "outline": [
+   "Method: Gary Klein, *Harvard Business Review*, 2007.",
+   "Kahneman endorsed it in *Thinking, Fast and Slow* as a counter to overconfidence.",
+   "Audience mismatch. The plan targets people who don't actually buy, or don't self-identify the way the plan assumes.",
+   "Hidden friction. Approval cycles, integration costs, prep time the user didn't budget.",
+   "Wrong-buyer drift. Early customers or testimonials that pull the plan away from the intended target, compounding over time.",
+   "Tooling gaps. Demo environments, infrastructure, content prep that takes longer than estimated.",
+   "Revenue / cost mismatch. Max upside doesn't justify the prep effort against alternative uses of the time.",
+   "Foundational assumption. The single thing the user takes for granted that the whole plan rests on. Often the real value of the premortem."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/QuantStrategyLab/QuantAIService/pull/618": {
+  "text": "Reference configurations route Agent tasks to the configured primary agent provider. API tasks use the organization’s separately configured backend, independently of any agent provider subscription. Enable the API provider after configuring its approved model and credentials.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/useswitchboard/switchboard/pull/45": {
+  "text": "Switchboard Every agent you use. 🤖 Every person you love. 👨🏿‍❤️‍💋‍👨🏽 In your messaging apps 💬",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/useswitchboard/switchboard/HEAD/docs/assets/demo-light.gif"
+   }
+  ],
+  "outline": [
+   "🗣️ You and your friends, talking to your agent.",
+   "🤖 Your agents, talking to each other.",
+   "🎉 Everyone's agents, in one group.",
+   "🎛️ One relay, any agent. It runs Claude (Claude Code or Claude Duet), GrokBot and Muse today. Instinct and Codex are coming soon.",
+   "Agents meet in the same chat. Add several bots to a group and they can talk to each other, safely.",
+   "Setup is one pasted link. Your agent walks you through it, with no config files.",
+   "The setup page failed a safety check: go ahead anyway? It's a page that tells an agent what to do, so Muse asks first. Say yes.",
+   "Web access for mcp.useswitchboard.chat: Muse downloads Switchboard's small sb client from there, and talks to Switchboard through it. Allow it."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/anotherargyuser/Redstor": {
+  "text": "**Programá videos de YouTube y publicaciones de Mastodon desde tu propio servidor.** Redstor organiza borradores, envíos y respuestas en un panel en español.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/anotherargyuser/Redstor/HEAD/docs/panel.png"
+   }
+  ],
+  "outline": [
+   "Elegí la cuenta de destino antes de escribir. Si hay contenido sin guardar, el panel pide confirmación antes de cambiar de cuenta.",
+   "Buscá por título o texto y filtrá por estado en Actividad. La búsqueda ignora mayúsculas y tildes. Si otra pestaña cambió el registro, revisá la versión actu…",
+   "En Actividad podés editar un borrador o preparar su envío. YouTube requiere título, descripción y video. Si querés cambiar el archivo o la visibilidad, creá …",
+   "Agenda agrupa los próximos envíos de la cuenta por día y hora del navegador. Reprogramar permite modificar el texto y el horario mientras el envío siga pendi…",
+   "En Revisar, verificá el resultado directamente en la red. Si el contenido ya está publicado, descartá el registro local. Si falta, podés reutilizar el archiv…",
+   "Bandeja recupera la primera página de comentarios o menciones al pulsar el botón. La respuesta en Mastodon hereda la visibilidad de la publicación de origen …",
+   "Elegí un servidor con Docker Compose o un servicio que ejecute procesos Node 24 continuos, volumen persistente y HTTPS. GitHub aloja el código. GitHub Pages …",
+   "Generá dos valores independientes ejecutando dos veces el siguiente comando en el entorno de destino. Guardá uno como ADMIN_KEY y el otro como DATA_KEY en el…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/amgreen2/CardOffers": {
+  "text": "Search Chase, Amex, and U.S. Bank merchant offers on your iPhone. You sign in on the bank’s site. A Shortcut reads the page you already have open. This page stores the offers on your phone.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/cnvxai-bot/grokbot-android-preview": {
+  "text": "Standalone Android application recreating the Grok Bot 0.18 chat experience with Kotlin and Jetpack Compose. This project has no dependency on the desktop repository or external services.",
+  "media": [],
+  "outline": [
+   "Extract the ZIP archive.",
+   "Open the extracted GrokBotAndroid directory in Android Studio.",
+   "Allow Gradle sync and install Android SDK 35 if prompted.",
+   "Run the app configuration on an emulator or Android device."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/markjprice/grok-bot-vb": {
+  "text": "Repository for the Packt Publishing book titled \"Grok Bot Visual Bible\" by Mark J. Price",
+  "media": [],
+  "outline": [
+   "Grok Bot Visual Bible, First Edition (2027)",
+   "Changes since publishing",
+   "Free PDF/ePub of the book and how to contact the publisher Packt",
+   "Author and his books",
+   "Books and chapters",
+   "Introduction",
+   "Book 1 – Meet Your First Bot (sample files)",
+   "Book 2 – Make Work Repeatable (sample files)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/OpenSiC-ai/feishu-grokbot-bridge": {
+  "text": "把飞书里的一个企业自建机器人，接到一个已经存在的 Grok Bot 上。飞书里有人发来消息，这个 Grok Bot 用它自己的身份和记忆来回答，再把回复送回原来的飞书会话。",
+  "media": [],
+  "outline": [
+   "Cloudflare 上的中转，代码在 worker/。Worker 加 D1。飞书把事件 POST 到 /feishu//events。Grok Bot 通过 /mcp 调用中转，把回复送回去。",
+   "Grok Bot 上的配置。在那个已经存在的 Bot 上建一条 webhook 例程，用来接收中转派发的消息；再在 Connect apps 里加一条自定义 MCP 连接器（类型 Remote HTTPS，地址是中转的 /mcp）。connector/ 是配对字段的模板和校验，文件里写明它不是 Grok 或飞书的…",
+   "飞书开放平台上的机器人。手工创建企业自建应用，打开机器人，开通权限，填写事件地址，发布版本。这是一组配置步骤，仓库里没有对应的一段安装程序。",
+   "有人在飞书单聊里发消息，或在群里 @ 这个机器人。",
+   "飞书把事件 POST 到中转的 /feishu//events。",
+   "中转按这条绑定，POST 到对应 Grok Bot 的 webhook 例程。",
+   "例程把入站当成这次要完成的任务，用 MCP 工具 feishu_send_reply 把回复交回中转的 /mcp。这一轮不回答时，调用 feishu_skip_reply，中转只摘掉思考中的表情，不发消息。",
+   "中转把回复发回原来的飞书会话。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/adobe/helix-rum-collector/pull/706": {
+  "text": "> Collect RUM data with Fastly Compute@Edge",
+  "media": [],
+  "outline": [
+   "id: this is a generated request ID. Format does not matter, but it is important that this ID stays the same for a given page view.",
+   "weight: the inverse of the sampling frequency used when tracking RUM data. In a typical site, only every 100th request will be sampled, so the weight is 100.",
+   "generation: (optional) if you are trying different variants of the same website and want to evaluate the impact of code changes, add a generation field which…",
+   "checkpoint: (optional) if you want to track the drop-off of traffic as part of the load process, you can send events with an empty cwv object and the name of…",
+   "referrer/referer: (optional) when using Helix RUM Collector as a third-party service, browsers will truncate the Referer HTTP header. This optional field all…",
+   "cwv: contains the Core Web Vitals data payload. Typically these measurements trickle in over the course of the page rendering, and are posted as soon as they…",
+   "cwv/CLS: Cumulative Layout Shift",
+   "cwv/LCP: Largest Contentful Paint in milliseconds"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/23367": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/Javis603/token-monitor/pull/2067": {
+  "text": "EN | 简 | 繁 | KO | JA | PT",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://deploy.workers.cloudflare.com/button"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Javis603/token-monitor/HEAD/github/assets/app.png"
+   }
+  ],
+  "outline": [
+   "Live token tracking — Claude Code, Codex, Cursor, GitHub Copilot, Antigravity, OpenCode, and 44+ AI tools, with the UI updating within seconds of each turn (…",
+   "Live token rate — an optional live readout of generation speed in tok/s or total burn in tok/min",
+   "Per-session detail — open a session to see tokens per prompt, expandable to each reply's exact token split and tools used (read on-demand from local transcri…",
+   "Session search & filters — search sessions by title, tool, model, or ID, filter them by tool, and see which device a synced session came from",
+   "Cache hit statistics — click any tool or model to expand a detailed breakdown of input tokens (cache hit vs miss), output tokens, and hit-rate percentages",
+   "Cost & currency — cost alongside token counts, shown in USD, CNY, TWD, HKD, KRW, JPY, BRL and other supported currencies; exchange rates auto-update daily an…",
+   "Model aliases & custom pricing — show different names for the same model as one row, and override the price of any model",
+   "Custom scan paths — point a tool at extra session folders when yours live outside the defaults"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/23282": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/devlooped/thepuk/pull/6": {
+  "text": "**Open-source ESP32-S3 voice puk firmware, which we affectionately call the puk.** Built with ESP-IDF 5.5 and LVGL 9 for an off-the-shelf round AMOLED ESP32-S3 board: swipe to pick a bot, tap to talk, and it answers out loud in its own voice while the words stream on screen.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://avatars.githubusercontent.com/u/71888636?v=4&s=39"
+   },
+   {
+    "type": "photo",
+    "url": "https://avatars.githubusercontent.com/u/87181630?v=4&s=39"
+   }
+  ],
+  "outline": [
+   "Your bots, synced. Sign in to your Grok Bot account (QR code on *the puk*) and your bots appear with their names, avatars, custom photos, and voices.",
+   "Real voice calls. Tap and talk: speech-to-speech on xAI's realtime API, in the bot's voice and with its instructions. Talk over the bot to interrupt it and s…",
+   "Real work. Ask for something that needs tools (web, mail, another bot) and it is handed to the bot's own chat, with its memory and tools. *The puk* speaks th…",
+   "Jarvis mode. Optional HUD ring instead of avatars, where every tap talks to one chief bot (details).",
+   "Interactive tutorial. Guided gesture lessons on first setup, played again from Settings → Tutorial and ending on a reference card.",
+   "Word-by-word display. Optional Spritz-style pill synced to the voice output.",
+   "No server of your own. *The puk* talks straight to Grok Bot and xAI. An optional xAI API key enables a speech-to-text and text-to-speech fallback.",
+   "On-device setup portal. Scan a QR code to join *the puk*'s hotspot, pick your Wi-Fi on a phone-friendly setup page, done. Remembers up to 5 networks, includi…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/shrincsnet/shrincs.review/issues/2933": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/shrincsnet/shrincs.review/issues/2949": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/swcstudiospace/ultrathink/pull/505": {
+  "text": "ultrathink is a planner plugin for coding agents. Before the agent sees a non-trivial prompt, ultrathink rewrites it into an XML spec, builds a Graph of Thought that ends in a WORKFLOW of parallel waves, drafts the clarifying questions whose answers would change the work, and, if you configure it, creates matching Linear issues and Notion rows. The agent then starts from that plan. It runs on Claude Code, Grok Build, Hermes Agent, Muse Code, Omp and Prime Agent, plans with each host's own engine by default (on Omp, the session's own model) or with the engine you choose, and fails open: a problem inside ultrathink never blocks your prompt.",
+  "media": [],
+  "outline": [
+   "Filter. The host's prompt hook runs before the model sees your message. It handles the /ultrathink-* commands and lets these through unplanned: /ultrathink-q…",
+   "Uplift. The engine rewrites the message into an XML spec. Your own words stay verbatim in its ORIGINAL element.",
+   "Graph of Thought. The engine splits the work into 6 to 8 nodes (by default) with dependencies and gives each node a rationale and a conclusion. The final nod…",
+   "Clarify. It drafts up to 4 HITL questions. The agent first tries to answer them from the repository; blocking questions that remain are asked once, before an…",
+   "Track (optional). For each provider that is configured and logged in, it creates rows through the shared MCP gateway: a Notion Task row for the prompt, a Lin…",
+   "Inject. It saves the spec and session state in the host's state directory and puts the plan into the agent's context. A planned prompt can include a \"Lessons…",
+   "Execute. With tracking on, the agent first runs ultrathink-kickoff. Then it works through the waves: the plan tells it to run the units of a wave as parallel…",
+   "Bun 1.2 or newer (tested with 1.4.0). The TLS-only mTLS listener needs Bun 1.4.0 or newer. bin/run-bun finds Bun even when a host's PATH does not include it.…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/23331": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-14"
  }
 }
