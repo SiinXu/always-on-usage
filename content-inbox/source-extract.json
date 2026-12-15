@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-14"
+  "fetched_at": "2026-12-15"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-14"
+  "fetched_at": "2026-12-15"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-14"
+  "fetched_at": "2026-12-15"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-14"
+  "fetched_at": "2026-12-15"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -18257,5 +18257,357 @@
   "outline": [],
   "kind": "github",
   "fetched_at": "2026-12-14"
+ },
+ "https://github.com/openbot-hub/openbot/issues/31773": {
+  "text": "Run a team of AI agents on your computer. Bring Codex, Claude Code, Gemini and Grok together in one local-first desktop workspace.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/openbot-hub/openbot/HEAD/apps/auth-api/public/openbot-demo.png"
+   }
+  ],
+  "outline": [
+   "Prompt-driven agent creation and editing on desktop and mobile, with editable instructions, avatar, and section review before saving.",
+   "Each agent keeps its own session, conversation and local workspace. OpenBot supports the local",
+   "Custom OpenAI-compatible endpoints and custom ACP agents, with detection of local model servers (Ollama, LM Studio) and installed agents.",
+   "Per-agent context monitoring with automatic compaction before long threads exhaust the model window.",
+   "FIFO message queues with pause, resume, cancellation, and crash-safe persistence.",
+   "Agent-to-agent messages, replies, reactions, images, and managed file transfers.",
+   "Chat in Obsidian with an agent. Attach a note or only the text you select.",
+   "Shared desktop channel chats with one task owner, explicit delegation, shared history, and Stop, Resume, Reassign, Archive, and Restore controls."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/Josh-Archer/terraform-provider-seerr/issues/476": {
+  "text": "[](https://github.com/Josh-Archer/terraform-provider-seerr/actions/workflows/test.yml) [](https://registry.opentofu.org/providers/josh-archer/seerr/latest) [](https://registry.terraform.io/providers/josh-archer/seerr/latest) [](#roadmap) [](LICENSE)",
+  "media": [],
+  "outline": [
+   "Complete API Coverage: 50 managed resources and 69 data sources covering 100% of applicable Seerr OpenAPI configuration endpoints (see OpenAPI Coverage).",
+   "Typed Notification Integrations: First-class support for 11 notification agents (Discord, Email, Gotify, LunaSea, Ntfy, Pushbullet, Pushover, Slack, Telegram…",
+   "Dynamic Servarr Resolvers: Real-time lookups for Radarr & Sonarr quality profiles, root folders, tags, and language profiles (seerr_radarr_quality_profile, s…",
+   "Media Server Integrations: Plex, Jellyfin, and Emby server configuration, library scan triggers (seerr_plex_library_sync, etc.), and batch user import workfl…",
+   "Filterable Queries & Bulk Data Sources: Query and filter requests, media items, issues, user lists and background job schedules.",
+   "Drift Protection & Schema Fidelity: Double-apply drift protection, schema normalization, and generic fallback primitives (seerr_api_object, seerr_api_request…",
+   "API Stability & Breaking-Change Policy: Formal SemVer 2.0 commitments, schema breaking-change taxonomy, and transparent deprecation lifecycles (see Stability…",
+   "modules/main_settings: Standard application branding, locale, and general settings."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/AytuncYildizli/reprompter/pull/95": {
+  "text": "**Your prompt sucks. Let's fix that.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/AytuncYildizli/reprompter/HEAD/assets/demo.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/AytuncYildizli/reprompter/HEAD/assets/oneshot-demo.png"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/grokagora/website/pull/16": {
+  "text": "Grokagora is an automated research lab currently focused on physical AI. It uses xAI’s Grokbot to find research ideas on X. Its five agents find research, design and run simulations, check results and prepare drafts for human review. Our research thesis asks how ideas from one field can help solve problems in another. The research index covers robotics and five additional fields. The scheduled searches and measurement API cover robotics.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/45": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/goldsziggy/XploreOS/pull/1": {
+  "text": "Target Hardware: **2015 Retina MacBook Pro** (`MacBookPro12,1` 13\" / `MacBookPro11,4`–`11,5` 15\") Target User: **Ages 6–7** (Emerging reader, classic 90s JumpStart edutainment, HTML5 sideloads, Earned Play coin economy, hyper-sandboxed Clubhouse Mail, and Kids-macOS computer literacy)",
+  "media": [],
+  "outline": [
+   "Universal Tactile Icon States (tactile.css, TactileIcon.tsx, sound-fx.ts):",
+   "Dock Icons: Spring magnification (1.26x) + neighbor lift (1.11x) + golden glow halo + tooltip on hover; 0.88x squash + bevel darken + wooden click thunk + ma…",
+   "Desktop Icons (XPLORE HD, MY STORIES, MY ART, JUMPSTART): Playful -2deg hover lift & parchment halo; single-click selection plate; active press squash.",
+   "macOS Window Traffic Lights: Group-hover simultaneously reveals ×, −, and + glyphs across all 3 gems; active click depresses gem with inset shadow.",
+   "Toolbar, Menu Bar & Launchpad Cards: 3D bottom-lip bevel compression on click/keycap press (⌘S / ⌘Z), holographic foil sheen sweep on hover, and brass lock r…",
+   "4 Bundled Offline JumpStart-Style Humor Starter Games (packages/starter-games/ & public/games/):",
+   "lunchbox-lab (Frankie's Lunchbox Lab — learn, +15 Coins)",
+   "spell-o-matic (Professor Hoot's Silly Spell-O-Matic — learn, +15 Coins)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/multisoul-ai/Norma-AI-OS/pull/291": {
+  "text": "Norma OS",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/multisoul-ai/Norma-AI-OS/HEAD/assets/app-icon-macos.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/multisoul-ai/Norma-AI-OS/HEAD/docs/assets/readme/norma-os-cover-en.png"
+   }
+  ],
+  "outline": [
+   "Create a workspace (⌘N).",
+   "Add a local project or clone a repository (⌘⇧A), then enter its canvas.",
+   "Create a terminal or agent and give it a task. Add Browser and Preview nodes as needed to inspect results.",
+   "Memory: open Norma → Memory to inspect and edit memories and control reading and saving. You can also tell her, “Please remember…”",
+   "Voice: in Norma's voice settings, choose an interaction mode, speech recognition, and speech output providers. Prepare models or credentials as prompted and …",
+   "Chief of Staff: select an installed coding agent backend, prepare its adapter as prompted, and enable progress summaries, next-step proposals, and voice repo…",
+   "X (Twitter): @yakami0129",
+   "WeChat beta group (Norma OS 内测群): scan the QR code below. WeChat group codes expire after 7 days; if it no longer works, DM @yakami0129 on X for an invite."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/carpenike/k8s-gitops/pull/6223": {
+  "text": "[](https://discord.gg/Yv2gzFy) [](https://k3s.io/) [](https://github.com/carpenike/k8s-gitops/stargazers) [](https://github.com/carpenike/k8s-gitops/issues) [](https://github.com/carpenike/k8s-gitops/commits/main)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://i.imgur.com/p1RzXjQ.png"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/grokagora/website/pull/14": {
+  "text": "Grokagora is an automated research lab currently focused on physical AI. It uses xAI’s Grokbot to find research ideas on X. Its five agents find research, design and run simulations, check results and prepare drafts for human review. Our research thesis asks how ideas from one field can help solve problems in another. The research index covers robotics and five additional fields. The scheduled searches and measurement API cover robotics.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/AiAi-Mastermind/aiai-mastermind-tools-and-skills/pull/5": {
+  "text": "A public collection of shareable Agent Skills for Claude Code (and other agents like Codex, Gemini, Aider, Cursor). Drop them into your agent and go.",
+  "media": [],
+  "outline": [
+   "the three-layer RAW → WIKI → OUTPUT architecture and the hard extraction-vs-editorial boundary,",
+   "a domain-agnostic schema template (CLAUDE.md.template) + five page templates (source / author / concept / framework / synthesis),",
+   "ready-to-drop .obsidian/ config — graph color groups, properties, and a CSS snippet that color-codes page types in note view,",
+   "the parallel-ingestion fan-out pattern for ingesting dozens of sources at once,",
+   "the raw-traceback protocol (page-cited quotes that trace back to the original file).",
+   "OAuth, not API — built-in image_gen via the signed-in ChatGPT session, never a raw API call.",
+   "One copy on disk — mv (never cp) each output out of Codex's cache, so generated images never silently duplicate.",
+   "absolute output paths, one call per image, a network-enabled sandbox, and a fill-in-the-blanks brief template for any use case."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/Groundwork-Solutions/lander/pull/23": {
+  "text": "Static landing page for Groundwork Solutions, positioned as an outsourced AI engineering team. The copy follows `material/company/groundwork-company-overview.pdf` for who we are, what we offer, plans and working together. The page is kept short: one section per topic, with the agent ring doing most of the \"what we build\" work. The offer is **the first workflow free for 14 days from the day it goes live** (the PDF still says 30 days). No framework, no build dependencies — three source files, the team photos in `team/`, and one optional Node script that inlines them.",
+  "media": [],
+  "outline": [
+   "Agent cards: each plays a looping conversation from SCRIPTS. Steps are",
+   "Agent ring: the six agent cards sit on a 3D ring that holds each card at the",
+   "Hero feed: an example client's week from their Groundwork team — workflows going",
+   "The four numbers under \"Who we are\" (businesses, workflows, uptime, staff hours)",
+   "Plans mirror the overview's plan table. Pricing is quoted separately, not shown.",
+   "Example content: the hero feed and every workflow conversation are illustrative"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/AgentWorkforce/agentrelay.com/pull/386": {
+  "text": "Agent Relay’s public website is a place to understand the product, find documentation and get started with a team of coding agents.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/orbiq-one/bot-mascot": {
+  "text": "> Clean-room Rust and WebAssembly port of Open Bot Avatar (oba) by Dominik Scholz.",
+  "media": [],
+  "outline": [
+   "Install the wasm32-unknown-unknown target and wasm-bindgen-cli:",
+   "Rebuild the thin Canvas2D WASM package (~177 KiB gzipped):"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/rickkeller/grokbotscribe": {
+  "text": "Local renderer for Grok Bot daily notes. It is not a downloader, and it is not GrokScribe.",
+  "media": [],
+  "outline": [
+   "--day (required): YYYY-MM-DD",
+   "--bot (repeatable): slug=path.json",
+   "--staging: default ./staging",
+   "--tz: default the system zone, or UTC when that name cannot be read",
+   "--vault: default primary",
+   "--sender: default You",
+   "0: the pull file is ready",
+   "2: no records, or no pull file"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/qaml-ai/run/pull/2002": {
+  "text": "**The open-source runtime for durable AI agents.** Claude Managed Agents compatible. Any model. Runs on Cloudflare or on your own servers.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/qaml-ai/run/HEAD/docs/assets/banner.png"
+   }
+  ],
+  "outline": [
+   "Voice: realtime voice calls, speech and transcription.",
+   "Decisions: calibrated yes/no, choice and score answers in a few hundred milliseconds.",
+   "Everywhere your users are: channels, webhooks, schedules and human approval steps.",
+   "Teams of agents: delegation and durable multi-agent workflows.",
+   "Answers you can trust: structured output, checked by a grader before it's returned.",
+   "Memory that improves: agents consolidate what they learn while they sleep.",
+   "In the tools you already use: connect ChatGPT, Claude, Codex or any MCP client to the hosted MCP server.",
+   "Built for your customers: per-customer API keys and per-customer provider keys."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/jchugcodes/joehub/pull/145": {
+  "text": "Personal data hub for finance (Ledger), job search (Scout), and a journal (Cato).",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/AppImage/appimage.github.io/pull/13697": {
+  "text": "Create a new file using",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://user-images.githubusercontent.com/2480569/33243768-497bf74a-d2ba-11e7-8336-ae2018229e57.gif"
+   }
+  ],
+  "outline": [
+   "A crowd-sourced directory of available, tested AppImages with data that 3rd party app stores and software centers can use. Given a URL to an AppImage, it ins…",
+   "A distribution. appimage.github.io does not distribute AppImages or provide them for download. It simply links to the respective author's download pages, fro…",
+   "A guarantee of any sorts. While we check that an AppImage follows basic AppImage conventions and that it can run on the oldest still-supported LTS release of…",
+   "\"As a user, I would like to have a central catalog of available AppImages that I can download directly from the application authors, so that I know what is a…",
+   "\"As a developer, I would like to make my application known to as many potential users as possible in order to increase my user base.\"",
+   "\"As an app center or app store developer, I would like to get information about the available AppImages easily, so that I can focus on building my app center…",
+   "The name of the application, as in its desktop file, e.g. data/Krita",
+   "No blanks; use _ instead, e.g. data/Linux_Device_Manager"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/35310": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/ruanyf/weekly/issues/15056": {
+  "text": "记录每周值得分享的科技内容，周五发布。",
+  "media": [],
+  "outline": [
+   "第 423 期：密码学发生了什么事",
+   "第 422 期：Anthropic 员工怎么看待 AI",
+   "第 421 期：AI 的疯狂造富",
+   "第 420 期：最分心的一年",
+   "第 419 期：机房来了，写字楼走了",
+   "第 418 期：如果科技停止在21世纪初",
+   "第 417 期：不要让 AI 代表你",
+   "第 416 期：编程已经面目全非"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/dlnraja/com.tuya.zigbee/pull/779": {
+  "text": "[](https://homey.app/a/com.dlnraja.tuya.zigbee/test/) [](https://dlnraja.github.io/com.tuya.zigbee/docs/devices.html) [](https://dlnraja.github.io/com.tuya.zigbee/docs/) [](https://github.com/dlnraja/com.tuya.zigbee/issues)",
+  "media": [],
+  "outline": [
+   "the manufacturer name (_TZE200_…, _TZ3000_…) and the model (TS0601, TS011F…) from Homey Developer Tools → Zigbee;",
+   "the Zigbee interview (Developer Tools → the device → Interview), waking battery devices with their button;",
+   "a diagnostic report code from this app (Apps → this app → Send diagnostic report);",
+   "what the device is and what goes wrong.",
+   "Tuya Unified (Stable) (stable-v5): Reliability line: receives fixes from master after a soak period; fewer moving parts. Code",
+   "Zigbee Bastien (bastien-home): Dedicated build for one community installation; gets master fixes after they are proven. Code"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/alexrileyswan01/familyhub/issues/78": {
+  "text": "**Your family, all in one orbit.**",
+  "media": [],
+  "outline": [
+   "supabase/migrations: database schema and security rules",
+   "supabase/functions: edge functions",
+   "supabase/tests: backend tests",
+   "Amazon and Target wishlist import runs on sandbox data. Neither offers a public consumer wishlist API (see docs).",
+   "The AI helper needs the ai-proxy Supabase edge function (see docs/INTEGRATIONS.md) and EXPO_PUBLIC_AI_ENABLED=true; without them, it uses an offline mock.",
+   "A privacy policy page is still to come before App Store and Google Play submission."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/alexrileyswan01/familyhub/issues/75": {
+  "text": "**Your family, all in one orbit.**",
+  "media": [],
+  "outline": [
+   "supabase/migrations: database schema and security rules",
+   "supabase/functions: edge functions",
+   "supabase/tests: backend tests",
+   "Amazon and Target wishlist import runs on sandbox data. Neither offers a public consumer wishlist API (see docs).",
+   "The AI helper needs the ai-proxy Supabase edge function (see docs/INTEGRATIONS.md) and EXPO_PUBLIC_AI_ENABLED=true; without them, it uses an offline mock.",
+   "A privacy policy page is still to come before App Store and Google Play submission."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/alexrileyswan01/familyhub/issues/79": {
+  "text": "**Your family, all in one orbit.**",
+  "media": [],
+  "outline": [
+   "supabase/migrations: database schema and security rules",
+   "supabase/functions: edge functions",
+   "supabase/tests: backend tests",
+   "Amazon and Target wishlist import runs on sandbox data. Neither offers a public consumer wishlist API (see docs).",
+   "The AI helper needs the ai-proxy Supabase edge function (see docs/INTEGRATIONS.md) and EXPO_PUBLIC_AI_ENABLED=true; without them, it uses an offline mock.",
+   "A privacy policy page is still to come before App Store and Google Play submission."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/rittmananalytics/wire-grok-plugin": {
+  "text": "This is the Grok Bot target of the Wire Framework, built by `wire/scripts/build-packages.sh` from the same specifications as the Claude Code plugin. It is experimental. The Claude Code plugin remains the reference runtime.",
+  "media": [],
+  "outline": [
+   "The Wire mod (the status band, the release-context prompt section, and the",
+   "Per-command model stamping. The host chooses the model.",
+   "Usage telemetry. The skill does not send the Segment event the Claude",
+   "The orchestrator, the release claim, and the spend ledger. Those live in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
+ },
+ "https://github.com/mattzimak/openbot-handbook": {
+  "text": "[](https://github.com/mattzimak/openbot-handbook/blob/main/LICENSE)",
+  "media": [],
+  "outline": [
+   "Best practices by topic",
+   "Official sources",
+   "How this list is built",
+   "Several unrelated projects are called OpenBot, and search engines, assistants and Reddit users mix them up. This handbook covers openbot.run (github.com/nigh…",
+   "It fits one person who already pays for coding-agent plans or holds model keys and can keep a computer on. (Wiki home)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-15"
  }
 }

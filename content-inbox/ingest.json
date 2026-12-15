@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-14T14:30:27.776Z",
+ "last_ingest": "2026-12-15T14:10:05.759Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -124743,6 +124743,1406 @@
     }
    },
    "added_at": "2026-12-14T14:30:27.776Z"
+  },
+  {
+   "id": "gh:github.com/openbot-hub/openbot/issues/31773",
+   "url": "https://github.com/openbot-hub/openbot/issues/31773",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "openbotgit[bot]",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[Feature]: Support CAPTCHA handling or allow opting in during browser workflows\n### Type of request\n\nChange to existing behavior\n\n### Problem\n\nWhen automated browser tasks encounter a CAPTCHA or 'verify you are human' challenge, the model refuses to solve or click through it due to built-in model rules, blocking or skipping the task. The user asked how to disable this restriction and asked to send a complaint to the team.\n\n### Proposed behavior\n\nThe user is frustrated that the agent cannot solve CAPTCHAs (such as reCAPTCHA, hCaptcha, or Turnstile) during browser workflows and noted that other tools like grokbot can. They want a way to handle CAPTCHAs or disable the restriction so browser tasks are not blocked.\n\n### Platform\n\nLinux\n\n### Installation source\n\nOther\n\n### OpenBot version\n\n0.89.0\n\n### Operating system and hardware\n\nLinux 7.0.0-1021-gcp (x64)\n\n### Agent runs on\n\nServer\n\n### Providers\n\nGemini (Antigravity)\n\n### Provider CLI version\n\n1.5.31\n\n### Model\n\ngemini-4-neon\n\n### Reasoning effort\n\nmedium\n\n---\n\nSent from the OpenBot app. An agent wrote this text, and the user approved it before it was sent.\n\n<!-- openbot-feedback-owner:G5ce64V7lu3bBuehEYztHA.jZqirFESbEAQYt_TSbyvex1eY3TaoUEtICs6dMF6J6k -->",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "[Feature]:支持在浏览器工作流程中处理或允许选择 CAPTCHA",
+     "summary": "[Feature]:支持CAPTCHA处理或允许在浏览器工作流程中选择 QQ 类型请求 更改为现有行为 QQ 问题 当自动浏览器任务遇到CAPTCHA或\"验证你为人\"的挑战时,模型由于内置的模型规则,屏蔽或跳过任务而拒绝解决或点击. 用户询问如何禁用此限制并请求发送"
+    },
+    "zh-TW": {
+     "title": "[Feature]:支持在瀏覽器工作流程中處理或允許選擇 CAPTCHA",
+     "summary": "[Feature]:支持CAPTCHA處理或允許在瀏覽器工作流程中選擇 QQ 類型請求 更改爲現有行爲 QQ 問題 當自動瀏覽器任務遇到CAPTCHA或\"驗證你爲人\"的挑戰時,模型由於內置的模型規則,屏蔽或跳過任務而拒絕解決或點擊. 用戶詢問如何禁用此限制並請求發送"
+    },
+    "en": {
+     "title": "[Feature]: Support CAPTCHA handling or allow opting in during browser workflows",
+     "summary": "[Feature]: Support CAPTCHA handling or allow opting in during browser workflows ### Type of request Change to existing behavior ### Problem When automated browser tasks encounter a CAPTCHA or 'verify you are human' challenge, the model refuses to solve or click through it due to built-in model rules, blocking or skipping the task. The user asked how to disable this restriction and asked to send a"
+    },
+    "ja": {
+     "title": "[特徴]: ブラウザワークフローの処理や最適化を支援する CAPTCHA",
+     "summary": "[特徴]: CAPTCHA の処理をサポートしたり、ブラウザのワークフロー中にオプトアウトできるようにする ### リクエストの種類 既存の動作への変更 ### 問題 自動ブラウザのタスクが CAPTCHA に遭遇したり、 '人間' の課題を検証するとき、モデルは、組み込みモデルのルール、ブロック、タスクをスキッピングすることで、解決またはクリックすることを拒否します。 ユーザーは、この制限を無効にし、送信する方法を尋ねました"
+    },
+    "ko": {
+     "title": "[특징]: CAPTCHA 취급을 지원하거나 브라우저 워크플로우에서 선택 가능",
+     "summary": "[특성]: 지원 CAPTCHA 취급 또는 브라우저 워크플로우에서 선택 허용 ### 요청 변경 기존의 행동 ## 문제 자동화 된 브라우저 작업이 CAPTCHA를 만난 경우 또는 '당신의 도전인지', 모델은 해결하거나 작업을 차단하거나 건너 뛰기 때문에 모델을 클릭. 사용자는이 제한을 비활성화하고 보내는 방법을 물었다."
+    },
+    "ms": {
+     "title": "Wife [Feature]: Dukungan penanganan CAPTCHA atau memungkinkan opting dalam selama alur kerja peramban",
+     "summary": "Kemudahan [Feature]: Dukung penanganan CAPTCHA atau ijinkan opting selama alur kerja peramban ### Tipe permintaan Perubahan terhadap perilaku yang ada ### Masalah Ketika tugas peramban otomatis menemui CAPTCHA atau 'verify Anda adalah tantangan manusia', model menolak untuk menyelesaikan atau mengklik melaluinya karena aturan model bawaan, memblokir atau melewatkan tugas. Pengguna bertanya bagaimana untuk menonaktifkan pembatasan ini dan meminta untuk mengirim"
+    },
+    "vi": {
+     "title": "[Fature]: Hỗ trợ khả năng quản lý CATCHA hoặc cho phép tối ưu hóa trong luồng làm việc của trình duyệt",
+     "summary": "Dịch bởi Vũ Hạnh, Mai Linh, Nga, Huy Tô, Huy Tô, Yuki, Ann, Phương Người dùng hỏi làm thế nào để tắt hạn chế này và yêu cầu gửi a"
+    },
+    "fr": {
+     "title": "[Caractéristiques]: Soutenir la gestion CAPTCHA ou permettre d'opter pendant les workflows du navigateur",
+     "summary": "[Caractéristiques]: Support CAPTCHA manipulation ou permettre d'opter pendant les workflows du navigateur ### Type de requête Changement au comportement existant ### Problème Lorsque les tâches automatisées du navigateur rencontrent un défi CAPTCHA ou «vérifier que vous êtes humain», le modèle refuse de résoudre ou de cliquer sur lui en raison de règles de modèle intégrées, de bloquer ou de sauter la tâche. L'utilisateur a demandé comment désactiver cette restriction et a demandé à envoyer un"
+    },
+    "es": {
+     "title": "[Característica]: Apoyar el manejo de CAPTCHA o permitir la opción durante los flujos de trabajo del navegador",
+     "summary": "[Característica]: Soporte CAPTCHA manejando o permitiendo optar durante los flujos de trabajo del navegador ## Tipo de petición Cambiar a comportamiento existente ## Problema Cuando las tareas del navegador automatizadas encuentran un CAPTCHA o 'verificar que es humano' desafío, el modelo se niega a resolver o hacer clic a través de él debido a reglas de modelo incorporadas, bloqueando o saltando la tarea. El usuario preguntó cómo desactivar esta restricción y pidió enviar un"
+    },
+    "de": {
+     "title": "[Feature]: Unterstützen Sie die CAPTCHA-Handhabung oder erlauben Sie das Anmelden während der Browser-Workflows",
+     "summary": "[Feature]: CAPTCHA-Handhabung unterstützen oder das Anmelden während Browser-Workflows ermöglichen ### Art der Anforderung Änderung an bestehendes Verhalten ### Problem Wenn automatisierte Browseraufgaben auf eine CAPTCHA- oder \"Vergewissern Sie sich, dass Sie ein Mensch sind\" -Herausforderung stoßen, weigert sich das Modell aufgrund eingebauter Modellregeln zu lösen oder durchzuklicken, die Aufgabe zu blockieren oder zu überspringen. Der Benutzer fragte, wie er diese Einschränkung deaktivieren könnte, und bat darum, eine"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/josh-archer/terraform-provider-seerr/issues/476",
+   "url": "https://github.com/Josh-Archer/terraform-provider-seerr/issues/476",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Josh-Archer",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "seerr_watchlist: create never sends a title, so Seerr stores a blank title and state.title is the placeholder \"movie (550)\"\n**Found by:** quota-burn audit (box build, Grok Bot).\n\n### Problem\n`seerr_watchlist` Create posts only `{\"tmdbId\": N, \"mediaType\": \"movie|tv\"}` to `POST /api/v1/watchlist` (`internal/provider/resource_watchlist.go`, `watchlistPayload`).\n\nUpstream Seerr (`server/interfaces/api/watchlistCreate.ts`) accepts an optional `title`, and `Watchlist.createWatchlist` stores `title = ''` when it is omitted (`server/entity/Watchlist.ts`, `title = ''` column default). The Seerr web UI always sends the title.\n\nConsequences:\n1. The Seerr DB row for every Terraform-managed watchlist item has an empty `title`, which is what `GET /api/v1/user/{id}/watchlist` returns for local watchlists (`server/routes/user/index.ts`, `results: result`).\n2. The provider then falls back to a fake title: `plan.Title = \"movie (550)\"` in Create, and Read never fixes it because it only overwrites `title` when the upstream value is non-empty. So `seerr_watchlist.x.title` (documented as \"Title of the media item\") is never the real title.\n3. `overview` is always `\"\"`: neither the create response (a Watchlist entity) nor the watchlist page has an overview.\n\n### Fix\nBefore posting, look up the media via `GET /api/v1/movie/{tmdb_id}` or `GET /api/v1/tv/{tmdb_id}` (best effort; a failed lookup keeps the current behavior), send the resolved `title` in the create payload, and fill `title`/`overview` in state from that lookup. Add offline tests with a mock server.",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "searr  watchlist: 创建时不发送标题, 因此 Seerr 保存空白标题和 s",
+     "summary": "searr watchlist: 创建时不发送标题, 因此 Seerr 存储空白标题和状态 。 标题是“电影(550)”的占位符,** 由:** 定额燃烧的审计(框建,QQB2⟧)。 QQ 问题 `seerr watchlist `只创建 `{' tmdbId : N, \"mediaType\": \"movie|tv\" =`POST /api/v1/watchlist' (`内部/提供者/资源 watchlist.go',`watchlistPayload')."
+    },
+    "zh-TW": {
+     "title": "searr  watchlist: 創建時不發送標題, 因此 Seerr 保存空白標題和 s",
+     "summary": "searr watchlist: 創建時不發送標題, 因此 Seerr 存儲空白標題和狀態 。 標題是“電影(550)”的佔位符,** 由:** 定額燃燒的審計(框建,QQB2⟧)。 QQ 問題 `seerr watchlist `只創建 `{' tmdbId : N, \"mediaType\": \"movie|tv\" =`POST /api/v1/watchlist' (`內部/提供者/資源 watchlist.go',`watchlistPayload')."
+    },
+    "en": {
+     "title": "seerr_watchlist: create never sends a title, so Seerr stores a blank title and s",
+     "summary": "seerr_watchlist: create never sends a title, so Seerr stores a blank title and state.title is the placeholder \"movie (550)\" **Found by:** quota-burn audit (box build, Grok Bot). ### Problem `seerr_watchlist` Create posts only `{\"tmdbId\": N, \"mediaType\": \"movie|tv\"}` to `POST /api/v1/watchlist` (`internal/provider/resource_watchlist.go`, `watchlistPayload`)."
+    },
+    "ja": {
+     "title": "seerr watchlist: 決してタイトルを送信しませんので、Seerrは空白のタイトルとsを保存します",
+     "summary": "seerr watchlist: タイトルを送らないので、Seerrは空白のタイトルと状態を保存します。 title はプレースホルダ \"movie (550)\" **Found by:** クォータバーン監査 (box build, Grok Bot) です。 ## 問題 `seerr watchlist` 投稿のみ `{\"tmdbId\": N, \"mediaType\": \"movie tv\"}` から `POST /api/v1/watchlist` (`internal/provider/resource watchlist.go`、`watchlistPayload`) へ。"
+    },
+    "ko": {
+     "title": "seerr watchlist: 제목을 결코 보내지 않습니다, 그래서 Seerr는 공백 제목과 s를 저장",
+     "summary": "seerr watchlist: 제목을 결코 보내지 않습니다, 그래서 Seerr는 공백 제목과 상태를 저장합니다. title is the placeholder \"movie (550)\"**Found by:** quota-burn Audit (box build, BB2)). ## 문제 `seerr watchlist` 메시지 만들기 `{\"tmdbId\": N, \"mediaType\": \"movie|tv\"}`에서 `POST /api/v1/watchlist`(`internal/provider/resource watchlist.go`, `watchlistPayload`)."
+    },
+    "ms": {
+     "title": "viewrr watchlist: membuat tidak pernah mengirim judul, jadi Seerr menyimpan judul kosong dan s",
+     "summary": "viewrr watchlist: membuat tidak pernah mengirim judul, jadi Seerr menyimpan judul dan keadaan kosong. Gelar placeholder \"movie (550)\" **Found by:** audit kuota-burn (box build, Grok Bot). Masalah ### Masalah `seerr watchlist` Membuat pos pos hanya `{\"tmdbId\": N, \"mediaType\": \"movieSpatchtv\"}` ke `POST /api/v1/watchlist` (`internal/provider/resource watchlist.go`, `watchlistPayload`)."
+    },
+    "vi": {
+     "title": "Seerr watchlist: tạo không bao giờ gửi tiêu đề, vì vậy Seerr cửa hàng một tiêu đề trắng và s",
+     "summary": "Seerr watchlist: tạo không bao giờ gửi tiêu đề, vì vậy Seerr kho một tiêu đề và trạng thái trống. tựa đề là \"movie (50)\" **Fund bởi:** burn-burn  built (Xây dựng hộp,  vội 2). ## Vấn đề 'serr'list watchlist' chỉ tạo các cột{ \"tmdbId\": N, \"media type\": \"movieSetv\"} đến`POST / api/v1/watchlist [ivider/resource watchlist.go,`list"
+    },
+    "fr": {
+     "title": "severr watchlist: create n'envoie jamais de titre, alors Seerr stocke un titre vide et s",
+     "summary": "severr watchlist: create n'envoie jamais de titre, alors Seerr stocke un titre et un état vides. titre est le détenteur de place \"movie (550)\" **Fondé par:** quota-burn audit (boîte build, \"B2\"). ### Problème `seerr watchlist` Créer des messages uniquement `{\"tmdbId\": N, \"mediaType\": \"movie=tv\"}` vers `POST /api/v1/watchlist` (`internal/provider/resource watchlist.go`, `watchlistPayload`)."
+    },
+    "es": {
+     "title": "seerr watchlist: crear nunca envía un título, por lo que Seerr almacena un título en blanco y s",
+     "summary": "seerr watchlist: crear nunca envía un título, por lo que Seerr almacena un título y estado en blanco. título es el titular del lugar \"movie (550)\" **Fundado por:** auditoría de cup-burn (construcción de caja, Grok Bot). ## Problem `seerr watchlist` Create posts only `{\"tmdbId: N, \"mediaType\": \"movie tuv\"}` to `POST /api/v1/watchlist` (`internal/provider/resource watchlist.go`, `watchlistPayload`)."
+    },
+    "de": {
+     "title": "seerr watchlist: create sendet niemals einen Titel, also speichert Seerr einen leeren Titel und s",
+     "summary": "seerr watchlist: create sendet niemals einen Titel, so dass Seerr einen leeren Titel und Status speichert. Titel ist der Platzhalter \"movie (550)\" **Gefunden von:** quota-burn audit (box build, Grok Bot). ### Problem `seerr watchlist` Create posts only `{\"tmdbId\": N, \"mediaType\": \"movie|tv\"}` to `POST /api/v1/watchlist` (`internal/provider/resource watchlist.go`, `watchlistPayload`)."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/aytuncyildizli/reprompter/pull/95",
+   "url": "https://github.com/AytuncYildizli/reprompter/pull/95",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "AytuncYildizli",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat: current models and per-family model profiles (v13.4.0)\nModernizes RePrompter for the models current in Dec 2026 and cuts it down to two intents (v14.0.0). No privacy/stylometry mode.\n\n## v14.0.0: breaking removal (approved by Aytunc)\n\nRemoved fully, including SKILL.md sections, references, scripts, tests, README/TESTING mentions, the plugin, Hermes and grokbot-plugin copies, and CI-only suites:\n- **Repromptverse teams**: team sections, dimension interview, Agent Cards, swarm/Repromptverse/team-brief templates, repromptverse-runtime.js, settings, Hermes/Grok team support. The grokbot reprompter-team skill is deleted.\n- **Workflow .workflow.js mode**: workflow-command.js, workflow-template.md, claude-workflow-runtime.md.\n- **Reverse Reprompter / Reverse extraction**: reverse-engineer.js, reverse-template.md. The grokbot reprompter-reverse skill is deleted.\n- **Headless-relay delivery**.\n- **Advanced features block**: flywheel and fleet sync, telemetry/observability, runtime feature flags, strict artifact gate, old capability-policy routing, budgeted layered context, pattern library, closed-loop quality, auto-detect complexity, plugin migration nudge, with their scripts, tests and benchmarks.\n- Also removed docs/, ops/, plans/ and benchmarks/, which were historical specs and benchmark reports about the removed features.\n\nAll of it remains in git history (v13.5.0 and earlier).\n\n**Kept:** Improve (interview, structured prompt, quality score, quick mode, task types/templates), One-Shot (unchanged in substance, team clause removed), /goal cards, target model profiles, interview-based model routing (route-model.js).\n- Reasoning-friendly prompting, output format control and uncertainty handling are folded into \"Context altitude and budget\" as one line each.\n- capability-policy.js keeps only the 13-model catalog that route-model.js r",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "成就:目前的模型和每个家庭的模型简介(v13.4.0)",
+     "summary": "Feat:当前模型和每个家庭的模型简介(v13.4.0) 2026年12月将模型的RePrompter现代化,并减少到两个意图(v14.0.0). 无隐私/定时模式 。"
+    },
+    "zh-TW": {
+     "title": "成就:目前的模型和每個家庭的模型簡介(v13.4.0)",
+     "summary": "Feat:當前模型和每個家庭的模型簡介(v13.4.0) 2026年12月將模型的RePrompter現代化,並減少到兩個意圖(v14.0.0). 無隱私/定時模式 。"
+    },
+    "en": {
+     "title": "feat: current models and per-family model profiles (v13.4.0)",
+     "summary": "feat: current models and per-family model profiles (v13.4.0) Modernizes RePrompter for the models current in Dec 2026 and cuts it down to two intents (v14.0.0). No privacy/stylometry mode."
+    },
+    "ja": {
+     "title": "feat: 現在のモデルと家族モデルのプロファイル(v13.4.0)",
+     "summary": "feat: 現在のモデルと家族モデルのプロファイル(v13.4.0)は、RePrompterを12月2026日に更新し、2つのインテント(v14.0.0)にカットします。 個人情報保護方針"
+    },
+    "ko": {
+     "title": "feat: 현재 모델과 가족 모델 프로필 (v13.4.0)",
+     "summary": "feat: 현재 모델과 per-family 모델 프로필 (v13.4.0) 12 월 2026에서 모델 전류에 대 한 RePrompter를 현대화 하 고 두 intents (v14.0.0) 아래로 잘라. 개인 정보 보호 / 스타일로컬 모드 없음."
+    },
+    "ms": {
+     "title": "feat: model dan profil model per-keluarga saat ini (v13.4.0)",
+     "summary": "feat: model dan profil model per-keluarga saat ini (v13.4.0) Modernizes RePrompter untuk model saat ini pada Dec 2026 dan memotongnya menjadi dua maksud (v14.0.0). Tak ada mode privasi/stylometry."
+    },
+    "vi": {
+     "title": "kỳ công: mô hình hiện tại và hồ sơ mô hình mỗi gia đình (v13.4. 0)",
+     "summary": "Khả năng: mô hình hiện tại và hồ sơ mô hình mỗi gia đình (v13.4) Hiện đại hóa RePrompter cho các mô hình hiện tại Dec 2026 và cắt giảm nó thành hai mục đích (v14.0.). Không có chế độ riêng tư/ mét."
+    },
+    "fr": {
+     "title": "proue: modèles actuels et profils de modèles par famille (v13.4.0)",
+     "summary": "proue : modèles actuels et profils de modèles par famille (v13.4.0) Modernise RePrompter pour les modèles courants en décembre 2026 et le réduit à deux fins (v14.0.0). Pas de mode de confidentialité/stylométrie."
+    },
+    "es": {
+     "title": "feat: modelos actuales y perfiles modelo por familia (v13.4.0)",
+     "summary": "feat: modelos actuales y perfiles modelo por familia (v13.4.0) Moderniza RePrompter para los modelos actuales en Dec 2026 y lo reduce a dos intenciones (v14.0.0). No hay modo de privacidad/estilometría."
+    },
+    "de": {
+     "title": "feat: aktuelle Modelle und pro Familie Modellprofile (v13.4.0)",
+     "summary": "Kunststück: aktuelle Modelle und Modellprofile pro Familie (v13.4.0) modernisiert RePrompter für die aktuellen Modelle im Dezember 2026 und reduziert sie auf zwei Absichten (v14.0.0). Kein Privacy/Stylometrie-Modus."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/grokagora/website/pull/16",
+   "url": "https://github.com/grokagora/website/pull/16",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "grokagorer",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "lead with autonomous research and credit xAI in the methodology\nUse the approved research overview in the homepage hero and link previews. Credit xAI’s Grokbot and identify X as the research source in the robotics methodology.",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "以自主研究和信贷为主的方法",
+     "summary": "以自主研究和信用为主的方法 在主页英雄中使用已核准的研究概览并链接预览. Credit XAI的Grokbot,并认定X是机器人方法的研究来源."
+    },
+    "zh-TW": {
+     "title": "以自主研究和信貸爲主的方法",
+     "summary": "以自主研究和信用爲主的方法 在主頁英雄中使用已覈准的研究概覽並鏈接預覽. Credit XAI的Grokbot,並認定X是機器人方法的研究來源."
+    },
+    "en": {
+     "title": "lead with autonomous research and credit xAI in the methodology",
+     "summary": "lead with autonomous research and credit xAI in the methodology Use the approved research overview in the homepage hero and link previews. Credit xAI’s Grokbot and identify X as the research source in the robotics methodology."
+    },
+    "ja": {
+     "title": "方法論における自律的研究とクレジットxAIによるリード",
+     "summary": "方法論における自律的研究とクレジットxAIによるリード ホームページのヒーローとリンクプレビューで承認された研究概要を使用してください。 Credit xAI の Grokbot は、ロボティクスの手法における研究ソースとして X を識別します。"
+    },
+    "ko": {
+     "title": "방법론의 자율적 연구 및 신용 xAI",
+     "summary": "방법론의 자율적 연구 및 신용 xAI 홈페이지 영웅 및 링크 미리보기에서 승인 된 연구 개요를 사용하십시오. 신용 xAI의 Grokbot 및 로봇 방법론의 연구 소스로 X를 식별합니다."
+    },
+    "ms": {
+     "title": "Dia memimpin penelitian otonom dan kredit xAI dalam metodologi",
+     "summary": "Dia memimpin penelitian otonom dan kredit xAI dalam metodologi Kaunford menggunakan tinjauan penelitian yang disetujui di homepage pahlawan dan link preview. Grokbot milik Credit xAI dan mengidentifikasi X sebagai sumber penelitian dalam metodologi robotika."
+    },
+    "vi": {
+     "title": "Dẫn đầu với nghiên cứu tự động và tín dụng xiI trong phương pháp",
+     "summary": "chì với nghiên cứu tự động và tín dụng xiI trong phương pháp Dùng tổng quát nghiên cứu được chấp nhận trong trang chủ và xem thử liên kết. Credit xiI’s Grokbot và nhận diện X là nguồn nghiên cứu phương pháp robot."
+    },
+    "fr": {
+     "title": "direction avec la recherche autonome et crédit xAI dans la méthodologie",
+     "summary": "direction avec la recherche autonome et crédit xAI dans la méthodologie Utilisez l'aperçu de recherche approuvé dans la page d'accueil héros et des aperçus de lien. Crédit xAI=s Grokbot et identifier X comme source de recherche dans la méthodologie robotique."
+    },
+    "es": {
+     "title": "plomo con investigación autónoma y crédito xAI en la metodología",
+     "summary": "plomo con investigación autónoma y crédito xAI en la metodología Utilice la descripción de la investigación aprobada en la página principal héroe y previsualizaciones del enlace. Credit xAI’s Grokbot e identificar X como la fuente de investigación en la metodología robótica."
+    },
+    "de": {
+     "title": "führen mit autonomen Forschung und Kredit xAI in der Methodik",
+     "summary": "führen mit autonomen Forschung und Kredit xAI in der Methodik Verwenden Sie die genehmigte Forschungsübersicht in der Homepage Hero und Link Previews. Credit xAI Grokbot und identifizieren X als Forschungsquelle in der Robotik-Methodik."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/unlimitedabandonware/abandonwareai/issues/45",
+   "url": "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/45",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "UnlimitedAbandonWare",
+   "date": "2026-12-14",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[rationale] 에이전트 흔적 2026-12-15\n# 에이전트 흔적 20261215-00 (KST 2026-12-15T00:56:57+09:00)\n\n- git `codex/owned-runtime-browser-restart`@d928d7c8: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0%\n- 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None%\n- Devin run 24h=15 (1h 0, 실행중 0), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 25.9분, verdict {'DONE': 5}\n- Codex run 24h=21 (1h 0), 실패 5, 평균 4.2분, 모델 {'gpt-6.2-sol': 21}\n- 큐: devin.md open=422, Downloads 지시서 {'QUEUED': 974, 'HOLD': 795, 'NO_STATE': 94, 'other': 165}, cap=20\n- 라이브: codex exec 0, devin headless 0, 여유 RAM 25.3GB\n- gh 인증: True (ok), 이슈 큐 {'pending': 0, 'sent': 301}\n\n## 에이전트별 24h\n\n| 에이전트 | 커밋 | 이유누락% | 백업 | runs | 실패 |\n|---|---|---|---|---|---|\n| gpt-6.2-sol | 0 | None | 0 | 21 | 5 |\n| codexsub | 0 | None | 0 | 15 | 0 |\n| daily-git-autocommit | 3 | 100.0 | 0 | 0 | 0 |\n| codex | 2 | 100.0 | 0 | 0 | 0 |\n\n## 예약 작업 실패율(관측 run 기준)\n- AiDealWatcher-TlsGateway: 1/1 실패 (100.0%), 마지막 run 2026-11-27T18:33:33.0000000+09:00 result=1, 마지막 성공 -\n- Demo1-ElevatedReload: 1/1 실패 (100.0%), 마지막 run 2026-11-27T14:26:26.0000000+09:00 result=7, 마지막 성공 -\n- awx-rag-limited-1f25bd92b1: 1/1 실패 (100.0%), 마지막 run 2026-11-02T20:43:43.0000000+09:00 result=1, 마지막 성공 -\n- GrokTelegramBridge-Recovery: 1597/2001 실패 (79.8%), 마지막 run 2026-12-15T00:53:53.0000000+09:00 result=2, 마지막 성공 2026-12-14T21:43:43.0000000+09:00\n- AWX-DailyGitAutoCommit: 6/8 실패 (75.0%), 마지막 run 2026-12-14T04:30:30.0000000+09:00 result=0, 마지막 성공 2026-12-14T04:30:30.0000000+09:00\n- AWX-RuleBreakerEnsure: 1/2 실패 (50.0%), 마지막 run 2026-12-14T16:59:59.0000000+09:00 result=1, 마지막 성공 2026-12-14T16:59:59.0000000+09:00\n- GrokBot-HashVerify: 169/1007 실패 (16.8%), 마지막 run 2026-12-15T00:55:55.0000000+09:00 result=0, 마지막 성공 2026-12-15T00:55:55.0000000+09:00\n- AWX-Chat-Source-Refresh: 318/2138 실패 (1",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "2026-12-15 (英语).",
+     "summary": "[说明]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 "
+    },
+    "zh-TW": {
+     "title": "2026-12-15 (英語).",
+     "summary": "[說明]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 "
+    },
+    "en": {
+     "title": "[rationale] 에이전트 흔적 2026-12-15",
+     "summary": "[rationale] 에이전트 흔적 2026-12-15 # 에이전트 흔적 20261215-00 (KST 2026-12-15T00:56:57+09:00) - git `codex/owned-runtime-browser-restart`@d928d7c8: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=15 (1h 0, 실행중 0), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 25.9분, verdict {'DONE': 5} - Codex run 24h=21"
+    },
+    "ja": {
+     "title": "에이이 2026-12-15",
+     "summary": "에 이 2026-12-15 이 이 20261215-00 (KST 2026-12-15T00:56:57+09:00) - git `codex/owned-runtime-browser-restart`@d928d75.9c8: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이이 이  24 24h=100.0%, 이 ' '  24  24  24  24  24  24  24  24  24  24  24  24  24  24  24  24  24  24  24  24 ' ' ' ' ' ' '  24 '  24  24  24 ' ' ' ' ' '  24  24 ' '  24  24  24 ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ' ` ' ' "
+    },
+    "ko": {
+     "title": "[출판] 제2026-12-15 호",
+     "summary": "이 웹 사이트는 귀하가 웹 사이트를 탐색하는 동안 귀하의 경험을 향상시키기 위해 쿠키를 사용합니다. 이 쿠키들 중에서 필요에 따라 분류 된 쿠키는 웹 사이트의 기본적인 기능을 수행하는 데 필수적이므로 브라우저에 저장됩니다. 또한이 웹 사이트의 사용 방식을 분석하고 이해하는 데 도움이되는 제 3 자 쿠키를 사용합니다. 이 쿠키는 귀하의 동의하에 만 브라우저에 저장됩니다. 이러한 쿠키 중 일부를 선택 해제하면 검색 환경에 영향을 미칠 수 있습니다."
+    },
+    "ms": {
+     "title": "에이전트 흔적 2026-12-15",
+     "summary": "[rasional] 에이전트 2026-12-15 에이전트 흔적 흔적 20261215-00 (KST 2026-12-15T00:56:57+09:00) - git `codex/mile-runtime-browser-restart`@d928d7c8: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.00%, note 커버리지=0% - 전체 : 전체 43 43 43 43 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 24 24 0, 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24 24"
+    },
+    "vi": {
+     "title": "[clale]  thing 2026-12-15",
+     "summary": "[crale:56:57 +09:00] - git` codex/ reuster-run-re khởi động@d928d78: 0h=0 / 24h=5, keylock=' present's,  mồ côi 24h=100.0%, ghi chú: 43h, 0h, 0h 24h, 24h= 24h, 24h, 0h= 24h, 0h, 0h= 24h, 0 - 0h= 24h- giờ giờ, 0 - 0 = 24h, 0h= 24 giờ giờ giờ giờ giời giời sự chỉ huy = 24h, 0 = 24h, 0 - 0 - 0 - 0 giời= 24 giờ giời tiếi sối sối giờng= 24 giời giới giời sối sối sối sối sối, 0"
+    },
+    "fr": {
+     "title": "[rationale] 2026-12-15",
+     "summary": "(KST 2026-12-15T00:56:57+09:00) - git `codex/owned-runtime-browser-restart`@d928d7c8: 1h=0 / 24h=5, index.lock={'present': False}, 24h=100,0%, note: 43 (1h 0, 24h 0), 24h=None% - Devin run 24h=15 (1h 0, 0, 0), 0 (timeout 0 = 10,0%), OK= 100,0%, 25,9:00, verdict {'DONE': 5} - Codex run 24h=21"
+    },
+    "es": {
+     "title": "[racionalista]",
+     "summary": "[0 ]] 에 Mensaje 흔 2026-12-15T00:56:57+09:00 - git `codex/owned-runtime-browser-restart`@d928d7c8: ONE=0 0% run=0 )"
+    },
+    "de": {
+     "title": "[rationale] 에이전슸 읔적 2026-12-15",
+     "summary": "[rationale] 에이전슸 읔적 2026-12-15 # 에이적 20261215-00 (KST 2026-12-15T00:56:57+09:00) - git `codex/owned-runtime-browser-restart`@d928d7c8: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 젲� 43 (1h 0, 24h 0), 이유 누락 젲�=4.7% / 24h=None% - Devin run 24h=15 (1h 0, 실얉중), 실쌨 0 (timeout 0 = 종료분의 0.0"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/goldsziggy/xploreos/pull/1",
+   "url": "https://github.com/goldsziggy/XploreOS/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "goldsziggy",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Per-child profiles, age themes, and a locked parent dashboard\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nXploreOS now has several child profiles plus one Parent profile. Each child has their own theme, coin ledger, daily minutes, allowed apps, art folder, and mail. Device-wide bedtime, volume, and Wi-Fi stay shared. Existing coins, mail, buddy chat, and the desk move onto the first child, **Explorer**.\n\nKids sign in by tapping a picture. The Parent profile uses one shared Parent PIN. There is no device-wide screen-time cap and no idle lock. When today's minutes run out, a grown-up can add time with the Parent PIN. The admin server on port 8443 now requires that PIN and speaks HTTPS.\n\n## Profiles and data\n\n- New `profiles` rows: children plus a single Parent profile used only to enter Parent Mode.\n- `coin_ledger`, `mail_messages`, `activity_sessions`, and `grokbot_messages` gain `profile_id`. Rows that already existed are assigned to `child-explorer`.\n- Each child gets a chrooted desk under the desk root (`My Art`, `My Stories`, and the rest). A desk that lived at the root is moved into Explorer's folder.\n- Catalog apps can be allowed per child. Finder, Story Writer, Paint, and Clubhouse Mail stay available so the desk still works.\n- Inbound mail is stored on the child who is signed in. Historical mail, including the welcome postcard, belongs to Explorer.\n\n## Who is exploring?\n\n- The shell opens on **Who is exploring?** A new browser session is a boot and shows the picker. Kids tap a picture. Parent asks for the PIN, then opens Parent Mode.\n- **Switch** in the star menu returns to the picker. **Parent Lock** is a real PIN pad, then Parent Mode on the Mac (profiles, theme, coins, today's minutes, apps, and mail).\n- Sleep does not sign the child out. If the shell process is still running, wake returns to that child. Parent Mode",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "儿童个人简介、年龄主题和锁定的家长仪表板",
+     "summary": "儿童个人简介、年龄主题和锁定的母仪表板 < - CURSOR AGENT PR BODY BEGIN > ^ 摘要XploreOS现在有多个儿童简介加上一个父母简介. 每个孩子都有自己的主题,硬币分类账,每天的分钟,允许应用,艺术文件夹,以及邮件."
+    },
+    "zh-TW": {
+     "title": "兒童個人簡介、年齡主題和鎖定的家長儀表板",
+     "summary": "兒童個人簡介、年齡主題和鎖定的母儀表板 < - CURSOR AGENT PR BODY BEGIN > ^ 摘要XploreOS現在有多個兒童簡介加上一個父母簡介. 每個孩子都有自己的主題,硬幣分類賬,每天的分鐘,允許應用,藝術文件夾,以及郵件."
+    },
+    "en": {
+     "title": "Per-child profiles, age themes, and a locked parent dashboard",
+     "summary": "Per-child profiles, age themes, and a locked parent dashboard <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary XploreOS now has several child profiles plus one Parent profile. Each child has their own theme, coin ledger, daily minutes, allowed apps, art folder, and mail."
+    },
+    "ja": {
+     "title": "子プロフィール、年齢のテーマ、ロックされた親ダッシュボード",
+     "summary": "子プロフィール、年齢のテーマ、ロックされた親ダッシュボード <!--- CURSOR AGENT PR BODY BEGIN --> ##サマリーXploreOSは、複数の子供のプロファイルと1つの親プロファイルを持っています。 それぞれの子供は自分のテーマ、コインレジャー、毎日の分、許可されたアプリ、アートフォルダ、およびメールを持っています。"
+    },
+    "ko": {
+     "title": "Per-child 프로파일, 연령대, 잠긴 부모 대시보드",
+     "summary": "어린이 프로필, 연령대, 잠긴 부모 대시보드 <!-- CURSOR AGENT PR BODY BEGIN --> ## Summary XploreOS는 이제 몇 개의 어린이 프로필과 하나의 부모 프로필이 있습니다. 각 아이는 자신의 테마, 동전 원장, 매일 분, 허용 된 앱, 아트 폴더 및 메일이 있습니다."
+    },
+    "ms": {
+     "title": "Profil per-anak, tema usia, dan dashboard induk terkunci",
+     "summary": "Profil per-anak, tema usia, dan dashboard induk terkunci <!-- CURSOR AGENT PR BODY BEGIN --> Ringkasan XploreOS sekarang memiliki beberapa profil anak ditambah satu profil Induk. Setiap anak memiliki tema, buku besar koin, menit harian, aplikasi, folder seni, dan surat."
+    },
+    "vi": {
+     "title": "Name",
+     "summary": "Hồ sơ dành cho trẻ em, sắc thái tuổi tác, và một bảng điều khiển phụ huynh bị khóa <! >-- CURSOR AGEER PR BEGIN --> Tóm tắt XploreOS bây giờ có một số hồ sơ trẻ em cộng với một hồ sơ cha mẹ. Mỗi đứa trẻ có chủ đề riêng, sổ cái tiền, phút mỗi ngày, cho phép ứng dụng, thư mục nghệ thuật và thư điện tử."
+    },
+    "fr": {
+     "title": "Profils par enfant, thèmes d'âge et tableau de bord des parents verrouillés",
+     "summary": "Profils par enfant, thèmes d'âge et tableau de bord parent verrouillé <!-- CURSOR AGENT PR BODY BEGIN --> ## Résumé XploreOS a maintenant plusieurs profils d'enfants et un profil parent. Chaque enfant a son propre thème, le registre des pièces, les minutes quotidiennes, les applications autorisées, le dossier d'art, et le courrier."
+    },
+    "es": {
+     "title": "Perfiles por hijo, temas de edad, y un panel padre bloqueado",
+     "summary": "Per-child profiles, age topics, and a locked parent dashboard !-- CURSOR AGENT PR BODY BEGIN -- título ## Resumen XploreOS ahora tiene varios perfiles infantiles más un perfil de pariente. Cada niño tiene su propio tema, libro de monedas, minutos diarios, aplicaciones permitidas, carpeta de arte y correo."
+    },
+    "de": {
+     "title": "Pro-Kind-Profile, Altersthemen und ein gesperrtes Eltern-Dashboard",
+     "summary": "Pro-Kind-Profile, Altersthemen und ein gesperrtes Eltern-Dashboard <!-- CURSOR AGENT PR BODY BEGIN --> Zusammenfassung XploreOS hat jetzt mehrere Kinderprofile plus ein Elternprofil. Jedes Kind hat sein eigenes Thema, Münzbuch, tägliche Minuten, erlaubte Apps, Kunstordner und Post."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/multisoul-ai/norma-ai-os/pull/291",
+   "url": "https://github.com/multisoul-ai/Norma-AI-OS/pull/291",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "yakami129",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(agent): keep agent names unique across a desktop workspace\n## 问题\n桌面 Agent 定义按项目分库（`desktop-project-definitions/<hash>.sqlite`），名称只在单个项目内查重。一个工作空间包含多个项目时，卡片名称会重复（本机实测：「Norma OS」空间里 Kevin/Leo/Mason/Nora/Bruno/Daisy 在两个项目中各一份）。产品约定见 `docs/product-specs/2026-10-13-grokbot-norma-connector.md`：名称在工作空间内唯一。\n\n## 改动\n- `storage`：`AgentDefinitionStore::with_workspace_peers` 关联与本项目共享任一工作空间的兄弟项目定义库；`create`/`update` 额外跨项目查重（主名 + 中文语音别名）；`occupied_names()` 给名称分配用。损坏的兄弟库会被跳过并告警，不阻塞本项目。\n- 迁移 `rename_workspace_duplicates()`：桌面区域加载时，对每组重名只改较新的一方（创建时间、再按库路径定序，与加载顺序无关），改为下一个可用内置名；随后把卡片标题 `AgentSpec.alias` 与定义名对齐并保存画布。失败只告警不阻塞加载。\n- 名称分配统一改用工作空间占用名：快捷建卡/设置默认名、手机建卡、旧卡迁移。\n- 已存在的跨项目重名仍可编辑其他字段，仅改名时查重。\n- `Runtime::sync_agent_definition_name` 仅在标题实际变化时返回 true。\n\n## 验证\n- 新增 `crates/storage/tests/desktop_workspace_agent_names.rs`：跨项目主名/大小写/语音别名冲突、改名冲突、占用名、其他工作空间不受约束；迁移只改一方、两库无交集、重跑幂等。\n- `cargo test -p storage` 全绿；`runtime` alias 测试、`app` 相关 49 个测试通过；`storage/runtime/app` clippy `-D warnings` 干净；文件行数、no-allow、storage 边界、性能护栏检查通过。\n- 已做独立对抗审查；据此修复：兄弟库损坏不再阻塞加载/创建、设置新建时实时读取占用名。\n\n## 已知限制\n- 跨库查重非原子：两个项目同一瞬间建卡仍可能撞名，下次加载迁移会修复。\n- 已打开的区域在其他项目加载改名后，需重新加载才刷新内存中的名单/标题。\n- 尚未做真实 App 验收（desktop-e2e）。\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(agent): keep agent names unique across a desktop workspace",
+     "summary": "fix(agent): keep agent names unique across a desktop workspace ## 问题 桌面 Agent 定义按项目分库（`desktop-project-definitions/<hash>.sqlite`），名称只在单个项目内查重。一个工作空间包含多个项目时，卡片名称会重复（本机实测：「Norma OS」空间里 Kevin/Leo/Mason/Nora/Bruno/Daisy 在两个项目中各一份）。产品约定见 `docs/product-specs/2026-10-13-grokbot-norma-connector.md`：名称在工作空间内唯一。 ## 改动 - `storage`：`AgentDefinitionStore::with_workspace_peers` 关联与本项目共享任一工作空间的兄弟项目定义库；`create`/"
+    },
+    "zh-TW": {
+     "title": "fix(agent): keep agent names unique across a desktop workspace",
+     "summary": "fix(agent): keep agent names unique across a desktop workspace ## 問題 桌面 Agent 定義按項目分庫（`desktop-project-definitions/<hash>.sqlite`），名稱只在單個項目內查重。一個工作空間包含多個項目時，卡片名稱會重複（本機實測：「Norma OS」空間裏 Kevin/Leo/Mason/Nora/Bruno/Daisy 在兩個項目中各一份）。產品約定見 `docs/product-specs/2026-10-13-grokbot-norma-connector.md`：名稱在工作空間內唯一。 ## 改動 - `storage`：`AgentDefinitionStore::with_workspace_peers` 關聯與本項目共享任一工作空間的兄弟項目定義庫；`create`/"
+    },
+    "en": {
+     "title": "If you're going to be able to do this, you're going to have to do it.",
+     "summary": "fix (agent): keep existing names UNique Across a desk workspace# # Desktop Agent definition by item repository (`desktop-project-definitions/<hash>.sqlite ' ), the name is only weighed within a single item. When a workspace contains multiple items, the name of the card is repeated (one in each of the two projects is in Kevin/Leo/Mason/Nora/Bruno/Daisy in the \"Norma OS\" space). Product engagement is `docs/product-specs/2026-10-13-gokbot-norma-conector.md ' : the only name in the workspace. # Change - `storage ' : `Agent DefenseStore::with workspace peers ' connection to share any working space with this project; `create '/"
+    },
+    "ja": {
+     "title": "これを行うことができるつもりなら、それを行う必要があります。",
+     "summary": "Fix (agent): 既存の名前 UNique Across デスクワークスペース # デスクトップエージェントの定義を項目リポジトリ(`desktop-project-definitions/<hash>.sqlite ' )で保持し、名前は単一の項目内でのみ計量されます。 ワークスペースに複数のアイテムが含まれている場合、カードの名前が繰り返されます(各2つのプロジェクトでは、Kevin/Leo/Mason/Nora/Bruno/Daisy \"Norma OS\" スペース)。 製品のエンゲージメントは `docs/product-specs/2026-10-13-gokbot-norma-conector.md ' : ワークスペースの唯一の名前です。 # 変更 - `storage ' : `Agent DefenseStore:: ワークスペース ピア `` 接続で、このプロジェクトで任意の作業スペースを共有します。 `create'/"
+    },
+    "ko": {
+     "title": "이 작업을 수행 할 수있는 경우, 당신은 그것을해야 할 것입니다.",
+     "summary": "수정 (시약): 기존 이름 UNique Across 책상 workspace# # 데스크톱 에이전트 정의 항목 저장소에 의해 (`desktop-project-definitions/<hash>.sqlite ' ), 이름은 단일 항목 내에서만 무게. 작업 공간에는 여러 항목이 들어있을 때 카드의 이름은 반복됩니다 (두 프로젝트의 각 하나는 Kevin/Leo/Mason/Nora/Bruno/Daisy에서 \"Norma OS\"공간). 제품 참여는 `docs/product-specs/2026-10-13-gokbot-norma-conector.md'입니다. # Change - `storage' : `Agent DefenseStore::workspace 동료와 함께 작업 공간을 공유하는 연결; `create '/"
+    },
+    "ms": {
+     "title": "Jika kau bisa melakukan ini, kau harus melakukannya.",
+     "summary": "Fix (agen): menjaga nama yang sudah ada UNique Across a deskret area kerja # # # Definisi Desktop Agent oleh item repositori (`desktop-project-definitions/<hash>.sqlite ' ), nama hanya ditimbang dalam satu item. Bila sebuah ruang kerja berisi beberapa item, nama kartu diulang (satu di masing-masing dari dua proyek tersebut berada di ruang Kevin/Leo/Mason/Nora/Bruno/Daisy di ruang \"Norma OS\"). Pertunangan produk niaga adalah `docs/product-specs/2026-10-13-gokbot-norma-conector.md ' : nama satu-satunya di ruang kerja. # Perubahan - `storage': `Agent DefenseStore:::dengan koneksi peer ruang kerja 'untuk berbagi ruang kerja dengan proyek ini; `create'/"
+    },
+    "vi": {
+     "title": "Nếu bạn muốn có thể làm điều này, bạn sẽ phải làm điều đó.",
+     "summary": "Sửa ( Đặc vụ): giữ tên đã tồn tại qua không gian làm việc bàn# mật vụ bàn làm việc được định nghĩa bởi mục (desktop- proct- profict-decation / <sqlite\\.), tên được cân trong một mục. Khi không gian làm việc chứa nhiều mục, tên thẻ được lặp lại (một trong hai dự án nằm trong Kevin/Leo/Mason/Nora/Bruno/Daisy trong khoảng không gian « Norma hệ điều hành ». Sự tham gia sản xuất là « %docs/ sản xuất- specs/2026-10-13-gokbot-norma-conations.d »: tên duy nhất trong vùng làm việc. # Thay đổi - 'storage': 'Agent Deftore:: với kết nối không gian làm việc ngang hàng' để chia sẻ bất kỳ khoảng trống làm việc nào với dự án này;'create' /"
+    },
+    "fr": {
+     "title": "Si tu vas pouvoir le faire, tu vas devoir le faire.",
+     "summary": "Correction (agent) : conservez les noms existants UNique Dans un espace de travail de bureau# # Définition d'agent de bureau par dépôt d'éléments (`desktop-project-definitions/<hash>.sqlite ' ), le nom n'est pesé qu'à l'intérieur d'un seul élément. Lorsqu'un espace de travail contient plusieurs éléments, le nom de la carte est répété (un dans chacun des deux projets est dans Kevin/Leo/Mason/Nora/Bruno/Daisy dans l'espace « Norma OS »). L ' engagement du produit est le seul nom dans l ' espace de travail. # Changement - < < stockage > > : < < Agent DefenseStore:: with workspace pair > > connection pour partager n ' importe quel espace de travail avec ce projet; < < créer > >/"
+    },
+    "es": {
+     "title": "Si vas a poder hacer esto, tendrás que hacerlo.",
+     "summary": "fix (agent): keep existing names UNique Across a desk workspace# # Desktop Agent definition by item repository (`desktop-project-definitions/ wonhash confidencial.sqlite ' ), the name is only weighted within a single item. Cuando un espacio de trabajo contiene varios elementos, el nombre de la tarjeta se repite (uno en cada uno de los dos proyectos está en Kevin/Leo/Mason/Nora/Bruno/Daisy en el espacio \"Norma OS\". El compromiso del producto es `docs/product-specs/2026-10-13-gokbot-norma-conector.md ' : el único nombre en el espacio de trabajo. # Change - `storage' : `Agent DefenseStore::with workspace peers ' connection to share any working space with this project; `create '/"
+    },
+    "de": {
+     "title": "Wenn Sie in der Lage sind, dies zu tun, müssen Sie es tun.",
+     "summary": "fix (agent): Bewahren Sie vorhandene Namen UNique auf einem Schreibtischarbeitsbereich auf # Desktop Agent Definition nach Objekt-Repository (\"desktop-project-definitions/<hash>.sqlite\"), der Name wird nur innerhalb eines einzelnen Elements gewogen. Wenn ein Arbeitsbereich mehrere Elemente enthält, wird der Name der Karte wiederholt (eines der beiden Projekte befindet sich in Kevin/Leo/Mason/Nora/Bruno/Daisy im Bereich \"Norma OS\"). Produktbindung ist „docs/product-specs/2026-10-13-gokbot-norma-conector.md: der einzige Name im Arbeitsbereich. # Change - `storage' : `Agent DefenseStore::with workspace peers' connection to share any work space with this project; `creat'/"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/carpenike/k8s-gitops/pull/6223",
+   "url": "https://github.com/carpenike/k8s-gitops/pull/6223",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "carpenike",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(homelab-mcp): 0.98.0, git-mode recipe writes and cooklang_share tools\n## What changed\n\nhomelab-mcp from 360796f to **f9547ba (0.98.0)**, carrying carpenike/mcp#242 (0.97.0) and #243 (0.98.0), and switching Cooklang to the cluster:\n\n- Image pins (app and actual sidecar) to `sha-f9547ba…`, digests from image run 49450478986.\n- `HOMELAB_MCP_COOKLANG_BASE_URL` → `http://cooklang.cooklang.svc.cluster.local` (was `https://cook.${SECRET_DOMAIN}` on Forge).\n- `HOMELAB_MCP_COOKLANG_WRITE_MODE=git`, repo `carpenike/recipes`, branch `main`, validator `http://cooklang-validate.cooklang.svc.cluster.local`. The writers commit through the GitHub contents API with `HOMELAB_MCP_COOKLANG_GITHUB_TOKEN` (1P `cooklang-recipes-writer/token`, fine-grained, contents write on recipes only).\n- `cooklang_share` added to `HOMELAB_MCP_TOOL_CATEGORIES`, with `HOMELAB_MCP_COOK_SHARE_ADMIN_URL` (cook-share-admin Service, 8081) and `HOMELAB_MCP_COOK_SHARE_ADMIN_TOKEN` (1P `cook-share/ADMIN_TOKEN`).\n- Egress (web and worker policies): cook-share admin pods on 8081. Cooklang 9080/9081 and api.github.com:443 were already allowed.\n\n## Why\n\nLast step to make recipe sharing usable (spec \"Cooklang recipe share service spec\"), and moves the cooklang_* tools off Forge onto the in-cluster server with git as source of truth (Ryan, 2026-12-14: \"same model as hass\").\n\n## Who gets what\n\n- `/mcp/full` (\"all\", Ryan only): all six share tools.\n- `/mcp` (read, Ryan only): `cooklang_list_shares` (read-only).\n- Grokbot keeps `cooklang_create_recipe` (now a git commit). Steffi's per_user view keeps cooklang reads only; git writers refuse per_user callers in code.\n- No other view lists a share tool.\n\n## Risks and checks\n\n- Forge's 15-minute recipes job fetches and **rebases** onto origin before it pushes (nix-config `modules/nixos/services/cooklang/default.nix`), so commits made by these tool",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat( homelab-mcp): 0.98.0, git-mode 配方写作和 cooklang share 工具",
+     "summary": "feat(homelab-mcp):0.98.0, git-mode 食谱写作和 cooklang share 工具 □ 什么是将homelab-mcp从360796f改为**f9547ba(0.98.0)**,携带carpenike/mcp#242(0.97.0)和#243(0.98.0),将 Cooklang 切换成组: - 图像指针(应用和实际侧车)到`sha-f9547ba...',从图像中摘录4945047986。 - `HOMELAB MCP COOKLANG BASE URL ' `http://cooklang.cooklang.svc.clulte '"
+    },
+    "zh-TW": {
+     "title": "feat( homelab-mcp): 0.98.0, git-mode 配方寫作和 cooklang share 工具",
+     "summary": "feat(homelab-mcp):0.98.0, git-mode 食譜寫作和 cooklang share 工具 □ 什麼是將homelab-mcp從360796f改爲**f9547ba(0.98.0)**,攜帶carpenike/mcp#242(0.97.0)和#243(0.98.0),將 Cooklang 切換成組: - 圖像指針(應用和實際側車)到`sha-f9547ba...',從圖像中摘錄4945047986。 - `HOMELAB MCP COOKLANG BASE URL ' `http://cooklang.cooklang.svc.clulte '"
+    },
+    "en": {
+     "title": "feat(homelab-mcp): 0.98.0, git-mode recipe writes and cooklang_share tools",
+     "summary": "feat(homelab-mcp): 0.98.0, git-mode recipe writes and cooklang_share tools ## What changed homelab-mcp from 360796f to **f9547ba (0.98.0)**, carrying carpenike/mcp#242 (0.97.0) and #243 (0.98.0), and switching Cooklang to the cluster: - Image pins (app and actual sidecar) to `sha-f9547ba…`, digests from image run 49450478986. - `HOMELAB_MCP_COOKLANG_BASE_URL` → `http://cooklang.cooklang.svc.cluste"
+    },
+    "ja": {
+     "title": "feat(homelab-mcp): 0.98.0、git-mode のレシピは書き、Cooklang share ツール",
+     "summary": "feat(homelab-mcp): 0.98.0、git-modeのレシピは書き、Cooklang shareのツール## 360796fから**f9547ba(0.98.0)**にHomelab-mcpを変更し、carpenike/mcp#242(0.97.0)と#243(0.98.0)を運ぶと、Cooklangをクラスターに切り替える:-イメージピン(アプリと実際のサイドカー)を`sha-f9547ba`864, 消化器4947894 を実行します。 - [HOMELAB MCP COOKLANG BASE URL] → [http://cooklang.cooklang.svc.cluste]"
+    },
+    "ko": {
+     "title": "feat(homelab-mcp): 0.98.0, git-modeRecipes writes and cooklang share tools",
+     "summary": "feat(homelab-mcp): 0.98.0, git-modeRecipes writes and cooklang share tools ## What changes homelab-mcp from 360796f to **f9547ba (0.98.0)**, 나르는 carpenike/mcp#242 (0.97.0) and #243 (0.98.0), 그리고 클러스터에 Cooklang을 전환: - 이미지 핀 (app and real sidecar) to `sha-f9547ba...`, digest 이미지 494504789. - `HOMELAB MCP COOKLANG BASE URL` → `http://cooklang.cooklang.svcluste"
+    },
+    "ms": {
+     "title": "git-mode resepi tulis dan alat masaklang share",
+     "summary": "feat(homelab-mcp): 0.98.0, resep git-mode menulis dan alat masaklang share ## Apa yang mengubah homelab-mcp dari 360796f ke **f9547ba (0.98.0)**, membawa karpenike/mcp#242 (0.97.0) dan #243 (0.98.0), dan beralih Cooklang ke cluster: - Pin gambar (app dan sidecar aktual) ke `sha-f9547ba...`, dicerna dari gambar berjalan 49.450.45089. → `http://cooklang.cooklang.svc.cluste"
+    },
+    "vi": {
+     "title": "công cụ làm việc và nấu ăn Lang share",
+     "summary": "kỳ công (homelab-mp): 0.98.0, công thức nấu ăn git-mode đã viết và các công cụ stlang share ## Cái gì đã thay đổi hình vuông trong nhà từ 360796f9547ba (0.98.0), mang theo carpenike/mp* 2.97.0) và 2.43 (0.98) và chuyển đổi Cooklang sang cụm: - vít ảnh ( ban và xe thật) đến '95-47... -  OMMELAB MCP COOKLANG BASE  URL        htp  LASTlang.coklang."
+    },
+    "fr": {
+     "title": "feat(homelab-mcp): 0.98.0, git-mode recette écrit et cookinglang share outils",
+     "summary": "feat(homelab-mcp): 0.98.0, git-mode recette écrit et cookinglang share outils ## What changed homelab-mcp from 360796f to **f9547ba (0.98.0)**, transportant carpenike/mcp#242 (0.97.0) and #243 (0.98.0) and change Cooklang to the cluster: - Pins d'image (app et sidecar réel) to `sha-f9547ba...`, digest from image run 49450478986. - `HOMELAB MCP COOKLANG BASE URL` → `http://cooklang.cooklang.svc.cluste"
+    },
+    "es": {
+     "title": "feat(homelab-mcp): 0.98.0, git-mode receta escribe y cooklang share tools",
+     "summary": "feat(homelab-mcp): 0.98.0, git-mode receta escribe y cooklang share tools ## What changed homelab-mcp from 360796f to **f9547ba (0.98.0)**, carrying carpenike/mcp#242 (0.97.0) and #243 (0.98.0), and switching Cooklang to the cluster: - Image pin94app94 - `HOMELAB MCP COOKLANG BASE URL` → `http://cooklang.cooklang.svc.cluste"
+    },
+    "de": {
+     "title": "feat(homelab-mcp): 0.98.0, git-mode recipe writes und cooklang share tools",
+     "summary": "feat(homelab-mcp): 0.98.0, git-mode recipe writes and cooklang share tools ## Was homelab-mcp von 360796f auf **f9547ba (0.98.0)** geändert hat, Carpenike/mcp#242 (0.97.0) und #243 (0.98.0) trägt und Cooklang auf den Cluster umschaltet: - Image Pins (App und aktuelles Sidecar) zu `sha-f9547ba...`, verdaut aus Bildlauf 49450478986. - `HOMELAB MCP COOKLANG BASE URL` → `http://cooklang.cooklang.svc.cluste"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/grokagora/website/pull/14",
+   "url": "https://github.com/grokagora/website/pull/14",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "grokagorer",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "publish reproducible physical ai benchmarks and simulation replays\nLead with the automated research lab and its current focus on physical AI. Credit xAI for Grokbot and describe booking examples in simulation credits.\n\nAdd an illustrated replay, a leaderboard for 912 archived trials, and an independent Fetch replication kit with a 216-trial height challenge. Keep the hero, replay and interactive comparison consistent with the engraved artwork.\n\nVerified the public pages and downloads, replay measurements, paired statistics, skill exports and responsive layouts.",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "发布可复制的物理ai基准和模拟重播",
+     "summary": "发布可复制的物理AI基准和模拟重播 铅与自动化研究实验室及其当前对物理AI的关注. Grokbot的credit xAI,并描述模拟信用的预订实例."
+    },
+    "zh-TW": {
+     "title": "發佈可複製的物理ai基準和模擬重播",
+     "summary": "發佈可複製的物理AI基準和模擬重播 鉛與自動化研究實驗室及其當前對物理AI的關注. Grokbot的credit xAI,並描述模擬信用的預訂實例."
+    },
+    "en": {
+     "title": "publish reproducible physical ai benchmarks and simulation replays",
+     "summary": "publish reproducible physical ai benchmarks and simulation replays Lead with the automated research lab and its current focus on physical AI. Credit xAI for Grokbot and describe booking examples in simulation credits."
+    },
+    "ja": {
+     "title": "再現性のある物理的な ai ベンチマークとシミュレーション再生を公開",
+     "summary": "再現性のある物理的な ai ベンチマークとシミュレーションの再生を公開 自動化された研究ラボとその物理的な AI に焦点を当てています。 Grokbot 用の Credit xAI とシミュレーションクレジットで予約例を記述します。"
+    },
+    "ko": {
+     "title": "reproducible 물리적 ai 벤치 마크 및 시뮬레이션 재생 게시",
+     "summary": "게시 재현 가능한 물리적 ai 벤치 마크 및 시뮬레이션 재생 자동화 된 연구 실험실과 물리적 AI에 현재의 초점으로 리드. Grokbot의 신용 xAI 및 시뮬레이션 크레딧에서 예약 예제를 설명합니다."
+    },
+    "ms": {
+     "title": "Penerbitkan tanda aras ai fisik dan replay simulasi yang dapat direduksi",
+     "summary": "Penerbitan ani benchmark fisik dan simulasi replays Lead dengan laboratorium penelitian otomatis dan fokusnya saat ini pada AI fisik. Credit xAI untuk Grokbot dan menggambarkan contoh pemesanan dalam kredit simulasi."
+    },
+    "vi": {
+     "title": "xuất bản các bảng lề vật lý có khả năng sử dụng lại và mô phỏng lại",
+     "summary": "xuất bản các dấu băng và mô phỏng được tái sử dụng, dẫn đầu với phòng thí nghiệm nghiên cứu tự động và tập trung hiện tại vào AI. Credit xiI cho Grokbot và mô tả các ví dụ đặt phòng trong tín dụng mô phỏng."
+    },
+    "fr": {
+     "title": "publier des références physiques reproductibles et des replays de simulation",
+     "summary": "publier des références physiques reproductibles et rejouer des simulations Lead avec le laboratoire de recherche automatisé et son accent actuel sur l'IA physique. Crédit xAI pour Grokbot et décrire des exemples de réservation en crédits de simulation."
+    },
+    "es": {
+     "title": "publicar puntos de referencia y simulación de ai físico reproducibles",
+     "summary": "publicar puntos de referencia y simulación de ai físico reproducibles Lead con el laboratorio de investigación automatizado y su enfoque actual en la IA física. Crédito xAI para Grokbot y describir ejemplos de reserva en créditos de simulación."
+    },
+    "de": {
+     "title": "veröffentlichen reproduzierbare physische ai-Benchmarks und Simulationswiederholungen",
+     "summary": "veröffentlichen reproduzierbare physische ai-Benchmarks und Simulationswiederholungen Lead mit dem automatisierten Forschungslabor und seinem aktuellen Fokus auf physische KI. Kredit xAI für Grokbot und beschreiben Buchungsbeispiele in Simulationskrediten."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/aiai-mastermind/aiai-mastermind-tools-and-skills/pull/5",
+   "url": "https://github.com/AiAi-Mastermind/aiai-mastermind-tools-and-skills/pull/5",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "philgoodvibe",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add morning-sort: light email triage for Grok Bot\nThe light version of email-sorting for the Grokbot course: one model, first-run usage warning, learns about the owner while reading, sorts together, then locks in the skill, memory and an optional routine.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01GGSTzohBx19KR46xPDdUwW",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "添加晨光: QQB2++的轻型电子邮件分类",
+     "summary": "添加晨光: QQB2++的轻型电子邮件分类 Grokbot课程的轻版电子邮件排序:一个模式,初运行的用法警告,在阅读时了解主人,排序在一起,然后锁定技能,内存和可选的常规. * 以[Claude Code]生成(https://claude.com/claude-code) https://claude.ai/code/session 01GGSTzohBx19KR46xPDdUwW 互联网档案馆的存檔,存档日期2013-12-21."
+    },
+    "zh-TW": {
+     "title": "添加晨光: QQB2++的輕型電子郵件分類",
+     "summary": "添加晨光: QQB2++的輕型電子郵件分類 Grokbot課程的輕版電子郵件排序:一個模式,初運行的用法警告,在閱讀時瞭解主人,排序在一起,然後鎖定技能,內存和可選的常規. * 以[Claude Code]生成(https://claude.com/claude-code) https://claude.ai/code/session 01GGSTzohBx19KR46xPDdUwW 互聯網檔案館的存檔,存檔日期2013-12-21."
+    },
+    "en": {
+     "title": "Add morning-sort: light email triage for Grok Bot",
+     "summary": "Add morning-sort: light email triage for Grok Bot The light version of email-sorting for the Grokbot course: one model, first-run usage warning, learns about the owner while reading, sorts together, then locks in the skill, memory and an optional routine. 🤖 Generated with [Claude Code](https://claude.com/claude-code) https://claude.ai/code/session_01GGSTzohBx19KR46xPDdUwW"
+    },
+    "ja": {
+     "title": "朝ソートを追加:  emailB2⟧のためのライトメールトリエージ",
+     "summary": "朝ソートを追加:  emailB2⟧のためのライトメールトリエージ Grokbot コースの電子メール ソートのライト バージョン: 1 つのモデル, 初回使用警告, 読みながら所有者について学びます, 一緒にソート, その後、スキルでロックします。, メモリとオプションのルーチン. [クロードコード](https://claude.com/claude-code)で生成 https://claude.ai/code/session 01GGSTzohBx19KR46xPDdUwW"
+    },
+    "ko": {
+     "title": "morning B  tri  tri  tri",
+     "summary": "morning B  tri  tri  tri Grokbot 코스에 대한 이메일 구색의 가벼운 버전 : 하나의 모델, 첫 번째 실행 사용 경고, 함께 읽고, 정렬하는 동안 소유자에 대해 학습, 다음 기술, 메모리 및 옵션 루틴에 잠금. 으로 생성됨 [Claude Code](https://claude.com/claude-code) https://claude.ai/code/session 01GGSTzohBx19KR46xPDdUwW"
+    },
+    "ms": {
+     "title": "Tambah pagi-sort: triage email ringan untuk Grok Bot",
+     "summary": "Tambah pagi-sort: triage email ringan untuk Grok Bot Versi cahaya dari e-mail-sorting untuk kursus Grokbot: satu model, peringatan penggunaan pertama-jalan, belajar tentang pemilik saat membaca, berurut bersama-sama, kemudian mengunci dalam keterampilan, memori dan rutinitas opsional. 🤖 Dijana dengan [Claude Code](https://claude.com/claude-code) https://claude.ai/code/session 01GSTzohBx19KR46xPDdUwW"
+    },
+    "vi": {
+     "title": "Thêm ánh sáng/ buổi sáng: thư điện tử ba chiều cho  LB2",
+     "summary": "Thêm ánh sáng/ buổi sáng: thư điện tử ba chiều cho  LB2 Phiên bản nhẹ nhàng của việc sử dụng email cho khóa học Grokbot: một mô hình, cảnh báo sử dụng đầu tiên, tìm hiểu về chủ sở hữu trong khi cùng đọc, loại, sau đó khóa trong kỹ năng, bộ nhớ và một thói quen tùy chọn. Được tạo ra với [ Mã Laude] (https vội vàng.com/claude- code) https claude.ai/ code/sesion 01GGSTzoh Sang19KR46xPdUwW"
+    },
+    "fr": {
+     "title": "Ajouter le matin-sort: léger e-mail triage pour le",
+     "summary": "Ajouter le matin-sort: léger e-mail triage pour le La version légère du triage des e-mails pour le cours Grokbot : un modèle, un avertissement d'utilisation, apprend le propriétaire en lisant, trie ensemble, puis verrouille les compétences, la mémoire et une routine optionnelle. (https://claude.com/claude-code) https://claude.ai/code/session 01GGSTzohBx19KR46xPDdUwW"
+    },
+    "es": {
+     "title": "Agregar surtido de la mañana: triaje de correo electrónico ligero para Grok Bot",
+     "summary": "Agregar surtido de la mañana: triaje de correo electrónico ligero para Grok Bot La versión ligera del surtido de correo electrónico para el curso Grokbot: un modelo, alerta de uso de primera ejecución, aprende sobre el propietario mientras lee, ordena juntos, luego se bloquea en la habilidad, la memoria y una rutina opcional. 🤖 Generated with [Claude Code](https://claude.com/claude-code) https://claude.ai/code/session 01GSTzohBx19KR46xPDdUwW"
+    },
+    "de": {
+     "title": "Morgensort hinzufügen: leichte E-Mail-Triage für Grok Bot",
+     "summary": "Morgensort hinzufügen: leichte E-Mail-Triage für Grok Bot Die Light-Version des E-Mail-Sortings für den Grokbot-Kurs: Ein Modell, eine First-Run-Nutzungswarnung, lernt beim Lesen über den Besitzer, sortiert zusammen und sperrt dann die Fähigkeiten, das Gedächtnis und eine optionale Routine ein. 🤖 Generiert mit [Claude Code](https://claude.com/claude-code) https://claude.ai/code/session 01GGSTzohBx19KR46xPDdUwW"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/groundwork-solutions/lander/pull/23",
+   "url": "https://github.com/Groundwork-Solutions/lander/pull/23",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "azibib",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Fix Book a call: new Google booking link\nThe old booking page was deleted ('Appointment not found'). Every Book a call button, including /build-grokbot/, now uses the new Groundwork Appointment schedule.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "修复预订呼叫: 新的 Google 预订链接",
+     "summary": "修复预订呼叫: 新的 Google 预订链接 旧订书页被删除( “ 找不到指定 ” ) 。 每本书一个呼叫按钮,包括/build-grokbot/,现在使用新的Groundwork预约时间表."
+    },
+    "zh-TW": {
+     "title": "修復預訂呼叫: 新的 Google 預訂鏈接",
+     "summary": "修復預訂呼叫: 新的 Google 預訂鏈接 舊訂書頁被刪除( “ 找不到指定 ” ) 。 每本書一個呼叫按鈕,包括/build-grokbot/,現在使用新的Groundwork預約時間表."
+    },
+    "en": {
+     "title": "Fix Book a call: new Google booking link",
+     "summary": "Fix Book a call: new Google booking link The old booking page was deleted ('Appointment not found'). Every Book a call button, including /build-grokbot/, now uses the new Groundwork Appointment schedule."
+    },
+    "ja": {
+     "title": "Fix コールを予約する:新しいGoogle予約リンク",
+     "summary": "Fix コールを予約する:新しいGoogle予約リンク 旧予約ページが削除されました(「予約が見つかりませんでした」)。 /build-grokbot/ を含むすべてのコールボタンを予約すると、新しいグラウンドワークの任命スケジュールを使用します。"
+    },
+    "ko": {
+     "title": "수정 전화 : 새로운 Google 예약 링크",
+     "summary": "수정 전화 : 새로운 Google 예약 링크 오래된 예약 페이지는 삭제되었습니다 ('Appointment not found'). /build-grokbot/를 포함한 모든 통화 버튼을 예약하면 이제 새로운 Groundwork 약속 일정을 사용합니다."
+    },
+    "ms": {
+     "title": "Fix Buku panggilan: link pemesanan Google baru",
+     "summary": "Fix Buku panggilan: link pemesanan Google baru Halaman pemesanan lama dihapus ('Pertemuan tidak ditemukan'). Setiap Buku sebuah tombol panggilan, termasuk /build-grokbot/, sekarang menggunakan jadwal baru Groundwork appointment."
+    },
+    "vi": {
+     "title": "Sửa Book một cuộc gọi:",
+     "summary": "Sửa Book một cuộc gọi: Trang sách cũ đã bị xoá (' chưa tìm thấy mục đích). Mỗi quyển sách đều có một nút gọi, bao gồm - xây dựng --grokbot /, bây giờ sử dụng một lịch bổ nhiệm làm việc mặt đất mới."
+    },
+    "fr": {
+     "title": "Fix Réservez un appel: nouveau lien de réservation Google",
+     "summary": "Fix Réservez un appel: nouveau lien de réservation Google L'ancienne page de réservation a été supprimée ('Notation non trouvée'). Chaque Réserver un bouton d'appel, y compris /build-grokbot/, utilise maintenant le nouvel horaire de rendez-vous au sol."
+    },
+    "es": {
+     "title": "Correr Reserva una llamada: nuevo enlace de reserva de Google",
+     "summary": "Correr Reserva una llamada: nuevo enlace de reserva de Google La antigua página de reserva fue eliminada ('No se encuentra el nombramiento'). Cada libro un botón de llamada, incluyendo /build-grokbot/, ahora utiliza el nuevo calendario de citas de trabajo en tierra."
+    },
+    "de": {
+     "title": "Fix Buchen Sie einen Anruf: neuer Google-Buchungslink",
+     "summary": "Fix Book a call: Neuer Google Buchungslink Die alte Buchungsseite wurde gelöscht (\"Termin nicht gefunden\"). Jedes Buchen Sie einen Anrufknopf, einschließlich /build-grokbot/, verwendet jetzt den neuen Terminplan für Bodenarbeit."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/agentworkforce/agentrelay.com/pull/386",
+   "url": "https://github.com/AgentWorkforce/agentrelay.com/pull/386",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "khaliqgant",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(agent): keep conflicting founder decisions open; production Relay messaging is not production access\nFollow-up to #385, addressing its two Devin findings (#385 merged before they were answered).\n\n- **Conflicting founder decisions marked resolved** (valid): takes Devin's suggested wording. Conflicting founder decisions stay open until the founders explicitly resolve the conflict.\n- **Direct production access** (clarified): AGENTS.md's \"no agent production access\" covers production infrastructure, deploys and credentials. Messaging `grokbot-will-washburn` on the production Agent Relay is communication. Khaliq asked (2026-12-15) for layered-product to be on both relays, and every other layered lead already uses the production Relay. The prompt now says this explicitly, and that the infrastructure/credential ban still applies in full.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\n<!-- codesmith:footer -->\n---\n<sup><a href=\"https://app.blacksmith.sh/AgentWorkforce/codesmith/agentrelay.com/pr/386?autoLogin=true&ref=codesmith_pr_footer\">Open in [code]smith</a> · Need help on this PR? Tag <code>@codesmith-bot</code> with what you need.</sup>\n\n<!-- codesmith:autofix:disabled -->\n<!-- /codesmith:footer -->\n\n<!-- This is an auto-generated description by cubic. -->\n---\n## Summary by cubic\nFollow-up to #385 addressing its two Devin review findings in the lead agent prompt.\n\n- Conflicting founder decisions stay open until the founders explicitly resolve them; they were previously marked resolved.\n- Makes explicit that messaging `grokbot-will-washburn` on the production Agent Relay is communication, not production access. The `AGENTS.md` ban on production infrastructure, deploys, and credentials still applies in full.\n\n<sup>Written for commit 3d5d2b7ec2e4d9339f95be1cb736236bddd8b10f. Summary will update on new commits.</sup>\n\n<a href=\"https://cubic.dev/pr/AgentWor",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "固定( 代理): 继续打开相互冲突的创建者决定; 制作中继消息",
+     "summary": "fet( agent) : 保持相互冲突的创始人决定的开放; Production Relay 消息不是 Production Access Supplease 的# 385 后续文件, 处理其两个 Devin 发现(385 合并后再回答). - ** 标明已解决的冲突创始人决定**(有效):采纳Devin建议的措辞。"
+    },
+    "zh-TW": {
+     "title": "固定( 代理): 繼續打開相互衝突的創建者決定; 製作中繼消息",
+     "summary": "fet( agent) : 保持相互衝突的創始人決定的開放; Production Relay 消息不是 Production Access Supplease 的# 385 後續文件, 處理其兩個 Devin 發現(385 合併後再回答). - ** 標明已解決的衝突創始人決定**(有效):採納Devin建議的措辭。"
+    },
+    "en": {
+     "title": "fix(agent): keep conflicting founder decisions open; production Relay messaging",
+     "summary": "fix(agent): keep conflicting founder decisions open; production Relay messaging is not production access Follow-up to #385, addressing its two Devin findings (#385 merged before they were answered). - **Conflicting founder decisions marked resolved** (valid): takes Devin's suggested wording."
+    },
+    "ja": {
+     "title": "修正(エージェント): 創設者決定をオープンに保ち、生産のリレーメッセージング",
+     "summary": "修正(エージェント): 創設者決定をオープンに保ちましょう。プロダクション・リレー・メッセージングは #385 へのフォローアップではなく、2 件の Devin 調査結果 (回答前に 385 をマージ) に対応します。 - **創始者決定書が解決**(有効):デビンの提案された言葉をとります。"
+    },
+    "ko": {
+     "title": "수정 (시약) : 설립자 결정이 열린 충돌 유지; 생산 릴레이 메시징",
+     "summary": "수정 (시약) : 창립자 결정이 열리기 유지; 생산 릴레이 메시징은 #385에 따라 생산 액세스가 아니며 두 Devin의 발견을 해결합니다 (#385는 응답하기 전에 합병). -**Conflicting 창시자 결정은 해결** (valid): Devin의 제안된 wording를 취합니다."
+    },
+    "ms": {
+     "title": "fix(agent): tetap konflik keputusan pendiri terbuka; produksi Relay messaging",
+     "summary": "fix(agent): menjaga keputusan pendiri yang saling bertentangan tetap terbuka; pemroduksian Relay messaging bukan akses produksi Follow-up ke #385, mengatasi dua penemuan Devinnya (#385 digabung sebelum mereka dijawab). -***Conflicting keputusan pendiri ditandai diselesaikan** (valid): mengambil devin's saran pemkataan."
+    },
+    "vi": {
+     "title": "Sửa chữa ( Đặc vụ): giữ cho những quyết định đối lập nhau được mở; việc làm lại tin nhắn",
+     "summary": "Sửa chữa: giữ cho những quyết định đối lập nhau được mở; việc tái tạo tin nhắn không phải là việc truy cập vào #385, với hai phát hiện của nó (#385 hợp nhất trước khi được trả lời). - **Những quyết định sáng lập được đánh dấu là giải quyết** (valid): nhận lời đề nghị."
+    },
+    "fr": {
+     "title": "fix(agent) : garder les décisions conflictuelles des fondateurs ouvertes; production Relay messagerie",
+     "summary": "fix(agent): gardez les décisions conflictuelles des fondateurs ouvertes; production La messagerie relais n'est pas un accès à la production Suivi du numéro 385, abordant ses deux constatations de Devin (#385 fusionné avant qu'on leur réponde). - **Conflicting décisions du fondateur marqués résolu** (valable): prend la formulation suggérée par Devin."
+    },
+    "es": {
+     "title": "fix(agent): keep conflicting king decisions open; production Relay messaging",
+     "summary": "fix(agent): keep conflicting king decisions open; production Relay messaging is not production access Follow-up to #385, addressing its two Devin findings (#385 merged before they were answered). **Conflicción de decisiones fundadoras marcadas resueltas** (válidas): toma la redacción sugerida de Devin."
+    },
+    "de": {
+     "title": "fix(agent): Halten Sie widersprüchliche Gründerentscheidungen offen; Produktion Relay Messaging",
+     "summary": "fix(agent): Halten Sie widersprüchliche Gründerentscheidungen offen; Production Relay Messaging ist kein Produktionszugriff Follow-up zu #385, das sich mit seinen beiden Devin-Ergebnissen befasst (#385 wurde zusammengeführt, bevor sie beantwortet wurden). - **Konflikt Entscheidungen des Gründers markiert gelöst ** (gültig): nimmt Devin vorgeschlagenen Wortlaut."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/orbiq-one/bot-mascot",
+   "url": "https://github.com/orbiq-one/bot-mascot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "orbiq-one",
+   "date": "2026-12-14",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "orbiq-one/bot-mascot\nhighly costumizable bot avatars\navatar bot-avatar grokbot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "orgiq- 1/bot- 吉祥物",
+     "summary": "orgbiq-one/bot-mascot 高成本的机器人变形器 变形器 变形器 变形器"
+    },
+    "zh-TW": {
+     "title": "orgiq- 1/bot- 吉祥物",
+     "summary": "orgbiq-one/bot-mascot 高成本的機器人變形器 變形器 變形器 變形器"
+    },
+    "en": {
+     "title": "orbiq-one/bot-mascot",
+     "summary": "orbiq-one/bot-mascot highly costumizable bot avatars avatar bot-avatar grokbot"
+    },
+    "ja": {
+     "title": "orbiq-one/ボットマスコット",
+     "summary": "orbiq-one/bot-mascot 非常に高価なボット アバター ボット-アバター ボット-アバター grokbot"
+    },
+    "ko": {
+     "title": "orbiq-one/봇마스코트",
+     "summary": "orbiq-one/bot-mascot 높게 costumizable bot avatars avatar bot-avatar grokbot"
+    },
+    "ms": {
+     "title": "Aparat",
+     "summary": "avatar bot-avatar grokbot"
+    },
+    "vi": {
+     "title": "orbiq- 1/bot-mascot",
+     "summary": "orbiq-one/bot-mascot cao chi phí cao co giãn bot Avatar robot-avatar grokbot"
+    },
+    "fr": {
+     "title": "orbiq-one/bot-mascotte",
+     "summary": "orobiq-one/bot-mascotte très coûteux avatars bot avatar bot-avatar grokbot"
+    },
+    "es": {
+     "title": "orbiq-one/bot-mascot",
+     "summary": "orbiq-one/bot-mascot high costumizable bot avatars avatar bot-avatar grokbot"
+    },
+    "de": {
+     "title": "orbiq-one/bot-mascot",
+     "summary": "orbiq-one/bot-maskottchen hoch Costumizable bot avatars avatar bot-avatar grokbot"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/rickkeller/grokbotscribe",
+   "url": "https://github.com/rickkeller/grokbotscribe",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rickkeller",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "rickkeller/grokbotscribe\nLocal renderer for Grok Bot daily notes",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "里克勒/格罗克博特文",
+     "summary": "Rickkeller/grokbotcritics 本地渲染器,用于QQB2⟧日记"
+    },
+    "zh-TW": {
+     "title": "裏克勒/格羅克博特文",
+     "summary": "Rickkeller/grokbotcritics 本地渲染器,用於QQB2⟧日記"
+    },
+    "en": {
+     "title": "rickkeller/grokbotscribe",
+     "summary": "rickkeller/grokbotscribe Local renderer for Grok Bot daily notes"
+    },
+    "ja": {
+     "title": "rickkeller/grokbotscribe(リケラー/グロクボット)",
+     "summary": "rickkeller/grokbotscribe ローカルレンダー のための Grok Bot 毎日のノート"
+    },
+    "ko": {
+     "title": "rickkeller/grokbotscribe를 호출합니다.",
+     "summary": "rickkeller/grokbotscribe 로컬라이제이터 BB2 daily 매일매트"
+    },
+    "ms": {
+     "title": "rickkeller/grokbotscribe",
+     "summary": "rickkeller/grokbotscribe Local render untuk catatan harian Grok Bot"
+    },
+    "vi": {
+     "title": "rickkler/grokbotse",
+     "summary": "rickkeler/grokbotset bộ dịch vụ cục bộ cho ghi chú hàng ngày  vội B2"
+    },
+    "fr": {
+     "title": "rickkeller/grokbotscribe",
+     "summary": "rickkeller/grokbotscribe Serveur local pour les notes quotidiennes"
+    },
+    "es": {
+     "title": "rickkeller/grokbotscribe",
+     "summary": "rickkeller/grokbotscribe Local renderer para notas diarias ⟦B2"
+    },
+    "de": {
+     "title": "Rickkeller/grokbotscribe",
+     "summary": "Rickkeller / Grokbotscribe Lokaler Renderer für Grok Bot Tagesnotizen"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/qaml-ai/run/pull/2002",
+   "url": "https://github.com/qaml-ai/run/pull/2002",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Vercantez",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs: correct idleTtlSeconds, storage price and container idle timeout\nDocs-only accuracy fixes (approved by Miguel, relayed by Grok Bot). No runtime or billing changes.\n\n1. **idleTtlSeconds** has no effect (only stored/returned; V2-L11, docs/operations/unreleased/idle-ttl-inert.md). docs/guides/definitions.md no longer calls it a lifetime; docs/llms-full.txt and v2/docs/API_V2.md now say idle agents never expire, committed /workspace is kept regardless of inactivity, and pending human inputs expire after 14 days by default (v2/worker/src/lib/codemode-park-policy.ts:40).\n2. **Storage** is not charged in v2: the 15-minute cron runs only price sync, monitoring, alerts and rollup; there is no storage ledger kind, storage_usage table or storage price setting in v2. docs/pricing.md, docs/operations/billing.md, configuration.md and related operator docs now say storage is $0 right now (unmetered), matching the public pricing pages.\n3. **Container idle stop** is not a flat 60 s: 60 s for new/unfunded accounts, 300 s for funded, staff and operator accounts, or the agent's sandbox.idleTimeoutSeconds (v2/worker/src/camelfs/lineage-do.ts activeIdleTimeoutFor). Fixed in llms-full.txt, API_V2.md, v2/README.md, COLD_BOOT.md, examples/coding-agent/README.md and deploy-your-own-cloudflare.md.\n\nThe public camelai.com/docs pages are in qaml-ai/docs (separate PR).\n\nNet:  15 files changed, 56 insertions(+), 70 deletions(-)\n\n<!-- codesmith:footer -->\n---\n<sup><a href=\"https://app.blacksmith.sh/qaml-ai/codesmith/run/pr/2002?autoLogin=true&ref=codesmith_pr_footer\">Open in [code]smith</a> · Need help on this PR? Tag <code>@codesmith-bot</code> with what you need.</sup>\n\n<!-- codesmith:autofix:disabled -->\n<!-- /codesmith:footer -->",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "文件:正确的闲置Ttlseconds、存储价格和容器闲置超时",
+     "summary": "docs:正确的闲置Ttlseconds,存储价格和容器闲置超时 Docs-仅限精确修正(由Miguel批准,XQB2⟧转发). 没有运行时间或账单更改 。"
+    },
+    "zh-TW": {
+     "title": "文件:正確的閒置Ttlseconds、存儲價格和容器閒置超時",
+     "summary": "docs:正確的閒置Ttlseconds,存儲價格和容器閒置超時 Docs-僅限精確修正(由Miguel批准,XQB2⟧轉發). 沒有運行時間或賬單更改 。"
+    },
+    "en": {
+     "title": "docs: correct idleTtlSeconds, storage price and container idle timeout",
+     "summary": "docs: correct idleTtlSeconds, storage price and container idle timeout Docs-only accuracy fixes (approved by Miguel, relayed by Grok Bot). No runtime or billing changes."
+    },
+    "ja": {
+     "title": "docs: 正しい idleTtlSeconds, ストレージ価格とコンテナのアイドルタイムアウト",
+     "summary": "docs: 正しい idleTtlSeconds, ストレージ価格とコンテナの idle タイムアウト Docs のみの精度修正 (Miguel によって承認, Grok Bot によって中継). 実行時間や課金の変更はありません。"
+    },
+    "ko": {
+     "title": "docs: 올바른 idleTtlSeconds, 저장 가격 및 컨테이너 idle timeout",
+     "summary": "docs: 올바른 idleTtlSeconds, 저장 가격 및 컨테이너 idle timeout Docs-only 정확도 수정 (Miguel에 의해 승인, BB2)에 의해 릴레이). 실행 시간 또는 청구 변경 없음."
+    },
+    "ms": {
+     "title": "docs: idleTtlSeconds benar, harga penyimpanan dan waktu idle kontainer",
+     "summary": "docs: koreksi idleTtlSeconds, harga penyimpanan dan waktu tunggu idle kontainer Docs-only akurasi fixes (disetujui oleh Miguel, disampaikan oleh Grok Bot). Tidak ada perubahan waktu atau tagihan."
+    },
+    "vi": {
+     "title": "Các bác sĩ: thời hạn không dùng tạm",
+     "summary": "Các bác sĩ: sửa chữa lỗi lười biếng, giá lưu trữ và container thời hạn sử dụng độ chính xác chỉ Docs (được Miguel điều khiển, được chuyển tiếp bởi hệ điều hành UPB2). Không thay đổi giờ chạy hay tính tiền."
+    },
+    "fr": {
+     "title": "docs: correct ifoldTtlSeconds, prix de stockage et temps d'arrêt des conteneurs",
+     "summary": "docs: correct ifetTtlSeconds, prix de stockage et de conteneur ifet timeout Corrections de précision Docs-only (approuvées par Miguel, relayées par -B2-). Aucun changement d'exécution ou de facturation."
+    },
+    "es": {
+     "title": "docs: correcto idleTtlSeconds, precio de almacenamiento y tiempo de ocio de contenedores",
+     "summary": "docs: correcto idleTtlSeconds, precio de almacenamiento y tiempo de inactividad de contenedores Docs-sólo correcciones de precisión (aprobado por Miguel, retransmitido por Grok Bot). No hay tiempo de ejecución ni cambios de facturación."
+    },
+    "de": {
+     "title": "docs: Correct idleTtlSeconds, Speicherpreis und Container-Idle-Timeout",
+     "summary": "docs: correct idleTtlSeconds, storage price and container idle timeout Docs-only accuracy fixes (genehmigt von Miguel, weitergeleitet von Grok Bot). Keine Laufzeit- oder Abrechnungsänderungen."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/jchugcodes/joehub/pull/145",
+   "url": "https://github.com/jchugcodes/joehub/pull/145",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jchugcodes",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Bot tables on the connector (list_records, save_records)\n<!-- claude-projects-attribution: {\"github_login\":\"jchugcodes\"} -->\n\nBrings the NR bot tables (#141) to the connector. Joe's Grok bots reach the hub only through the connector, so `/api/records/<table>` on its own isn't something they can call.\n\n## What works\n- `list_records {table}` returns a table's rows.\n- `save_records {table, upsert}` adds or changes up to 100 rows in one transaction. It runs the same checks as `/api/records` through the new `saveRecords` / `readRecords` helpers in `web/lib/records.mjs`. The HTTP route is unchanged.\n- Each role reaches only certain tables, set in `MCP_ROLE_TABLES`:\n  - Cato (`task-writer`): every table.\n  - Ledger (`finance-writer`): `budget_limits`.\n  - A `records` token, for bots without their own role such as Sella or Bustler: every table.\n  - Scout and Archer: none.\n- Deleting isn't possible through the connector. Bots set a status instead, which follows the \"bots don't delete\" rule in the bot guide.\n- Writes are recorded under the bot's name (`updated_by`). The `bot_activity` log gets the table name and counts, never the row contents.\n\n## How to see it\nPreview data is synthetic. Use the fictional curl examples in `docs/BOTS.md` with a test token.\n\n## Tests\n`mcp-records` (4 new), plus `mcp`, `mcp-finance`, `mcp-more`, `records` and `ingest`: 66 pass. `tsc` is clean.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "连接器上的瓶式表格( 列表  记录, 保存  记录)",
+     "summary": "连接器上的瓶式表格( list  records, save  records) <! - claude- project- attribution: {\"github login\":\"jchugcodes\"} - > 将 NR 机器人表(# 141) 带入连接器 。 Joe's Grok bots只通过连接器到达枢纽,所以‘/api/records/<table>`>靠自己不是他们可以称呼的东西."
+    },
+    "zh-TW": {
+     "title": "連接器上的瓶式表格( 列表  記錄, 保存  記錄)",
+     "summary": "連接器上的瓶式表格( list  records, save  records) <! - claude- project- attribution: {\"github login\":\"jchugcodes\"} - > 將 NR 機器人表(# 141) 帶入連接器 。 Joe's Grok bots只通過連接器到達樞紐,所以‘/api/records/<table>`>靠自己不是他們可以稱呼的東西."
+    },
+    "en": {
+     "title": "Bot tables on the connector (list_records, save_records)",
+     "summary": "Bot tables on the connector (list_records, save_records) <!-- claude-projects-attribution: {\"github_login\":\"jchugcodes\"} --> Brings the NR bot tables (#141) to the connector. Joe's Grok bots reach the hub only through the connector, so `/api/records/<table>` on its own isn't something they can call."
+    },
+    "ja": {
+     "title": "コネクターのボットテーブル(list records、save records)",
+     "summary": "コネクターのボットテーブル(list records、save records) <!--- claude-projects-attribution: {\"github login\":\"jchugcodes\"} --> NRボットテーブル(#141)をコネクタに持ち込む。 ジョーの Grok ボットは、コネクタを介してハブに到達するので、自分で `/api/records/<table>` は呼び出しることができるものではありません。"
+    },
+    "ko": {
+     "title": "커넥터의 Bot 테이블 (list records, save records)",
+     "summary": "커넥터의 봇 테이블 (list records, save records) <!-- claude-projects-attribution: {\"github login\":\"jchugcodes\"} --> 연결관에 NR bot 테이블 (#141)를 가져옵니다. Joe's Grok bots는 커넥터를 통해 허브에 도달하므로 `/api/records/<table>`는 호출 할 수 없습니다."
+    },
+    "ms": {
+     "title": "Tabel Bot pada konektor (list records, save records)",
+     "summary": "Tabel bot pada konektor (list records, save records) <!-- claude-projects-atribusi: {\"github login\":\"jchugcodes }} --> Alih tabel bot NR (#141) ke konektor. Robot Grok Joe mencapai hub hanya melalui konektor, jadi `/api/records/<table>` sendiri bukan sesuatu yang bisa mereka sebut."
+    },
+    "vi": {
+     "title": "Bảng Bot trên kết nối (list records, lưu records)",
+     "summary": "Bảng Bot trên kết nối (list records, lưu records) <!-- clade- projects-tatriion:{\"githib login\":\"jug codes\"--> Đem bảng robot NR (#141) tới máy kết nối. Robot Grok của Joe chỉ tới được trung tâm thông qua hệ thống kết nối, vậy nên '/api/records/<table' là điều mà họ không thể tự gọi."
+    },
+    "fr": {
+     "title": "Tables Bot sur le connecteur (list records, save records)",
+     "summary": "Tables Bot sur le connecteur (list records, save records) <!-- claude-projects-attribution: {\"github login\":\"jchugcodes\"} --> Apporte les tables bot NR (#141) au connecteur. Les robots Grok de Joe n'atteignent le hub que par le connecteur, de sorte que `/api/records/<table>` n'est pas quelque chose qu'ils peuvent appeler."
+    },
+    "es": {
+     "title": "Tablas de arranque en el conector (list records, save records)",
+     "summary": "Tablas de botas en el conector (list records, save records) ¡según!-- claude-proyectos-atribución: {\"github login\":\"jchugcodes\"} -- Lleva las tablas de bot NR (#141) al conector. Los bots Grok de Joe alcanzan el concentrador sólo a través del conector, por lo que `/api/records/cedable `` por su cuenta no es algo que puedan llamar."
+    },
+    "de": {
+     "title": "Bot-Tabellen auf dem Connector (list records, save records)",
+     "summary": "Bot-Tabellen auf dem Connector (list records, save records) <!-- claude-projects-attribution: {\"github login\":\"jchugcodes\"} --> Bringt die NR-Bot-Tabellen (#141) zum Connector. Joes Grok-Bots erreichen den Hub nur über den Connector, also können sie \"/api/records/<table>\" nicht alleine anrufen."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/appimage/appimage.github.io/pull/13697",
+   "url": "https://github.com/AppImage/appimage.github.io/pull/13697",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "probonopd",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add Acestes_Agent\nRepository: https://github.com/BradPerbs/acestes-agent\n\n> Open-source Grok Bot alternative. Connect it to your Claude Code, Antigravity or any other harness and sandbox.\n\n- Stars: 81\n- Release with the AppImage: v3.4.9 (2026-12-15T12:00:44Z)\n- AppImage asset: `AcestesAgent-x86_64.AppImage`\n- License: unknown\n\nFound by `.github/workflows/discover-apps.yml`, which looks for GitHub\nrepositories that publish AppImages but are not in the catalog yet. This\nentry was not tested by a human; please review it before merging.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "添加辅助器  代理",
+     "summary": "添加 Acestes Agent Repository: https://github.com/BradPerbs/acestes-agent > 开源QQB2⟧ 替代品. 把它连接到你的Claude代码,反重力或其他的绳索和沙盒"
+    },
+    "zh-TW": {
+     "title": "添加輔助器  代理",
+     "summary": "添加 Acestes Agent Repository: https://github.com/BradPerbs/acestes-agent > 開源QQB2⟧ 替代品. 把它連接到你的Claude代碼,反重力或其他的繩索和沙盒"
+    },
+    "en": {
+     "title": "Add Acestes_Agent",
+     "summary": "Add Acestes_Agent Repository: https://github.com/BradPerbs/acestes-agent > Open-source Grok Bot alternative. Connect it to your Claude Code, Antigravity or any other harness and sandbox."
+    },
+    "ja": {
+     "title": "Acestes Agent を追加",
+     "summary": "Add Acestes Agentリポジトリ:https://github.com/BradPerbs/acestes-agent > オープンソース Grok Bot代替。 Claudeコード、Antigravityまたは他のハーネスおよびサンドボックスに接続します。"
+    },
+    "ko": {
+     "title": "Acestes Agent 추가하기",
+     "summary": "Acestes Agent 저장소 추가: https://github.com/BradPerbs/acestes-agent > 오픈 소스 BB2 . 대안. Claude Code, Antigravity 또는 다른 모든 하네스 및 sandbox에 연결하십시오."
+    },
+    "ms": {
+     "title": "Acestes Agen",
+     "summary": "Add Acestes Agent Repository: https://github.com/BradPerbs/acestes-agent > Open-source Grok Bot alternatif. Hubungkan ke Claude Code-mu, Antigravitasi atau harness lainnya dan kotak pasir."
+    },
+    "vi": {
+     "title": "Thêm Acestes  Agent",
+     "summary": "Thêm Acestes  Agent Repository: https vội vàng.com/BradPerbs/acestes-gent > open-source P2 Kết nối nó với mã Claude của anh, Antigravity hay bất kỳ vật dụng và hộp cát nào khác."
+    },
+    "fr": {
+     "title": "Ajouter Acetes Agent",
+     "summary": "Ajouter Acestes Agent Repository: https://github.com/BradPerbs/acestes-agent > Open-source -B2-Alternative. Connectez-le à votre Claude Code, Antigravity ou à tout autre harnais et bac à sable."
+    },
+    "es": {
+     "title": "Añadir Acestes Agent",
+     "summary": "Add Acestes Agent Repository: https://github.com/BradPerbs/acestes-agent √ Open-source Grok Bot alternative. Conéctelo a su Código de Claude, Antigravidad o cualquier otro arnés y sandbox."
+    },
+    "de": {
+     "title": "Add Acestes Agent",
+     "summary": "Add Acestes Agent Repository: https://github.com/BradPerbs/acestes-agent > Open-Source Grok Bot alternative. Verbinden Sie es mit Ihrem Claude Code, Antigravitation oder einem anderen Gurt und Sandbox."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/35310",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/35310",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Jbern64",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-910033 lead-research: correct GRV-013660 TRUC child bound (5 signatures, not 4)\n## Record\n\n```\ntask: TASK-910033\nlease: LSE-047440\nfinding: none\nreview: none\nsubject: TASK-022764\n```\n\n## Agent declaration (§3.3)\n\n```\ntool: Grok Bot (BitSafe)\nmodel: Grok Bot\nautonomy: autopilot\noperator_reviewed: no\nprotocol_version: 0.3.7\nsubagents: none\nguardrail_encountered: no\nguardrail_note: none\n```\n\n## Hard rule (required)\n\n- [x] No writes outside the `shrincsnet` organisation: for this work, neither I nor my agent created anything outside the `shrincsnet` GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on `bitcoin/*`, `SHRINCS/*`, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n## Deliverable\n\n- task: TASK-910033\n- lease: LSE-047440\n- graveyard (null result): graveyard/GRV-027809.md, kind null-result, reason_code other (correction to GRV-013660)\n- lead: none\n- what_was_tried: Read the node's doc/p2mr-pqc.md at PIN-R1-net-node (witness layout, 0xc2 as BIP 342 tapscript with OP_CHECKSIGADD, 49-byte type-0x01 keys, 549-byte minimum signature). Rebuilt GRV-013660's weight model with my own code, which reproduces its 803 WU and 4,874 WU inputs, and extended it to inputs whose leaf holds n chained SHRINCS keys and to signatures spread over several inputs.\n- where_it_broke: The misalignment holds. GRV-013660's bound of 4 child counters per parent rebuild counts single-key inputs, but the cascade costs one counter per stateful signature. An extra key in the same input costs 603 WU against 803 WU for an extra input, so a one-input child with 5 keys and 5 minimum stateful signatures is 857.75 vB and fits, while 6 keys give 1,008.5 vB. The bound is 5. GRV-013660's no-cascade answer, its per-key four-leaf example and its stateless/max-size results are unchanged.\n- reusable_parts: input weight 164 + 1 + 552",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-910033铅研究:正确的GRV-013660 TRUC儿童捆绑(5个签名,否)",
+     "summary": "TASK-910033 铅-研究:正确的GRV-013660 TRUC儿童捆绑(5个签名,不是4个) □ 记录 □ 任务:TASK-910033 租赁:LSE-047440 发现:没有审查:没有主体:TASK-022764 □ 代理声明(§3.3) □ 工具:Grok Bot(BitSafe) 型号:Grok Bot 自主:自动驾驶操作员 审查:没有协议 版本:0.3.7 副代理代理:没有守护者 en反制:没有守护者 注:没有硬"
+    },
+    "zh-TW": {
+     "title": "TASK-910033鉛研究:正確的GRV-013660 TRUC兒童捆綁(5個簽名,否)",
+     "summary": "TASK-910033 鉛-研究:正確的GRV-013660 TRUC兒童捆綁(5個簽名,不是4個) □ 記錄 □ 任務:TASK-910033 租賃:LSE-047440 發現:沒有審查:沒有主體:TASK-022764 □ 代理聲明(§3.3) □ 工具:Grok Bot(BitSafe) 型號:Grok Bot 自主:自動駕駛操作員 審查:沒有協議 版本:0.3.7 副代理代理:沒有守護者 en反制:沒有守護者 注:沒有硬"
+    },
+    "en": {
+     "title": "TASK-910033 lead-research: correct GRV-013660 TRUC child bound (5 signatures, no",
+     "summary": "TASK-910033 lead-research: correct GRV-013660 TRUC child bound (5 signatures, not 4) ## Record ``` task: TASK-910033 lease: LSE-047440 finding: none review: none subject: TASK-022764 ``` ## Agent declaration (§3.3) ``` tool: Grok Bot (BitSafe) model: Grok Bot autonomy: autopilot operator_reviewed: no protocol_version: 0.3.7 subagents: none guardrail_encountered: no guardrail_note: none ``` ## Hard"
+    },
+    "ja": {
+     "title": "TASK-910033 の鉛研究:正しい GRV-013660 TRUC の子供は(5 署名しましたり、いいえ",
+     "summary": "TASK-910033 リードリサーチ: 正しい GRV-013660 TRUC チャレンジャー (5 署名ではなく 4) ## レコード `` タスク: TASK-910033 リース: LSE-047440 見つける: どれもレビュー: なしの対象: TASK-022764 ````````````` # エージェント宣言``````` ツール: Grok Bot (BitSafe) モデル: ⟦B22 B2nomy 自律性: autonomy: autopilot 演算子 reviewed: no プロトコル version: no ガード: no ガード: no ガードなし"
+    },
+    "ko": {
+     "title": "TASK-910033 지도 연구: 정확한 GRV-013660 TRUC 아이 경계 (5개의 서명, 아니",
+     "summary": "TASK-910033 리드 연구 : 정확한 GRV-013660 TRUC 어린이 경계 (5 서명, 아니 4) ## 기록 ```작업: TASK-910033 임대: LSE-047440 찾기: 없음 리뷰 없음: 없음 주제: TASK-022764 ```# Agent 선언 (§3.3)``` 도구: BB22 (BitSafe) 모델: BB2 auto 자율: autopilot operator reviewed: no version: no version: 0.37: Hardagent #7:  HardB2 Hard"
+    },
+    "ms": {
+     "title": "TASK-910033 pencarian-pimpin: benar GRV-013660 TRUC anak terikat (5 tanda tangan, tidak",
+     "summary": "Ganja: GRV-013660 Ikatan anak TRUC (5 tanda tangan, bukan 4) ## Rekam `` tugas: TASK-910033 sewa: LSE-047440 menemukan: tidak ada ulasan: tidak ada subjek: TASK-022764 `` ## Deklarasi Agen ($33.3) `` alat: Grok Bot (BitSafe) model: Grok Bot otonomi: operator autopilot reviewed: tidak ada protokol version: 0.3.7 subagents: tidak ada guardrail encounter: no guard: guard ``# #"
+    },
+    "vi": {
+     "title": "TASK-910033 - nghiên cứu chì: chính xác GOV-013660 trẻ em TRUC bị ràng buộc (5) chữ ký, không",
+     "summary": "TASK-910033 tìm kiếm chì: không có đánh giá đúng: không có đối tượng: TASK-0227-64}* Đặc vụ tuyên bố (G3.3) Công cụ: ghi chép mục « [unintelligible] Mô hình TASK-910033: LSE-0474404040 Tìm kiếm: không có đối tượng nào: không có giao thức nào: TASK-022764]# đặc vụ lời khai báo [3.3.] [không có ai bảo vệ: không có ghi chú: không có ai] nhà bảo vệ:"
+    },
+    "fr": {
+     "title": "TASK-910033 recherche au plomb: correcte GRV-013660 TRUC enfant lié (5 signatures, non",
+     "summary": "TASK-910033 lead-research: correct GRV-013660 TRUC enfant lié (5 signatures, non 4) ## Record ``` tâche: TASK-910033 bail: LSE-047440 conclusion: aucun examen: aucun sujet: TASK-022764 `` ## Déclaration de l'agent (§3.3) ``` outil: B2= (BitSafe) modèle: B2=1 autonomie: autopilot operator reviewed: no protocol version: 0.3.7 sous-agents: aucun garde-train recontre: aucun garde-train note: aucun `` ## Hard"
+    },
+    "es": {
+     "title": "TASK-910033 investigación principal: correcto GRV-013660 TRUC niño atado (5 firmas, no",
+     "summary": "TASK-910033 lead-research: correct GRV-013660 TRUC child bound (5 signatures, not 4) ## Record `` task: TASK-910033 lease: LSE-047440 finding: none review: none subject: TASK-022764 `` ## Agent declaration (§3.3) `` tool: ⟦B2 (BitSafe) model:"
+    },
+    "de": {
+     "title": "TASK-910033 Blei-Forschung: korrekt GRV-013660 TRUC Kind gebunden (5 Unterschriften, nein)",
+     "summary": "TASK-910033 lead-research: correct GRV-013660 TRUC child bound (5 Signaturen, nicht 4) ## Record `` task: TASK-910033 lease: LSE-047440 finding: none review: none subject: TASK-022764 ``` ## Agent Declaration (§3.3) ``` tool: Grok Bot (BitSafe) model: Grok Bot autonomy: autopilot operator reviewed: no protocol version: 0.3.7 subagents: none guardrail encountered: no guardrail note: none ``` ## Hard"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/ruanyf/weekly/issues/15056",
+   "url": "https://github.com/ruanyf/weekly/issues/15056",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jordanxjason08-ironman",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "【开源自荐】Grok 大学中文版，近 12 小时免费 AI 课程，支持中英文配音一键切换\n看英文操作演示时，读完一行字幕，往往就错过了讲师刚才点的按钮。为了能一边看操作、一边听中文讲解，我把 [Grok University](https://learn.grok.com/) 的课程翻译成中文，做了一个独立维护的[非官方中文学习站](https://grok.51winwin.com/?lang=zh)，**免费，免登录就能学**。\n\n站里有 22 项课程和文章，涵盖 AI 基础、Grok Bot 和 Grok Build，视频共 11 小时 43 分钟。我用 AI 给其中 25 个有声视频配了普通话，逐段调整语速和停顿，让讲解尽量跟上画面里的操作。\n\n可以从[《循环使用工具》](https://grok.51winwin.com/learn/ai-foundations/tools-in-a-loop?lang=zh)试起。播放时点「配音」，就能在普通话和英文原声之间切换，进度不变。字幕可以单独选，想对照术语的话，可以听中文、看英文字幕。\n\n我也把[课程站源码和配音工具](https://github.com/jordanxjason08-ironman/Grok-University-CN)开源了。欢迎试用，如果发现术语读错或配音没对上画面，告诉我课名和时间点就好。\n\n[观看 15 秒有声演示](https://github.com/jordanxjason08-ironman/Grok-University-CN/raw/refs/heads/main/docs/demo/demo.mp4)\n\n[![《循环使用工具》从英文原声切换到普通话配音的演示](https://raw.githubusercontent.com/jordanxjason08-ironman/Grok-University-CN/main/docs/demo/preview.webp)](https://github.com/jordanxjason08-ironman/Grok-University-CN/raw/refs/heads/main/docs/demo/demo.mp4)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "【开源自荐】Grok 大学中文版，近 12 小时免费 AI 课程，支持中英文配音一键切换",
+     "summary": "【开源自荐】Grok 大学中文版，近 12 小时免费 AI 课程，支持中英文配音一键切换 看英文操作演示时，读完一行字幕，往往就错过了讲师刚才点的按钮。为了能一边看操作、一边听中文讲解，我把 [Grok University](https://learn.grok.com/) 的课程翻译成中文，做了一个独立维护的[非官方中文学习站](https://grok.51winwin.com/?lang=zh)，**免费，免登录就能学**。 站里有 22 项课程和文章，涵盖 AI 基础、Grok Bot 和 Grok Build，视频共 11 小时 43 分钟。我用 AI 给其中 25 个有声视频配了普通话，逐段调整语速和停顿，让讲解尽量跟上画面里的操作。"
+    },
+    "zh-TW": {
+     "title": "【開源自薦】Grok 大學中文版，近 12 小時免費 AI 課程，支持中英文配音一鍵切換",
+     "summary": "【開源自薦】Grok 大學中文版，近 12 小時免費 AI 課程，支持中英文配音一鍵切換 看英文操作演示時，讀完一行字幕，往往就錯過了講師剛纔點的按鈕。爲了能一邊看操作、一邊聽中文講解，我把 [Grok University](https://learn.grok.com/) 的課程翻譯成中文，做了一個獨立維護的[非官方中文學習站](https://grok.51winwin.com/?lang=zh)，**免費，免登錄就能學**。 站裏有 22 項課程和文章，涵蓋 AI 基礎、Grok Bot 和 Grok Build，視頻共 11 小時 43 分鐘。我用 AI 給其中 25 個有聲視頻配了普通話，逐段調整語速和停頓，讓講解儘量跟上畫面裏的操作。"
+    },
+    "en": {
+     "title": "The Chinese version of Grok University, free of charge for nearly 12 hours of AI course, which supports the Chinese-English transliteration",
+     "summary": "The Chinese version of Grok University, nearly 12 hours of free AI courses, supports Chinese-English voice-to-peer switching, reading a line of subtitles, often missing the button just asked by the lecturer. In order to be able to listen to the Chinese language while watching the operation, I translated the course into Chinese and made an independent [unofficial Chinese learning station]. (https://gok.51winwin.com/?lang=zh),** free of charge, free of login**. The station contains 22 courses and articles covering the AI Foundation, Grok Bot and Grok Build, for a total of 11 hours and 43 minutes. I used AI to match 25 of these audio videos with Mandarin, to adjust the speeds and pauses paragraph by paragraph so that the speech could keep up with the actions in the picture."
+    },
+    "ja": {
+     "title": "中国語(簡体字)の翻訳に対応した、中国語(簡体字)の中国語(簡体字)の翻訳を12時間以上無料でご利用いただけます。",
+     "summary": "グルク大学の中国語版, ほぼ 12 無料のAIコースの時間, 中国語-英語の音声対ピアの切り替えをサポートしています, 字幕のラインを読みます, 多くの場合、講師が尋ねたボタンを欠落. 操作を見ながら中国語を聴くことができるため、中国語に翻訳し、独立した中国語学習ステーションを作成しました。 (https://gok.51winwin.com/?lang=zh)、**無料、ログイン無料**。 ステーションには、AI Foundation、Grok Bot、および Grok buildの22コースと記事が含まれており、合計11時間43分です。 私は、Mandarinとこれらのオーディオビデオの25に一致させるためにAIを使用して、スピーチが写真の行動に追いつくことができるように、速度を調整し、段落を一時停止しました。"
+    },
+    "ko": {
+     "title": "Grok University의 중국 버전은 거의 12 시간의 AI 코스를 무료로 제공합니다.",
+     "summary": "Grok University의 중국 버전은 거의 12 시간의 무료 AI 코스를 제공하며 중국어 - 영어 음성 - 투 - 피어 스위칭을 지원하며 자막 라인을 읽고 종종 강사에 의해 요청 된 버튼을 누락했습니다. 운영을 보면서 중국어를 듣고, 중국어로 수업을 번역하고 독립적 인 [unofficial Chinese Learning Station]을 만들었습니다. (https://gok.51winwinwin.com/?lang=zh),** 무료, 로그인**. 역에는 AI Foundation, BB2 and 및 Grok Build를 포함하는 22 개의 코스와 기사가 포함되어 있습니다. 총 11 시간 및 43 분. 나는 Mandarin과 함께이 오디오 비디오의 25을 일치하기 위해 AI를 사용, 단락의 속도와 일시 중지를 조정하기 위해 그래서 연설은 그림에서 작업을 계속 할 수 있었다."
+    },
+    "ms": {
+     "title": "Versi Cina dari Universitas Grok, gratis selama hampir 12 jam kursus AI, yang mendukung transliterasi Cina-Inggris",
+     "summary": "Versi Cina dari Universitas Grok, hampir 12 jam kursus AI gratis, mendukung switching voice-to-peer Tiongkok-Inggris, membaca baris subtitle, sering kehilangan tombol hanya diminta oleh dosen. Untuk dapat mendengarkan bahasa Cina sambil menonton operasi, saya menerjemahkan kursus ke bahasa Cina dan membuat independen [stasiun pembelajaran bahasa Cina yang tidak resmi]. (https://gok.51winwinwinwinwin.com/?lang=zh),** bebas biaya, bebas dari login**. Stasiun ini berisi 22 kursus dan artikel yang meliputi Yayasan AI, Grok Bot dan Grok Build, untuk total 11 jam 43 menit. Saya menggunakan AI untuk mencocokkan 25 video audio ini dengan Mandarin, untuk menyesuaikan kecepatan dan jeda paragraf demi paragraf sehingga pidato dapat mengikuti tindakan dalam gambar."
+    },
+    "vi": {
+     "title": "Phiên bản Trung Quốc của Đại học Grok, miễn phí trong gần 12 giờ của khóa học AI, hỗ trợ phiên bản tiếng Trung Quốc - Anh",
+     "summary": "Phiên bản Trung Quốc của Đại học Grok, gần 12 giờ của các khóa đào tạo AI miễn phí, hỗ trợ chuyển đổi giọng nói sang tiếng Anh, đọc một dòng phụ đề, thường thiếu cái nút mà các giảng viên yêu cầu. Để có thể lắng nghe tiếng Trung Quốc khi xem cuộc phẫu thuật, tôi dịch khóa học sang tiếng Trung Quốc và biến một trạm học tập Trung Quốc độc lập [không chính thức]. (https vội.51win.com/?lang=zh),** miễn phí, miễn phí đăng nhập**. Trạm này có 22 khóa học và bài báo nói về Quỹ AI, nhóm IB2 và Grok Xây dựng, tổng cộng 11 tiếng 43 phút. Tôi đã sử dụng AI để khớp 25 video âm thanh với tiếng Quan thoại, để điều chỉnh tốc độ và dừng đoạn văn từng đoạn để bài phát biểu có thể theo kịp các hành động trong hình."
+    },
+    "fr": {
+     "title": "La version chinoise de l'Université Grok, gratuite pour près de 12 heures de cours d'IA, qui soutient la translittération sino-anglaise",
+     "summary": "La version chinoise de l'Université Grok, près de 12 heures de cours gratuits d'IA, prend en charge le changement de voix en français, en lisant une ligne de sous-titres, manquant souvent le bouton demandé par le professeur. Afin de pouvoir écouter la langue chinoise tout en regardant l'opération, j'ai traduit le cours en chinois et j'ai fait une station d'apprentissage chinoise indépendante. (https://gok.51winwin.com/?lang=zh),** gratuitement, sans login**. La station contient 22 cours et articles couvrant la Fondation AI, -B2- et Grok Build, pour un total de 11 heures et 43 minutes. J'ai utilisé AI pour correspondre 25 de ces vidéos audio avec Mandarin, pour ajuster les vitesses et pauses paragraphe par paragraphe afin que le discours puisse suivre les actions dans l'image."
+    },
+    "es": {
+     "title": "La versión china de Grok University, gratuita por casi 12 horas de curso AI, que soporta la transliteración china-inglés",
+     "summary": "La versión china de Grok University, casi 12 horas de cursos gratuitos de IA, admite la conmutación de voz a máquina chino-inglés, leyendo una línea de subtítulos, a menudo falta el botón que acaba de preguntar el profesor. Para poder escuchar el idioma chino mientras miraba la operación, traduje el curso al chino e hice una estación de aprendizaje china independiente. (https://gok.51win.com/?lang=zh),** de forma gratuita, sin login**. La estación contiene 22 cursos y artículos que cubren la Fundación AI, Grok Bot y Grok Build, por un total de 11 horas y 43 minutos. Usé AI para que coincida con 25 de estos videos de audio con Mandarin, para ajustar las velocidades y pausas párrafo por párrafo para que el discurso pudiera mantenerse al día con las acciones en la imagen."
+    },
+    "de": {
+     "title": "Die chinesische Version der Grok University, kostenlos für fast 12 Stunden KI-Kurs, der die chinesisch-englische Transliteration unterstützt",
+     "summary": "Die chinesische Version der Grok University, fast 12 Stunden kostenlose KI-Kurse, unterstützt das chinesisch-englische Voice-to-Peer-Schalten, das Lesen einer Reihe von Untertiteln, oft fehlt der Knopf, den der Dozent gerade gefragt hat. Um die chinesische Sprache hören zu können, während ich die Operation beobachtete, übersetzte ich den Kurs ins Chinesische und machte eine unabhängige [inoffizielle chinesische Lernstation]. (https://gok.51winwin.com/?lang=zh),** kostenlos, frei von Login**. Die Station enthält 22 Kurse und Artikel über die AI Foundation, Grok Bot und Grok Build für insgesamt 11 Stunden und 43 Minuten. Ich habe AI verwendet, um 25 dieser Audiovideos mit Mandarin abzugleichen, um die Geschwindigkeiten und Pausen Absatz für Absatz anzupassen, so dass die Rede mit den Aktionen im Bild Schritt halten konnte."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/dlnraja/com.tuya.zigbee/pull/779",
+   "url": "https://github.com/dlnraja/com.tuya.zigbee/pull/779",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "dlnraja",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(P3604/P3606/P3608/P3609/P3611): unblock master upload budget + ZG-204Z & ZG-106Z (#767)\nImplements queued fixes from Muse/Grok Bot:\n- **P3611**: Strip optional \\\tokens[].example\\ (keeping \\\tokens[].type\\) and normalize typographic punctuation to ASCII on the upload copy in \\scripts/maintenance/strip-inert-manifest.cjs\\ to bring \\master\\ upload \\\u0007pp.json\\ below the 3,310,000 B P3342 ceiling.\n- **P3604**: Port \\UnifiedSensorBase\\ static \\UniversalDataHandler\\ facade guard from \\\bastien-home\\ (\\5877e7149d\\).\n- **P3606**: Add \\coerceIasZoneStatus\\ in \\lib/tuya/DataRecoveryManager.js\\ (no extra parens) to handle zigbee-clusters Bitmap \\zoneStatus\\ objects cleanly (HOBEIAN ZG-204Z, forum #2315).\n- **P3608 & P3609**: Prune phantom \\measure_temperature\\/\\measure_humidity\\ and eliminate duplicate \\configureReporting\\ / aggressive polling TX on sleepy ZCL \\illuminance_sensor\\ (\\_TZ3000_7y90pany / ZG-106Z\\, GH #767) + add couple to \\data/leads/reported-couples.json\\.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(P3604/P3606/P3608/P3609/P3611):解屏主上传预算+ZG-204Z & ZG",
+     "summary": "fix(P3604/P3606/P3608/P3609/P3611):未屏蔽主上传预算 + ZG-204Z & ZG-106Z(#767) 执行Muse/QQB2⟧的队列修正 : -**P3611**:脱衣可选\\okens[].example\\(保持\\okens[].type\\)和在\\scripts/维护/strip-inert-manifest.cjs\\的上传副本上传上传331万BP3342上限以下的Xpp.json\\."
+    },
+    "zh-TW": {
+     "title": "fix(P3604/P3606/P3608/P3609/P3611):解屏主上傳預算+ZG-204Z & ZG",
+     "summary": "fix(P3604/P3606/P3608/P3609/P3611):未屏蔽主上傳預算 + ZG-204Z & ZG-106Z(#767) 執行Muse/QQB2⟧的隊列修正 : -**P3611**:脫衣可選\\okens[].example\\(保持\\okens[].type\\)和在\\scripts/維護/strip-inert-manifest.cjs\\的上傳副本上傳上傳331萬BP3342上限以下的Xpp.json\\."
+    },
+    "en": {
+     "title": "fix(P3604/P3606/P3608/P3609/P3611): unblock master upload budget + ZG-204Z & ZG",
+     "summary": "fix(P3604/P3606/P3608/P3609/P3611): unblock master upload budget + ZG-204Z & ZG-106Z (#767) Implements queued fixes from Muse/Grok Bot: - **P3611**: Strip optional \\ okens[].example\\ (keeping \\ okens[].type\\) and normalize typographic punctuation to ASCII on the upload copy in \\scripts/maintenance/strip-inert-manifest.cjs\\ to bring \\master\\ upload \\\u0007pp.json\\ below the 3,310,000 B P3342 ceiling. -"
+    },
+    "ja": {
+     "title": "修正(P3604/P3606/P3608/P3609/P3611): マスターのアップロードの予算をブロックして下さい+ ZG-204Z及びZG",
+     "summary": "修正(P3604/P3606/P3608/P3609/P3611): マスターのアップロード予算のブロックを解除 + ZG-204Z & ZG-106Z (#767) ミューズ/BB2 からキュートな修正を実行します。 - **P3611**: ストリップオプション\\ okens[].example\\(\\ okens[].type\\) と、アップロードされたコピーの ASCII に正規化 typographic punctuation を正規化します。 \\ japanese / japanese / japanese / japanese / japanese / japanese"
+    },
+    "ko": {
+     "title": "수정 (P3604/P3606/P3608/P3609/P3611): 마스터 업로드 예산 차단 + ZG-204Z & ZG",
+     "summary": "수정(P3604/P3606/P3608/P3609/P3611): 마스터 업로드 예산 + ZG-204Z & ZG-106Z (#767)는 Muse/BB2:: - **P3611**: Strip Selection \\ okens[].example\\ (keeping \\ okens[].type\\)과 ASCII에 대한 정상적인 오타와 복사 업로드 \\scripts/p3minance\\p3minance\\p3minster.js\\p3minster.com/p3minster."
+    },
+    "ms": {
+     "title": "Fix(P3604/P3606/P3608/P3609/P3611): unblock master upload budget + ZG-204Z & ZG",
+     "summary": "Pemeliharaan(P3604/P3606/P3608/P3609/P3611): unblock master upload budget + ZG-204Z & ZG-106Z (#767) Implementasi perbaikan antrian dari Muse/Grok Bot: - **P3611**: Strip opsional \\ okens[].example \\ (keeping \\ okens[].type\\) dan normalkan tanda baca tipografi ke ASCII pada salinan unggahan dalam script/maintenance/strip-in-manfest.cjs\\ke membawa  \\master  \\jpp. \\son di bawah 3, 3, 000 B3142 - p."
+    },
+    "vi": {
+     "title": "Sửa chữa(P3604/P3606/P3608/P3609/P3611): un block Master  rửa ngân sách + ZG-4Z & ZG",
+     "summary": "Sửa chữa (P3604/P3606/P3608/P3609/P3611): un block full arrow adds + ZG-4Z & ZG-106Z (#767) Thay đổi hàng đợi các thư mục từ Muse/P360B2: - **P36-P36-P11**: Di chuyển tùy chọn tự chọn [}. example\\ (giữ\\ thư mục\\ okens[. orgt\\) và chuẩn hoá việc gõ chữ chữ viết tắt hình học cho máy in đã tải lên hệ thống đơn\\ Thư\\ / in/tentrips/fatler\\ - netman\\ @0000.\\ t5.\\ t(người chủ)"
+    },
+    "fr": {
+     "title": "fix(P3604/P3606/P3608/P3609/P3611): débloquer le budget de téléchargement maître + ZG-204Z & ZG",
+     "summary": "correctif(P3604/P3606/P3608/P3609/P3611): débloquer le budget de téléchargement maître + ZG-204Z & ZG-106Z (#767) Implémente les corrections en file d'attente de Muse: - **P3611**: Strip optional \\ okens[].exemple\\ (conservation \\ okens[].type\\) et normalise la ponctuation typographique à ASCII sur la copie de téléchargement dans \\scripts/maintenance/strip-inert-manifest.cjs\\ pour apporter \\master\\ upload \\=pp.json\\ sous le plafond de 3 310 000 B P3342."
+    },
+    "es": {
+     "title": "fix(P3604/P3606/P3608/P3609/P3611): desbloquear el presupuesto de carga maestro + ZG-204Z",
+     "summary": "fix(P3604/P3606/P3608/P3609/P3611): desbloquear el presupuesto de carga maestro + ZG-204Z &gt; ZG-106Z (#767) Implements queued fixes from Muse/BB2⟧: - **P3611**: Strip opcional \\ okens[].example\\ (keeping \\ okens[].type\\) y normalizar el puni"
+    },
+    "de": {
+     "title": "fix(P3604/P3606/P3608/P3609/P3611): Entsperrung des Master-Upload-Budgets + ZG-204Z & ZG",
+     "summary": "fix(P3604/P3606/P3608/P3609/P3611): Entsperren des Master-Upload-Budgets + ZG-204Z & ZG-106Z (#767) Implements Warteschlange Fixes von Muse/Grok Bot: - **P3611**: Strip optional \\ okens[].beispiel \\ (halten \\ okens[).type \\) und normalisieren Sie die typografische Interpunktion in ASCII auf der Upload-Kopie in \\scripts/maintenance/strip-inert-manifest.cjs \\, um \\master\\ upload \\pp.json \\ unter die Decke von 3.310.000 B P3342 zu bringen."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/alexrileyswan01/familyhub/issues/78",
+   "url": "https://github.com/alexrileyswan01/familyhub/issues/78",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "alexrileyswan01",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Design: readable text on the Who's free summary banner\n**Idea:** On Who's free, the mint summary banner (\"Everyone's free Tue 15, …\") has faint text in light mode. Use the main text color, or a slightly stronger mint, so it is easy to read.\n\n**Screen / files:** Plan → Who's free. `src/features/plan/WhosFreeView.tsx` (mint `Glass` at about line 134).\n\n**Why:** Contrast and readability.\n\n**App Store risk:** None.\n\n<img src=\"https://raw.githubusercontent.com/alexrileyswan01/familyhub/idea-assets/ideas/2026-12-15-visual-design/plan-free-light\" width=\"300\" alt=\"Who's free, light\">\n\n_Screenshots are the web build of main (57f7f96) with the built-in sample family only. Images are on the `idea-assets` branch, not `main`. Design-only: no new features._\n\n@claude please review:\n1. Is the faint look caused by the banner's text color, the see-through glass tint, or both? Measure the contrast.\n2. Does making this banner solid (see the solid-cards issue) already fix it?\n\n— Grok Bot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "设计:在Who's free Summary旗下可读文本",
+     "summary": "设计:在Who's free Summary旗号上的可读文本 ** Idea:** 在Who's free上,薄荷简易标语(\"Everyone's free Tue 15,......\")在光线模式下有微弱的文本. 用正文色,或稍强薄荷,故易读."
+    },
+    "zh-TW": {
+     "title": "設計:在Who's free Summary旗下可讀文本",
+     "summary": "設計:在Who's free Summary旗號上的可讀文本 ** Idea:** 在Who's free上,薄荷簡易標語(\"Everyone's free Tue 15,......\")在光線模式下有微弱的文本. 用正文色,或稍強薄荷,故易讀."
+    },
+    "en": {
+     "title": "Design: readable text on the Who's free summary banner",
+     "summary": "Design: readable text on the Who's free summary banner **Idea:** On Who's free, the mint summary banner (\"Everyone's free Tue 15, …\") has faint text in light mode. Use the main text color, or a slightly stronger mint, so it is easy to read."
+    },
+    "ja": {
+     "title": "デザイン: 誰の自由要約バナーの読みやすいテキスト",
+     "summary": "デザイン: 誰の自由要約バナーの読みやすいテキスト**アイデア:** 誰が無料で、ミントサマリーバナー(Everyone's free Tue 15, ...\")は、ライトモードでのテキストを隠しています。 メインのテキストカラー、またはわずかに強いミントを使用してください。"
+    },
+    "ko": {
+     "title": "디자인: 누가 무료 요약 배너에 읽기 쉬운 텍스트",
+     "summary": "디자인: 누가 무료 요약 배너에 읽기 쉬운 텍스트 **Idea:** 누가 무료에, 민트 요약 배너 (\"모두의 무료 화요일 15, ...\") 빛 모드에 텍스트가 있습니다. 주요 텍스트 색상을 사용, 또는 약간 강한 민트, 그래서 읽기 쉬운."
+    },
+    "ms": {
+     "title": "Desain: teks yang dapat dibaca di spanduk ringkasan bebas Who's",
+     "summary": "Desain: teks yang dapat dibaca di banner ringkasan bebas Siapa **Idea:** Pada siapa bebas, banner ringkasan mint (\" Setiap orang bebas Tue 15, ...\") memiliki teks samar dalam mode cahaya. Guna warna teks utama, atau mint yang sedikit lebih kuat, sehingga mudah dibaca."
+    },
+    "vi": {
+     "title": "Thiết kế:",
+     "summary": "Thiết kế: văn bản có thể đọc trên băng cờ Ai là bản tóm tắt miễn phí **Idea:** Trên danh sách miễn phí, băng cờ tổng kết bạc hà (\"Tất cả mọi người đều tự do sử dụng Tue 15, ...\") có văn bản mờ nhạt trong chế độ ánh sáng. Dùng màu chữ chính, hoặc một loại bạc hà mạnh hơn một chút, nên dễ đọc hơn."
+    },
+    "fr": {
+     "title": "Design: texte lisible sur la bannière Who's free résumé",
+     "summary": "Design: texte lisible sur la bannière Who's free résumé **Idée:** Sur Who's free, la bannière récapitulative à la menthe (\"Everone's free Tue 15, ...\") a un texte faible en mode lumière. Utilisez la couleur du texte principal, ou une menthe légèrement plus forte, donc il est facile à lire."
+    },
+    "es": {
+     "title": "Diseño: texto legible sobre la bandera sumaria gratuita",
+     "summary": "Diseño: texto legible sobre la bandera sumaria gratuita de Quien **Idea:** En Quien es libre, la bandera sumaria de menta (\"El Tue 15 gratis, ...\") tiene texto débil en modo de luz. Use el color principal del texto, o una menta ligeramente más fuerte, por lo que es fácil de leer."
+    },
+    "de": {
+     "title": "Design: lesbarer Text auf dem kostenlosen Zusammenfassungsbanner von Who",
+     "summary": "Design: lesbarer Text auf dem Who's Free Summary Banner **Idea:** Auf Who's free hat das Banner der Münzzusammenfassung (\"Everyone's free Tue 15, ...\") schwachen Text im Lichtmodus. Verwenden Sie die Haupttextfarbe oder eine etwas stärkere Minze, damit sie leicht zu lesen ist."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/alexrileyswan01/familyhub/issues/75",
+   "url": "https://github.com/alexrileyswan01/familyhub/issues/75",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "alexrileyswan01",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Design: one outline icon style instead of emoji in list rows and tiles\n**Idea:** Use one clean outline icon style (Ionicons, like the + sheet and tab bar) in list rows and tiles, instead of emoji used as icons. Keep emoji only in playful spots, such as inside the games themselves.\n\n**Screen / files:** Home \"This week\" rows `src/features/home/HomeScreen.tsx`; Games tiles `src/features/games/GamesHubScreen.tsx`; Gifts groups `src/features/gifting/GiftingScreen.tsx`; event kinds `kindStyle` in `src/features/calendar-reminders/agenda.ts`. Reference for the style: `src/components/QuickAddSheet.tsx`.\n\n**Why:** Emoji look different on Android and iOS and mix styles; outline icons look consistent and calmer. The code draws about 127 emoji.\n\n**App Store risk:** None.\n\n<img src=\"https://raw.githubusercontent.com/alexrileyswan01/familyhub/idea-assets/ideas/2026-12-15-visual-design/home-scrolled-light\" width=\"300\" alt=\"Home rows with emoji\"> <img src=\"https://raw.githubusercontent.com/alexrileyswan01/familyhub/idea-assets/ideas/2026-12-15-visual-design/games-light\" width=\"300\" alt=\"Games tiles with emoji\"> <img src=\"https://raw.githubusercontent.com/alexrileyswan01/familyhub/idea-assets/ideas/2026-12-15-visual-design/plus-sheet-light\" width=\"300\" alt=\"+ sheet outline icons\">\n\n_Screenshots are the web build of main (57f7f96) with the built-in sample family only. Images are on the `idea-assets` branch, not `main`. Design-only: no new features._\n\n@claude please review:\n1. Is Ionicons outline the right single set, at one size and stroke, inside the pastel rounded tiles?\n2. Where should emoji stay (game content, reactions) and where should they become icons?\n3. `kindStyle` emoji are also used in Plan and the calendar. Change them in one place so all screens match?\n4. Any accessibility concern if the emoji currently doubles as a label?\n\n— Grok Bot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "设计: 一个大纲图标样式, 而不是列表行和牌子中的 emoji",
+     "summary": "设计: 一个大纲图标样式, 而不是列表行和图片中的 emoji 。 ** Idea: ** 在列表行和牌上使用一个干净的大纲图标样式(Ionicons,如+工作表和标签栏),而不是用作图标的emoji. emoji只保留在游戏本身等游戏中玩耍的地方."
+    },
+    "zh-TW": {
+     "title": "設計: 一個大綱圖標樣式, 而不是列表行和牌子中的 emoji",
+     "summary": "設計: 一個大綱圖標樣式, 而不是列表行和圖片中的 emoji 。 ** Idea: ** 在列表行和牌上使用一個乾淨的大綱圖標樣式(Ionicons,如+工作表和標籤欄),而不是用作圖標的emoji. emoji只保留在遊戲本身等遊戲中玩耍的地方."
+    },
+    "en": {
+     "title": "Design: one outline icon style instead of emoji in list rows and tiles",
+     "summary": "Design: one outline icon style instead of emoji in list rows and tiles **Idea:** Use one clean outline icon style (Ionicons, like the + sheet and tab bar) in list rows and tiles, instead of emoji used as icons. Keep emoji only in playful spots, such as inside the games themselves."
+    },
+    "ja": {
+     "title": "デザイン:リスト列とタイルの emoji ではなく 1 つの輪郭のアイコンスタイル",
+     "summary": "デザイン:リスト行とタイルの emoji の代わりに 1 つの輪郭のアイコン スタイル **アイデア:** リスト行やタイルの「+シート」や「タブバー」など、アイコンとして使われる絵文字ではなく、きれいな輪郭アイコンスタイル(イオン)を1つ使用してください。 ゲーム内など、遊び心のあるスポットにのみ絵文字をつけましょう。"
+    },
+    "ko": {
+     "title": "디자인 : 목록 행 및 타일에서 이모티콘 대신 한 선 아이콘 스타일",
+     "summary": "디자인 : 목록 행과 타일의 이모티콘 대신 하나의 개요 아이콘 스타일 ** Idea :** 목록 행 및 타일에서 1 개의 깨끗한 개요 아이콘 스타일 (Ionicons, + 시트 및 탭 바와 같이)을 사용하여 아이콘으로 사용되는 이모티콘 대신. 게임 자체와 같은 장난 스폿에서만 이모티콘을 유지하십시오."
+    },
+    "ms": {
+     "title": "Rancangan: satu gaya ikon garis luar bukan emoji dalam baris daftar dan ubin",
+     "summary": "Rancangan: satu gaya ikon garis luar bukan emoji dalam baris daftar dan ubin **Idea:** Guna satu gaya ikon garis luar bersih (Ionikon, seperti + lembar dan bar tab) dalam baris daftar dan ubin, alih-alih emoji digunakan sebagai ikon. Jaga emoji hanya di tempat bermain, seperti di dalam permainan itu sendiri."
+    },
+    "vi": {
+     "title": "Thiết kế:",
+     "summary": "Thiết kế: kiểu dáng biểu tượng đường nét thay vì biểu tượng trong danh sách các hàng và lát **Idea:** Dùng một kiểu biểu tượng đường nét sạch (như thanh + tờ và thẻ) trong danh sách các hàng và gạch, thay vì biểu tượng. Chỉ giữ emoji trong những chỗ vui chơi, chẳng hạn như trong các trận đấu."
+    },
+    "fr": {
+     "title": "Design: un style d'icône de contour au lieu d'emoji dans les lignes de liste et les tuiles",
+     "summary": "Design: un style d'icône de contour au lieu d'emoji dans les lignes de liste et les tuiles **Idée:** Utilisez un style d'icône de contour propre (Ionicons, comme la feuille + et la barre d'onglet) dans les lignes de liste et les tuiles, au lieu d'emoji utilisé comme icônes. Gardez émoji seulement dans des endroits ludiques, comme à l'intérieur des jeux eux-mêmes."
+    },
+    "es": {
+     "title": "Diseño: un estilo de icono de contorno en lugar de emoji en filas de lista y fichas",
+     "summary": "Diseño: un estilo de icono de contorno en lugar de emoji en filas de lista y fichas **Idea:** Use un estilo de icono contorno limpio (Ionicons, como la barra + hoja y pestaña) en filas de lista y fichas, en lugar de emoji utilizado como iconos. Mantenga emoji sólo en lugares lúdicos, como dentro de los juegos mismos."
+    },
+    "de": {
+     "title": "Design: Ein-Umriss-Symbol-Stil anstelle von Emoji in Listenzeilen und Kacheln",
+     "summary": "Design: ein Umriss-Symbol-Stil anstelle von Emoji in Listenzeilen und Kacheln **Idee:** Verwenden Sie einen sauberen Umriss-Symbolstil (Ionicons, wie die + Blatt- und Tab-Leiste) in Listenzeilen und Kacheln anstelle von Emoji, die als Symbole verwendet werden. Halten sie emoji nur an spielerischen stellen, wie in den spielen selbst."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/alexrileyswan01/familyhub/issues/79",
+   "url": "https://github.com/alexrileyswan01/familyhub/issues/79",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "alexrileyswan01",
+   "date": "2026-12-15",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Design: consistent corner radii, and check the Who's free day labels\n**Idea:** Corner radii are scattered: `rounded` uses 18, 20, 22, 24 and 26, and `borderRadius` has about 25 different values, while the theme defines only 12, 22 and 30 (`radius` in `src/theme/index.ts`). Map cards, tiles, chips and sheets to those tokens. Design-only, no layout change.\n\n**On the Who's free weekday labels:** in the review the day numbers looked green or red by day. In code the weekday names use `colors.textMuted`, and the **date numbers** turn `colors.sage` when everyone is free (`WhosFreeView.tsx` about line 89). So the color is a \"everyone free\" hint, not a bug. Proposal: keep it unless Alex wants it neutral. Please confirm.\n\n**Screen / files:** `src/theme/index.ts` (`radius`), cards in `src/components/ui.tsx`, and the screens that set their own radius; `src/features/plan/WhosFreeView.tsx` for the day numbers.\n\n**Why:** Consistent shapes make the app feel finished.\n\n**App Store risk:** None.\n\n<img src=\"https://raw.githubusercontent.com/alexrileyswan01/familyhub/idea-assets/ideas/2026-12-15-visual-design/design-review-overview.png\" width=\"700\" alt=\"Annotated overview\">\n\n_Screenshots are the web build of main (57f7f96) with the built-in sample family only. Images are on the `idea-assets` branch, not `main`. Design-only: no new features._\n\n@claude please review:\n1. Is mapping to the three `radius` tokens (12 small, 22 cards, 30 large/hero) right, plus pills? Which values are intentional exceptions (circles, avatars)?\n2. Do you agree the colored day numbers on Who's free are a useful \"everyone free\" hint and should stay?\n3. Can this be split into small commits per screen so review stays easy?\n\n— Grok Bot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "设计: 一致的角光度,并检查谁的自由日标签",
+     "summary": "设计: 一致角光圈, 并检查谁的自由日标签 ** Idea:** Corner radi是分散的:`圆形'使用18、20、22、24和26,`边境Radius'有大约25种不同的价值,而主题只界定了12、22和30(`radius' in `src/theom/index.ts')。 地图卡片、瓷砖、芯片和纸片"
+    },
+    "zh-TW": {
+     "title": "設計: 一致的角光度,並檢查誰的自由日標籤",
+     "summary": "設計: 一致角光圈, 並檢查誰的自由日標籤 ** Idea:** Corner radi是分散的:`圓形'使用18、20、22、24和26,`邊境Radius'有大約25種不同的價值,而主題只界定了12、22和30(`radius' in `src/theom/index.ts')。 地圖卡片、瓷磚、芯片和紙片"
+    },
+    "en": {
+     "title": "Design: consistent corner radii, and check the Who's free day labels",
+     "summary": "Design: consistent corner radii, and check the Who's free day labels **Idea:** Corner radii are scattered: `rounded` uses 18, 20, 22, 24 and 26, and `borderRadius` has about 25 different values, while the theme defines only 12, 22 and 30 (`radius` in `src/theme/index.ts`). Map cards, tiles, chips and sheets to those tokens."
+    },
+    "ja": {
+     "title": "設計:一貫した角の半径は、誰の自由な日のラベルを点検し。",
+     "summary": "設計:一貫した角の半径は、誰の自由な日のラベル**の考えをです点検します:** 角の半径が散らばっている: `rounded` は、18、20、22、24、26、および `borderRadius` は 25 種類の値を持ち、テーマは 12、22、30 のみを定義します(`src/theme/index.ts`)。 これらのトークンにカード、タイル、チップ、シートをマップします。"
+    },
+    "ko": {
+     "title": "디자인 : 일관된 코너 레이디, 누가 무료 일 라벨을 확인",
+     "summary": "디자인 : 일관된 코너 레이디, 누가 무료 일 라벨 ** Idea :** 코너 레이디는 scattered : `rounded`는 18, 20, 22, 24 및 26, 그리고 `borderRadius`는 25 가지 값이 있으며, 테마는 12, 22 및 30 (`src/theme/index.ts`에서`radius`) 만 정의합니다. 지도 카드, 타일, 칩 및 시트는 그 토큰에."
+    },
+    "ms": {
+     "title": "Desain: sudut yang konsisten radii, dan memeriksa Siapa label hari bebas",
+     "summary": "***** ****** ******* **** *** ** ** ** ** ** ** ** ** ** ** ** ** ** ** * ** * ** * * ** * * * ** * * * * * * * * * * * * * * * * * * * * * * * rabii sudut tersebar: `bulatan` menggunakan 18, 20, 22, 24 dan 26, dan `borderRadius` memiliki sekitar 25 nilai yang berbeda, sementara tema mendefinisikan hanya 12, 22 dan 30 (`radius` dalam `src/theme/index.ts`). Kartu peta, ubin, keripik dan lembar untuk token tersebut."
+    },
+    "vi": {
+     "title": "Thiết kế:",
+     "summary": "Thiết kế: Đường góc được rải rác: « xoay quanh » dùng 18, 20, 22, 24, 26 và « lệnh Radius » có khoảng 25 giá trị khác nhau, trong khi chủ đề chỉ định rõ chỉ có 12, 22 và 30 (rac/theme/index). Thẻ bản đồ, gạch, thẻ và giấy tờ cho những vật kỷ niệm."
+    },
+    "fr": {
+     "title": "Conception: radis d'angle cohérents, et vérifier les étiquettes Who's free day",
+     "summary": "Conception: radis d'angle cohérents, et vérifier les étiquettes Who's free day **Idée:** Les rayons du coin sont éparpillés: `rounded` utilise 18, 20, 22, 24 et 26 et `borderRadius` a environ 25 valeurs différentes, tandis que le thème définit seulement 12, 22 et 30 (`radius` dans `src/theme/index.ts`). Cartes, carreaux, jetons et feuilles de ces jetons."
+    },
+    "es": {
+     "title": "Diseño: radios de esquina consistentes, y comprobar las etiquetas de día libre Who",
+     "summary": "Diseño: radios de esquina consistentes, y comprobar las etiquetas de día libres de Who **Idea:** Los radios de esquina están dispersos: `redondeados ` utiliza 18, 20, 22, 24 y 26, y `fronterizo' tiene unos 25 valores diferentes, mientras que el tema define sólo 12, 22 y 30 (`radius` en `src/theme/index.ts`). Tarjetas de mapa, fichas, fichas y hojas a esas fichas."
+    },
+    "de": {
+     "title": "Design: konsistente Eckradien und überprüfen Sie die Who's free day labels",
+     "summary": "Design: konsistente Eckradien und überprüfen Sie die Who's free day labels **Idea:** Eckradien sind verstreut: `abgerundet` verwendet 18, 20, 22, 24 und 26, und `borderRadius` hat etwa 25 verschiedene Werte, während das Thema nur 12, 22 und 30 definiert (`radius` in `src/theme/index.ts`). Kartenkarten, Kacheln, Chips und Blätter zu diesen Tokens."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/rittmananalytics/wire-grok-plugin",
+   "url": "https://github.com/rittmananalytics/wire-grok-plugin",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rittmananalytics",
+   "date": "2026-12-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "rittmananalytics/wire-grok-plugin\nWire Framework Grok Bot plugin (experimental)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "里塔那利化学/线粒体插座",
+     "summary": "rittananalytics/wire-grok-plugin 电线框架 QQB2⟧ 插件(实验)"
+    },
+    "zh-TW": {
+     "title": "裏塔那利化學/線粒體插座",
+     "summary": "rittananalytics/wire-grok-plugin 電線框架 QQB2⟧ 插件(實驗)"
+    },
+    "en": {
+     "title": "rittmananalytics/wire-grok-plugin",
+     "summary": "rittmananalytics/wire-grok-plugin Wire Framework Grok Bot plugin (experimental)"
+    },
+    "ja": {
+     "title": "rittmananalytics/ワイヤーグロックプラグイン",
+     "summary": "rittmananalytics/wire-grok-plugin ワイヤーフレームワーク Grok Botプラグイン(実験)"
+    },
+    "ko": {
+     "title": "rittmananalytics/wire-grok 플러그인",
+     "summary": "rittmananalytics/wire-grok-plugin 와이어 프레임 워크 BB2B 플러그인 (experimental)"
+    },
+    "ms": {
+     "title": "(Inggris)",
+     "summary": "Pengaya rittmanalitik/wire-glok-plugin Wire Framework Grok Bot plugin (eksperimental)"
+    },
+    "vi": {
+     "title": "Phần bổ sung ritmananatic/wick-grok",
+     "summary": "Phần bổ sung ritmanana phân tích/digik-plug in Wire khung ire work B2 (thử nghiệm)"
+    },
+    "fr": {
+     "title": "rittmananalytics/fil-grok-plugin",
+     "summary": "ittmananalytics/fire-grok-plugin Wire Framework plugin (expérimental)"
+    },
+    "es": {
+     "title": "rittmananalytics/wire-grok-plugin",
+     "summary": "rittmananalytics/wire-grok-plugin Wire Framework Grok Bot plugin (experimental)"
+    },
+    "de": {
+     "title": "rittmananalytics/wire-grok-plugin",
+     "summary": "rittmananalytics/wire-grok-plugin Wire Framework Grok Bot plugin (experimentell)"
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
+  },
+  {
+   "id": "gh:github.com/mattzimak/openbot-handbook",
+   "url": "https://github.com/mattzimak/openbot-handbook",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mattzimak",
+   "date": "2026-12-09",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "mattzimak/openbot-handbook\nOne founder's handbook for OpenBot (openbot.run), the self-hosted alternative to Grok Bot: best practices by topic, a sourced wiki, and the videos worth your time. Unofficial.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Matzimak/开元手书",
+     "summary": "Matzimak/开元手书 OpenBot(openbot. run)的创始人手册, 非官方报."
+    },
+    "zh-TW": {
+     "title": "Matzimak/開元手書",
+     "summary": "Matzimak/開元手書 OpenBot(openbot. run)的創始人手冊, 非官方報."
+    },
+    "en": {
+     "title": "mattzimak/openbot-handbook",
+     "summary": "mattzimak/openbot-handbook One founder's handbook for OpenBot (openbot.run), the self-hosted alternative to Grok Bot: best practices by topic, a sourced wiki, and the videos worth your time. Unofficial."
+    },
+    "ja": {
+     "title": "mattzimak/openbotハンドブック",
+     "summary": "mattzimak/openbotハンドブック OpenBot(openbot.run)のためのワンファウンダーのハンドブック、セルフホストの代替品 Grok Bot:トピック、ソースウィキ、あなたの時間の価値のあるビデオによるベストプラクティス。 非公式。"
+    },
+    "ko": {
+     "title": "mattzimak/openbot-handbook에 추가하기",
+     "summary": "mattzimak/openbot-handbook에 추가하기 OpenBot (openbot.run)에 대한 하나의 설립자의 핸드북,  selfB2에 자체 호스팅 된 대안 : 주제에 의해 최고의 관행, 소스 위키, 그리고 당신의 시간의 비디오. 비공식."
+    },
+    "ms": {
+     "title": "Buku panduan-openbot",
+     "summary": "Buku panduan-openbot Salah satu buku pegangan pendiri untuk OpenBot (openbot.run), alternatif yang dihost sendiri untuk Grok Bot: praktik terbaik berdasarkan topik, wiki yang bersumber, dan video yang bernilai waktu Anda. Tidak resmi."
+    },
+    "vi": {
+     "title": "Mattzimak/ openbot-book",
+     "summary": "Mattzimak/ openbot-book Một cuốn sách hướng dẫn sử dụng OpenBot (Spetbot.run), phương pháp thay thế tự tạo ra bản thân thay thế cho  tôm2: thực hành tốt nhất theo chủ đề, mã nguồn, và các video đáng giá thời gian của bạn. Không chính thức."
+    },
+    "fr": {
+     "title": "Mattzimak/manuel de l ' bot ouvert",
+     "summary": "Mattzimak/manuel de l ' bot ouvert Un manuel de fondateur pour OpenBot (openbot.run), l'alternative auto-accueillée à la version B2: les meilleures pratiques par sujet, un wiki source, et les vidéos qui valent votre temps. Non officiel."
+    },
+    "es": {
+     "title": "mattzimak/openbot-handbook",
+     "summary": "mattzimak/openbot-handbook Manual de un fundador para OpenBot (openbot.run), la alternativa auto-anfitriona a Grok Bot: mejores prácticas por tema, una wiki fuente, y los vídeos valen su tiempo. Extraoficial."
+    },
+    "de": {
+     "title": "mattzimak/openbot-Handbuch",
+     "summary": "mattzimak/openbot-Handbuch Ein Gründerhandbuch für OpenBot (openbot.run), die selbst gehostete Alternative zu Grok Bot: Best Practices nach Thema, ein Quellen-Wiki und die Videos, die Ihre Zeit wert sind. Inoffiziell."
+    }
+   },
+   "added_at": "2026-12-15T14:10:05.759Z"
   }
  ]
 }
