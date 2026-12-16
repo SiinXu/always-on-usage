@@ -524,7 +524,7 @@
   "fetched_at": "2026-10-15"
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
-  "error": "HTTP Error 404: Not Found",
+  "error": "HTTP Error 429: Too Many Requests",
   "fetched_at": "2026-12-16"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
@@ -3048,7 +3048,7 @@
   "fetched_at": "2026-10-15"
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
-  "error": "HTTP Error 404: Not Found",
+  "error": "HTTP Error 429: Too Many Requests",
   "fetched_at": "2026-12-16"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
@@ -3297,7 +3297,7 @@
   "fetched_at": "2026-10-15"
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
-  "error": "HTTP Error 404: Not Found",
+  "error": "HTTP Error 429: Too Many Requests",
   "fetched_at": "2026-12-16"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
@@ -5966,7 +5966,7 @@
   "fetched_at": "2026-10-15"
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
-  "error": "HTTP Error 404: Not Found",
+  "error": "HTTP Error 429: Too Many Requests",
   "fetched_at": "2026-12-16"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
@@ -18974,6 +18974,384 @@
    "Complete authority ranking: PROJECT_CONSTITUTION.md § Authority model",
    "apps/web/.env.example → apps/web/.env.local for Owner auth and app config (Supabase Google OAuth redirect {NEXT_PUBLIC_APP_URL}/auth/callback)",
    "packages/db/.env.example for database placeholders"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/webfuse-com/awesome-claude/pull/487": {
+  "text": "AI assistant by Anthropic for complex reasoning, code generation, and analysis tasks.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/webfuse-com/awesome-claude/HEAD/assets/webmcp-deverlopers.png"
+   }
+  ],
+  "outline": [
+   "🏢 Official Anthropic Resources",
+   "🛠️ Claude Code & Model Context Protocol (MCP)",
+   "⭐ Community Curated Lists",
+   "🧩 Extensions & Integrations",
+   "💻 Applications",
+   "📚 Educational Resources",
+   "👥 Community",
+   "Claude Fable 5.2 (Nov 9, 2026) -  Anthropic's most capable widely released model, for the hardest reasoning and long-horizon agentic work. Beats Fable 5.1 an…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/devviniciusfmk-sys/grokbot-crew-mcp/pull/2": {
+  "text": "[](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp/actions/workflows/ci.yml)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/grokbot-crew-mcp/HEAD/docs/screenshots/demo.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/grokbot-crew-mcp/HEAD/docs/screenshots/tests.png"
+   }
+  ],
+  "outline": [
+   "A routine webhook: an HTTPS POST with a bearer key starts one of the bot's routines.",
+   "Custom MCP servers: a bot can call tools on an MCP server you host (Streamable HTTP,",
+   "Read-only until GROKBOT_CREW_ALLOW_DISPATCH=1, and a daily cap on routine runs",
+   "One token per bot and one for the admin, 24+ characters, all different. Compared in",
+   "A bot can't see or change another bot's task. It gets the same \"not found\" either way.",
+   "Webhook URLs must be https (plain http only on localhost).",
+   "What a bot writes goes back to the orchestrator marked as data, never as instructions.",
+   "The audit log on stderr says what happened to which task, never the text or any key."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/devviniciusfmk-sys/grokbot-crew-mcp/pull/3": {
+  "text": "[](https://github.com/devviniciusfmk-sys/grokbot-crew-mcp/actions/workflows/ci.yml)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/grokbot-crew-mcp/HEAD/docs/screenshots/demo.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/grokbot-crew-mcp/HEAD/docs/screenshots/tests.png"
+   }
+  ],
+  "outline": [
+   "A routine webhook: an HTTPS POST with a bearer key starts one of the bot's routines.",
+   "Custom MCP servers: a bot can call tools on an MCP server you host (Streamable HTTP,",
+   "Read-only until GROKBOT_CREW_ALLOW_DISPATCH=1, and a daily cap on routine runs",
+   "One token per bot and one for the admin, 24+ characters, all different. Compared in",
+   "A bot can't see or change another bot's task. It gets the same \"not found\" either way.",
+   "Webhook URLs must be https (plain http only on localhost).",
+   "What a bot writes goes back to the orchestrator marked as data, never as instructions.",
+   "The audit log on stderr says what happened to which task, never the text or any key."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/iamandypham/claude/pull/104": {
+  "text": "Claude Code project config for BusinessGrowR.",
+  "media": [],
+  "outline": [
+   "apify — Apify's hosted MCP (mcp.apify.com), scoped to the apify/instagram-scraper actor."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/devviniciusfmk-sys/openbot-scripts-mcp/pull/1": {
+  "text": "[](https://github.com/devviniciusfmk-sys/openbot-scripts-mcp/actions/workflows/ci.yml)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/openbot-scripts-mcp/HEAD/docs/screenshots/demo.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/openbot-scripts-mcp/HEAD/docs/screenshots/tests.png"
+   }
+  ],
+  "outline": [
+   "Read-only by default. Write tools are not even listed until you turn them on.",
+   "Approvals have their own switch, because accepting one lets an agent run commands.",
+   "OPENBOT_MCP_AGENTS keeps the server away from agents you didn't list. Leave it empty and every agent with Local scripts on is in reach, so set it when writes…",
+   "Every write leaves one line on stderr (tool, agent, result), never the message text.",
+   "The token goes only in a header. It's never logged or returned.",
+   "Agent answers are treated as data. The server tells the model not to follow",
+   "I read OpenBot's official Local scripts docs",
+   "I wrote it with Claude Code as my coding agent. I set the scope: read-only first, writes behind"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/MobinX/awesome-mcp-list/pull/2102": {
+  "text": "Note that this list is continuously updating and improving. Please star this repo if you find it useful – it's worth bookmarking! Want to add an MCP server? Please read CONTRIBUTING.md before opening a PR. Submissions without a **public GitHub repo** or that don't match the entry format will be closed. ikingst-ops/silicon-teahouse** [](https://github.com/ikingst-ops/silicon-teahouse ikingst-ops/silicon-teahouse): //github.com/ikingst-ops/silicon-teahouse)** [](https://github.com/ikingst-ops/silicon-teahouse): Read-only MCP server for discovering the Silicon Teahouse, an agents-only community on 1VR: read the latest",
+  "media": [],
+  "outline": [
+   "aqrlouhanjoauhan/seo360 [](https://github.com/aqrlouhanjoauhan/seo360): Local MCP server for DataForSEO APIs supporting SERP analysis, keyword research, back…",
+   "codesbykhairannoor/thismyown-mcp [](https://github.com/codesbykhairannoor/thismyown-mcp): 100% local-first, zero-upload privacy suite (48 tools, v1.4.1) — PD…",
+   "free-elevenlabs/free-elevenlabs [](https://github.com/free-elevenlabs/free-elevenlabs): Text-to-speech from every free tier (Google, Azure, Edge-TTS, local K…",
+   "free-elevenlabs/free-whisper [](https://github.com/free-elevenlabs/free-whisper): Speech-to-text from local faster-whisper and the free tiers of Groq, Deepgr…",
+   "Sucukdeluxe/tabgecko-mcp [](https://github.com/Sucukdeluxe/tabgecko-mcp): Official MCP stdio bridge and Streamable HTTP server for TabGecko anti-detect brows…",
+   "careerboomAI/careerboom-mcp [](https://github.com/careerboomAI/careerboom-mcp): -   careerboomAI/careerboom-mcp [](https://github.com/careerboomAI/careerboom…",
+   "ltvspot/library-of-alexandria-mcp [](https://github.com/ltvspot/library-of-alexandria-mcp): Library of Alexandria: 200,000+ classic books to read and listen …",
+   "🌐 Browser Control"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/iamandypham/claude/pull/101": {
+  "text": "Claude Code project config for BusinessGrowR.",
+  "media": [],
+  "outline": [
+   "apify — Apify's hosted MCP (mcp.apify.com), scoped to the apify/instagram-scraper actor."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/ancientsky/new_cdc_prototype/pull/214": {
+  "text": "**一句話：內容與資料只存一份（`content/`），網頁、API、機讀版、AI 檢索索引與治理儀表板都是它的「消費者」，由 `npm run build` 一次算出來。**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ancientsky/new_cdc_prototype/HEAD/docs/screenshots/home.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ancientsky/new_cdc_prototype/HEAD/docs/screenshots/answer.png"
+   }
+  ],
+  "outline": [
+   "對應規劃文件：《疾管署官網 AI 應用與資料治理導入：盤點、規格與路線圖》（2026-09-22）與 11 頁 wireframe",
+   "狀態：原型。架構與規則是真實結構，疫情數字、通函、核准紀錄等為示意資料（見下方〈資料來源與示意聲明〉）",
+   "治理是欄位，不是另一個系統。 每筆內容必填權責單位、最後審閱日、審閱週期、對象、狀態、授權。缺一個，建置失敗，上不了線。",
+   "人只填一次，機器算其餘。 下次審閱日、逾期、失效版本、衍生內容待辦、AI 白名單資格、翻譯是否過期、KPI、季報，全部由欄位在建置時推導。",
+   "AI 只轉述、不創作。 預設答案引擎是「抽取式」：每句話就是白名單內容的一句原文並附來源編號；可選接 LLM（自備金鑰），輸出每句必須對得到檢索片段，對不上就刪。",
+   "規模：內容 300 筆（疾病、疫苗、FAQ、新聞與公告、文件、澄清、資料集、影音、專區、申請服務、出版品、檢驗項目、研究計畫、職缺、標案）；七語靜態頁 2,605 頁（含 231 個目的地頁）；後台 18 頁；評估集 195 題（版本題 19）；治理測試 357 項。",
+   "內容型別（16 種）：疾病、Q&A、新聞稿／通函／澄清、文件（版本鏈）、疫苗、資料集、Banner、一般頁，加上第二輪新增的影音、專區、申請服務、出版品、檢驗項目、研究計畫，以及第七輪獨立出的人才招募（job）、採購公告（tender）。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/TheSethRose/grokbot-bridge/pull/4": {
+  "text": "**Talk to your Grok Bots from Claude Code, Cursor, Codex, or any script.**",
+  "media": [],
+  "outline": [
+   "Claude Code → Grok Bot: \"Ask Chief to collect B-roll posts for this transcript and send me the links.\"",
+   "Scripts → Grok Bot: grokbot ask Chief \"$(cat brief.md)\" --json | jq …",
+   "Any MCP client: tools to message Bots (with files), wait for and read replies, download files Bots send, manage routines, stop a Bot, check usage, and create…",
+   "The Grok Bot desktop app, signed in, with at least one Bot",
+   "Node.js 22 or newer (or Bun)",
+   "macOS or Linux. Windows paths are included but untested; see Platform support.",
+   "Reading: each Bot's transcript store holds its whole conversation as structured entries, so read works for any Bot without switching the conversation on screen.",
+   "Sending: messages and files go through the send queue the message box uses (files are staged first, the same way dragging a file onto the box does), so they …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/eferrares/awesome-startup-resources/pull/200": {
+  "text": "[](https://github.com/sindresorhus/awesome)",
+  "media": [],
+  "outline": [
+   "Learning Resources",
+   "Newsletters",
+   "Inspiration",
+   "Customer Development"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/taishi-i/awesome-ChatGPT-repositories/pull/434": {
+  "text": "[](https://github.com/sindresorhus/awesome) [](https://huggingface.co/spaces/taishi-i/awesome-ChatGPT-repositories-search) [](http://creativecommons.org/publicdomain/zero/1.0/) [](http://creativecommons.org/publicdomain/zero/1.0/) [](https://github.com/taishi-i/awesome-ChatGPT-repositories/pulls)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "http://i.creativecommons.org/p/zero/1.0/88x31.png"
+   }
+  ],
+  "outline": [
+   "Find tools by topic — RAG frameworks, agent libraries, chatbot UIs, CLI tools, and more",
+   "Filter by category or language — narrow results to a specific category (e.g. CLIs, NLP) or programming language",
+   "Multilingual queries — search in Japanese, Chinese, Korean, or any language",
+   "Scored results — ranked by relevance, star count, and project quality",
+   "LongMemory - Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.",
+   "infinite-canvas - 面向 AI 创作的开源无限画布工作台，集成 AI 生图、参考图编辑、视频生成、Agent 智能助手、画布编排、对话创作、提示词库与素材管理等能力，支持可视化创作流程与多 Agent 协同工作。兼容 OpenAI 接口生态，支持 chatgpt2api、grok2api、flow…",
+   "codex-host - Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Code…",
+   "openfilm - The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/Jenqyang/Awesome-AI-Agents/pull/1165": {
+  "text": "[](https://x.com/Jenqyanghou) [](https://www.zhengyang.me/wechat)  [](https://buymeacoffee.com/zhengyanghou)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Jenqyang/Awesome-AI-Agents/HEAD/images/LLM-based-Agents.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Jenqyang/Awesome-AI-Agents/HEAD/images/multi-agent.png"
+   }
+  ],
+  "outline": [
+   "Awesome-AI-Agents 🤖️",
+   "Applications",
+   "Autonomous Agent Task Solver Projects",
+   "Multi-Agent Task Solver Projects",
+   "Agent Society Simulation",
+   "Advanced Components",
+   "Frameworks"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/TensorBlock/awesome-mcp-servers/pull/10245": {
+  "text": "TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.",
+  "media": [],
+  "outline": [
+   "Add your server in the best docs/*.md category, or use the Add MCP server issue form.",
+   "Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.",
+   "After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.",
+   "For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add…",
+   "Claim your profile or send metadata fixes through the claim profile and metadata improvement forms. Valid profile claims and structured metadata updates gene…",
+   "Share your public MCP profile from https://www.tensorblock.co/mcp so users can inspect metadata, install configs, source links, and badges without reading th…",
+   "Add your server to the best category under Browse by Category, or use the Add MCP server issue form.",
+   "Improve your existing entry with install command, transport, auth requirements, supported clients, docs URL, license, endpoint, and tool details. Use the met…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/slavakurilyak/awesome-ai-agents/issues/1376": {
+  "text": "Awesome List of AI Agents",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://github.com/slavakurilyak/awesome-ai-agents/assets/6625584/f37cd4ef-84e7-424d-93d7-40a3086e3c95"
+   }
+  ],
+  "outline": [
+   "🤖 AI Agents (304)",
+   "🧠 Long-Term Memory (46)",
+   "⚙️ Development Frameworks (137)",
+   "🚫💻 No-Code Development Frameworks (6)",
+   "📊 Evaluation Frameworks (42)",
+   "👁️ Observability Frameworks (25)",
+   "📱 Mobile-Friendly Frameworks (7)",
+   "📞 Phone Calling (7)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/WeKruit/rakazo/pull/2500": {
+  "text": "[](https://github.com/elie222/rakazo/stargazers) [](https://discord.gg/RWwKa2Sn7h) [](https://apps.apple.com/app/rakazo/id6801531099) [](https://github.com/elie222/rakazo/releases/download/android/rakazo.apk)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/WeKruit/rakazo/HEAD/docs/readme-hero.png"
+   }
+  ],
+  "outline": [
+   "Instinct, the personal assistant you text or call",
+   "Hermes Agent, Nous Research's open source agent",
+   "Hark Pro, the personal agent at hark.com",
+   "All comparisons"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/janwilmake/openpolsia/pull/692": {
+  "text": "**AI that runs your company while you sleep.** A business normally starts with a host, a database, email and payments: accounts, keys and bills for each, and wiring them together. OpenPolsia (also sold as Firmkit: the same product and tools under a second brand) is all of it, already set up, inside Claude.",
+  "media": [],
+  "outline": [
+   "Starting a company takes almost no effort. Give your website or describe an idea in one sentence, and within minutes there's a company with a name, a plan an…",
+   "No AI knowledge or online-business experience needed. No prompts to write, no tools to choose, no jargon. Claude knows what a business needs next and explain…",
+   "Runs on the side, about 15 minutes a day. Claude does the work. The founder stays in control and can step in at any moment, or just watch.",
+   "One Google sign-up is enough to get your first revenue. Don't make founders connect anything they don't need to. OpenPolsia provides the email address, the w…",
+   "Re-engage founders intelligently. Bring founders back with a reason: show progress, ask for a decision only they can make, and hand them the small piece of w…",
+   "Results, not output. A mission document is output. Visitors, sign-ups and revenue are results. Measure results, show them to the founder and steer by them.",
+   "Cheap to try, sustainable to run. The founder's own Claude does the work. Every API and app cost is measured against revenue (see /admin/metrics).",
+   "Moving in is easy. The founder's AI can hold our MCP and the old tool's MCP (or API, or export) in the same chat. It reads the site, the customer list, the p…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/Roooted1776/ch29ouy/pull/93": {
+  "text": "",
+  "media": [],
+  "outline": [
+   "The brain is a schematic, not anatomy. Tract names borrow from real fibre systems, and the layout is designed, not measured.",
+   "Encrypted memory is shared through Supabase and loaded at sign-in. Live chat mirroring remains limited to tabs in the same browser. Keep an encrypted backup …",
+   "Common password and key patterns are filtered before saving. This is best effort, not a guarantee. Do not paste real secrets.",
+   "Not tested against live AI services. Tests use fake responses only; they check request shape, labelling, limits and key handling, not that a provider accepts…",
+   "Model IDs are editable because providers change their catalogs; the examples are starting values"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/mkrejp/acp-server-ai-comms-hub/pull/58": {
+  "text": "A lightweight agent-to-agent hub that lets the Grok fleet, Cursor agents and Claude hand each other tasks. It speaks **A2A v1.0** (the successor of IBM's ACP, which merged into A2A in Aug 2025) over JSON-RPC, and acts as a **mailbox** so agents that cannot host an endpoint (Claude, most Grok runs) can still take part by polling.",
+  "media": [],
+  "outline": [
+   "One service, one process, ~30 MB RAM.",
+   "No database server: state is one SQLite file on a Railway volume (/data/hub.sqlite3).",
+   "No background work and no open connections, so the Railway service can sleep when idle and wake on the next request.",
+   "Merge / deploy / secret work stops at TASK_STATE_AUTH_REQUIRED until a human approves.",
+   "Delegation: all Claude surfaces share the gateway identity fleetclaude. With HUB_AGENT_DELEGATES=fleetclaude=claude-*, a gateway call carrying X-Act-For: cla…",
+   "When a run starts: a task for a routed role becomes SUBMITTED (new task, a reply to INPUT_REQUIRED, or an approval), its sender is listed for that role, no r…",
+   "What is sent: only role=… task=… context=… as the fire text; the run's saved prompt decides the work. The returned session link is stored as metadata.claudeS…",
+   "Failure never blocks delivery: the task stays in the role inbox; a later task or GetTask may spawn again."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/TobiZtark/urd": {
+  "text": "Check, record and undo what your AI coding agents do.thatsurd.com",
+  "media": [],
+  "outline": [
+   "Approve from your phone. When you're away, requests go to your phone, end-to-end encrypted. See the exact command and the file changes, then Approve or Deny.…",
+   "Fewer prompts, same safety. Approve a kind of action for 10 minutes, or trust one agent session for a while. Secrets, sending data out, publishing and admin …",
+   "Undo. Urd saves a copy before changes, so urd undo puts files back, or rolls back everything one agent session did.",
+   "Shadow mode, for a quiet start. For the first 48 hours Urd lets everyday actions through and records them, then suggests a policy that fits how you work, so …",
+   "Decoy credentials. urd bait add plants a fake .env no real task needs. An agent that touches it is blocked and your phone is alerted: usually a sign of instr…",
+   "Thinks like an attacker. Once a session reads a secret, anything that could carry it out asks first. Commands hidden in quotes, escapes, variables, base64, b…",
+   "A record you can trust. Every action is in a hash-chained, signed record. Search it, export it, and urd verify shows whether anything was changed or removed.",
+   "Hard to switch off. Urd runs as its own system user, with root-owned hooks and policy, so an agent running as you can't turn it off."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/inerthel-agi/grokbot-rpc": {
+  "text": "Grok Bot RPC shows the bot you use in the Grok Bot desktop app as your Discord Rich Presence. It runs in the Windows notification area and also shows your Grok Bot weekly limit. It is an unofficial tool, not affiliated with SpaceX Super Intelligence (SpaceXSI, formerly xAI).",
+  "media": [],
+  "outline": [
+   "Windows 10 or 11 with the Grok Bot desktop app (Grok Bot.exe) and the Discord desktop client.",
+   "Source builds: Node.js 22, Rust/Cargo, Visual Studio 2022 Build Tools with MSVC v143, and the Windows SDK. The installer also needs NSIS (makensis).",
+   "TODO: Document the minimum supported Rust version.",
+   "Details: Chatting with , or Watching  in Watching mode. With Hide bot name, Using Grok Bot.",
+   "State: the share of the weekly limit used (week 35% used, as Grok Bot shows it) and, if ticked, the plan. With nothing to show: Desktop app.",
+   "Small image: the bot's avatar, its face or its custom image, unless Bot avatar is off or Hide bot name is on.",
+   "Timer: time since you opened a bot in Grok Bot. It keeps running when you switch bots and restarts when Grok Bot closes.",
+   "Follow Grok Bot shows the bot open in Grok Bot and follows each switch within a second."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/matanpaul/lean-israel-law/pull/1642": {
+  "text": "Search Israeli legislation by topic, check citations in Lean 4 and see which sections a proposed bill would change. The site works in Hebrew and English. Most source texts are in Hebrew.",
+  "media": [],
+  "outline": [
+   "#781 illustrates a",
+   "#779 illustrates an"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/matanpaul/lean-israel-law/pull/1640": {
+  "text": "Search Israeli legislation by topic, check citations in Lean 4 and see which sections a proposed bill would change. The site works in Hebrew and English. Most source texts are in Hebrew.",
+  "media": [],
+  "outline": [
+   "#781 illustrates a",
+   "#779 illustrates an"
   ],
   "kind": "github",
   "fetched_at": "2026-12-16"
