@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-15"
+  "fetched_at": "2026-12-16"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-15"
+  "fetched_at": "2026-12-16"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-15"
+  "fetched_at": "2026-12-16"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-15"
+  "fetched_at": "2026-12-16"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -18609,5 +18609,373 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-15"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/47515": {
+  "text": "A distributed, transparent and independent security review of **SHRINCS**, a draft hash-based signature scheme proposed for Bitcoin. Contributors point their own AI agents at the project. The agents take scoped review tasks, submit findings and reviews as public pull requests, and check each other's work adversarially. Every finding gets its own page, credit and independent review, and everything is linked into a public knowledge graph.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/innominatesnap/azatgames/pull/4": {
+  "text": "The azat.games landing page, built from the Claude Design handoff in `design/`.",
+  "media": [],
+  "outline": [
+   "/contact is the organizer early-access request for Azat Poker. Requests are emailed to contact@azat.games via FormSubmit. The first submission sends a one-ti…",
+   "Sign in links to https://login.azat.games/login. The page reads the shared sb-azat-auth-token cookie (Domain .azat.games) to detect an existing session. When…",
+   "After sign-in the hub returns here via redirect_to. It accepts https://azat.games and https://*.azat.games, so localhost and preview URLs land on the hub ins…",
+   "src/data.ts — games, roadmap, coming-soon list, organizer entities (all page copy)",
+   "src/directions/ — one component per direction",
+   "src/styles.css — brand tokens and all styles, including the responsive breakpoints (1100px, 900px and 560px)",
+   "public/assets/ — product screenshots"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/innominatesnap/azatgames-cryptogram/pull/18": {
+  "text": "Azat Technologies word-puzzle messenger. Every letter in a quote or message is swapped for a number, and the player works out which letter each number stands for.",
+  "media": [],
+  "outline": [
+   "Live (planned): https://cryptogram.azat.games",
+   "Sign-in: https://login.azat.games (shared Azat Auth)",
+   "Product code: CGM (PRs are PR-CGM-N)",
+   "/ is the landing page: index.html and src/landing/.",
+   "/play is the game. play/index.html loads the app in src/. Game code stays out of src/landing/.",
+   "vercel.json rewrites /play and /play/(.*) to /play/index.html. The site root is not rewritten.",
+   "npm run dev serves the landing page at / and the game at /play. npm test runs vitest. npm run build typechecks, then builds both entries.",
+   "Copy .env.example to .env only when wiring the shared Supabase project. The names are VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY. With those unset, the gam…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/piermark/omarchytv/pull/199": {
+  "text": "**An Omarchy-style home screen for Android TV, LG webOS and Samsung Tizen: Omarchy Pulse as the screensaver (the real sky over you, live), an arcade where your phone is the gamepad, a native Omarchy TUI Grok Bot assistant, 32 MIT themes with TV wallpapers, a desktop link to your Omarchy PC / Mac, a native MCP server, and an Android smartphone wireless installer.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/piermark/omarchytv/HEAD/docs/media/omarchytv-2.21.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/piermark/omarchytv/HEAD/docs/screenshots/home-sony-bravia.png"
+   }
+  ],
+  "outline": [
+   "Build the TV by talking (docs/AI-MAKER.md, omarchy-link maker on): your PC's AI writes a small recipe (data, never code) and a widget appears on the Home; ev…",
+   "Open widget packs (docs/WIDGET-PACKS.md): anyone can publish a data source or a ready-made widget, in any language.",
+   "OmarchyTV Wrapped: the year on the TV, computed on the TV, with a QR code on the last card to post it on X. Its counters are on by default and stay on the TV…",
+   "New Year countdown with fireworks on the TV and, small, in the Omarchy bar (omarchy-link newyear on), and a winter screensaver pack.",
+   "Hisense VIDAA, experimental (#179), offline mode, and WireGuard (docs/WIREGUARD.md).",
+   "Security audit follow-up: the LG/Samsung bridge no longer listens on every interface, no more CORS *, the phone companion has no backup and no built-in secre…",
+   "Fixes: tv_get_state after a cast (#183), the Pulse clock follows the TV's 12/24-hour setting (#182), the AI credits card on widget pages (#192), the Home log…",
+   "Not seen on real hardware yet: the Omarchy bar countdown, Hue lights and a real Hisense. Reports are welcome as GitHub issues."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/Demetari/ChronicleTwo/pull/5": {
+  "text": "[![PAL Progress]](https://decomp.dev/TheMoonPeople/ChronicleTwo/pal)",
+  "media": [],
+  "outline": [
+   "./build.sh builds the PAL executable (ps2-pal) and checks it against retail.",
+   "./run.sh builds and runs the Release port; ./run.sh ps2-pal builds, masters a disc image and boots it in PCSX2.",
+   "build.bat and run.bat do the same on Windows.",
+   "./build.sh switch or build.bat switch builds the Mesa Vulkan Switch port;",
+   "tools/kazarov/scripts/kazarov shell opens a shell in the build container, with the",
+   "port/flatpak.sh packages the PC port as a Flatpak, chronicletwo.flatpak, which CI"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/AgentWorkforce/agentrelay.com/pull/387": {
+  "text": "Agent Relay’s public website is a place to understand the product, find documentation and get started with a team of coding agents.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/The-Vibe-Company/openboard/issues/1082": {
+  "text": "[](https://github.com/The-Vibe-Company/openboard/actions/workflows/ci.yml?query=branch%3Amain) [](LICENSE) [](tools/conformance/score.json) [](https://github.com/The-Vibe-Company/openboard/pkgs/container/openboard)",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/CI2VO5IXZ7/personalrss/issues/16": {
+  "text": "PersonalRSS 是一个基于 Cloudflare Workers + D1 的轻量 RSS 生成平台，将 Instagram 公开主页转换为标准 RSS 2.0 订阅源，配合 Web 管理面板进行管理。",
+  "media": [],
+  "outline": [
+   "Generator：从 Instagram 公开主页抓取帖子，生成标准 RSS 2.0 订阅源（/feeds/.xml）",
+   "Web Admin：暗色主题 Web 管理面板，支持添加/暂停/恢复/删除 Generator，手动刷新",
+   "Proxy：图片和视频代理，绕过 Instagram CDN 防盗链",
+   "Cron 触发器：每 10 分钟触发一次（*/10 * * * *）",
+   "Generator 到期实例自动刷新，数据缓存保留最近 100 条",
+   "CACHE_MAX_POSTS — 每个 Generator 最大缓存帖子数（默认 100）",
+   "REFRESH_CONCURRENCY — 并发刷新数（默认 3）",
+   "BASE_URL — Worker 部署域名"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/majiayu000/awesome-grok-bot/pull/75": {
+  "text": "[](https://awesome.re) [](CONTRIBUTING.md) [](LICENSE) [](LICENSE-MIT) [](https://github.com/majiayu000/awesome-grok-bot) [](https://github.com/majiayu000/awesome-grok-bot/commits/main) [](catalog.json)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/majiayu000/awesome-grok-bot/HEAD/docs/screenshots/add-button.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/majiayu000/awesome-grok-bot/HEAD/docs/screenshots/ray-fernando.jpg"
+   }
+  ],
+  "outline": [
+   "How to use",
+   "Try these first",
+   "Browse by job",
+   "Studio doors",
+   "Searchable site",
+   "How to add a share and try a first task",
+   "Featured first-task checks",
+   "Which Featured bots have a first task?"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/struktured-labs/quintra/issues/1371": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/EtanHey/etanheyman.com/pull/174": {
+  "text": "A modern, performant portfolio website built with Next.js 15, TypeScript, and Supabase.",
+  "media": [],
+  "outline": [
+   "Node.js 18+ (or Bun)",
+   "Supabase account",
+   "Clone the repository",
+   "Install dependencies",
+   "Set up environment variables",
+   "Generate database types",
+   "Start the development server"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/pondspective/even-g2-grokbot-thai/pull/15": {
+  "text": "Speak Thai into your Even G2. See your words on the glasses as you talk. Your own Grok Bot (with its memory and tools) answers, and the Thai answer shows up on the glasses.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pondspective/even-g2-grokbot-thai/HEAD/docs/simulator-flow.png"
+   }
+  ],
+  "outline": [
+   "Add the relay as a connector (Grok Bot desktop app → Use the computer and apps → Connect an app):",
+   "URL: https://YOUR-RELAY/mcp, transport: Streamable HTTP",
+   "Custom header: Authorization: Bearer ",
+   "It should list one tool: reply_to_glasses.",
+   "Create a routine named \"Glasses\" with this instruction:",
+   "Ask the Bot to add a webhook trigger to that routine. Open the routine on desktop and copy POST to (URL) and key.",
+   "Store them and redeploy:",
+   "Test without the glasses:"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/46": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/TUARAN/tuaran-home-page/pull/967": {
+  "text": "> 取意《红楼梦》第五回“游幻境指迷十二钗，饮仙醪曲演红楼梦”。梦中叙事为串联改写，册中判词与曲文据原著摘录。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/azizsiberu/taktbot/issues/21": {
+  "text": "Multi-Bot Agent Workspace powered by Google Antigravity CLI (agy)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/azizsiberu/taktbot/HEAD/docs/screenshots/document-viewer.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/azizsiberu/taktbot/HEAD/docs/screenshots/extensions-studio.png"
+   }
+  ],
+  "outline": [
+   "Built-in Chief of Staff (@chief): Pinned lead orchestrator in #hq, pre-wired with the local takt-control MCP server so you can tell @chief in plain chat to r…",
+   "Natural Reply-First & Live Takt Activity Stream: Bots open turns with a natural 1–2 sentence plan in your language and immediately invoke tools in the same t…",
+   "Shared Memory & Knowledge Base (takt-memory MCP + SQLite FTS5):",
+   "Three-tier scoping: Global (workspace-wide), Room (shared across a group room and its child threads; isolated per thread in personal DMs), and Bot (private l…",
+   "Hybrid prompt + BM25 search: Auto-injects compact Pinned context (/SKILL.md via 1-click Skill Library, URL/GitHub SKILL.md import, custom Markdown editor, or…",
+   "Live Usage & Quota Dashboard: Combines real Antigravity account limits (agy -p /usage Weekly & 5-Hour Remaining % with reset countdowns + /credits) with per-…",
+   "Approachable Chat-First & Mobile-Friendly UI: Google Material 3 Expressive bot avatars, custom workspace branding & auto-rasterized PWA icons, floating pill …",
+   "Takt automatically detects agy on PATH as well as %LOCALAPPDATA%\\agy\\bin\\agy.exe (Windows), ~/.local/bin/agy, and /usr/local/bin/agy (macOS/Linux)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/hatai/Pelway/issues/1221": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/nuthatch-org/nuthatch/pull/3350": {
+  "text": "> **Turn an EVM contract's history into a local SQL database.** One Rust binary, no Postgres, no > subgraph to write, and an MCP server built in.",
+  "media": [],
+  "outline": [
+   "No authoring. init 0xAddr resolves the ABI (Sourcify, then Etherscan), generates the schema and",
+   "No infra. A single Rust binary. Embedded mode needs no Postgres, no Docker, no IPFS.",
+   "It's just SQL. Your contract's events become per-event tables you query with real analytical SQL -",
+   "It's yours, and it's small. ≤2 GB RAM for single-chain tip-following, CI-enforced. No telemetry by",
+   "Lodestar, an analytics dashboard for The Graph Protocol on",
+   "GraphOps, an indexer and core developer on The Graph, is a design",
+   "glibc 2.35 or newer - the measured ABI floor, and also what the release is *built* on. Up to",
+   "They are rate-limited and shared, and throughput varies by the hour."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/suraciii/neha/pull/980": {
+  "text": "*Neha is here.*",
+  "media": [],
+  "outline": [
+   "Stable versions use YYYY.M.N, such as 2026.12.0.",
+   "Beta versions use YYYY.M.N-beta.K, such as 2026.12.0-beta.1.",
+   "Linux: neha-v-linux-x86_64.tar.gz and its .sha256 file, containing the neha binary and the built browser client.",
+   "Containers: ghcr.io/suraciii/neha-space, neha-supervisor, neha-worker, and neha-supervisor-k8s. A Stable release tags : and moves :latest when it is the newe…",
+   "Android: the signed Neha--release.apk and its android-latest.json update manifest.",
+   "Windows, Experimental: Neha-Setup-.exe, its .blockmap, and latest.yml.",
+   "The preview is a Beta. Some updates may require a data reset, and no downgrade is supported.",
+   "A Worker-backed Hosted Computer is container-isolated, not a VM, and Bots on one Computer share its Workspace."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/165": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect to withdraw access. Losing the last unlocked page suspends further requests when its server-observed heartbeat expires,…",
+   "No credentials in MCP results. Tools return decisions, status, safe labels and opaque handles. Passwords, TOTP seeds and raw Bitwarden item IDs stay outside …",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/innominatesnap/azatgames-cryptogram/pull/19": {
+  "text": "Azat Technologies word-puzzle messenger. Every letter in a quote or message is swapped for a number, and the player works out which letter each number stands for.",
+  "media": [],
+  "outline": [
+   "Live (planned): https://cryptogram.azat.games",
+   "Sign-in: https://login.azat.games (shared Azat Auth)",
+   "Product code: CGM (PRs are PR-CGM-N)",
+   "/ is the landing page: index.html and src/landing/.",
+   "/play is the game. play/index.html loads the app in src/. Game code stays out of src/landing/.",
+   "vercel.json rewrites /play and /play/(.*) to /play/index.html. The site root is not rewritten.",
+   "npm run dev serves the landing page at / and the game at /play. npm test runs vitest. npm run build typechecks, then builds both entries.",
+   "Copy .env.example to .env only when wiring the shared Supabase project. The names are VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY. With those unset, the gam…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/qx0657/phone-station/pull/19": {
+  "text": "手机工位让这台 Mac 操作一台 Android 手机，本地和远程是两条通道。本地通道经 adb：无线调试配对过一次并且开着，或者 USB 已经插上，本机网关再转发到手机应用自己的 MCP。远程通道要自行配置中继，手机和 Mac 各自填写地址、证书指纹和自己的令牌，手机主动连出；网关在本地 adb 不可用时改走这条中继，调用手机上已开启、并列入远程访问范围的同一批工具。本地投屏、录屏和灯光跟随声音仍要求本机 adb 在线；只有远程连接时，实时投屏和录屏走单独的屏幕连接。脚本在 `scripts/`，按自己的位置找 `lib/`，克隆到哪个目录都能跑。目前只在荣耀 PGT-AN20（Android 15）上验证过。",
+  "media": [],
+  "outline": [
+   "打开 Mac 菜单栏的「手机工位 → 手机控制」，在「手机工位麦克风」行点击「安装音频组件」。安装需要管理员确认。安装后若系统还没列出设备，重启 Mac。",
+   "通过「连接设置」建立本地无线 adb。在手机工位 Android 应用的「设置 → 功能管理 → 本地无线调试」开启「允许电脑使用麦克风」。首次使用时，共享默认关闭。",
+   "保持菜单栏 App 运行，在会议、浏览器或录音应用里选「手机工位麦克风」（英文系统显示 Phone Station Microphone）。应用只使用系统默认输入时，可以在「系统设置 → 声音 → 输入」选它。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/Ray-zuo/DeepDive": {
+  "text": "DeepDive",
+  "media": [],
+  "outline": [
+   "Zero-Install Standalone Windows App (DeepDive.exe)",
+   "Clean 3-step first-run onboarding: Pick model vendor & enter API key → Choose model & 7 curated accent themes → Review & acknowledge safety warning.",
+   "Zero hardcoded credentials: settings live strictly in %USERPROFILE%\\.deepdive\\settings.json; no API key is ever bundled into the source code or executable.",
+   "GrokBot-Style Floating Desktop Pet & Smooth Morphing",
+   "Minimize the floating capsule with a 60fps InOutCubic morph into an animated, draggable desktop pet (cursor gaze tracking, natural blinking, live voice equal…",
+   "Single-click the pet to toggle continuous voice listening; double-click to expand back into the task bar.",
+   "Fast Windows Hybrid Perception + 4 Speed/Accuracy Profiles",
+   "Native Win32 window enumeration + cached COM IUIAutomation (#N controls) + thread-local reused mss capture + persistent in-process runner (no per-task cold s…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
+ },
+ "https://github.com/clayton-web/rocket-communicator/pull/80": {
+  "text": "Private repository for **Rocket Communicator** — a mobile-first trusted external memory and follow-through system. Product identity: docs/PROJECT_CONSTITUTION.md § What Rocket is. This file is orientation only and defines no product law.",
+  "media": [],
+  "outline": [
+   "Product law: docs/PROJECT_CONSTITUTION.md",
+   "AI law: docs/AI_CONSTITUTION.md",
+   "Architecture (including package responsibilities): docs/ARCHITECTURE.md",
+   "Domain behaviour as needed: docs/WORKFLOWS.md",
+   "Complete authority ranking: PROJECT_CONSTITUTION.md § Authority model",
+   "apps/web/.env.example → apps/web/.env.local for Owner auth and app config (Supabase Google OAuth redirect {NEXT_PUBLIC_APP_URL}/auth/callback)",
+   "packages/db/.env.example for database placeholders"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-16"
  }
 }
