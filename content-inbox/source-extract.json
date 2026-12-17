@@ -20111,5 +20111,390 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-17"
+ },
+ "https://github.com/Supa-Media/context/pull/976": {
+  "text": "**Free your context. Share your context.**",
+  "media": [],
+  "outline": [
+   "Plain files are canonical. Markdown you can open in Obsidian, grep, or",
+   "Your storage keeps its native shape. Tenancy is bucket-level: we never",
+   "The gateway is portable. apps/mcp is a self-contained Cloudflare Worker.",
+   "Indexes are disposable. Search caches and embeddings are derivatives that",
+   "save_session, an action of write the agent calls when it finishes. What it does is",
+   "A session-end hook, for when the agent does not call it:",
+   "The app — one Expo codebase that is the UI on web, iOS, Android and,",
+   "Meetings — the desktop app notices a meeting and records it without a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/devviniciusfmk-sys/openbot-scripts-mcp/pull/2": {
+  "text": "[](https://github.com/devviniciusfmk-sys/openbot-scripts-mcp/actions/workflows/ci.yml)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/openbot-scripts-mcp/HEAD/docs/screenshots/demo.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/devviniciusfmk-sys/openbot-scripts-mcp/HEAD/docs/screenshots/tests.png"
+   }
+  ],
+  "outline": [
+   "Read-only by default. Write tools are not even listed until you turn them on.",
+   "Approvals have their own switch, because accepting one lets an agent run commands.",
+   "OPENBOT_MCP_AGENTS keeps the server away from agents you didn't list. Leave it empty and every agent with Local scripts on is in reach, so set it when writes…",
+   "Every write leaves one line on stderr (tool, agent, result), never the message text.",
+   "The token goes only in a header. It's never logged or returned.",
+   "Agent answers are treated as data. The server tells the model not to follow",
+   "I read OpenBot's official Local scripts docs",
+   "I wrote it with Claude Code as my coding agent. I set the scope: read-only first, writes behind"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/177": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect to withdraw access. Losing the last unlocked page suspends further requests when its server-observed heartbeat expires,…",
+   "No credentials in MCP results. Tools return decisions, status, safe labels and opaque handles. Passwords, TOTP seeds and raw Bitwarden item IDs stay outside …",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/filament-dm/filament-agent-kit/pull/191": {
+  "text": "Contributors: see AGENTS.md for guide versions, required bumps and PR checks.",
+  "media": [],
+  "outline": [
+   "Human - Give your agent the URL to this document. Go into Filament, into the Agents tab, and hit + to go through the agent-connect flow. Copy the setup messa…",
+   "Agent - Look below for the Agents API (mcp) setup, help your human connect using MCP. Once connected use it to register an FCM token. Monitor notifications f…",
+   "Hermes, Pi, Muse, Grok, OpenClaw, Instinct, Tab or OpenAI dot agents - see Harness guides; each has its own step-by-step file",
+   "Pi: https://filament.dm/agents/pi.md",
+   "Muse: https://filament.dm/agents/muse.md",
+   "Grok: https://filament.dm/agents/grokbot.md",
+   "OpenAI dot: https://filament.dm/agents/dot.md",
+   "Hermes: https://filament.dm/agents/hermes.md"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/176": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect to withdraw access. Losing the last unlocked page suspends further requests when its server-observed heartbeat expires,…",
+   "No credentials in MCP results. Tools return decisions, status, safe labels and opaque handles. Passwords, TOTP seeds and raw Bitwarden item IDs stay outside …",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/175": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect to withdraw access. Losing the last unlocked page suspends further requests when its server-observed heartbeat expires,…",
+   "No credentials in MCP results. Tools return decisions, status, safe labels and opaque handles. Passwords, TOTP seeds and raw Bitwarden item IDs stay outside …",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/174": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect to withdraw access. Losing the last unlocked page suspends further requests when its server-observed heartbeat expires,…",
+   "No credentials in MCP results. Tools return decisions, status, safe labels and opaque handles. Passwords, TOTP seeds and raw Bitwarden item IDs stay outside …",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/173": {
+  "text": "**Your agent. Your vault. Your say.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/sites/gbb/assets/brand-256.webp"
+   }
+  ],
+  "outline": [
+   "Connect. Add the companion to Grok Bot as a custom connector. The install page gives you a prompt to paste, and Grok Bot does the setup for you.",
+   "Check in. Ask Grok Bot for a _Bitwarden check-in_. It shows a QR code and a link that expires in three minutes. Open it on your phone or another browser outs…",
+   "Unlock on your device. Unlock Bitwarden on that access page. Your master password and vault keys stay in that browser's memory. They are never stored, never …",
+   "Confirm with a code. Read the six-digit code from your page to Grok Bot. The connection only binds when both sides confirm the same code.",
+   "Approve each login. Every login Grok Bot asks for shows up on your page, and you Approve or Deny it. You can also allow requests for ten minutes, an hour, a …",
+   "Disconnect any time. Press Disconnect to withdraw access. Losing the last unlocked page suspends further requests when its server-observed heartbeat expires,…",
+   "No credentials in MCP results. Tools return decisions, status, safe labels and opaque handles. Passwords, TOTP seeds and raw Bitwarden item IDs stay outside …",
+   "You approve every login. You decide each request on your own access page. Approval modes let you approve a batch for a fixed time instead."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/struktured-labs/quintra/issues/1442": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/tokenmonitor/token_monitor/pull/99": {
+  "text": "TokenMon is a menu bar / tray app that shows how much of your AI usage allowances you have used, across the coding assistants, chat subscriptions and model APIs you connect, in real time. The macOS, Windows and Linux apps are Rust and share one backend. See Repository layout for which folder is which.",
+  "media": [],
+  "outline": [
+   "macOS 14 Sonoma or later, Windows 10/11, or Linux on x86_64 or aarch64 (glibc 2.28 or newer: Ubuntu, Debian, Mint, Pop!_OS, Fedora, RHEL, Rocky, Alma, openSU…",
+   "A signed-in account for at least one supported provider",
+   "Click the menu bar (macOS) or tray (Windows, Linux) icon and pick a provider from the switcher (or start on Overview)",
+   "Choose Sign In… and complete the login on that provider's own page",
+   "The window finishes on its own once you're back on the provider page, shows \"Signed in as …\", and closes. If it lingers, choose Finish Sign-In; use Back or C…",
+   "Usage appears after the first refresh; repeat for any other providers you want to track",
+   "Session: cookie sign-in (an isolated web view) or a key-based session like OpenRouter's.",
+   "Client and models: fetches and parses the provider's usage into a snapshot."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/struktured-labs/quintra/pull/1519": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/agipodcast/schoolsout-landing/pull/35": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/arslanjaved009900/gtm-engine/pull/35": {
+  "text": "Agents that take a client from an intake form to a live, deliverability-guarded cold email campaign. Phase 1 writes strategy and copy. Phase 2 builds and qualifies the list, personalizes each email, and launches it in Instantly. People approve at two gates, or the Autopilot does it for them (Phase 3), which also plans campaigns, answers replies and learns from results.",
+  "media": [],
+  "outline": [
+   "Claude: on your own machine, ant auth login (Claude Console sign-in), or set ANTHROPIC_API_KEY.",
+   "APOLLO_API_KEY: list search and enrichment.",
+   "INSTANTLY_API_KEY: verification and sending. Each client has its own Instantly workspace, so set INSTANTLY_API_KEY_ per client (for client northwind: INSTANT…",
+   "Optional TREG_API_KEY: Treg (treg.to) finds the emails Apollo misses, under a cost rule (below). Leave it unset and the waterfall runs on Apollo alone.",
+   "Optional SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY: also write the event log to Supabase. Create the table first with sql/001_gtm_events.sql.",
+   "Fewer, bigger campaigns. At most max_active_campaigns (default 2). A second campaign is planned only after every running one has a test verdict, and not with…",
+   "Lead runway. Each campaign keeps runway_days (7) of people ready ahead of what is sent (qualified, researched, or in Instantly not yet contacted), never more…",
+   "Refill before replace. When a campaign's search runs out, the Strategist widens the same campaign (same persona and offer) up to max_widen_rounds (2) times b…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/jamiepopp12/grok-bot-ui/pull/22": {
+  "text": "A personal voice desk for Jamie Popp. Popp Bot is the assistant in this window and answers with Grok. Saying a teammate's name, or a transfer phrase, announces the handoff, opens that bot's chat in the Grok Bot app, and presses Call. Ending the call tells that bot it is handing back, hangs up, and Popp Bot says you are back. The overlay stays in its split-screen place.",
+  "media": [],
+  "outline": [
+   "Download GrokBotUI-Setup-1.0.1.exe from the latest release.",
+   "Run it. It does not need administrator rights. It installs for your user and adds Grok Bot UI to the desktop and the Start menu.",
+   "Paste an xAI key, then sign in to Grok Bot once.",
+   "transfer to",
+   "transfer me to",
+   "switch to"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/4lex-4shaw/homebook-prototype/issues/90": {
+  "text": "Homebook is a portable knowledge base for people who pay high-trust service providers to work in their apartment: a cleaner, a dog walker, a piano teacher, a plumber. The customer keeps one household file. An instruction given to one provider carries over to the next provider of the same kind, and house-wide notes (the door code, the Wi-Fi, what not to touch) go to everyone.",
+  "media": [],
+  "outline": [
+   "Home. Upcoming visits, the size of the house file, and a shortcut into the dog-walker packet.",
+   "Knowledge base (/#/knowledge). Filter by room or by who should see a note. Open How to run the laundry. The “Why relevant” chip explains that laundry goes to…",
+   "Per kind of work (/#/packet/dog_walker). Everything a new dog walker would receive: Miso, feeding, the evening pill, plus door, Wi-Fi, and the other universa…",
+   "Share with new provider (/#/share). Pick a kind, read the preview, and send it. The send is mocked and shows up under “Already shared”.",
+   "Export / print (/#/export). Download homebook-alex.json or print the page.",
+   "Notes and photos. Add a note files a new instruction. Relevance updates as you type — try a general note that says “the faucet leaks” and watch it tag the pl…",
+   "Messages (/#/messages/thread-jordan). Alex’s line “Please always text me if she refuses the harness…” has not been filed yet. The offer says why it looks lik…",
+   "Feedback. Open Maria’s profile (/#/providers/sp-maria). Themes are counted across visits (“Missed under the bed · 2 visits”). Open a completed visit to add o…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/4lex-4shaw/homebook-prototype/issues/129": {
+  "text": "Homebook is a portable knowledge base for people who pay high-trust service providers to work in their apartment: a cleaner, a dog walker, a piano teacher, a plumber. The customer keeps one household file. An instruction given to one provider carries over to the next provider of the same kind, and house-wide notes (the door code, the Wi-Fi, what not to touch) go to everyone.",
+  "media": [],
+  "outline": [
+   "Home. Upcoming visits, the size of the house file, and a shortcut into the dog-walker packet.",
+   "Knowledge base (/#/knowledge). Filter by room or by who should see a note. Open How to run the laundry. The “Why relevant” chip explains that laundry goes to…",
+   "Per kind of work (/#/packet/dog_walker). Everything a new dog walker would receive: Miso, feeding, the evening pill, plus door, Wi-Fi, and the other universa…",
+   "Share with new provider (/#/share). Pick a kind, read the preview, and send it. The send is mocked and shows up under “Already shared”.",
+   "Export / print (/#/export). Download homebook-alex.json or print the page.",
+   "Notes and photos. Add a note files a new instruction. Relevance updates as you type — try a general note that says “the faucet leaks” and watch it tag the pl…",
+   "Messages (/#/messages/thread-jordan). Alex’s line “Please always text me if she refuses the harness…” has not been filed yet. The offer says why it looks lik…",
+   "Feedback. Open Maria’s profile (/#/providers/sp-maria). Themes are counted across visits (“Missed under the bed · 2 visits”). Open a completed visit to add o…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/kimkon1011/orgiast-claude-rules/pull/4240": {
+  "text": "オージャスト全社共通の Claude Code ルール・スキル配布リポジトリ。",
+  "media": [],
+  "outline": [
+   "経費漏れチェック: freee登録待ち明細とメール証跡を週次照合し、専用SheetタブとkimのDMへ報告。",
+   ".agents/skills/ に実体、.claude/skills/ にシンボリックリンク",
+   "Claude Code, Codex, Gemini CLI, GitHub Copilot 他で利用可能",
+   "ブース制作ウェブサイト開発向け 6 ルール適用ガイド: playbooks/booth-website-agent-skills-workflow.md",
+   "一覧: .agents/skills/README.md",
+   "Google Workspace URL は authuser=開く人のメール を付け、本文に開くアカウントを書く（ONBOARDING 参照）",
+   "プロジェクト CLAUDE.md 冒頭に ONBOARDING.md への参照を1行入れる"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/ChurchCRM/CRM/issues/13678": {
+  "text": "ChurchCRM helps churches organize people and families, groups, events, attendance, giving, volunteers, and reports in one place.",
+  "media": [],
+  "outline": [
+   "Try the live demo — Softaculous creates a private, temporary ChurchCRM instance for you. It expires automatically; use fictional data only.",
+   "Install ChurchCRM — run it on your own hosting with the official installation guidance.",
+   "Run it on PikaPods: one-click managed hosting. PikaPods sets ChurchCRM up for you and handles updates, with no server to run. Nightly backups run to your own…",
+   "Run it with Docker — official churchcrm/crm images on Docker Hub, built for amd64 and arm64 from each stable release.",
+   "Read the documentation — installation, configuration, administration, and user guides.",
+   "Quick contributions: fork the repository, create a feature branch, run the test suite, and open a pull request; see CONTRIBUTING.md for details."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/haleluque/GrokBotBasicExample": {
+  "text": "Lista de tareas pequeña para probar agentes en paralelo. Es un repositorio de prueba, no un producto.",
+  "media": [],
+  "outline": [
+   "backend/: Java 21, Spring Boot 3.5, Maven. API REST en /api/tasks, datos en memoria.",
+   "frontend/: React, Vite y TypeScript. En desarrollo, Vite reenvía /api a localhost:8080.",
+   "El back no valida el título: acepta vacío y null.",
+   "GET /api/tasks no pagina ni filtra por estado.",
+   "El front no filtra la lista por estado."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/orbiq-one/bot": {
+  "text": "Self-hosted AI bots with persistent memory, continuous chats, and isolated workspaces, built on Bun, SQLite, and Axon.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/PhilipAD/health-export-mcp/issues/55": {
+  "text": "**An MCP server for your own Apple Health data.** 194 metrics, 21 tools (19 read-only, plus two that log events to their own file) and 23 prompts over local stdio, with zero dependencies, no account and no server of ours in the path. Your agent gets JSON with units, date ranges and coverage, and answers from your numbers.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/PhilipAD/health-export-mcp/HEAD/assets/screenshot-dashboard.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/PhilipAD/health-export-mcp/HEAD/assets/screenshot-metrics.png"
+   }
+  ],
+  "outline": [
+   "Export. Install MetricBridge on the iPhone, allow Health read access and tap Export now. It writes .health-cache.json to iCloud Drive (or a folder, or your L…",
+   "Connect. The one command above (Claude Code), the .mcpb (Claude Desktop), or the block for your client in AGENTS.md.",
+   "Check it arrived. npx -y health-export-mcp --doctor prints the folder it chose and why, each file's age, and freshness. iCloud can take a few minutes to brin…",
+   "Who it's for: anyone who wants their AI to reason over their *real* health data instead of a stale CSV.",
+   "What it isn't: a cloud service. There's no developer server in the path, your data goes only where *you* point it.",
+   "Setup: point the server at your exported data and add it to your AI client.",
+   "Where the data comes from: the MetricBridge iOS app (formerly Health Export AI), available on the App Store, writes the export this server reads. The server …",
+   "Bearer token, always. Every request needs Authorization: Bearer ; there is no unauthenticated mode, even on loopback. It refuses to start without a token of …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/71501": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-17"
  }
 }
