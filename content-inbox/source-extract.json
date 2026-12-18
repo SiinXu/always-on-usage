@@ -20896,5 +20896,383 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-18"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/80186": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/djmisha/djmisha-com/pull/71": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/willbohn/hindsight-grokbot/pull/1": {
+  "text": "A zero-dependency Cursor / Agent Plugin (`plugin.json` + `mcp.json` + stdio MCP server + skill) for using a **self-hosted Hindsight** memory instance with Grok Bot and Cursor—matching and improving on Hermes Agent's Hindsight integration, with built-in **self-hosted maintenance & TLC** tooling.",
+  "media": [],
+  "outline": [
+   "Hermes Agent (hindsight-integrations/hermes / docs): Exposes 7 agent tools (hindsight_retain, hindsight_recall, hindsight_reflect, hindsight_search_pages, hi…",
+   "Hindsight's built-in MCP server (docs): Hindsight ships a Streamable HTTP MCP server at /mcp and /mcp/{bank_id}/ (27 tools in single-bank mode, 30+ in multi-…",
+   "What hindsight-grokbot adds:",
+   "Zero-dep stdio Agent Plugin (plugin.json + mcp.json + SKILL.md)—no npm install, works directly with local Agent Plugin hosts.",
+   "Richer memory workflow than Hermes's 7 tools: adds prefer_observations, temporal_window, abstain, structured response_schema, hindsight_list_memories, hindsi…",
+   "Self-hosted Maintenance & TLC tools not bundled in Hermes or built-in /mcp: composite hindsight_health (liveness + DB readiness + /v1/version + stats + opt-i…",
+   "Hermes-compatible env vars (HINDSIGHT_API_URL, HINDSIGHT_BANK_ID, HINDSIGHT_API_KEY, HINDSIGHT_TIMEOUT/HINDSIGHT_TIMEOUT_SECS, HINDSIGHT_RETAIN_TAGS, HINDSIG…",
+   "Memory = { id, text, type, context, entities, tags, occurred_start, occurred_end, mentioned_at, document_id }"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/westonwhite/dash-requests/issues/152": {
+  "text": "This public repo is how Anna's hub, Weston's Mission Control, Anna's Muse and Weston's Grok Bot pass requests to each other. **It is public. Never put account numbers, card numbers, VINs, passwords, phone numbers or email addresses here.**",
+  "media": [],
+  "outline": [
+   "Read it. It comes from Anna (label anna-request) or from Weston or his Grok Bot (label weston-request).",
+   "Do what it asks, for example add an event to Anna's calendar, set a reminder, or remember a note.",
+   "Tell Anna what you did.",
+   "Remember the issue number as handled so you don't repeat it. If you can comment or close on GitHub, do that too.",
+   "\"audience\":\"grok\" sends it to Weston's Grok Bot. It shows up here with the for-grokbot label within about 2 minutes.",
+   "To send a memo straight to Weston instead (it emails him and shows up in his hub's memo inbox), use \"kind\":\"person\":",
+   "Use \"tag\":\"suggestion\" for a suggested change to the hubs, or \"tag\":\"note\" for anything else.",
+   "A success reply looks like {\"ok\":true,\"queued\":true,...}."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/raghavpillai/openteam/pull/427": {
+  "text": "**Self-hosted AI agents that keep working on your own hardware.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/raghavpillai/openteam/HEAD/docs/images/openteam-desktop-mobile.png"
+   }
+  ],
+  "outline": [
+   "Give bots a computer. Each bot has its own screen and browser. All bots share a workspace",
+   "Keep context. Conversations resume after restarts. Bots remember what they learn about",
+   "Work as a team. Bring multiple bots into a group chat, let them message each other, or delegate",
+   "Automate recurring work. Save instructions as routines that run on a schedule or respond",
+   "Connect your tools. Add skills and plugins for services such as Gmail, GitHub, Slack, and",
+   "Server settings: where to change each setting after setup.",
+   "Plugins: connect Gmail, GitHub, Slack, and other services for all your bots.",
+   "How hosting works: what runs where and what needs to stay on."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/janwilmake/openpolsia/pull/722": {
+  "text": "**AI that runs your company while you sleep.** A business normally starts with a host, a database, email and payments: accounts, keys and bills for each, and wiring them together. OpenPolsia (also sold as Firmkit: the same product and tools under a second brand) is all of it, already set up, inside Claude.",
+  "media": [],
+  "outline": [
+   "Starting a company takes almost no effort. Give your website or describe an idea in one sentence, and within minutes there's a company with a name, a plan an…",
+   "No AI knowledge or online-business experience needed. No prompts to write, no tools to choose, no jargon. Claude knows what a business needs next and explain…",
+   "Runs on the side, about 15 minutes a day. Claude does the work. The founder stays in control and can step in at any moment, or just watch.",
+   "One Google sign-up is enough to get your first revenue. Don't make founders connect anything they don't need to. OpenPolsia provides the email address, the w…",
+   "Re-engage founders intelligently. Bring founders back with a reason: show progress, ask for a decision only they can make, and hand them the small piece of w…",
+   "Results, not output. A mission document is output. Visitors, sign-ups and revenue are results. Measure results, show them to the founder and steer by them.",
+   "Cheap to try, sustainable to run. The founder's own Claude does the work. Every API and app cost is measured against revenue (see /admin/metrics).",
+   "Moving in is easy. The founder's AI can hold our MCP and the old tool's MCP (or API, or export) in the same chat. It reads the site, the customer list, the p…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/kyletruong/plugins/pull/2": {
+  "text": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.",
+  "media": [],
+  "outline": [
+   "It only adds files inside one new third_party// folder, adds that plugin's entry to .cursor-plugin/marketplace.json, and adds its row to the table above. It …",
+   "The new folder holds only .cursor-plugin/plugin.json, mcp.json, README.md, CHANGELOG.md, LICENSE, and images in assets/. No symlinks or executable files.",
+   "The plugin has no skills, rules, hooks, commands, or agents, and every MCP server is a fixed https:// URL rather than a local command.",
+   "The README row's description matches the marketplace entry.",
+   "The Validate plugins workflow passed.",
+   "The review bot posted a success commit status with the context plugin-review/tests, and that is the newest status with that context."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/iiamjeph/yess-all-uncensored-ai/pull/2": {
+  "text": "Your own uncensored AI on your computer or your phone. One command checks your hardware, picks the best ranked model, and installs and tunes it in Ollama. Free, offline, and private: no account, no usage limits, and your prompts stay on the machine.",
+  "media": [],
+  "outline": [
+   "name, maker, base, family",
+   "scores — uncensored IQ, reasoning, and answers out of 10, from the public UGI leaderboard",
+   "memoryGb and a short goodFor note",
+   "devices — computer, plus phone when the file is about 8 GB or smaller",
+   "useCases — research, coding, vision, fast, reasoning",
+   "kind — uncensored (abliterated / heretic / uncensored builds) or original (finetunes and original models)",
+   "url — the Hugging Face repo",
+   "downloads — Hugging Face download count, used by the “most downloaded” sort"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/flatpark/flatpark/pull/2255": {
+  "text": "FlatPark is a community Flatpak remote. Each app is the developer's official release, downloaded from their servers at install time and run in a sandbox, usually within minutes of upstream shipping it.",
+  "media": [],
+  "outline": [
+   "Every developer can put their app straight into the hands of Linux users.",
+   "Every app a user wants can be found on FlatPark.",
+   "Plenty of software is a good thing. AI has made software easier to write",
+   "Publishing is the developer's right. Shipping an app should need nobody's",
+   "The apps users need should be installable. When a vendor only ships",
+   "Choosing is the user's right. A store's job is to lay out the facts, not",
+   "A store's power is for service, not gatekeeping. Recommendation and",
+   "No gatekeeper. If it's your official release, it's safe and it works in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/struktured-labs/quintra/pull/1555": {
+  "text": "**A procedural Zelda-like action roguelike for the Game Boy Color.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/media/gameplay.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/struktured-labs/quintra/HEAD/docs/showcase/assets/quintra-world-atlas.png"
+   }
+  ],
+  "outline": [
+   "Will / MAX attacks. Releasing A banks up to four unlocked Will tiers.",
+   "Limited physical tools. Rift Bombs break nearby cover and burst in",
+   "Shared world interactions. Fire burns trees into searchable rubble,",
+   "Nine Oath Arts. Every defeated Colossus unlocks one new A+B verb:",
+   "A mutable dungeon Law. Every dungeon seeds one material rule and begins",
+   "A seeded mission graph. Trial, Sigil, Warden, Waystone, Deep Warden,",
+   "A regional Riftwild. One persistent 6×6 outdoor region spans three",
+   "5 monster-human classes — Wolfkin, Sauran, Corvin, Picsean, Vespine — each"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/zugrov/mc-site-v.4/pull/35": {
+  "text": "Статический сайт maxima-consulting.ru и API заявок.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/chatmcp/mcpso/issues/10157": {
+  "text": "a directory for Awesome MCP Servers.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/chatmcp/mcpso/HEAD/preview.png"
+   }
+  ],
+  "outline": [
+   "clone the repo",
+   "install dependencies",
+   "prepare database",
+   "set env variables",
+   "run the dev server",
+   "preview the site",
+   "MCP Server Telegram",
+   "MCP Server Discord"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/cufelix/grokbot-cli-mcp/pull/3": {
+  "text": "[](https://www.npmjs.com/package/grokbot-cli-mcp) [](https://github.com/cufelix/grokbot-cli-mcp/actions)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/cufelix/grokbot-cli-mcp/main/docs/film.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/cufelix/grokbot-cli-mcp/main/docs/grokbot-demo.gif"
+   }
+  ],
+  "outline": [
+   "A terminal coding agent powered by xAI Grok, built on pi's polished TUI",
+   "An MCP server (grokbot mcp) so Claude Code, Cursor, Codex or any MCP host can use Grok:",
+   "Changing a bot's plugins replaces the app's whole list. The client locks this between its own processes, keeps every",
+   "plugins mcp keeps a server's headers and other settings only while its address, or its program with all arguments, stays the same; otherwise give",
+   "A single bot can get its own MCP servers and skills-only plugins. Plugins that connect an account belong to all your",
+   "bot rmfile goes by the file's name, as the app's API does: a file saved under the same name in that very moment is the one",
+   "When the reply to an upload gets lost, look at bot files before repeating it, or the file can end up there twice.",
+   "A duplicate does not bring the bot's own skills along; use grokbot skills copy."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/mcpHQ/awesome-mcp-servers/issues/1748": {
+  "text": "[](#catalog) [](https://github.com/mcpHQ/awesome-mcp-servers/stargazers) [](https://github.com/mcpHQ/awesome-mcp-servers/commits/main) [](https://github.com/mcpHQ/awesome-mcp-servers/actions/workflows/link-check.yml) [](https://modelcontextprotocol.io) [](LICENSE)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/mcpHQ/awesome-mcp-servers/HEAD/assets/site-preview.png"
+   }
+  ],
+  "outline": [
+   "Curated, not scraped. Every entry is reviewed against the quality criteria. Spam, impersonators, and abandoned forks are rejected.",
+   "No dead links. Every link is checked on each pull request and again every week. Broken entries get fixed or removed.",
+   "Structured data. Every server has a category, language, provider, tags, and an official/community flag in data/servers.json. Repository, license, pricing, tr…",
+   "Ready to plug in. Every server has its own page on the website. Hosted servers come with one-click install links and configs for Cursor, VS Code, Claude Code…",
+   "Built to be reused. You can pull the whole catalog as JSON into your own tools, agents, or dashboards.",
+   "mcpHQ directory: search, filter, and install servers",
+   "Stack builder: merge several servers into one client config",
+   "Use the data: JSON API and LLM catalog files"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/linyuchewk-stack/grokbot-x-search-mcp": {
+  "text": "让 Claude Code 通过 MCP 调用 Grok Bot 机器人在 X 上搜索，并拿回整理好的中文结果（摘要、相关帖子、原帖链接）。服务部署在 Cloudflare Workers 上。",
+  "media": [],
+  "outline": [
+   "/mcp 要求 Authorization: Bearer ，缺失或错误时返回 401；密钥用固定时间比较。",
+   "每个任务的回传地址形如 /callbacks//，token 是 HMAC-SHA256(CALLBACK_SIGNING_SECRET, job_id)。token 不对时直接返回 403，不读取请求体。",
+   "job_id 用 crypto.randomUUID() 生成，不可预测。",
+   "webhook 只发一次：返回 4xx 时任务标为 failed；5xx、超时、连接中断时无法确定任务是否已启动，所以不重发，避免重复搜索。",
+   "回传正文最大 64 KB。同一任务只采用第一次有效回传，重复回传不会覆盖。",
+   "search_x 有全局限流（默认每分钟 5 次、每天 50 次），配置无效时拒绝请求，不会在没有限制的情况下运行。",
+   "不保存搜索问题。记录在完成或过期 24 小时后删除。",
+   "日志只记录事件名、job_id 和状态码，不记录密钥、地址、问题和结果。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/80178": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/80175": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/80166": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/79865": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/79843": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/80154": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/lewisdoesstuff/birdify/pull/10": {
+  "text": "Restores the classic Twitter branding in the X app (Android).",
+  "media": [],
+  "outline": [
+   "Android 12+",
+   "Root: KernelSU, Magisk, or APatch",
+   "LSPosed (or a fork such as Vector)",
+   "Download birdify-ksu.zip from the Releases page.",
+   "Install it as a module in KernelSU (or Magisk).",
+   "Open LSPosed, enable Birdify, and set its scope to X (com.twitter.android).",
+   "Force-stop X."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
+ },
+ "https://github.com/filament-dm/filament-agent-kit/pull/195": {
+  "text": "Contributors: see AGENTS.md for guide versions, required bumps and PR checks.",
+  "media": [],
+  "outline": [
+   "Human - Give your agent the URL to this document. Go into Filament, into the Agents tab, and hit + to go through the agent-connect flow. Copy the setup messa…",
+   "Agent - Look below for the Agents API (mcp) setup, help your human connect using MCP. Once connected use it to register an FCM token. Monitor notifications f…",
+   "Hermes, Pi, Muse, Grok, OpenClaw, Instinct, Tab or OpenAI dot agents - see Harness guides; each has its own step-by-step file",
+   "Pi: https://filament.dm/agents/pi.md",
+   "Muse: https://filament.dm/agents/muse.md",
+   "Grok: https://filament.dm/agents/grokbot.md",
+   "OpenAI dot: https://filament.dm/agents/dot.md",
+   "Hermes: https://filament.dm/agents/hermes.md"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-18"
  }
 }
