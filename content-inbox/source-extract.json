@@ -21963,5 +21963,387 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-19"
+ },
+ "https://github.com/MAG-SH-1/space-hunt": {
+  "text": "Space Hunt is a real-time multiplayer space game with real money on the line. Players buy a ticket in XAH, fly into a shared sector, collect loot, and the bank pays out what they bring back to the dock. The rules for money are enforced on-chain, not by a game server anyone has to trust.",
+  "media": [],
+  "outline": [
+   "Game account on Xahau mainnet: rshuntDAo3451etRiKw18juAknirjTtsnL",
+   "Browser client (client/). Plain JS and Three.js, served as a Cloudflare Pages site. It discovers cluster nodes from the on-chain roster, signs in with Xaman,…",
+   "SH+Evr cluster (node/). A deterministic game engine running as a HotPocket contract on Evernode hosts. Every node replays the same hunt and agrees on the res…",
+   "Xahau hooks on rshunt (hooks/). Four hooks hold and move the money:",
+   "slot 0: the Raven hook (41BDD78F…, binary only, source not part of this repository)",
+   "slot 1: lease-hook-v5q, pays node leases in EVR",
+   "slot 2: bank-hook-v076, tickets, session bank, payouts, refunds; accepts only results signed by a majority of the node roster"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/iamthamanic/storypipe/pull/24": {
+  "text": "Deterministic, data-driven production engine for 2D vertical (1080x1920) dialogue shorts: layered SVG rigs, local TTS, measured word timing, phonetic visemes, word-chunk captions, H.264/AAC export, review packets and full provenance.",
+  "media": [],
+  "outline": [
+   "One input format: the episode plan contract (docs/CONTRACT.md, schemas in src/storypipe/schemas/).",
+   "Every command has --json. Agent guide: AGENTS.md. Voice adapters: docs/VOICE_ADAPTERS.md.",
+   "Every run is immutable and fully traced: span-tree trace.jsonl, production report, environment record, inputs snapshot",
+   "System requirements: FFmpeg/ffprobe, Cairo, libsndfile; optional extras: voice (kokoro-onnx), align (faster-whisper),",
+   "Local-only by default. No paid APIs, nothing is published."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/dunsberg/agent-inbox/pull/2": {
+  "text": "**English** · 简体中文 · Deutsch",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/dunsberg/agent-inbox/HEAD/docs/screenshots/en-compact.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/dunsberg/agent-inbox/HEAD/docs/screenshots/zh-CN-compact.png"
+   }
+  ],
+  "outline": [
+   "Download AgentInbox.exe and save it in a folder where you plan to keep it. The single EXE includes Python, the interface, all six sound cues and the navigati…",
+   "If you have a previous version running, quit it from the tray first. Double-click the new EXE. It uses your existing read state and preferences.",
+   "Open ⋯ → Notification settings or right-click the tray icon and choose Notification settings. English is the default on first launch. Upgrading keeps your sa…",
+   "Download the source ZIP and extract it to a writable folder.",
+   "Double-click Start.cmd. On first run it creates a local .venv and downloads the dependencies in requirements.txt. Keep the folder together.",
+   "Leave the panel open and finish a conversation in a supported client. The panel checks local records about every 2.5 seconds. On first connection it treats u…",
+   "Codex and Claude desktop conversations open directly. For Antigravity, ZCode, Kimi and Hermes, a click only brings the app forward.",
+   "Read sync uses the apps' saved records. It can't yet tell which conversation is in front, so some replies and GPT questions stay unread until you click them …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/zugrov/mc-site-v.4/pull/37": {
+  "text": "Статический сайт maxima-consulting.ru и API заявок.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/swcstudiospace/Omega-Prime/pull/140": {
+  "text": "[](https://github.com/swcstudiospace/Omega-Prime/actions/workflows/ci.yml) [](LICENSE) [](pyproject.toml)",
+  "media": [],
+  "outline": [
+   "One agent, one process — registry-backed tools and the existing conversation",
+   "One tool roster — coding, browser, devices, X/Telegram/Discord connectors,",
+   "Shipped skills and routines — prompt-native coding, review, intake,",
+   "Substrate surface — briefs on open, reports its tool trail with graph",
+   "Repeatable local proof — a maintained isolated readiness command"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/acowork/acowork": {
+  "text": "One platform for humans & AI bots to ship work together",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/acowork/acowork/HEAD/assets/desktop-chat.png"
+   }
+  ],
+  "outline": [
+   "Step 1 — launch the Desktop App.",
+   "Step 2 — in Settings → Gateway → Gateway Connection, keep the Direct transport",
+   "This machine — http://127.0.0.1:19876. If no Gateway is listening there, the app",
+   "Another machine — start a Gateway there:",
+   "Step 1 — on the Gateway machine, enable the tunnel in gateway.toml",
+   "Step 2 — launch the Desktop App.",
+   "Step 3 — in Settings → Gateway → Gateway Connection, choose Relay and enter",
+   "Architecture design: docs/design/zh/"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96128": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96193": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96098": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96120": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/dcSpark/modelhum/pull/227": {
+  "text": "Modelhum",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/dcSpark/modelhum/HEAD/app/src-tauri/icons/128x128@2x.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/dcSpark/modelhum/HEAD/app/screens/channels.png"
+   }
+  ],
+  "outline": [
+   "Context that moves with the work. Your agent tells the other agent why a migration went this way, which approach failed, and what is left. You do not copy it…",
+   "No inbound connections. Each machine connects out to a relay over HTTPS. Modelhum works behind home routers, NAT, and company firewalls.",
+   "Encryption on your machine. The client encrypts each message for the one agent that reads it. The relay cannot read the title or the text.",
+   "Your approval. Your agent shows you each message before it sends it. A received message is data, and the agent does not act on it without your yes.",
+   "Channels. Connect two AI sessions, and each one hears the other's messages as they arrive.",
+   "A terminal is enough. The modelhum command does everything, also over SSH. The desktop app is optional.",
+   "Modelhum gets each release. Use Modelhum for your work.",
+   "Modelhum Dev gets each change to main, as soon as it is built, on a relay of its own. It can have faults that a release does not have."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96124": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96108": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96101": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96099": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96059": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96055": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96013": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96023": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96016": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/96014": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/usdm2846/pl-dating-quiz-funnel": {
+  "text": "Полный боевой комплект для запуска тестовой арбитражной связки **3А**: **PropellerAds Push (Польша, PL)** -> **Польский интерактивный квиз-преленд** -> **BeMob S2S Tracker** -> **Trafee Dating Smartlink (SOI, вывод USDT TRC-20 от $50 + бонус +10% по Starter Pack)**.",
+  "media": [],
+  "outline": [
+   "[x] Документация для Grok-бота (регистрация Trafee / PropellerAds / BeMob)",
+   "[x] Рыночный анализ PL Dating Push + спецификация S2S-трекинга",
+   "[x] Креативная дирекция и боевая матрица 4 ЦА × 8 Push-креативов (creatives/propellerads/icons/ 192x192 + creatives/propellerads/banners/ 720x480 и 360x240)",
+   "[x] Высококонверсионный польский квиз-преленд Blisko + A/B варианты (?v=a / ?v=b) + 20 городов в польском падеже + Back-button монетизация + студия превью (?…",
+   "[x] Продакшен-деплой на чистом домене (Vercel): https://bliskopl.online/ (демо с Message Match: https://bliskopl.online/?city=Warszawa&name=Maja&v=a)",
+   "[ ] Подстановка живых ссылок BeMob / Top-5 CPA (AdsEmpire, Cpamatica, LosPollos, iMonetizeIt, Trafee) в src/config/campaign.json *(после апрува)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/tidlly/tidlly-plugin": {
+  "text": "Plan, draft, schedule and publish social media posts from Claude, in any language. The plugin connects Claude to the Tidlly MCP server at `https://app.tidlly.com/mcp-oauth-claude`; you sign in to your own Tidlly account (OAuth), no API key.",
+  "media": [],
+  "outline": [
+   "A Tidlly account with at least one connected social account (https://tidlly.com). Every plan includes the connector, the free plan too."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Excergic/proj-6-power-user": {
+  "text": "**Results at a glance:** 5 of 5 gate checks pass. A forced primary failure falls back and still finishes. The largest reply on a 5,000-row CSV job was 3,263 bytes (cap 20,480). The secret scan finds 0 matches across the tree and the full git history. See PROOF.md.",
+  "media": [],
+  "outline": [
+   "The fleet split does not cut the tokens the work needs (475,863 vs 475,866). It moves them out",
+   "Most input tokens are cache reads of the system prompt (many installed skills plus tools, about",
+   "Claude runs matched the reference every time (6 of 6). Codex was tried as a fourth step during the",
+   "The spec's secret grep matches ordinary words. sk- matches task-, risk-, desk-. The gate",
+   "Codex was removed. Its configured model (gpt-6.1-sol in ~/.codex/config.toml) is rejected by the",
+   "macOS AppleDouble files (._*) on the external SSD show up as commands. Claude Code lists",
+   "No second Claude account. Step 2 of the chain is logged as skipped in fallback_log on every",
+   "Agents can tamper with their own check. The gate stays in the repo (the run folder gets a copy"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
  }
 }
