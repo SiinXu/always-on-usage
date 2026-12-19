@@ -22345,5 +22345,409 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-19"
+ },
+ "https://github.com/ViraXVespa/GameRight/issues/1389": {
+  "text": "[](https://pypi.org/project/gameright/) [](https://pypi.org/project/gameright/)",
+  "media": [],
+  "outline": [
+   "A brand-new project starts on",
+   "A game repo that already exists — its own layout,",
+   "P1 — The harness: 10 of 13 done (In Progress)",
+   "P2 — Portability in practice: 3 of 3 done (Done)",
+   "P3 — Reach and discovery: 0 of 0 done (Stretch)",
+   "P4 — The completion programme: 35 of 40 done (In Progress)",
+   "P5 — Signaling: 49 of 64 done (In Progress)",
+   "P6 — The ground-up reassessment: 11 of 14 done (In Progress)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/ViraXVespa/GameRight/issues/1388": {
+  "text": "[](https://pypi.org/project/gameright/) [](https://pypi.org/project/gameright/)",
+  "media": [],
+  "outline": [
+   "A brand-new project starts on",
+   "A game repo that already exists — its own layout,",
+   "P1 — The harness: 10 of 13 done (In Progress)",
+   "P2 — Portability in practice: 3 of 3 done (Done)",
+   "P3 — Reach and discovery: 0 of 0 done (Stretch)",
+   "P4 — The completion programme: 35 of 40 done (In Progress)",
+   "P5 — Signaling: 49 of 64 done (In Progress)",
+   "P6 — The ground-up reassessment: 11 of 14 done (In Progress)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1597": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1596": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1594": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/AustTP/ai-think-tank/pull/46": {
+  "text": "AI Think Tank is a running AI organization you delegate to, not a toy and not a chat window. LLM agents hold roles in a durable structure: they pick up work from real cards, refine backlogs, peer-review each other, escalate when unsure, get hired and fired, and leave behind reports, code, and written receipts you can audit. The pixel-art building is one monitoring view. The system is the server.",
+  "media": [],
+  "outline": [
+   "Durable work. Tasks, issues, plans, mail, and decisions are rows in a database, not messages in a chat. Restart the process mid-run and the tank resumes wher…",
+   "Spending you can see. Every model call is priced, logged, and gated. A deterministic-first policy engine (JEV) decides what may spend, and the free model poo…",
+   "Autonomy with a leash. Agents browse, run read-only commands, write code in sandboxes, and file work, but money-losing or irreversible paths still route thro…",
+   "Self-observation. The tank runs scheduled digests on itself, investigates its own failures, and keeps an epistemic ledger that separates what it asserted fro…",
+   "Start the server as above.",
+   "The startup log prints the auto-created admin account once:",
+   "Log in at http://127.0.0.1:8936. The first authenticated state load seeds agent identities into the database if they are not already there.",
+   "The database. SQLite (think_tank.db) by default; set THINK_TANK_DB_URL (see .env.template) and the store routes through world/db_backend.py to Postgres inste…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1593": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1592": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1591": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1590": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1589": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1588": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1587": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/RobertBiehl/convos/pull/209": {
+  "text": "[](https://github.com/RobertBiehl/convos/actions/workflows/tests.yml) [](https://pypi.org/project/convos/) [](LICENSE)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/RobertBiehl/convos/HEAD/github/media/convos-team-story.gif"
+   }
+  ],
+  "outline": [
+   "Let agents retrieve prior decisions, commands, and edits across sessions",
+   "Open the exact conversation evidence behind an answer",
+   "Resume work across coding agents without reconstructing old sessions",
+   "Fast full-text search with direct source, day, role, project, conversation, and thinking filters",
+   "Hybrid semantic search (BM25 + embeddings + Reciprocal Rank Fusion) via convos query",
+   "Fetch from ChatGPT, Claude and Perplexity using browser cookies (Safari, Chrome, Firefox)",
+   "Import exports from ChatGPT, Claude, Claude Code, Codex, Muse, and Antigravity",
+   "Capture completed Claude Code + Codex + Antigravity turns just in time with lifecycle hooks"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/ThinkFlowLab/hyperbot/issues/368": {
+  "text": "A lightweight, plugin-based platform for building bot applications.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ThinkFlowLab/hyperbot/HEAD/docs/assets/demo.gif"
+   }
+  ],
+  "outline": [
+   "personal is the default single-user profile with private chat. Configure a desktop backend or a Composio key to enable those integrations.",
+   "minimal keeps private Agent Core runs, Bot memory, files, and local tools.",
+   "application adds group members, multiple Bots per conversation, and Bot handoff. It uses the same desktop and Composio configuration as personal."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/david-engelmann/bluepencil/pull/124": {
+  "text": "An editor for rules files that works the way a copy editor works copy: strikes the rules no agent follows, rewrites the ones agents misread, and moves the buried ones to the top, receipts attached.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/bluepencil/HEAD/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "unheard scores standing instructions by observed obedience across runs and writes the observations.json corpus bluepencil consumes.",
+   "flighttape converts finished agent sessions into canonical 1.0 flight tapes pinned by SHA-256.",
+   "retroforge turns multi-session flight tapes into proposed setup hunks across rules, hooks, and agent rosters.",
+   "secondtake compares matched before and after tapes around a setup change and proposes keep, tune, revert, or abstain.",
+   "touchstone tracks each proposed setup change as a registered experiment with a keep, kill, or rerun verdict.",
+   "onrecord keeps cross-session claims with their evidence receipts and supersession chains.",
+   "tetlock records plain-sentence pre-action expectations and grades them against what happened.",
+   "muda meters monthly Git rework (reverts, fix-forwards, redone tasks) back to the commit that caused it."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/frankxai/frankx.ai-vercel-website/pull/1499": {
+  "text": "This repository contains the public source for frankx.ai, Frank Riemer's website for AI architecture, creative work, books, music, research, and digital products. The site uses the Next.js App Router, React, TypeScript, and Tailwind CSS.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/frankxai/frankx.ai-vercel-website/HEAD/public/images/readme-hero.png"
+   }
+  ],
+  "outline": [
+   "app/ contains pages, layouts, and route handlers.",
+   "components/ contains shared React components.",
+   "content/ contains editorial content used by the site.",
+   "data/ contains structured content registries.",
+   "lib/ contains application utilities and integrations.",
+   "public/ contains static assets.",
+   "docs/ contains architecture, content, and operating documentation.",
+   "benchmarks/context-rot"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/tedkidd-prog/grokbot": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Sam-Joshua-S/skybot": {
+  "text": "[](https://sam-ai-suite.samjoshua.workers.dev)",
+  "media": [],
+  "outline": [
+   "Includes a working PIL-rendered VirtualDesktopDriver for headless Linux, CI, and instant local demos with real visual box/label/line overlays.",
+   "Includes a pluggable DesktopDriver interface (SystemDesktopDriver) for native X11/Wayland/macOS/Windows backends.",
+   "send, agree, delete, pay (plus policy-flagged run commands such as rm -rf) automatically pause and emit a Human Approval Card showing the exact target and pa…",
+   "Clicking Allow executes the exact paused step; Deny blocks it cleanly.",
+   "Emergency STOP immediately halts running loops, cancels active background workers, and cancels pending approvals.",
+   "Local Privacy-Locked Presets: Ollama (qwen3-vl:8b, qwen2.5vl:7b, qwen3:32b, deepseek-r1:14b, llama4:scout), vLLM (Qwen/Qwen3-VL-32B-Instruct, deepseek-ai/Dee…",
+   "Zero Silent Cloud Fallback: While privacy_lock=true (default), SkyBot blocks any remote host and refuses to silently fall back from a local model to cloud en…",
+   "Data Destination Transparency: Every model turn records which host received text vs. text + screen_image."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/100651": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/100593": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/100569": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/100615": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/100552": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/100545": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute",
+   "GOVERNANCE.md — how findings are reviewed, confirmed, or appealed",
+   "CONFLICTS.md — editorial independence and conflict-of-interest policy",
+   "SECURITY.md — where to report SHRINCS findings vs. platform security bugs"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
  }
 }
