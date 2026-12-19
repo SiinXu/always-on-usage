@@ -22749,5 +22749,395 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-19"
+ },
+ "https://github.com/nonger-zhou/german-reading-coach/pull/21": {
+  "text": "**产品形态**：**Web App** 为能力主体；**Chrome 插件**为桌面端**导入入口**（MVP 见 `browser-extension/chrome-mv3`）；手机通过浏览器、粘贴/URL、未来 **PWA / 分享** 接入。**Supabase** 为统一云端库（详见 `docs/PRD.md` **§1.1–§1.2**、`docs/DATABASE.md`）。",
+  "media": [],
+  "outline": [
+   "正式产品需求（PRD）：docs/PRD.md（§1.0 目标用户与核心价值；§5.1–§5.3：学习中 / 已掌握 / 暂忽略 / 删除；§8.1.1 广义 lexical item；§12.8 删除文章（未来）：文章级数据 vs 长期词库主记录；§12.5 总词库今日「新增 / 再次遇到」规则；§13 / §…",
+   "用户说明手册（素材稿；含阅读页、掌握状态、AI 规则与实现对照）：docs/USER_MANUAL.md",
+   "阅读页高亮、重叠与选区（用户手册素材）：docs/READING_HIGHLIGHTS_AND_OVERLAPS.md",
+   "数据库设计（Phase 2）：docs/DATABASE.md · SQL：supabase/schema.sql",
+   "个人使用检查清单：docs/PERSONAL_USE_CHECKLIST.md（本地启动、Supabase SQL、OpenAI Key、日常完整流程与常见问题）",
+   "导入主卡讨论备忘：docs/IMPORT_UI_DISCUSSION.md（来源稿 / 剪贴板 / 历史「重新整理」取舍）；对照示意 /import/mock。",
+   "导入来源与排期：docs/IMPORT_SOURCES_AND_ROADMAP.md（HTML / PDF / SCORM 分类；L-GAV FAQ 等现在怎么用；P0–P4 下一步开发）。",
+   "用户调研开放问题（产品未决、可摘题做问卷/访谈）：docs/USER_RESEARCH_OPEN_QUESTIONS.md"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/david-engelmann/bluepencil/pull/126": {
+  "text": "An editor for rules files that works the way a copy editor works copy: strikes the rules no agent follows, rewrites the ones agents misread, and moves the buried ones to the top, receipts attached.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/bluepencil/HEAD/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "unheard scores standing instructions by observed obedience across runs and writes the observations.json corpus bluepencil consumes.",
+   "flighttape converts finished agent sessions into canonical 1.0 flight tapes pinned by SHA-256.",
+   "retroforge turns multi-session flight tapes into proposed setup hunks across rules, hooks, and agent rosters.",
+   "secondtake compares matched before and after tapes around a setup change and proposes keep, tune, revert, or abstain.",
+   "touchstone tracks each proposed setup change as a registered experiment with a keep, kill, or rerun verdict.",
+   "onrecord keeps cross-session claims with their evidence receipts and supersession chains.",
+   "tetlock records plain-sentence pre-action expectations and grades them against what happened.",
+   "muda meters monthly Git rework (reverts, fix-forwards, redone tasks) back to the commit that caused it."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/EtanHey/etanheyman.com/pull/178": {
+  "text": "A modern, performant portfolio website built with Next.js 15, TypeScript, and Supabase.",
+  "media": [],
+  "outline": [
+   "Node.js 18+ (or Bun)",
+   "Supabase account",
+   "Clone the repository",
+   "Install dependencies",
+   "Set up environment variables",
+   "Generate database types",
+   "Start the development server"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Nichokas/grokbot-linux-port/issues/17": {
+  "text": "Unofficial distro packaging for Grok Bot on Linux. xAI publishes official Linux builds (x64 and arm64) as `.deb` only — this repo repacks them for the package managers upstream doesn't serve: Arch (AUR) and Fedora (COPR), plus a portable tarball for everything else.",
+  "media": [],
+  "outline": [
+   "Detection (scripts/detect-version.sh): polls api2's canonical download manifest (https://api2.cursor.sh/updates/api/download/stable/linux-/sand) once a day. …",
+   "Repack (scripts/repack-deb.sh): downloads the official .deb for each arch, extracts the /opt payload and hicolor icon tree, and writes a deterministic tar.gz…",
+   "Publishing (.github/workflows/auto-update.yml): on a new version — GitHub Release v → bump VERSION, the AUR PKGBUILD and the RPM spec → push to aur.archlinux…",
+   "chrome-sandbox permission denied → run the chown/chmod above, or launch with --no-sandbox.",
+   "On kernels that restrict unprivileged user namespaces without AppArmor (Ubuntu 24.04+), the app needs its AppArmor profile; the .deb ships one under resource…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1617": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1616": {
+  "text": "`openssl genpkey -algorithm ed25519 -out jwt_private.pem`",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Talladego/CustomUIv3/pull/59": {
+  "text": "CustomUI is a modular Return of Reckoning addon that replaces and enhances stock UI components behind a single settings surface and slash-command workflow.",
+  "media": [],
+  "outline": [
+   "Hostile TargetWindow shows your boss threat percent on the portrait (AggroMeter NPC_AGGRO: feed). Toggles: /cui → Target → Aggro Badge / Aggro Warning.",
+   "LibPerf trails skip idle frames, and CustomUI no longer raises a saved /libperf threshold to 250 ms on load.",
+   "AutoFPS is gone on the 64-bit client. Travel contested coloring no longer needs the SoR addon. QoL AutoPotion, mouseover renown, session RP/XP restore fixes,…",
+   "Zone Quests auto HUD-tracks and map-pins quests for your current zone. Opt-in under /cui, QoL; only clears tracks/pins it set.",
+   "Rank and Renown badge tooltips show session XP/RP gained and per-hour rates (carry across /reload, reset on logout).",
+   "Licensing cleanup: an unused image that shipped with the addon was removed. The game image on the SmartAssist button belongs to its owners and is not part of…",
+   "SmartAssist is smoother in a full warband fight. Someone who leaves your party or warband is no longer kept as the assist target, and turning SmartAssist off…",
+   "Travel is a compact flight-master list with pairing tabs. Turn it on under /cui, QoL. /cuitravel only opens while you are talking to a flight master."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/Armorys/awesome-telegram-bots-cn/pull/12": {
+  "text": "**中文** | English",
+  "media": [],
+  "outline": [
+   "真实可用、仍在活跃运营（条目附月活数据供参考，来源见文末数据说明）",
+   "对中文用户有明确价值，描述写明核心功能与适用场景",
+   "链接统一使用干净的 https://t.me/xxx 格式，不带任何推广参数",
+   "Telegram AI 机器人精选",
+   "3D 机器人个人导航站 · 搭建教程 —— 作者的个人网站 r.lrbilool.com 就是按这篇教程搭的：会动的 3D 机器人 + 链接面板，免费跑在 Cloudflare Workers 上",
+   "打开群组，点击群名进入群信息页",
+   "点击「添加成员」，搜索机器人用户名并添加（搜不到时，先在 Telegram 全局搜索该机器人并点一次 Start）",
+   "按机器人说明设为管理员或授予权限（验证类机器人通常需要「删除消息」「封禁用户」权限）"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/itgoyo/TelegramGroup/pull/7": {
+  "text": "【电报推荐】10000+ 优质Telegram群组、Telegram频道推荐、频道和机器人，全网最全的电报导航，精心筛选，让您轻松玩转Telegram。 ❗️严禁中国大陆用户使用，请遵守当地法律法规，一切产生的法律问题，均与本项目无关❗️",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://i.imgur.com/Ba6epuD.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://i.imgur.com/Yl9H4q4.png"
+   }
+  ],
+  "outline": [
+   "Telegram iOS 客户端版本 ≥ 5.13",
+   "TelegramX 官方下载",
+   "TelegramX 安卓下载（免 Google Play）",
+   "App→设置→帮助与反馈",
+   "客服页面: https://telegram.org/support",
+   "官方 Twitter: https://twitter.com/telegram",
+   "登陆问题, 找Twitter: https://twitter.com/smstelegram",
+   "官方FAQ: https://telegra.ph/Common-Login-Problems-03-12"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/philga7/informed-news/pull/489": {
+  "text": "**Copyright © 2025 Sandiebeach LLC. All Rights Reserved.** **Proprietary Software — See LICENSE and COPYRIGHT.md**",
+  "media": [],
+  "outline": [
+   "UI (shell Brief): http://localhost:5173",
+   "API: http://localhost:3001 (GET /health)",
+   "Product UI: open http://localhost:5173 after npm run dev.",
+   "Automated: npm run test:e2e (Playwright) starts its own seeded stack (e2e/stack/). That stack serves the built shell. It never uses your dev server, mvp/data…",
+   "API compat: GET /health + session GET /api/articles (see docs/MVP_API_COMPAT.md).",
+   "API checklist: mvp/SMOKE.md covers classify + citations against mvp/server.",
+   "MVP_PASSWORD / MVP_PASSWORD_HASH — single-password session auth",
+   "SESSION_SECRET — cookie signing"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/danieloakman/dotfiles/pull/232": {
+  "text": "My NixOS & Nix-darwin configuration files and dotfiles.",
+  "media": [],
+  "outline": [
+   "flake.nix — flake entry point; nixosConfigurations and darwinConfigurations live here.",
+   "hosts/ — per-machine host modules (akatosh, azura, mara, boethiah, …).",
+   "modules/ — shared Nix modules, auto-imported recursively via import-tree (no import lists; just add a file). Platform-specific files or dirs use .linux or .d…",
+   "files/ — assets and plain files managed via home-manager (e.g. files/home/.ssh/config, wallpapers under files/assets/).",
+   "secrets/ — sops-encrypted secrets.",
+   "On a machine that already has Nix, build the image and write it to a USB stick. The script lists disks and asks you to type the device name before it overwri…",
+   "Boot the target machine from that stick. The console logs in as nixos and prints what to do next.",
+   "Partition the target disk and mount its root at /mnt (EFI at /mnt/boot when the host uses it). The layout and UUIDs have to match hosts/.nix. Reinstalling an…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/92017": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/91976": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/91860": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/91539": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/mark-weeks/hello-nested-worlds-adventure/pull/225": {
+  "text": "Both browser clients offer **Speak | Puzzle | Act** in one shared world. Act has four actions at each of eleven scales, optional ordered combinations, and an intention entry. A clear submission commits an attempt; consequences emerge from the conditions when it settles. There is no consequence preview or compulsory scripted route. Accepted retries recover the original receipt.",
+  "media": [],
+  "outline": [
+   "Production is not deployed. enfolded.world has never run and its",
+   "A disposable staging twin is live. The owner set up the Fly app",
+   "Three AI agents have play-tested it twice. Their findings drove #206,",
+   "Next: invited human testers on the twin (the newcomer watch), then the"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/rate-limits": {
+  "text": "Stop abuse, spam and brute force with rate limits and friction. Use when endpoints, forms, login, OTP or APIs are being hammered, scraped or spammed. Covers limit by account, IP and action; slow down before blocking; cAPTCHA or proof-of-work only where abuse is proven; watch for distributed patterns. For anyone doing rate limits with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "Limit by account, IP and action; login, OTP and password reset get the strictest budgets.",
+   "Slow down before blocking: progressive delays beat hard bans for real users.",
+   "CAPTCHA or proof-of-work only where abuse is proven; friction costs real users too.",
+   "Watch for distributed patterns; per-IP limits alone miss botnets.",
+   "Alert on limit hits; abuse spikes are signal, not noise.",
+   "Make limits configurable; attacks change faster than deploys.",
+   "Rate limits protect money and reputation, not just servers.",
+   "Never let retry logic amplify an attack into a self-DoS."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/secure-review": {
+  "text": "Review code for security flaws, not just correctness. Use when reviewing pull requests, AI-generated code, auth or payment changes, or before release. Covers trace data flow; check access control on every endpoint, including the boring read ones; look for secrets, debug endpoints, verbose errors and disabled checks; verify crypto and auth use proven libraries with safe defaults. For anyone doing secure review with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "Trace data flow: where does input enter, where does it land, what checks it between?",
+   "Check access control on every endpoint, including the boring read ones.",
+   "Look for secrets, debug endpoints, verbose errors and disabled checks left behind.",
+   "Verify crypto and auth use proven libraries with safe defaults.",
+   "Test negative cases in review: wrong user, tampered ID, replayed request.",
+   "Flag risky patterns even outside the diff; note them, do not silently expand scope.",
+   "Approving code you did not read is signing a blank cheque.",
+   "The most dangerous line is the one that looks routine."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/privacy-first": {
+  "text": "Build privacy into products instead of bolting on a policy. Use when collecting user data, adding analytics or tracking, sharing data with vendors, or writing privacy terms. Covers collect the minimum for a named purpose; consent is specific and revocable; know every vendor that touches data and what they do with it; users can export and delete their data without begging support. For anyone doing privacy first with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "Collect the minimum for a named purpose; delete by default on a schedule.",
+   "Consent is specific and revocable; dark patterns are a trust and legal risk.",
+   "Know every vendor that touches data and what they do with it.",
+   "Users can export and delete their data without begging support.",
+   "Separate identity from behaviour data where analytics allows.",
+   "Write the privacy policy from the actual data map, not a template.",
+   "If you cannot explain why you collect it, stop collecting it.",
+   "Privacy promises must match the database, not the marketing page."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/incident-ready": {
+  "text": "Respond to security incidents and outages calmly and in order. Use when something is breached, down, leaking or behaving like an attack, or preparing a runbook before it happens. Covers contain first; preserve evidence; scope honestly; fix the root cause, rotate everything adjacent, verify the hole is. For anyone doing incident ready with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "Contain first: revoke keys, block traffic, take the feature offline if needed. Stop the bleeding before diagnosing.",
+   "Preserve evidence: logs, timestamps, affected records. Do not wipe the scene.",
+   "Scope honestly: what data, which users, since when. Unknown means say unknown.",
+   "Fix the root cause, rotate everything adjacent, verify the hole is closed.",
+   "Tell affected users plainly and early: what happened, what it means, what you did.",
+   "Write the postmortem blameless and specific; every lesson becomes a checklist or test.",
+   "Speed of honesty beats perfection of statement.",
+   "Never quietly fix a breach that affected users' data."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/deps-audit": {
+  "text": "Audit dependencies and supply chain risk before they audit you. Use when adding packages, updating libraries, reviewing lockfiles, or after a vulnerability disclosure. Covers prefer fewer, maintained dependencies; pin versions with a lockfile; run vulnerability scanning in CI; check new packages. For anyone doing deps audit with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "Prefer fewer, maintained dependencies; every package is attack surface and maintenance.",
+   "Pin versions with a lockfile; review updates like code, changelogs first.",
+   "Run vulnerability scanning in CI; fix criticals on a clock, not someday.",
+   "Check new packages: maintainer, downloads, last release, install scripts, licence.",
+   "Remove unused dependencies; dead packages still carry live CVEs.",
+   "Know your transitive tree; the riskiest code is the code you never chose directly.",
+   "A package with install scripts runs code on your machine by design. Read before trusting.",
+   "Updating everything blindly and never updating are both failures."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/validate-input": {
+  "text": "Validate and sanitise every input at the boundary. Use when building forms, APIs, uploads, webhooks or anything accepting user or third-party data. Covers validate type, length, range and format server-side; allowlist over blocklist; parameterise queries always; uploads. For anyone doing validate input with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "Validate type, length, range and format server-side; client checks are UX, not security.",
+   "Allowlist over blocklist: define what is valid, reject everything else.",
+   "Parameterise queries always; never build SQL, shell or HTML by string mixing.",
+   "Uploads: check type by content, cap size, rename files, serve from isolated storage.",
+   "Encode output for its context: HTML, URL, JSON each have different rules.",
+   "Fail closed with a plain error; never partially process invalid input.",
+   "The frontend is a suggestion; the server is the law.",
+   "Injection bugs are validation bugs wearing a costume."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/secrets-safe": {
+  "text": "Handle passwords, keys and tokens without leaking them. Use when setting up env vars, CI secrets, API keys, sharing credentials with a team or AI, or after a possible leak. Covers secrets live in a vault or secret manager, never in code, chat,; one secret per environment and purpose; least privilege and expiry on every key; rotate on people leaving, suspected exposure, or anything pasted. For anyone doing secrets safe with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "Secrets live in a vault or secret manager, never in code, chat, tickets or screenshots.",
+   "One secret per environment and purpose; production keys never on laptops.",
+   "Least privilege and expiry on every key; unused keys get deleted.",
+   "Rotate on people leaving, suspected exposure, or anything pasted somewhere public.",
+   "Scan repos and history for committed secrets; rotation first, cleanup second.",
+   "Share access, not values: invite to the vault instead of sending the password.",
+   "Deleting a leaked key from git history does not unleak it. Rotate.",
+   "If an AI or tool asks for a raw secret in chat, refuse and use secure entry."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
+ },
+ "https://github.com/aruntito/threat-model": {
+  "text": "Threat model a feature or system before building it. Use when designing anything with users, money, data or public exposure, or reviewing where an attacker would actually go. Covers list assets; list actors; walk each entry point; for each threat name impact and likelihood. For anyone doing threat model with an AI agent who wants it right first time.",
+  "media": [],
+  "outline": [
+   "List assets: data, money, accounts, reputation. What loss actually hurts?",
+   "List actors: curious user, fraudster, competitor, insider, automated bots.",
+   "Walk each entry point: auth, forms, uploads, APIs, webhooks, admin, third parties.",
+   "For each threat name impact and likelihood; fix high/high first, accept the rest in writing.",
+   "Check the boring classics: broken access control, injection, leaked secrets, no rate limits.",
+   "Revisit when scope changes; new feature, new surface.",
+   "You cannot protect what you have not listed.",
+   "The attacker only needs one path; you need to close the realistic ones."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-19"
  }
 }
