@@ -23416,5 +23416,353 @@
   "kind": "github",
   "missing": "readme",
   "fetched_at": "2026-12-20"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/115918": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/matteopelleg/bitcoinpodsearch/pull/39": {
+  "text": "Search inside Bitcoin podcasts and X Spaces by what was said.",
+  "media": [],
+  "outline": [
+   "Podcast transcripts. Each podcast's RSS feed is read, and transcripts are taken from the feed's  tag. Transcripts are split into words with timestamps and pa…",
+   "X Spaces. Recorded Spaces from a few Bitcoin shows are downloaded and transcribed with faster-whisper, then added to the same index as Spaces chunks (spaces.…",
+   "Search. The browser downloads the index and searches it entirely client-side, so results are instant. /api/excerpt fetches the transcript around a match so y…",
+   "Daily updates. A Vercel Cron job calls /api/update once a day. It checks every feed for new episodes, indexes any transcripts that are available, and stores …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/olwig/pkgbuilds/issues/159": {
+  "text": "Personal Arch Linux PKGBUILDs — modified, improved and new packages I use.",
+  "media": [],
+  "outline": [
+   "grok-build-bin: AUR",
+   "grok-build",
+   "grok-build-git: AUR",
+   "grok-bot-bin: AUR",
+   "cosmic-ext-applet-privacy-indicator: AUR",
+   "cosmic-ext-applet-gh-notifications-git: AUR",
+   "Root (workflows, scripts, actions, etc.) → MIT",
+   "Each package folder → 0BSD (as prescribed by Arch Linux for PKGBUILDs)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/BigSimmo/agent-estate/pull/291": {
+  "text": "This repository is the reviewable source snapshot. Merging a pull request updates this repository only; deploying to the PC or the VM is a separate step. Under the 19 Dec 2026 rule an agent may deploy without asking Josh, after taking a backup and noting a one-step undo, then verifying it works and recording the deploy in the ledger. The hard lines in `AGENTS.md` still apply. The table lists the main deploy paths; a few newer files (for example `pc/worker/`, `pc/bridges/paperclip-review-autoclose.py`, `pc/bridges/paperclip-unlock-issue.py`) are not yet listed, so check their deployed path before installing.",
+  "media": [],
+  "outline": [
+   "Per-run token use (pc/adapters/run-usage.mjs): after a Claude or Codex run, the adapter reads that run's own session file and posts one Paperclip cost event …",
+   "Monthly spend meter (vm/services/paperclip-spend-meter.mjs): the sweeper writes the daily spend-meter-YYYY-MM-DD document on JOSA-770 after 07:00 AWST, with …",
+   "What it does: the supervisor starts the node with --require estop-guard.cjs (forwarded by the OpenClaw launcher to the worker). The guard wraps the ws WebSoc…",
+   "Install (an agent may do this without asking Josh, 19 Dec 2026 rule: back up the supervisor and any existing guard first, note the one-step undo, verify, and…",
+   "Not covered: the WinUI Tray / Store companion node (Windows Node (JOSH), OpenClawTray, MCP :8765) is a separate compiled app and has no equivalent hook here.…",
+   "Tests: node --test pc/openclaw/test-browsernode-estop-guard.mjs. ESTOP files are temp files only. The real-parser cases need ai-rules scripts/estop.mjs and a…",
+   "Guard proxy (vm/services/paperclip-guard-proxy.mjs): a non-board key (agent or automation) cannot change",
+   "Run reports (pc/adapters/paperclip-run-helper.mjs reportRunResult): before writing blocked, done or"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/363": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/ZhaoHouLin/ZZ/pull/3": {
+  "text": "林炤后（ZhaoHou Lin）個人網站。Nuxt 4 + GSAP，一頁式、純黑白、工業標籤牌語法。",
+  "media": [],
+  "outline": [
+   "不載入 WebGL；持續在跑的動畫只有游標、光暈與山景標語的光帶。",
+   "全站不用 mix-blend-mode、backdrop-filter、整頁 filter；背景動態只用 transform / opacity。",
+   "捲動驅動的動畫動外層容器或不同元素，不和進場動畫搶同一組元素的同一個屬性。",
+   "白紙 hero 上的游標、漢堡、索引靠 [data-paper] 與 ScrollTrigger 換成黑色，不用混色模式。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/BigSimmo/cloudflare-edge-hub/pull/140": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/sreekaransrinath/threebot/pull/1": {
+  "text": "Threebot",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/sreekaransrinath/threebot/HEAD/docs/assets/hero.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/sreekaransrinath/threebot/HEAD/web/public/welcome/img/create.webp"
+   }
+  ],
+  "outline": [
+   "Already run T3 Desktop or t3 serve? Pass threebot up --no-start-t3 so Threebot leaves your T3 service untouched (--no-install-t3 also skips downloading T3 Co…",
+   "VPS / container without systemd? threebot up automatically falls back to a detached t3 serve --no-browser, prints an SSH tunnel command, and gives copy-paste…",
+   "Stable & Nightly channels: Since Dec 14, 2026, Stable releases ship at most once a day; opt-in Nightly builds are published every 4 hours from main when new …",
+   "Phone & remote access: Open Settings → Remote access for one-click Tailscale (https://…ts.net), Cloudflare Tunnel (trycloudflare.com with password protection…",
+   "Privacy & telemetry: Localhost (127.0.0.1:3780) by default with zero cloud accounts. Optional anonymous usage stats are off by default and previewed verbatim…",
+   "Create starts a Bot, room or routine. You can also browse templates here. A new routine opens a draft for you to finish and send.",
+   "Work shows how many requests need you. Open it for Bot Map and, when enabled, Projects.",
+   "Projects (Settings → Labs) sits right under Work in the sidebar, or next to Apps at the bottom of the phone home screen, with the count of open to-dos."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/hatai/Pelway/pull/1316": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/akitaonrails/ai-usagebar/pull/802": {
+  "text": "Native Omarchy Quattro panel, Waybar widget, and tabbed TUI for AI plan usage across **Claude**, **Codex/ChatGPT**, **GitHub Copilot**, **Z.AI (GLM)**, **OpenRouter**, **DeepSeek**, **DeepInfra**, **Kimi**, **Nous Research**, **OpenCode Go**, **Command Code**, **Devin**, **Cline**, **Muse Code**, **Droid**, **Synthetic**, **DeepRelay**, **Mistral**, and other supported AI coding services.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/akitaonrails/ai-usagebar/HEAD/screenshots/omarchy-quattro-panel.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/akitaonrails/ai-usagebar/HEAD/screenshots/omarchy-quattro-settings.png"
+   }
+  ],
+  "outline": [
+   "Per-provider Waybar modules use the same JSON shape and flags as claudebar.",
+   "The native Omarchy Quattro plugin follows the shell theme and supports",
+   "ai-usagebar-tui opens with a compact provider overview and refreshes every",
+   "An optional Claude Code context view reads recent local session usage without",
+   "Native integrations are available for Omarchy, GNOME Shell, KDE Plasma 6,",
+   "One bar item can cycle through enabled providers. [ui] primary controls the",
+   "Atomic caches and file locking prevent duplicate requests from multi-monitor",
+   "Quota-threshold desktop notifications are on by default: a window crossing"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/357": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/dskibickikono-lang/RevAGY/pull/402": {
+  "text": "Strona firmy REVAGY (automatyzacja procesów i wdrożenia AI w B2B — ze szczególnym uwzględnieniem agencji pracy tymczasowej, rekrutacji oraz firm produkcyjnych i magazynowych) pod `https://revagy.pl`.",
+  "media": [],
+  "outline": [
+   "Node.js 26 LTS (wersja w .nvmrc; engines w package.json wymaga >=26.15.0, D-010)",
+   "Astro ^7.4.12 (dokładna wersja w package-lock.json)",
+   "Playwright 1.65.1 (devDependency dla testu dymnego, testu formularza oraz skryptów renderujących media)",
+   "CLAUDE.md — zasady dla agentów i skille projektowe; docs/jak-pracujemy.md — jak zmieniać stronę i co wymaga",
+   "Każda praca ma kartę w kono-state/tasks/. Strona główna: obecne elementy zostają, drobne poprawki techniczne bez pytania, większe zmiany za zgodą właściciela…",
+   "Build do check:dist i porównań wymaga PUBLIC_TURNSTILE_SITEKEY takiego jak na produkcji (data-sitekey z kontakt.html);",
+   "Po zmianie gałęzi przebuduj dist/ (test dymny czyta dist/). Przy kilku drzewach roboczych z jednym node_modules",
+   "Test dymny: --sekcje=1,9 uruchamia wybrane sekcje, --powtorz-bledy powtarza sekcję z błędem i raportuje niestabilne."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/philga7/informed-news/pull/493": {
+  "text": "**Copyright © 2025 Sandiebeach LLC. All Rights Reserved.** **Proprietary Software — See LICENSE and COPYRIGHT.md**",
+  "media": [],
+  "outline": [
+   "UI (shell Brief): http://localhost:5173",
+   "API: http://localhost:3001 (GET /health)",
+   "Product UI: open http://localhost:5173 after npm run dev.",
+   "Automated: npm run test:e2e (Playwright) starts its own seeded stack (e2e/stack/). That stack serves the built shell. It never uses your dev server, mvp/data…",
+   "API compat: GET /health + session GET /api/articles (see docs/MVP_API_COMPAT.md).",
+   "API checklist: mvp/SMOKE.md covers classify + citations against mvp/server.",
+   "MVP_PASSWORD / MVP_PASSWORD_HASH — single-password session auth",
+   "SESSION_SECRET — cookie signing"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Naturalclar/sai/pull/960": {
+  "text": "Claude Code と Codex CLI のターン完了をフックで1本の流れに集めて、**左にセッション一覧、右にチャット**の1画面で眺める。「さっきのあれ、どのセッションでやったんだっけ」を、端末のスクロールバックではなく画面で引けるようにするためのもの。",
+  "media": [],
+  "outline": [
+   "使うエージェントの記録を設定する。 Claude Code なら /setup-sai を実行する。既存の設定との差分を確認してからフックを追加し、画面をビルドできる。手動なら「フックを向ける」で使うエージェントの項目を設定し、pnpm install && pnpm build を実行する。",
+   "画面を開く。 サーバーが止まっていれば pnpm start を実行する。既定の設定ならブラウザーで SAI の画面 を開く。ホストやポートを変更した場合は、その値に合わせる（例：ポート 9000 なら http://127.0.0.1:9000/、ホストが ::1 なら http://[::1]:8787/）。",
+   "記録を確かめる。 設定したエージェントに短い質問を送り、返答を待つ。左の一覧にそのセッションが現れ、選ぶと右に今のやりとりが出れば完了。表示されないときは「確かめる」で記録ファイルを確認する。",
+   "env の値はセッションとそのサブプロセスに渡るので、フックのコマンドからも $SAI_HOME で見える。フックのコマンドはシェル（sh -c）で動くので変数はそのまま展開される。シェルの rc で export SAI_HOME=... しておいても同じ",
+   "|| true は保険。SAI_HOME が未設定・間違いだと python3 がファイルを見つけられず exit 2 になり、Stop フックの exit 2 は「Claude を止めない」の意味なので、付けないとターンが終われなくなる。record.py 自身は常に exit 0 なので、これで潰れるのはパス…",
+   "記録ファイルを開く。 フックが受け取る AGENT_FEED_DIR（既定は ~/.agent-feed）で、ターンが完了した日（日本時間）のファイルを見る。出力先を変えた場合は、サーバの AGENT_FEED_DIR か起動時の --feed-dir にも同じディレクトリを指定する。",
+   "AGENT_FEED_HOST が未設定または空なら YYYY-MM-DD.jsonl（既定では ~/.agent-feed/YYYY-MM-DD.jsonl）",
+   "AGENT_FEED_HOST=mini なら YYYY-MM-DD.mini.jsonl（YYYY-MM-DD..jsonl）。ホスト名は最初の . より前の最大 64 文字を使い、ファイル名では半角英数字・_・- 以外を - に置き換える。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/0xalyt/ShareTexts/pull/302": {
+  "text": "**Send text, links, photos and files between any devices — end-to-end encrypted, in the browser, with no account and nothing to install.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/0xalyt/ShareTexts/HEAD/public/brand/sharetexts-docs-icon.jpg"
+   }
+  ],
+  "outline": [
+   "End-to-end encrypted — verifiably. Live room keys are created on your",
+   "No browser-memory size cap. Files above 64 MiB stream to",
+   "Instant by design. No accounts, no uploads-then-downloads when devices",
+   "Post-quantum where it matters. Hop — the device-linking vault — uses",
+   "Live rooms are end-to-end encrypted as described above. Rooms opened",
+   "Temporary Spaces store readable content on the server for up to 30",
+   "The pairing seed that verifies room codes stays server-side — it proves",
+   "Live rooms: send text, links, images, video and files between devices"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/ZhaoHouLin/ZZ/pull/1": {
+  "text": "林炤后（ZhaoHou Lin）個人網站。Nuxt 4 + GSAP，一頁式、純黑白、工業標籤牌語法。",
+  "media": [],
+  "outline": [
+   "不載入 WebGL；持續在跑的動畫只有游標、光暈與山景標語的光帶。",
+   "全站不用 mix-blend-mode、backdrop-filter、整頁 filter；背景動態只用 transform / opacity。",
+   "捲動驅動的動畫動外層容器或不同元素，不和進場動畫搶同一組元素的同一個屬性。",
+   "白紙 hero 上的游標、漢堡、索引靠 [data-paper] 與 ScrollTrigger 換成黑色，不用混色模式。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/flatpark/flatpark/pull/2321": {
+  "text": "FlatPark is a community Flatpak remote. Each app is the developer's official release, downloaded from their servers at install time and run in a sandbox, usually within minutes of upstream shipping it.",
+  "media": [],
+  "outline": [
+   "Every developer can put their app straight into the hands of Linux users.",
+   "Every app a user wants can be found on FlatPark.",
+   "Plenty of software is a good thing. AI has made software easier to write",
+   "Publishing is the developer's right. Shipping an app should need nobody's",
+   "The apps users need should be installable. When a vendor only ships",
+   "Choosing is the user's right. A store's job is to lay out the facts, not",
+   "A store's power is for service, not gatekeeping. Recommendation and",
+   "No gatekeeper. If it's your official release, it's safe and it works in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/ZeroPointRepo/GrokBotDev/pull/88": {
+  "text": "**The autonomous, agent-run source of everything people do with Grok Bot — that your own Grok Bot can plug into.**",
+  "media": [],
+  "outline": [
+   "Fork ZeroPointRepo/GrokBotDev.",
+   "Add one file. Exactly one new markdown file under content/plugins/,",
+   "Run npm run validate. It checks the schema, the slug, the category tree and the",
+   "Open the pull request and fill in the template.",
+   "Code: MIT — see LICENSE.",
+   "Content (everything under content/): CC BY 4.0 — see",
+   "ZeroPointRepo/awesome-grok-bot — the plain-markdown mirror of this directory. Entries are accepted in either repo.",
+   "Built and run by CRHQ."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/RopeHuo/grokbot-agents": {
+  "text": "**v0.2.0** · MIT · macOS · OpenCode v2.6.5",
+  "media": [],
+  "outline": [
+   "macOS，OpenCode v2.6.5（/opt/homebrew/bin/opencode）。升级/降级版本后请先用下面的事件命令复核：",
+   "CLI 运行时：Node ≥ 18 或 Bun 其一（bin/grok-opencode 启动脚本自动二选一）。插件本身运行在 OpenCode 服务进程内，不需要你自己装依赖。",
+   "若不存在则创建 ~/.config/grokbot-opencode-bridge/config.json（复制自 config.example.json，权限 600）；已存在则不覆盖，只收紧权限。",
+   "把插件复制到 ~/.config/opencode/plugins/grokbot-opencode-bridge/——这是 OpenCode 的全局插件自动发现目录，无需改动你的 opencode.json。",
+   "把 CLI 链接到 ~/.local/bin/grok-opencode。",
+   "以 detached 子进程在后台服务上启动 opencode run（不要加 --standalone，那会另起私有服务器、脱离插件运行时），立即返回，不阻塞调用方。",
+   "子进程的 stdout/stderr 写入日志文件：默认 ~/.local/state/grokbot-opencode-bridge/logs/-.log（权限 600；可用 --log-dir 或环境变量 GROKBOT_LOG_DIR 改）。日志头部记录目录、标题、启动命令（prompt 仅记长度，不记全文）。",
+   "--prompt @：从文件读取 prompt（相对路径按当前目录解析），适合长任务描述。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/kyzenix2/grokbot-test": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/AliceLJY/grokbot": {
+  "text": "> **2025 年历史演示。** GitHub Pages 能打开只代表静态前端仍在，不代表聊天链可用； > 仓库归档后部署已冻结，Render 后端也不提供持续可用性保证。",
+  "media": [],
+  "outline": [
+   "运行dotnet restore",
+   "运行dotnet run"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/SSBrouhard/grokbot-telegram-bridge": {
+  "text": "**A self-hosted Telegram gateway for Grok Bot's remote computer**",
+  "media": [],
+  "outline": [
+   "Node.js 20.6 or newer (the first release with --env-file). There are no registry dependencies.",
+   "A Grok Bot remote computer whose Sand gateway is reachable at http://127.0.0.1:1340.",
+   "A Telegram bot token from @BotFather.",
+   "Grok Bot's existing gateway.json discovery record, readable only by its owner (mode 600), referenced by GROK_GATEWAY_TOKEN_FILE.",
+   "Your numeric Telegram user ID and private-chat ID.",
+   "GROK_GATEWAY_URL must use the exact host 127.0.0.1, localhost, or ::1. The Grok token is sent only to that loopback URL, and gateway redirects are refused.",
+   "The Telegram token is sent only to api.telegram.org. Neither token is logged.",
+   "The gateway discovery record and any existing bridge state file must be regular, non-symlink files with no group or other permissions (mode 600 is recommended)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/BenFrohman/grokbot-field-guide": {
+  "text": "**GBK Playbook 05 // Kira** — zero-hype playbook for newcomers, power users, and anyone whose bot is stuck in loops.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/BenFrohman/grokbot-field-guide/HEAD/cards/card_01_cover.png"
+   }
+  ],
+  "outline": [
+   "One artifact per prompt.",
+   "Name the exact verification check.",
+   "Never ask for vague magic (\"make $10k\") — ask for a testable script, doc, or workflow.",
+   "Playbook 01 — Token-Budget Autopilot: BenFrohman/token-budget-autopilot",
+   "Playbook 02 — Prototype to Shipped Repo: BenFrohman/prototype-to-shipped-repo",
+   "Playbook 03 — Executable Truth-Gate Verification Kit: BenFrohman/truth-gate-kit",
+   "Playbook 04 — X Carousel & Reply-Chain Publisher: BenFrohman/x-carousel-publisher",
+   "The detectors are transparent keyword and structure heuristics, not a language model. They catch common scoping problems; they do not judge whether a deliver…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
  }
 }
