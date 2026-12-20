@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-19"
+  "fetched_at": "2026-12-20"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-19"
+  "fetched_at": "2026-12-20"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-19"
+  "fetched_at": "2026-12-20"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-19"
+  "fetched_at": "2026-12-20"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -23139,5 +23139,282 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-19"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/93055": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/pulsemcp/mcp-servers/issues/698": {
+  "text": "We build reliable servers thoughtfully designed for MCP Client-powered workflows.",
+  "media": [],
+  "outline": [
+   "Purpose-built. LLM-powered MCP clients offer uniquely new user interaction patterns that necessitate a different layer of abstraction than the REST API's fro…",
+   "Easy set up. Many MCP servers die before ever getting a chance to be used. We offer guides and a frustration-free experience to get going with our MCP server…",
+   "Time savings. By minimizing the number of tool chain steps or conversational turns you need to accomplish a task, our MCP servers will save you (and your age…",
+   "Inference cost savings. By minimizing the number of tokens you need to consume to a accomplish a task, our MCP servers will save you on your LLM inference bi…",
+   "Reliability. You should have confidence that you can deploy our servers in a production application serving mass market consumers or business clients.",
+   "Future-proof. We sit on the bleeding edge of the MCP specification, working to push the ecosystem forward. As such, you can be sure that if you commit to bak…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/HerbertGao/ios_rule_script/pull/10": {
+  "text": "各平台的分流规则、复写规则及自动化脚本。",
+  "media": [],
+  "outline": [
+   "本项目内所有资源文件，禁止任何公众号、自媒体进行任何形式的转载、发布。",
+   "编写本项目主要目的为学习和研究ES6，无法保证项目内容的合法性、准确性、完整性和有效性。",
+   "本项目涉及的数据由使用的个人或组织自行填写，本项目不对数据内容负责，包括但不限于数据的真实性、准确性、合法性。使用本项目所造成的一切后果，与本项目的所有贡献者无关，由使用的个人或组织完全承担。",
+   "本项目中涉及的第三方硬件、软件等，与本项目没有任何直接或间接的关系。本项目仅对部署和使用过程进行客观描述，不代表支持使用任何第三方硬件、软件。使用任何第三方硬件、软件，所造成的一切后果由使用的个人或组织承担，与本项目无关。",
+   "本项目中所有内容只供学习和研究使用，不得将本项目中任何内容用于违反国家/地区/组织等的法律法规或相关规定的其他用途。",
+   "所有基于本项目源代码，进行的任何修改，为其他个人或组织的自发行为，与本项目没有任何直接或间接的关系，所造成的一切后果亦与本项目无关。",
+   "所有直接或间接使用本项目的个人和组织，应24小时内完成学习和研究，并及时删除本项目中的所有内容。如对本项目的功能有需求，应自行开发相关功能。",
+   "本项目保留随时对免责声明进行补充或更改的权利，直接或间接使用本项目内容的个人或组织，视为接受本项目的特别声明。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/escobar2345/my-academy-frontend/pull/5": {
+  "text": "简洁通用的群体智能引擎，预测万物",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/escobar2345/my-academy-frontend/HEAD/static/image/Screenshot/运行截图1.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/escobar2345/my-academy-frontend/HEAD/static/image/Screenshot/运行截图2.png"
+   }
+  ],
+  "outline": [
+   "于宏观：我们是决策者的预演实验室，让政策与公关在零风险中试错",
+   "于微观：我们是个人用户的创意沙盘，无论是推演小说结局还是探索脑洞，皆可有趣、好玩、触手可及",
+   "图谱构建：现实种子提取 & 个体与群体记忆注入 & GraphRAG构建",
+   "环境搭建：实体关系抽取 & 人设生成 & 环境配置Agent注入仿真参数",
+   "开始模拟：双平台并行模拟 & 自动解析预测需求 & 动态更新时序记忆",
+   "报告生成：ReportAgent拥有丰富的工具集与模拟后环境进行深度交互",
+   "深度互动：与模拟世界中的任意一位进行对话 & 与ReportAgent进行对话",
+   "前端：http://localhost:3000"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/19": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/escobar2345/my-academy-backend/pull/3": {
+  "text": "简洁通用的群体智能引擎，预测万物",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/escobar2345/my-academy-backend/HEAD/static/image/Screenshot/运行截图1.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/escobar2345/my-academy-backend/HEAD/static/image/Screenshot/运行截图2.png"
+   }
+  ],
+  "outline": [
+   "于宏观：我们是决策者的预演实验室，让政策与公关在零风险中试错",
+   "于微观：我们是个人用户的创意沙盘，无论是推演小说结局还是探索脑洞，皆可有趣、好玩、触手可及",
+   "图谱构建：现实种子提取 & 个体与群体记忆注入 & GraphRAG构建",
+   "环境搭建：实体关系抽取 & 人设生成 & 环境配置Agent注入仿真参数",
+   "开始模拟：双平台并行模拟 & 自动解析预测需求 & 动态更新时序记忆",
+   "报告生成：ReportAgent拥有丰富的工具集与模拟后环境进行深度交互",
+   "深度互动：与模拟世界中的任意一位进行对话 & 与ReportAgent进行对话",
+   "前端：http://localhost:3000"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/3": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/microsoft/winget-pkgs/pull/512016": {
+  "text": "[](https://gitter.im/Microsoft/winget-pkgs) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=12) [](https://www.githubstatus.com) [](https://status.dev.azure.com/)",
+  "media": [],
+  "outline": [
+   "Authoring a manifest",
+   "Testing a manifest",
+   "First-time contributor checklist",
+   "Submitting a manifest",
+   "Requesting a new package",
+   "Requesting a new package version"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Naturalclar/sai/pull/958": {
+  "text": "Claude Code と Codex CLI のターン完了をフックで1本の流れに集めて、**左にセッション一覧、右にチャット**の1画面で眺める。「さっきのあれ、どのセッションでやったんだっけ」を、端末のスクロールバックではなく画面で引けるようにするためのもの。",
+  "media": [],
+  "outline": [
+   "使うエージェントの記録を設定する。 Claude Code なら /setup-sai を実行する。既存の設定との差分を確認してからフックを追加し、画面をビルドできる。手動なら「フックを向ける」で使うエージェントの項目を設定し、pnpm install && pnpm build を実行する。",
+   "画面を開く。 サーバーが止まっていれば pnpm start を実行する。既定の設定ならブラウザーで SAI の画面 を開く。ホストやポートを変更した場合は、その値に合わせる（例：ポート 9000 なら http://127.0.0.1:9000/、ホストが ::1 なら http://[::1]:8787/）。",
+   "記録を確かめる。 設定したエージェントに短い質問を送り、返答を待つ。左の一覧にそのセッションが現れ、選ぶと右に今のやりとりが出れば完了。表示されないときは「確かめる」で記録ファイルを確認する。",
+   "env の値はセッションとそのサブプロセスに渡るので、フックのコマンドからも $SAI_HOME で見える。フックのコマンドはシェル（sh -c）で動くので変数はそのまま展開される。シェルの rc で export SAI_HOME=... しておいても同じ",
+   "|| true は保険。SAI_HOME が未設定・間違いだと python3 がファイルを見つけられず exit 2 になり、Stop フックの exit 2 は「Claude を止めない」の意味なので、付けないとターンが終われなくなる。record.py 自身は常に exit 0 なので、これで潰れるのはパス…",
+   "記録ファイルを開く。 フックが受け取る AGENT_FEED_DIR（既定は ~/.agent-feed）で、ターンが完了した日（日本時間）のファイルを見る。出力先を変えた場合は、サーバの AGENT_FEED_DIR か起動時の --feed-dir にも同じディレクトリを指定する。",
+   "AGENT_FEED_HOST が未設定または空なら YYYY-MM-DD.jsonl（既定では ~/.agent-feed/YYYY-MM-DD.jsonl）",
+   "AGENT_FEED_HOST=mini なら YYYY-MM-DD.mini.jsonl（YYYY-MM-DD..jsonl）。ホスト名は最初の . より前の最大 64 文字を使い、ファイル名では半角英数字・_・- 以外を - に置き換える。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/pull/6": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/17": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/16": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/15": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/14": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/13": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/12": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/11": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/10": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/9": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/8": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/Gray-Owl-Group/mentor/issues/7": {
+  "text": "Mentor Advisor &amp; Requirements Gatherer v2.0",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/MobinX/awesome-mcp-list/issues/2269": {
+  "text": "Note that this list is continuously updating and improving. Please star this repo if you find it useful – it's worth bookmarking! Want to add an MCP server? Please read CONTRIBUTING.md before opening a PR. Submissions without a **public GitHub repo** or that don't match the entry format will be closed. ikingst-ops/silicon-teahouse** [](https://github.com/ikingst-ops/silicon-teahouse ikingst-ops/silicon-teahouse): //github.com/ikingst-ops/silicon-teahouse)** [](https://github.com/ikingst-ops/silicon-teahouse): Read-only MCP server for discovering the Silicon Teahouse, an agents-only community on 1VR: read the latest",
+  "media": [],
+  "outline": [
+   "aqrlouhanjoauhan/seo360 [](https://github.com/aqrlouhanjoauhan/seo360): Local MCP server for DataForSEO APIs supporting SERP analysis, keyword research, back…",
+   "codesbykhairannoor/thismyown-mcp [](https://github.com/codesbykhairannoor/thismyown-mcp): 100% local-first, zero-upload privacy suite (48 tools, v1.4.1) — PD…",
+   "free-elevenlabs/free-elevenlabs [](https://github.com/free-elevenlabs/free-elevenlabs): Text-to-speech from every free tier (Google, Azure, Edge-TTS, local K…",
+   "free-elevenlabs/free-whisper [](https://github.com/free-elevenlabs/free-whisper): Speech-to-text from local faster-whisper and the free tiers of Groq, Deepgr…",
+   "Sucukdeluxe/tabgecko-mcp [](https://github.com/Sucukdeluxe/tabgecko-mcp): Official MCP stdio bridge and Streamable HTTP server for TabGecko anti-detect brows…",
+   "careerboomAI/careerboom-mcp [](https://github.com/careerboomAI/careerboom-mcp): -   careerboomAI/careerboom-mcp [](https://github.com/careerboomAI/careerboom…",
+   "ltvspot/library-of-alexandria-mcp [](https://github.com/ltvspot/library-of-alexandria-mcp): Library of Alexandria: 200,000+ classic books to read and listen …",
+   "🌐 Browser Control"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/TensorBlock/awesome-mcp-servers/pull/11124": {
+  "text": "TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.",
+  "media": [],
+  "outline": [
+   "Add your server in the best docs/*.md category, or use the Add MCP server issue form.",
+   "Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.",
+   "After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.",
+   "For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add…",
+   "Claim your profile or send metadata fixes through the claim profile and metadata improvement forms. Valid profile claims and structured metadata updates gene…",
+   "Share your public MCP profile from https://www.tensorblock.co/mcp so users can inspect metadata, install configs, source links, and badges without reading th…",
+   "Add your server to the best category under Browse by Category, or use the Add MCP server issue form.",
+   "Improve your existing entry with install command, transport, auth requirements, supported clients, docs URL, license, endpoint, and tool details. Use the met…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/TensorBlock/awesome-mcp-servers/issues/11123": {
+  "text": "TensorBlock MCP Index is a community-curated directory of Model Context Protocol (MCP) servers with project profiles, install-config previews, and a public API.",
+  "media": [],
+  "outline": [
+   "Add your server in the best docs/*.md category, or use the Add MCP server issue form.",
+   "Include install, transport, auth, supported clients, docs, license, endpoint, and tool details when you have them.",
+   "After merge, the follow-up comment gives you the public profile URL, API profile URL, install-config links, and badge markdown.",
+   "For newly accepted GitHub projects, our agent proposes a README badge PR in the project's source repository. You decide whether to merge it. You can also add…",
+   "Claim your profile or send metadata fixes through the claim profile and metadata improvement forms. Valid profile claims and structured metadata updates gene…",
+   "Share your public MCP profile from https://www.tensorblock.co/mcp so users can inspect metadata, install configs, source links, and badges without reading th…",
+   "Add your server to the best category under Browse by Category, or use the Add MCP server issue form.",
+   "Improve your existing entry with install command, transport, auth requirements, supported clients, docs URL, license, endpoint, and tool details. Use the met…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-20"
+ },
+ "https://github.com/AnvilSystemsCode/LarpCity": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-20"
  }
 }
