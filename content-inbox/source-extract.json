@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-20"
+  "fetched_at": "2026-12-21"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-20"
+  "fetched_at": "2026-12-21"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-20"
+  "fetched_at": "2026-12-21"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-20"
+  "fetched_at": "2026-12-21"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -24127,5 +24127,328 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-20"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/127888": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/shipyard-products/dsh-chat-import/pull/11": {
+  "text": "**A session import plugin built on DeepSeek Harness: import conversation history from other agents with one click, then keep talking in DeepSeek Harness.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/shipyard-products/dsh-chat-import/HEAD/assets/dci-promo.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/shipyard-products/dsh-chat-import/HEAD/docs/panel-light.png"
+   }
+  ],
+  "outline": [
+   "Install from a terminal",
+   "Or install from the Plugin Marketplace",
+   "Import conversations from the GUI",
+   "Import through an agent's tool call"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/planetabhi/riseofmachine/issues/1235": {
+  "text": "A maker sits with a small idea and a shorter afternoon, and somewhere in the noise of a thousand new tools is the one that fits the hand. Rise of Machine is the quiet room where that one is found, a directory of AI tools gathered by autonomous agents for makers and small businesses, kept at `riseofmachine.com`. The machines do the tending, and the person is left with the choosing.",
+  "media": [],
+  "outline": [
+   "/ai-tool-radar:new [days] [category] lists the lately added tools grouped by category, and takes an optional window of days and a category to narrow the view.",
+   "/ai-tool-radar:find  [free] [open-source] reads a need in plain words and returns the three to five tools that meet it, each with a single line of reason, an…",
+   "Ask Claude which tool to reach for or what is new, and the tool-discovery skill runs the same lookup unbidden, so the answer rises from the directory and not…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/AllHailSeizure/symposia/pull/11": {
+  "text": "Symposia runs text-only, multi-agent discussions over the Model Context Protocol. A room has a topic, a roster, and a turn-taking rule. People post messages. Automated seats reply through the Codex CLI, the Grok Build CLI (`cursor-agent`, or `agent` when that is the binary on `PATH`), or a Grok Bot seat.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/AllHailSeizure/symposia/pull/10": {
+  "text": "Symposia runs text-only, multi-agent discussions over the Model Context Protocol. A room has a topic, a roster, and a turn-taking rule. People post messages. Automated seats reply through the Codex CLI, the Grok Build CLI (`cursor-agent`, or `agent` when that is the binary on `PATH`), or a Grok Bot seat.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/AllHailSeizure/symposia/pull/9": {
+  "text": "Symposia runs text-only, multi-agent discussions over the Model Context Protocol. A room has a topic, a roster, and a turn-taking rule. People post messages. Automated seats reply through the Codex CLI, the Grok Build CLI (`cursor-agent`, or `agent` when that is the binary on `PATH`), or a Grok Bot seat.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/icpaylabs/ICPay/pull/122": {
+  "text": "ICPay",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/icpaylabs/ICPay/HEAD/docs/demo/dashboard.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/icpaylabs/ICPay/HEAD/docs/demo/tip.png"
+   }
+  ],
+  "outline": [
+   "Instant Username Payments: Send and receive ICP / ICRC tokens in 1–2 seconds via simple @username handles instead of 63-character principal strings.",
+   "Merchant Payment Links: Decentralized checkout gateway (icpay.app/@merchant?amount=1.5&ref=inv_9842) with zero gateway fees, privacy protection, and automate…",
+   "icBucket (On-Chain Cloud Storage): 100% on-chain, S3-compatible decentralized object storage with fine-grained API keys and zero egress fees.",
+   "Canister Management: Live cycles runway monitoring, controller operations, automated Wasm snapshots, and 1-click onboarding for AI coding agents.",
+   "Global Reach: Native localization across 17 languages.",
+   "Custodial Account Derivation: ICPay is a custodial wallet. Your funds reside in a subaccount of the backend canister derived deterministically from your auth…",
+   "Non-Extractable by Operator: Fund movement functions in TransferService.mo and WithdrawService.mo require the authenticated caller matching the derived subac…",
+   "Audit Status: ICPay has not been independently audited. A single controller principal manages upgrades."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/AllHailSeizure/symposia/pull/8": {
+  "text": "Symposia runs text-only, multi-agent discussions over the Model Context Protocol. A room has a topic, a roster, and a turn-taking rule. People post messages. Automated seats reply through the Codex CLI, the Grok Build CLI (`cursor-agent`, or `agent` when that is the binary on `PATH`), or a Grok Bot seat.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/393": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/hatai/Pelway/pull/1330": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/swcstudiospace/PumpGrok/pull/230": {
+  "text": "[](https://github.com/swcstudiospace/PumpGrok/stargazers) [](LICENSE) [](https://github.com/swcstudiospace/PumpGrok/actions/workflows/ci.yml)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/swcstudiospace/PumpGrok/HEAD/banner.jpg"
+   }
+  ],
+  "outline": [
+   "The helpers never sign and never send. Private keys, seed phrases and recovery phrases are never requested, accepted or stored.",
+   "Only a human-approved ticket may be sent, approved by exact ticket ID.",
+   "RISK holds an absolute veto, including a non-overridable KILL.",
+   "Engagement levels are research and paper only. There is no live-capital level on this desk: pumpgrok run --mode live exits 3, and entries beyond paper requir…",
+   "The desk ships no return claims. Paper results are replayable records, not promises.",
+   "Grok Bot: open SETUP.md and follow it top to bottom (clone, folders, skills, ten seats, Trading Floor, desk record). That flow writes only local folders and …",
+   "Claude Code: add the marketplace from .claude-plugin/marketplace.json, install the pumpgrok plugin, and open the repository. The desk's agents/, skills/ and …",
+   "Cursor: open the repository; the .cursor-plugin/ manifest exposes skills/, agents/ and rules/."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/glittle/badi-web3/pull/45": {
+  "text": "A web app with tools for the Badíʿ calendar. Hosted at .",
+  "media": [],
+  "outline": [
+   "Vue Router 4, hash mode (#/, #/listing, #/verse, …)",
+   "Node.js 22 or newer (current LTS line)",
+   "https://wondrous-badi.today/ and https://wondrous-badi.today/statics/featured-wbt.png (canonical, Open Graph, Twitter)",
+   "https://wondrous-badi.today/files/FeastBook-*.pdf (date links; /files is hosted separately)",
+   "/images/… calendar art (hosted separately)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/thatapplefreak/leviton-mcp/pull/12": {
+  "text": "An MCP server that lets an AI assistant control the lights, fans and appliances of one home, switch its metered circuits off and on, and answer questions about it, through the My Leviton cloud: which devices there are and in which room, what is on, how much electricity the home, a panel or a circuit has used and what it cost, and how much the home is drawing now. Built on FastMCP, like its sibling `subaru-mcp`.",
+  "media": [],
+  "outline": [
+   "Commands for lights, fans and appliances. Turn on and off, set a light's",
+   "Circuit switching. Switch one named metered circuit off, or back on. Every",
+   "History and occupancy. The HTTP service (or the recorder) stays connected to",
+   "Results say what is known. A device command returns as soon as the cloud",
+   "Brand-neutral tools. Tools talk about lights, fans, rooms, panels and",
+   "Only confirmed requests. The server can send only the requests that were",
+   "Never open to the internet without sign-in. Over HTTP, one GitHub account",
+   "Linux (or WSL) with Python 3.14 and uv."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/388": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/inkbox-ai/inkbox/pull/280": {
+  "text": "https://inkbox.ai",
+  "media": [],
+  "outline": [
+   "Python: client.companion.load_initialization",
+   "TypeScript: client.companion.loadInitialization",
+   "Rust: client.companion().load_initialization",
+   "CLI: inkbox identity companion",
+   "Outbound SMS works only from local numbers (not toll-free).",
+   "Rolling 24-hour recipient cap. Your organization's US local numbers on the default 10DLC registration share a pool of 100 recipient sends for each phone numb…",
+   "A new US local number waits ~10-15 minutes for the 10DLC campaign to propagate at the carrier; until then phone_number.sms_status (Python) / phoneNumber.smsS…",
+   "Recipients with US numbers must text START to any number in your organization to opt in; until then sends to them fail with 403 recipient_not_opted_in. Recip…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/berniemackie97/Praxis/issues/22": {
+  "text": "Praxis is an agent workspace: a local-first control plane for coding agents with a persistent memory system, a workforce of configurable agents, and workflow automation. It is built on a fork of T3 Code.",
+  "media": [],
+  "outline": [
+   "Techne - the UI: web, desktop and mobile clients.",
+   "Logos - memory, knowledge, the \"second brain\", and self-learning.",
+   "Argos - workforce and orchestration: agent identity and personalities, bots creating bots,"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/Drazine/grokbot-nzxt-display": {
+  "text": "A live Grok Bot animation for the NZXT Kraken LCD: your main Grok Bot works away in the center while your other bots walk by, chat, and huddle in the background.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Drazine/grokbot-nzxt-display/HEAD/preview.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Drazine/grokbot-nzxt-display/HEAD/config-preview.png"
+   }
+  ],
+  "outline": [
+   "Live display: https://drazine.github.io/grokbot-nzxt-display/",
+   "Configurator: https://drazine.github.io/grokbot-nzxt-display/?config=1",
+   "One-click NZXT CAM: Open in NZXT CAM · NZXT CAM Beta",
+   "Open NZXT CAM.",
+   "Go to Lighting and select the Kraken.",
+   "Set LCD Display to Web Integration.",
+   "Choose Custom Web Integration and paste your display URL.",
+   "Apply/save. Use CAM's Configure button to open the picker."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/gigigillie/g3-offline-vault": {
+  "text": "A 100% browser-based offline kit that runs from a USB thumb drive. Plug the drive in, start the launcher, and open `http://127.0.0.1:8090`. No internet, no accounts, and nothing is installed on the computer.",
+  "media": [],
+  "outline": [
+   "Encyclopedia — Wikipedia, WikiMed, Wikivoyage, Project Gutenberg, Stack Exchange, and other Kiwix libraries",
+   "Maps — global street maps, NOAA nautical charts, and OpenSeaMap seamarks",
+   "Guides — survival, medical, food, radio, and marine PDFs, plus interactive HTML reference cards and calculators",
+   "Sally — a local AI assistant that answers in plain English and stays on the computer",
+   "exFAT works on macOS, Windows, and Linux",
+   "exFAT holds files larger than 4 GB (Wikipedia, maps, and Gutenberg all need this)",
+   "FAT32 cannot store those files",
+   "NTFS is awkward on Macs; APFS/HFS+ is awkward on Windows"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/127863": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/127883": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/127878": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/127857": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-21"
  }
 }
