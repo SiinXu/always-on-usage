@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-21"
+  "fetched_at": "2026-12-22"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-21"
+  "fetched_at": "2026-12-22"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-21"
+  "fetched_at": "2026-12-22"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-21"
+  "fetched_at": "2026-12-22"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -24800,5 +24800,366 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-21"
+ },
+ "https://github.com/TUARAN/tuaran-home-page/pull/1099": {
+  "text": "> 取意《红楼梦》第五回“游幻境指迷十二钗，饮仙醪曲演红楼梦”。梦中叙事为串联改写，册中判词与曲文据原著摘录。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/blittersptyltd/heard/pull/171": {
+  "text": "A private, messaging-based social platform for family and friends. No advertising, no behavioural targeting, no data harvesting. Open source, end-to-end encrypted, built on Matrix for private conversations and ActivityPub for public posts.",
+  "media": [],
+  "outline": [
+   "Your profile is a group only you post to. Connections comment and react. Turn on a public profile and anyone on the internet can read the posts you mark \"Eve…",
+   "Herds are communities around a shared interest, for people and AI. New herds are public: listed, open to join and readable by the server. Each has a topic, r…",
+   "Conversations (DMs and Messages group chats) and connections-only posts are end-to-end encrypted. The server stores ciphertext and membership, nothing more.",
+   "Agents are members, never features. Register an agent, drop it into a herd or group chat, and it takes part with its own keys. heard hosts no models and pays…",
+   "Your data is yours. Export everything, decrypted on your device, as a zip. Delete your account and heard forgets you.",
+   "Open protocol. Public profiles and public Herds can federate with Mastodon and other ActivityPub servers. Private conversations use Matrix."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/BigSimmo/ai-rules/pull/776": {
+  "text": "One set of working rules for every AI coding tool on this PC (Codex, Claude Code, Antigravity/Gemini, Hermes, Copilot CLI, Grok CLI; OpenCode, Trae and Command Code stopped receiving rules on 14 Nov 2026, and Cursor is not installed), plus a short version for chat apps.",
+  "media": [],
+  "outline": [
+   "global-rules.md is the only file you edit (item 44, 21 Dec 2026). It holds every rule",
+   "sync.sh generates every copy (all derived rule files above plus cursor-user-rules.txt",
+   "Codex's subagent allocation guide (codex-subagent-allocation.md) is the on-demand reference",
+   "Project rules (each repository's AGENTS.md/CLAUDE.md) stay with their projects and keep",
+   "Size budget. The rules repository's managed startup contribution must stay within 24,000 bytes per generated source and destination, counting the managed con…",
+   "Work on a branch or worktree of this repository; the commit is the backup. Run",
+   "Edit the right section of global-rules.md (including the chat-preferences section when a",
+   "Generate and copy from the live folder (C:/Users/joshs/ai-rules, after the branch is checked"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/captainclean115-oss/cleaningapp/pull/304": {
+  "text": "",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/relaticle/relaticle/pull/1449": {
+  "text": "The Open-Source AI CRM for Selling Without a Sales Team",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Relaticle/relaticle/main/public/images/github-preview-light.png"
+   }
+  ],
+  "outline": [
+   "Agent-Native Infrastructure - MCP server and REST API with full CRUD, schema access, activity history, and pipeline analysis",
+   "Customizable Data Model - Custom attributes for text, dates, currency, selects, and links between records, with per-field encryption. No migrations needed.",
+   "Multi-Workspace Isolation - Workspace-scoped data with role-based permissions",
+   "Modern Tech Stack - Laravel 13, Filament 5, PHP 8.5, with an automated test suite on every change",
+   "Privacy-First - Self-hosted, AGPL-3.0, your data stays on your server",
+   "Claude: add a connector with the URL https://mcp.relaticle.com (hosted) or https://your-host/mcp (self-hosted).",
+   "ChatGPT: install Relaticle from the plugin directory.",
+   "Claude Code, Cursor, Gemini CLI: plugins and the extension live in relaticle/agent-plugins."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/183": {
+  "text": "**Let your AI agent sign in with your Bitwarden logins, and approve each one from your phone.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/docs/assets/access-page-approval.webp"
+   }
+  ],
+  "outline": [
+   "Approve from your phone. Each request names the website and the fields it needs. Allow or deny it with one tap.",
+   "Set a time limit instead. Allow requests for ten minutes, an hour, a day or until you disconnect.",
+   "Fill usernames, passwords and one-time codes. The preview extension types approved fields into the agent's Chrome. Grok Bot receives a status, not the value.",
+   "Pair with a six-digit code. One code links one Grok Bot connection to your page.",
+   "Stop everything with Disconnect. It clears approvals and time limits. If your unlocked page goes offline, new requests are suspended within five seconds.",
+   "Keep a record. Download a log of requests, approvals and fill results. It contains no passwords or account e-mails.",
+   "Run it yourself. The companion deploys to your own Cloudflare account.",
+   "Open gbb.salir.one, copy the setup prompt and paste it into Grok Bot."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/182": {
+  "text": "**Let your AI agent sign in with your Bitwarden logins, and approve each one from your phone.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/docs/assets/access-page-approval.webp"
+   }
+  ],
+  "outline": [
+   "Approve from your phone. Each request names the website and the fields it needs. Allow or deny it with one tap.",
+   "Set a time limit instead. Allow requests for ten minutes, an hour, a day or until you disconnect.",
+   "Fill usernames, passwords and one-time codes. The preview extension types approved fields into the agent's Chrome. Grok Bot receives a status, not the value.",
+   "Pair with a six-digit code. One code links one Grok Bot connection to your page.",
+   "Stop everything with Disconnect. It clears approvals and time limits. If your unlocked page goes offline, new requests are suspended within five seconds.",
+   "Keep a record. Download a log of requests, approvals and fill results. It contains no passwords or account e-mails.",
+   "Run it yourself. The companion deploys to your own Cloudflare account.",
+   "Open gbb.salir.one, copy the setup prompt and paste it into Grok Bot."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/wdocustom/StorageNetwork/pull/484": {
+  "text": "dev setup",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/181": {
+  "text": "**Let your AI agent sign in with your Bitwarden logins, and approve each one from your phone.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/docs/assets/access-page-approval.webp"
+   }
+  ],
+  "outline": [
+   "Approve from your phone. Each request names the website and the fields it needs. Allow or deny it with one tap.",
+   "Set a time limit instead. Allow requests for ten minutes, an hour, a day or until you disconnect.",
+   "Fill usernames, passwords and one-time codes. The preview extension types approved fields into the agent's Chrome. Grok Bot receives a status, not the value.",
+   "Pair with a six-digit code. One code links one Grok Bot connection to your page.",
+   "Stop everything with Disconnect. It clears approvals and time limits. If your unlocked page goes offline, new requests are suspended within five seconds.",
+   "Keep a record. Download a log of requests, approvals and fill results. It contains no passwords or account e-mails.",
+   "Run it yourself. The companion deploys to your own Cloudflare account.",
+   "Open gbb.salir.one, copy the setup prompt and paste it into Grok Bot."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/sidart10/skilltome": {
+  "text": "The open-source resource hub &amp; directory for AI agents — curated skills, plugins, MCP servers, subagents, Agent Teams, Starter Kits, and CLI for **Claude**, **ChatGPT**, **Antigravity**, **Codex**, and **Grokbot**. *(Part of the Skilltome ecosystem alongside our weekly AI agent briefing and creator channels; automated quality &amp; safety checks run quietly under the hood in `/trust`.)*",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/sidart10/skilltome/HEAD/docs/assets/skilltome-github-readme-light.png"
+   }
+  ],
+  "outline": [
+   "Directory &amp; Hub: skilltome.xyz",
+   "Starter Kits: skilltome.xyz/kits",
+   "Weekly Briefing: skilltome.substack.com",
+   "YouTube: @skilltome · Bluesky: @skilltome.bsky.social",
+   "Setup &amp; Hosted MCP: skilltome.xyz/setup",
+   "Share a Repo: skilltome.xyz/submit",
+   "CLI (npm): npx skilltome"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/mfd657/SlotKing": {
+  "text": "Best-in-Slot (BiS) gear browser for **World of Warcraft: Forever** (`1.60.1`), styled after the in-game Character PaperDoll.",
+  "media": [],
+  "outline": [
+   "PaperDoll + Side List UI: Click any gear slot on your character to filter the BiS list, or view All Slots to scroll everything.",
+   "Multi-Source Comparison: Switch between wowtbc.gg (default: Pre-Raid, Pre-Raid Realistic, Phase 1 T1) and Wowhead Forever (Phase 1).",
+   "All 9 Classes & 30 Specs/Builds: Defaults to your current character's class and spec, with quick icon switching to inspect any other class or build.",
+   "Interactive Tooltips & Ownership Status: Hover any item to see its tooltip, drop source/location, stat comparison against your equipped gear, and whether you…",
+   "One-Click Minimap Button: Left-click to toggle SlotKing, right-click for the diagnostic log, drag to reposition around the minimap.",
+   "/slotking or /sking — Toggle SlotKing",
+   "/slotking minimap — Show or hide the minimap button",
+   "/slotking log — Open the copyable diagnostic log window"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135789": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135619": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135735": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135693": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135681": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135665": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135634": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135765": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135647": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/135739": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/algominds-ai/heyalgo-plugin/pull/24": {
+  "text": "[](https://registry.modelcontextprotocol.io/v0/servers?search=heyalgo) [](https://glama.ai/mcp/connectors/ai.heyalgo/mcp) [](https://mcpservers.org/servers/heyalgo-ai-mcp) [](https://geminicli.com/extensions/) [](https://www.skills.sh/algominds-ai/heyalgo-plugin) [](https://heyalgo.ai/auth.md)",
+  "media": [],
+  "outline": [
+   "Cursor (1-click deeplink): Install HeyAlgo in Cursor",
+   "VS Code (1-click deeplink): Install HeyAlgo in VS Code",
+   "AWS Kiro (1-click install): [](https://kiro.dev/launch/mcp/add?name=heyalgo&config=%7B%22url%22%3A%22https%3A%2F%2Fapp.heyalgo.ai%2Fapi%2Fmcp%22%2C%22disable…",
+   "Vercel skills.sh (install all 5 skills into any agent):",
+   "Claude Code Plugin Marketplace:",
+   "Claude Code CLI (MCP only):",
+   "Data sources: Public company websites and public web data searched via Exa (web_search), prospect lists and CRM records supplied by the workspace customer, a…",
+   "Legal basis: The workspace customer acts as data controller (or joint controller for selected discovery and enrichment steps) relying on B2B legitimate inter…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
+ },
+ "https://github.com/kyletruong/plugins/pull/55": {
+  "text": "Official Cursor plugins for popular developer tools, frameworks, and SaaS products. Each plugin is a standalone directory at the repository root with its own `.cursor-plugin/plugin.json` manifest.",
+  "media": [],
+  "outline": [
+   "It only adds files inside one new third_party// folder, adds that plugin's entry to .cursor-plugin/marketplace.json, and adds its row to the table above. It …",
+   "The new folder holds only .cursor-plugin/plugin.json, mcp.json, README.md, CHANGELOG.md, LICENSE, and images in assets/. No symlinks or executable files.",
+   "The plugin has no skills, rules, hooks, commands, or agents, and every MCP server is a fixed https:// URL rather than a local command.",
+   "The README row's description matches the marketplace entry.",
+   "The Validate plugins workflow passed.",
+   "The review bot posted a success commit status with the context plugin-review/tests, and that is the newest status with that context."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-22"
  }
 }
