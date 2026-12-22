@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-22T14:18:27.102Z",
+ "last_ingest": "2026-12-22T23:19:23.551Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -152763,6 +152763,1406 @@
     }
    },
    "added_at": "2026-12-22T14:18:27.102Z"
+  },
+  {
+   "id": "medium:evelobsternest.medium.com/can-grok-bot-qualify-sales-leads-and-research-accounts-lobsternest-76fe7e2e34fc",
+   "url": "https://evelobsternest.medium.com/can-grok-bot-qualify-sales-leads-and-research-accounts-lobsternest-76fe7e2e34fc",
+   "source": "medium",
+   "source_name": "Medium",
+   "author": "Eve | LobsterNest",
+   "date": "2026-12-22",
+   "likes": null,
+   "product": "grok-bot",
+   "text": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest\n",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "zh-TW": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "en": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "ja": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "ko": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "ms": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "vi": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "fr": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "es": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    },
+    "de": {
+     "title": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest",
+     "summary": "Can Grok Bot qualify sales leads and research accounts? | LobsterNest"
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/wdocustom/storagenetwork/pull/499",
+   "url": "https://github.com/wdocustom/StorageNetwork/pull/499",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wdocustom",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "MAX leads: show a lead once Storage Network has reached out\n## Why\nGrokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator. Storage Network does that outreach, so the operator shouldn't see a lead until it's done.\n\n## What changes\n- **Leads waiting on outreach are hidden.** A new lead Storage Network hasn't reached out to yet is left off the business's MAX leads and counted instead: \"Storage Network is reaching out to 1 more lead for you. Each one shows up here once we have.\"\n  - A lead shows up once Grokbot sends `replied`, or once it's handed off.\n  - Exception: listing agents with an email still show right away, since that email is the business's to send.\n- **Blocked leads:** Grokbot can now report a lead it couldn't reach with `{ \"leadId\", \"blocked\": true, \"reason\" }` on `/api/max-leads/replied`. Example: Hanover Flats, whose Instagram DMs are closed to accounts they don't follow. A blocked lead stays off the business's leads. A normal reply later clears the block.\n- **Schema:** migration `229_max_lead_outreach_blocked.sql` (additive) adds `max_leads.outreach_blocked_at` and `outreach_blocked_reason`. Already applied to production.\n- **Outside clients' packages and terms for Grokbot:** `/api/max-leads/areas` now returns an outside (MAX-only) client's own packages, each with what it `includes`, and their terms as `faqs` (delivery fees, extra weeks, lost-tote fees, what can't go in a tote). Before, it returned only a starting price. Tote Boss is the first client with these filled in.\n- **Finder doc:** documents `blocked`, and asks Grokbot to reach out in the same run it reports a find.\n\n## Testing\n- tsc clean.\n- vitest: 237 files, 2,117",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "zh-TW": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "en": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "ja": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "ko": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "ms": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "vi": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "fr": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "es": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    },
+    "de": {
+     "title": "MAX leads: show a lead once Storage Network has reached out",
+     "summary": "MAX leads: show a lead once Storage Network has reached out ## Why Grokbot found 7 leads for WDO Custom at 10:38 AM Central and reached out about three hours later. In between, the leads sat on the operator's MAX leads as \"New\", with a draft and \"Mark contacted\" buttons, so they looked like a to-do for the operator."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/eytanyariv-jpg/open-jarvis/pull/8",
+   "url": "https://github.com/eytanyariv-jpg/open-jarvis/pull/8",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "eytanyariv-jpg",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Stop assuming who the user is\n<!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} -->\n_Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_\n\n## What was wrong\n\nJarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a $100K MRR goal used in every brainstorm, a do-not-contact file in `~/GrokBot`, and a company memory with an investor pipeline.\n\n## What this changes\n\n- The text sent to the model says \"they\" for the user. The first line of the prompt explains that.\n- Brainstorms tie ideas to the user's own goals. The do-not-contact rule stays, without the hardcoded file.\n- No tool, parser or setting changes. Code comments keep their old wording.\n\n## Checks you ran\n\n`mac/Tests/PromptWordingTests.swift` checks the prompts and tool descriptions. The full suite runs in CI on macOS 15 and macOS 26. The new wording has not been tried in a live call with a model.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "zh-TW": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "en": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "ja": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "ko": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "ms": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "vi": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "fr": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "es": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    },
+    "de": {
+     "title": "Stop assuming who the user is",
+     "summary": "Stop assuming who the user is <!-- claude-projects-attribution: {\"github_login\":\"eytanyariv-jpg\"} --> _Requested by **Eytan** · [project thread](https://claude.ai/code/project/chan_01RqN2v9uvi1voS6kuAzK9c1?thread=cmsg_01RqN2v9uvi1voS6kuAzK9c15N394eC9Ds2GBz2SU1fAJM)_ ## What was wrong Jarvis's instructions and tool descriptions called every user \"he\". A few lines also carried one person's setup: a"
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/njabruzzo/legendofmacar/issues/1294",
+   "url": "https://github.com/njabruzzo/legendofmacar/issues/1294",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "njabruzzo",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "LOM First Person | Studio board · First five minutes\nNick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio). Use this thread for claims and evidence. The table records initial assignments. Latest dated evidence per ID determines current status. No assignment implies an agent has started.\n\n|ID|Owner|Deliverable|Initial state|\n|---|---|---|---|\n|OPS-01|GrokBot / Alfred|Check collisions, PRs and blockers, return one digest|Ready|\n|MOTION-01|Cursor|One ordinary orc melee wind-up, contact and recovery study|Ready|\n|QA-01|Claude|Recheck #1289 and #1290 on current main, independent opening baseline|Ready|\n|ART-01|Gemini|Entrance, four brothers and maul reference set|Ready|\n|INT-01|Codex|Check QA PRs and review motion against current first-person build|Queued|\n|MUSIC-01|Codex / Nick|Compare a new heroic arrangement with Deep Oath and Iron Host|Brief ready|\n\nClaim with ID, owner, UTC, base SHA or reference, exact files and next check. Update with evidence, blocker and next step. Use one comment per meaningful change. If disconnected, return the same text to Nick. Keep private material out of the thread. No automatic reassignment, deployment or paid calls.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "zh-TW": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "en": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "ja": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "ko": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "ms": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "vi": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "fr": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "es": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    },
+    "de": {
+     "title": "LOM First Person | Studio board · First five minutes",
+     "summary": "LOM First Person | Studio board · First five minutes Nick’s production board for the first-person opening. [Studio handbook and assignments](https://github.com/njabruzzo/legendofmacar/tree/studio/first-five/docs/studio)."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/blittersptyltd/heard/pull/175",
+   "url": "https://github.com/blittersptyltd/heard/pull/175",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "braddown",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Reduce idle Hermes transcript reads in agent SDK 0.3.60\nReuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact. Force a periodic recent page during quiet periods and fall back to full reads when metadata is unavailable. Tool schemas and GrokBot webhook routines are unchanged.\n\nThe five-minute idle fixture makes 10 recent requests instead of 60 and verifies identical delivered snapshots. Includes regression tests for failed publication, replay gaps, access changes, expiry and cursor resets, plus the checked release archive.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "zh-TW": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "en": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "ja": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "ko": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "ms": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "vi": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "fr": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "es": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    },
+    "de": {
+     "title": "Reduce idle Hermes transcript reads in agent SDK 0.3.60",
+     "summary": "Reduce idle Hermes transcript reads in agent SDK 0.3.60 Reuse the current session lookup and live subscription to detect activity. Keep authorisation and delivery checks, cursor processing and active cadence intact."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/swcstudiospace/omega-prime/pull/188",
+   "url": "https://github.com/swcstudiospace/Omega-Prime/pull/188",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "SomeRandmGuyy",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Integration, gates, merge train prepared (Wave 7, stacked on #187)\nWave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`). **Draft — DO NOT MERGE**: the train is held (see the hold section below). Nothing in the stack was merged by this wave.\n\nThis PR's only code change is `omega_prime/tests/test_native_wave7_integration.py` — the tests pinning the pause/steer interposition decision. The rest is the phase record (`.planning/phases/wave7-integration-gates.md`) and the receipt.\n\nHeadlines: the full stack verified as one body of work (cargo 81/81 local + Texas with md5-verified sources; seam suites 212 passed; ten-file set 311 passed native, 214 passed + 2 skipped fallback incl. the new pins; golden-schema drift check green in both configurations; the dashboard+grokbot sweep's only failures are the 6 catalogued baseline grokbot failures, proven identical on unmodified main). Interposition DECIDED against, from the code, with the correction that Wave 6's \"bundle-attached\" wording was inaccurate (the bundle has no pause/steer member). Port matrix closed 50/50. H-2 yolo untouched — the owner's decision is pending separately, and nothing here depends on it.\n\n## Plan\n\nFallback plan (the prompt failed the second-uplift detection test, so the plan rides here):\n\n- [x] n1-understand: read architecture.md, port-matrix.md, the Wave 3–6 phase records (esp. Wave 6 §5), the PR stack state.\n- [x] n2-interposition: assemble the code evidence (core gate vs harness gate contracts, channel vs PromptQueue, bundle contents) and decide — do not interpose; pin the decision with tests in both configurations.\n- [x] n3-integration-local: cargo test + clippy, seam suites, ten-file set, Wave 7 pins, dashboard/grokbot sweep with baselin",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "zh-TW": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "en": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "ja": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "ko": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "ms": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "vi": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "fr": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "es": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    },
+    "de": {
+     "title": "Integration, gates, merge train prepared (Wave 7, stacked on #187)",
+     "summary": "Integration, gates, merge train prepared (Wave 7, stacked on #187) Wave 7 of the Omega Prime Rust core + four-agent port programme (Space task 82): integration, gates, and the merge train — prepared, not fired. Stacked on PR #187 (`rust-core/port-wave6`)."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/swk-tools/threebot/pull/590",
+   "url": "https://github.com/swk-tools/threebot/pull/590",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "sreekaransrinath",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(web): keep menus and popovers opaque in the Grok Bot skin\nIn the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card. The same skin also sets menu rows to `height: 32px`, which overrides the 44px rows meant for touch screens.\n\nThis PR:\n\n- Gives floating menus and popovers the elevated palette surface, at full opacity and with no fade or blur. Surfaces covered: app menu, attachment menu, selection bar, listboxes, `[data-popover]`, side chats, context meter, help tips, update popover, and the anchored model picker. The hairline border and shadow keep the edge visible. Square corners from Settings still apply.\n- Stops the Grok Bot skin from shrinking touch rows. Rows are 36px with a mouse and 44px on coarse pointers.\n- Adds an inset focus ring, so keyboard focus stays visible inside scrolling menus.\n- Marks **Sign out** in the account menu as destructive and tints destructive menu items, at ≥4.76:1 contrast in every palette.\n\n![Dark Grok Bot: account menu over the usage card, before and after](https://raw.githubusercontent.com/sreekaransrinath/threebot/8bfc7e8d0a644096d4a3094bb3436dc1598af69c/proof/pr6/pr6-hero-popover-dark.png)\n![Light Grok Bot: account menu, before and after](https://raw.githubusercontent.com/sreekaransrinath/threebot/8bfc7e8d0a644096d4a3094bb3436dc1598af69c/proof/pr6/pr6-hero-popover-light.png)\n\n## Verification\n\n- New `web/tests/menu-surfaces.test.mts` covers the opaque surfaces, touch row heights, the anchored picker animation and keyboard focus. `grokbot-ui.test.mts` is updated for the row-height override.\n- Rebased on current `main` (c4484198). `npm --prefix web run typecheck` and `typecheck:tests` pass. In the full web suite, 2622 of 2623 tests pass when run together with this repo",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "zh-TW": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "en": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "ja": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "ko": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "ms": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "vi": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "fr": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "es": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    },
+    "de": {
+     "title": "fix(web): keep menus and popovers opaque in the Grok Bot skin",
+     "summary": "fix(web): keep menus and popovers opaque in the Grok Bot skin In the Grok Bot skin, open menus and popovers are 92% opaque with a backdrop blur, so the text underneath shows through the menu items. It's easiest to see over the sidebar's usage card."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/andrewwhite7/quote-master/issues/507",
+   "url": "https://github.com/andrewwhite7/quote-master/issues/507",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "andrewwhite7",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS)\n## Problem (P0, multi-tenant branding)\nEvery customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appears to come from True Safe Garage Doors.\n\n## Evidence (real inbox delivery, prod `454dae9b`, 2026-12-22)\nFresh test company **QA Prod Pass 1222** (`fb17d85d-1f97-447e-ab89-4fcfe636dafe`), customer `em2136w5+prodqa@mail.grokbot.com`. All 3 emails verified in the inbox:\n\n| Email | message_id | From | Reply-To | Subject |\n|---|---|---|---|---|\n| Quote #1001 | 30882660 | `QA Prod Pass 1222 <quotes@truesafegaragedoors.com>` | `em2136w5+prodqa-owner@mail.grokbot.com` | Your quote from QA Prod Pass 1222 - ProdQA Customer’s quote |\n| Job booked | 30882838 | `QA Prod Pass 1222 <quotes@truesafegaragedoors.com>` | `em2136w5+prodqa-owner@mail.grokbot.com` | You're booked with QA Prod Pass 1222 - Wednesday, December 23, 2026 |\n| Invoice INV-1002 | 30883564 | `QA Prod Pass 1222 <quotes@truesafegaragedoors.com>` | `em2136w5+prodqa-owner@mail.grokbot.com` | Invoice INV-1002 from QA Prod Pass 1222 - $125 |\n\nAll 3 of 3 leak `@truesafegaragedoors.com`. Body links are correct (`app.squatchflow.com/s/…`, `/pay/…`); Reply-To correctly goes to the company owner.\n\n## Cause\n`server/utils/email.ts` at `454dae9b` hardcodes `const FROM_ADDRESS = 'quotes@truesafegaragedoors.com'` and builds `from` as `${fromName} <${FROM_ADDRESS}>` for every non-platform send. It is **not** controlled by any env var. The only override is `WELCOME_EMAIL_FROM` (Vercel, production+preview, encrypted, updated 2026-12-15), and it only affects the platform \"SquatchFlow\" welcome email (`platformFrom: true`), with fallback to the",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "zh-TW": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "en": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "ja": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "ko": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "ms": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "vi": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "fr": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "es": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    },
+    "de": {
+     "title": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (har",
+     "summary": "P0: Every tenant's customer emails send from quotes@truesafegaragedoors.com (hardcoded FROM_ADDRESS) ## Problem (P0, multi-tenant branding) Every customer-facing email sent on behalf of a SquatchFlow company in **production** is sent from `quotes@truesafegaragedoors.com` (True Safe's own domain), regardless of which company sends it. A brand-new unrelated tenant's customers receive mail that appea"
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/microsoft/winget-pkgs/pull/514710",
+   "url": "https://github.com/microsoft/winget-pkgs/pull/514710",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "UnownBot",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "New version: xAI.GrokBot version 1.15.0\nAutomatically updated by 🌌 Anthelion.\n\n<details>\n<summary>Debug</summary>\n\nRun URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047\nAnthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b\n</details>\n\n ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/514710)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "zh-TW": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "en": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "ja": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "ko": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "ms": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "vi": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "fr": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "es": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    },
+    "de": {
+     "title": "New version: xAI.GrokBot version 1.15.0",
+     "summary": "New version: xAI.GrokBot version 1.15.0 Automatically updated by 🌌 Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/51180084047 Anthelion komac SHA: 89515a8358219515057e65f3f7eff721cc86887b </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/5"
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/curtisjm/nix/pull/100",
+   "url": "https://github.com/curtisjm/nix/pull/100",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "curtisjm",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Install Grok Bot Desktop on the ThinkPad\n## Why the change\n\nThe ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac.\n\n## Change outline\n\nAdd Grok Bot from the pinned Numtide packages to the Linux desktop profile.\n\n## Evidence\n\nEvaluated all four package selections and the ThinkPad system. Fetched 1.11.3 on the ThinkPad and verified the executable, icons and launcher. Both grokbot and sand links resolved to Grok Bot in a temporary desktop database. Activation and sign-in remain untested.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "zh-TW": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "en": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "ja": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "ko": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "ms": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "vi": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "fr": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "es": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    },
+    "de": {
+     "title": "Install Grok Bot Desktop on the ThinkPad",
+     "summary": "Install Grok Bot Desktop on the ThinkPad ## Why the change The ThinkPad has the Grok CLI but needs the separate Grok Bot desktop app that Curtis already has on the Mac. ## Change outline Add Grok Bot from the pinned Numtide packages to the Linux desktop profile."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/n0mahd/mixtape/pull/245",
+   "url": "https://github.com/n0mahd/mixtape/pull/245",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "n0mahd",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d)\n## Summary\n\nCompletes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**:\n\n1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):**\n   - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`).\n   - Updates `HubHTTPClient.AckAgentPush` (`internal/client/http.go`) to send applied file hashes (`applied_files`) alongside `FetchPendingAgentPushes` (`GET /api/agents/pending-pushes` / `POST /api/agents/push-ack`).\n   - Adds the opt-in push worker (`internal/client/agents.go`, invoked from `runAgentSyncLoopWith` and `mxtp agents sync`):\n     - Polls `GET /api/agents/pending-pushes` **only** when at least one explicit `[[agents]]` entry in `client.toml` has `allow_push = true`.\n     - Enforces **dual consent**: explicit local `allow_push = true` for the exact slug + `provider` in `{grokbot, muse}` (unconditionally refuses `openbot` so `openbot.db` is never touched) + local synced Knowledge `workspaces/<slug>/workspace.toml` (when present) has `mode = \"two-way\"`.\n     - Independently re-verifies `secret.FirstLine` before touching disk, applies managed Markdown files via `GrokBotLocalProvider.Push` / `MuseLocalProvider.Push` with `0600` pre-overwrite backups under `~/.local/state/mixtape-client/replaced/agents/<slug>/` and `0644` target writes, and ACKs every push with applied hashes or sanitized secret-free/path-free errors.\n\n2. **Hub Web UI & Offline Desktop `localui` Parity (`internal/hubapi/`, `internal/web/`, `internal/webviews/`):**\n   - Extracts shared `State.PreviewAgentPush` and `State.ExecuteAgentPush` in `internal/hubapi/agents_twoway.go` and refuses local-only `openbot` two-way upgrades with plain-English `openbot.db` guidance.\n   - Adds owner-passkey + CSRF + `SameO",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "zh-TW": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "en": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "ja": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "ko": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "ms": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "vi": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "fr": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "es": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    },
+    "de": {
+     "title": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, ful",
+     "summary": "feat(agents): Phase 2 Slice 4 — opt-in push worker, two-way/conflict Web UI, full E2E & docs (T-137-p2d) ## Summary Completes **Agents Phase 2 — Slice 4 (`T-137-p2d`, final slice)**: 1. **Dual-Consent Opt-In Client Push Worker (`internal/client/`):** - Adds optional `allow_push = true` (default `false`, omitted on save when false) to `[[agents]]` in `client.toml` (`internal/client/config.go`)."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/intersubjective/tentura/issues/1638",
+   "url": "https://github.com/Intersubjective/tentura/issues/1638",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ichorid",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via ×\nFound during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**.\n\n**Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`.\n\n**Steps to reproduce:**\n1. Open Field (`#/home/constellation`) and click a person node (`Bob Vance`) to open the inspection sheet.\n2. Dismiss the sheet by clicking its `×` (**Close** / **Закрыть**) button.\n3. Click a person node (`Alice Park`) to open the inspection sheet again.\n4. Press `Escape`.\n\n**Expected:** `Escape` dismisses the inspection sheet and returns focus to `Alice Park` (as it does on a fresh first open).\n\n**Actual:** Pressing `Escape` does not close the inspection sheet (`closed: false`, focus does not return). Clicking `×` still closes it.\n\n- vadim-grokbot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "zh-TW": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "en": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "ja": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "ko": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "ms": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "vi": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "fr": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "es": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "de": {
+     "title": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a pr",
+     "summary": "[QA #1634] Field inspection: Escape key fails to dismiss person sheet after a prior sheet was closed via × Found during QA pass #1634 (Item 2: Inspection) on dev **7.87.17**. **Environment:** `EN 1440×900`, `EN 1280×800`, `EN 375×667` (reloaded), `RU 375×667` (DPR 2, reloaded), light theme, account `qa1634-five@test.tentura.local`."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/intersubjective/tentura/issues/1637",
+   "url": "https://github.com/Intersubjective/tentura/issues/1637",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ichorid",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px\nFound during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**.\n\n**Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`.\n\n**Steps to reproduce:**\n1. Open Field (`#/home/constellation`) at `375×667` (DPR 2), reload, and record the 5 person node positions (`Clara Oswald (74, 539)`, `Eva Chen (74, 490)`, `Alice Park (220, 539)`, `Bob Vance (220, 490)`, `Dan Miller (270, 539)`).\n2. Tap bottom-navigation **People** (`Люди`), then **Requests** (`Запросы`), then **Field** (`Поле`).\n\n**Expected:** Node positions and graph framing remain identical after returning to Field (as they do on desktop `1440×900` / `1280×800` where `maxDelta = 0 px`).\n\n**Actual:** Returning to Field on `375×667` shifts nodes by up to **50 px** in both EN and RU (`Clara Oswald dx=-50`, `Eva Chen dx=-50`, `Alice Park dx=-2, dy=+19`, `Bob Vance dx=-2, dy=+4`).\n\n![i3-after-nav-ru-375x667.png](https://raw.githubusercontent.com/Intersubjective/tentura/qa-assets/shots/1634/i3-after-nav-ru-375x667.png)\n\n- vadim-grokbot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "zh-TW": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "en": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "ja": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "ko": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "ms": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "vi": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "fr": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "es": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    },
+    "de": {
+     "title": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts",
+     "summary": "[QA #1634] Field: on 375×667 phone, navigating People → Requests → Field shifts node positions by up to 50 px Found during QA pass #1634 (Item 4: Graph identity) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check), EN & RU, light theme, account `qa1634-five@test.tentura.local`."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/intersubjective/tentura/issues/1636",
+   "url": "https://github.com/Intersubjective/tentura/issues/1636",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ichorid",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint\nFound during QA pass #1634 (Items 1 & 5) on dev **7.87.17**.\n\n**Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.local` and `qa1634-sixty@test.tentura.local`. Confirmed both **with and without** Flutter semantics enabled.\n\n**Steps to reproduce:**\n1. Open Field (`#/home/constellation`) in mobile emulation (`375×667` DPR 2 or `320×568`) with first-run banners visible.\n2. Reload the page (`F5` / `page.reload`) and wait for full load.\n\n**Expected:** The Field canvas renders cleanly inside its bounds without overflowing rings.\n\n**Actual:** An oversized blue circle/ring (~375×360 px) overflows out of the Field canvas across the empty-accounts banner, filter chips, and bottom hint in both light and dark themes. Navigating away and returning (or entering Arranging mode) clears it.\n\n![i5-blue-ring-en-375x667-light.png](https://raw.githubusercontent.com/Intersubjective/tentura/qa-assets/shots/1634/i5-blue-ring-en-375x667-light.png)\n![i5-blue-ring-en-375x667-dark.png](https://raw.githubusercontent.com/Intersubjective/tentura/qa-assets/shots/1634/i5-blue-ring-en-375x667-dark.png)\n\n- vadim-grokbot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "zh-TW": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "en": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "ja": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "ko": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "ms": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "vi": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "fr": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "es": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    },
+    "de": {
+     "title": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue c",
+     "summary": "[QA #1634] Field: mobile cold load (375×667 & 320×568) draws an oversized blue circle overflowing out of the map canvas over banners and bottom hint Found during QA pass #1634 (Items 1 & 5) on dev **7.87.17**. **Environment:** `375×667` (DPR 2, mobile emulation, reloaded before check) and `320×568` (DPR 2, reloaded before check), EN & RU, light & dark themes, accounts `qa1634-five@test.tentura.loc"
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/intersubjective/tentura/issues/1635",
+   "url": "https://github.com/Intersubjective/tentura/issues/1635",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ichorid",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid\nFound during QA pass #1634 (Item 1: Camera) on dev **7.87.17**.\n\n**Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 imported contacts).\n\n**Steps to reproduce:**\n1. Open Field (`#/home/constellation`) on `1440×900` desktop with 5 imported contacts (untouched camera). Observe the 5 nodes form a regular pentagon (`span: 233×221 px`).\n2. Live-resize viewport down through `1280×800` → `375×667` → `320×568`.\n3. Live-resize viewport back up through `375×667` → `1280×800` → `1440×900`.\n\n**Expected:** Untouched camera re-fits smoothly in both directions and returns to the desktop pentagon framing at `1440×900`.\n\n**Actual:** Crossing the mobile breakpoint (`375×667`) flattens the pentagon into a 2-row trapezoid (`345×87 px`), and resizing back up to `1440×900` never restores the pentagon — the graph remains a giant stretched trapezoid (`863×215 px`, ~3.7× wider than cold load `233×221 px`).\n\n![i1-resize-down-375.png](https://raw.githubusercontent.com/Intersubjective/tentura/qa-assets/shots/1634/i1-resize-down-375.png)\n![i1-resize-up-1440.png](https://raw.githubusercontent.com/Intersubjective/tentura/qa-assets/shots/1634/i1-resize-up-1440.png)\n\n- vadim-grokbot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "zh-TW": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "en": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "ja": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "ko": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "ms": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "vi": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "fr": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "es": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    },
+    "de": {
+     "title": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×66",
+     "summary": "[QA #1634] Field camera: live resize across mobile breakpoint (1440×900 → 375×667 → 1440×900) permanently distorts 5-node pentagon into a stretched trapezoid Found during QA pass #1634 (Item 1: Camera) on dev **7.87.17**. **Environment:** Desktop `1440×900` → `1280×800` → `375×667` → `320×568` → `375×667` → `1280×800` → `1440×900`, EN, light theme, account `qa1634-five@test.tentura.local` (5 impor"
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/hongfaqiu/rokbot/pull/308",
+   "url": "https://github.com/hongfaqiu/rokbot/pull/308",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hongfaqiu",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(clients): route connected-apps settings deep links on mobile (#307)\nFixes #307.\n\n## Root cause\n\nThe Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor. On the mobile clients the tap fell through with no reaction:\n\n- **Android**: the official RN bundle has no `connected-apps` entry in its `SETTINGS_ROUTES` table (the `GrokBotLinks` parser therefore does not treat the link as a settings link), our companion `SettingsDeepLinkRouter.resolveTargetActivity` has no native screen for it, and `normalizeIncomingDeepLinkIntent` passed the `grokbot://` intent through untouched.\n- **iOS**: `RBResolveSettingsTargetKey` had no `connected-apps` entry, so `RBOpenSettingsURL` returned `NO` and the link went to `RCTLinkingManager`/RN, which does not know the route either.\n\nThe mobile apps do have the page: the \"连接应用 / Connect apps\" settings row navigates to the Expo Router screen `settings/plugins`.\n\n## Fix\n\n- **Android companion** (`SettingsDeepLinkRouter.java`, `RokBotBootstrap.java`): add `rnRouteForAnchor(\"connected-apps\") -> \"settings/plugins\"` and rewrite the incoming settings deep-link intent to `sand-mobile://settings/plugins` in `normalizeIncomingDeepLinkIntent`, so RN / Expo Router opens the Connect Apps screen. Rebuilt `android/bin/classes2.dex` and updated `android/recipes/manifest.json` (`companionDexSha256`).\n- **iOS dylib** (`RBDeepLinks.m`): map `connected-apps` in `RBResolveSettingsTargetKey` and route it to `RBOpenAppRoute(@\"settings/plugins\")` in `RBOpenSettingsURL`. Rebuilt `ios/bin/RokBotLocal.dylib` and updated the three iOS manifest `dylibSha256` pins.\n- **Tests**: extended `android/tests/settings-deeplink-router.test.mjs` (including enabling the JVM harness again: it was missing the `BotContextActivity` stub and a `String` `putExtra` overload, s",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "zh-TW": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "en": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "ja": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "ko": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "ms": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "vi": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "fr": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "es": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    },
+    "de": {
+     "title": "fix(clients): route connected-apps settings deep links on mobile (#307)",
+     "summary": "fix(clients): route connected-apps settings deep links on mobile (#307) Fixes #307. ## Root cause The Host settings catalog directs the model to emit `grokbot://app/v1/settings?id=connected-apps`, and the desktop/web clients map that anchor."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/hongfaqiu/rokbot/issues/307",
+   "url": "https://github.com/hongfaqiu/rokbot/issues/307",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "zrtnb6",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应\n## 现象\n\nBot 在对话里发出的内部深链接：\n\n```\ngrokbot://app/v1/settings?id=connected-apps\n```\n\n在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。\n\n## 复现步骤\n\n1. 在对话里让 Bot 引导去连接应用，Bot 回复中包含 `grokbot://app/v1/settings?id=connected-apps` 链接；\n2. 点击该链接；\n3. 页面没有任何反应。\n\n## 期望\n\n点击后跳转到「设置 → 连接应用」页面；如果该路由不支持，至少给出提示，而不是静默无反应。\n\n## 可能原因（供参考）\n\nRokBot 的外部深链接已改为 `rokbot-local://` 协议，iOS 端也是独立 Bundle ID，但 Bot 仍在发官方原版的 `grokbot://` 链接。点击时可能没有 App 接这个 scheme，或客户端未实现 `settings` 路由的处理，于是静默失败。建议在对话链接处理里把 `grokbot://app/v1/settings?id=...` 映射到客户端内部对应的设置页。\n\n## 环境\n\n- 自托管 Host（2026-12-18 部署）\n- 手机端客户端\n- 与 #247（连接应用设置页渲染崩溃）、#243（settings 路由注入 TDZ 崩溃）不是同一问题：本问题是链接点击后无任何反应，页面本身手动进入可正常使用。",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "zh-TW": {
+     "title": "bug(client): 對話內 grokbot://app/v1/settings?id=connected-apps 深鏈接可點擊但點擊無反應",
+     "summary": "bug(client): 對話內 grokbot://app/v1/settings?id=connected-apps 深鏈接可點擊但點擊無反應 ## 現象 Bot 在對話裏發出的內部深鏈接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手機端客戶端裏這條鏈接是可點擊的（也能長按複製），但點擊後毫無反應：不跳轉、不報錯，只能手動進設置找「連接應用」。 ## 復現步驟 1."
+    },
+    "en": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "ja": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "ko": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "ms": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "vi": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "fr": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "es": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    },
+    "de": {
+     "title": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应",
+     "summary": "bug(client): 对话内 grokbot://app/v1/settings?id=connected-apps 深链接可点击但点击无反应 ## 现象 Bot 在对话里发出的内部深链接： ``` grokbot://app/v1/settings?id=connected-apps ``` 在手机端客户端里这条链接是可点击的（也能长按复制），但点击后毫无反应：不跳转、不报错，只能手动进设置找「连接应用」。 ## 复现步骤 1."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/fendifrost-dot/ai-video-tool/pull/707",
+   "url": "https://github.com/fendifrost-dot/ai-video-tool/pull/707",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "fendifrost-dot",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "CMEW V1 consult: corrected order\nDocs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "zh-TW": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "en": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "ja": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "ko": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "ms": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "vi": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "fr": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "es": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    },
+    "de": {
+     "title": "CMEW V1 consult: corrected order",
+     "summary": "CMEW V1 consult: corrected order Docs only. Fendi's corrected V1-01/V1-02 order in the Grokbot camera consult."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/pulsatrixtechnologies/sagax/issues/10232",
+   "url": "https://github.com/pulsatrixtechnologies/sagax/issues/10232",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jencryzthers",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box\n1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow). \"Choose a default\" is passed as the empty-list text, not as the closed pill's text. Already in 0.8.212.\n2. The keyboard focus ring of the microphone button in the message box shows only as four corner marks.\n3. Routines at 1024 px with a routine open: the drawn scrollbar of the list crosses the middle of it, over the search field and the rows.\n4. A question card floating above the message box (Claude layout, 390 to 1024 px): the status line between the card and the box is blurred and unreadable.\n5. Customize mode: the \"Search · Routines\" tray is drawn over the message box (Grok Bot layout, desktop width), and the save bar covers the account row at 768 and 1024 px.\n\nItems 2 to 5 were not compared with 0.8.212.\n\nExpected: the closed pill says that no default is chosen; a whole focus ring; the scrollbar at the edge of its list; a readable or hidden status line; customize trays that cover nothing.\n\nFiles: `src/components/settings/ApprovalRulesSections.tsx`, `src/components/SettingsPrimitives.tsx` (`PillSelect`), `src/components/ComposerVoiceButton.tsx`, `src/lib/overlay-scrollbars.ts`, `src/components/Composer.tsx-parts/ComposerWaitingOverlay.tsx`, `src/styles.css`, `src/components/ui-customize/UiCustomizeChrome.tsx`.\n\n\nFound by a screen-by-screen pass of the released 0.8.215 (commit 683232e3) in the Grok Bot and Claude layouts, web build, headless Chrome, invented data. Refs [M-20261222-083, M-20261222-084].\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01Cx2Nd5wVE9bw5Gc9x6jb9Y",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "zh-TW": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "en": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "ja": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "ko": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "ms": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "vi": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "fr": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "es": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    },
+    "de": {
+     "title": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the",
+     "summary": "Web and desktop: empty review mode pill, clipped focus ring, scrollbar over the routines list, blurred status line and customize trays over the message box 1. Settings > Permissions, \"Review mode\": when no default is set, the pill is empty (only the arrow)."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/pulsatrixtechnologies/sagax/issues/10231",
+   "url": "https://github.com/pulsatrixtechnologies/sagax/issues/10231",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jencryzthers",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English\nIn the French interface:\n\n1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout).\n2. A room shows the line \"<bot>'s recent-work brief covers N private chats with you\" in English.\n\nBoth were already there in 0.8.212. Plurals and Markdown marks are tracked in #10224, card labels in #10154, engine errors in #10169.\n\nExpected: both strings follow the app language.\n\nFiles: `server/store-titles.ts` and the places that draw the title, `server/recall/recall-disclosure.ts`.\n\n\nFound by a screen-by-screen pass of the released 0.8.215 (commit 683232e3) in the Grok Bot and Claude layouts, web build, headless Chrome, invented data. Refs [M-20261222-083, M-20261222-084].\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01Cx2Nd5wVE9bw5Gc9x6jb9Y",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "zh-TW": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "en": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "ja": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "ko": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "ms": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "vi": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "fr": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "es": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    },
+    "de": {
+     "title": "French interface: untitled conversations read New thread, and the recent-work li",
+     "summary": "French interface: untitled conversations read New thread, and the recent-work line of a room is in English In the French interface: 1. A conversation that has no message yet is titled \"New thread\" in the sidebar and in the header (seen in the Claude layout)."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/pulsatrixtechnologies/sagax/issues/10230",
+   "url": "https://github.com/pulsatrixtechnologies/sagax/issues/10230",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jencryzthers",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width\n1. Opening the bot panel moves the whole window sideways for a few frames. At 390 px the document scrolls 390 px to the side during 5 to 10 frames, then comes back (measured). At 1440 px in the Grok Bot layout the first painted frame shows the sidebar and header shifted left by about 40 px. A likely lead: the panel takes focus while it is still off screen (`dialog?.focus()` without `preventScroll`), a line 0.8.212 already had.\n2. Settings > Appearance at 390 px, \"Usage pill placement\" row: the label wraps one word per line and the list runs out of the sheet. Already in 0.8.212.\n\nExpected: the page never moves sideways while a panel opens; the row wraps the list under the label.\n\nFiles: `src/components/BotSettingsDialog.tsx`, `src/components/settings/AppearanceSettings.tsx`, `src/components/SettingsPrimitives.tsx`.\n\n\nFound by a screen-by-screen pass of the released 0.8.215 (commit 683232e3) in the Grok Bot and Claude layouts, web build, headless Chrome, invented data. Refs [M-20261222-083, M-20261222-084].\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01Cx2Nd5wVE9bw5Gc9x6jb9Y",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "zh-TW": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "en": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "ja": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "ko": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "ms": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "vi": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "fr": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "es": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    },
+    "de": {
+     "title": "Opening the bot panel moves the whole page sideways, and the usage pill setting",
+     "summary": "Opening the bot panel moves the whole page sideways, and the usage pill setting is squashed at phone width 1. Opening the bot panel moves the whole window sideways for a few frames."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/marcusbandit/diablo/issues/1032",
+   "url": "https://github.com/marcusbandit/diablo/issues/1032",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "marcusbandit",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "He can join an online meeting, take notes and answer when asked\nFrom a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it.\n\n**Done when**\n- From a Google Meet, Zoom or Teams link, or a calendar event (#465), he joins as a guest through his own browser (#473) under a name that says he is an assistant.\n- He writes notes and actions into an artifact, and speaks only when his name is said.\n- He joins only when told to, or when a standing order (#477) says so, and leaves when the meeting ends.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "zh-TW": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "en": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "ja": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "ko": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "ms": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "vi": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "fr": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "es": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "de": {
+     "title": "He can join an online meeting, take notes and answer when asked",
+     "summary": "He can join an online meeting, take notes and answer when asked From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/marcusbandit/diablo/issues/1031",
+   "url": "https://github.com/marcusbandit/diablo/issues/1031",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "marcusbandit",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "He can call someone and do the talking\nFrom a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it.\n\nToday `phone_command` only dials for the owner.\n\n**Done when**\n- He makes an outbound call through a telephony provider the owner connects, says he is an assistant calling for the owner, does the errand and reports back with a transcript.\n- Every call asks first, with the number, the reason and the highest price. A monthly cap holds.\n- The owner can follow the words live and hang up from the app.\n- Emergency and premium numbers are refused. Tested against a fake provider.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "zh-TW": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "en": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "ja": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "ko": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "ms": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "vi": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "fr": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "es": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    },
+    "de": {
+     "title": "He can call someone and do the talking",
+     "summary": "He can call someone and do the talking From a comparison with Hermes Agent and Grok Bot on 2026-12-22. The owner asked for every item on it."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/pulsatrixtechnologies/sagax/issues/10229",
+   "url": "https://github.com/pulsatrixtechnologies/sagax/issues/10229",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jencryzthers",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty\nClaude layout:\n\n1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button. The 0.8.215 notes say the name stays readable beside the header controls.\n2. Clicking the bot name in the header does nothing. The 0.8.215 notes say a click on the name opens or closes the bot panel (it does in the Grok Bot layout).\n3. At 390 px the greeting of a new conversation (\"Good afternoon, <first name>\") is cut on both sides.\n4. While the bots are still loading, the left column says there is no conversation yet. The notes say the app no longer says it has nothing while loading.\n\nItems 1 to 3 were already there in 0.8.212; item 4 was not compared.\n\nExpected: the name ends with an ellipsis before the buttons; the name opens the panel; the greeting wraps; the column shows a loading state.\n\nFiles: `src/components/ChatView.tsx-parts/BreadcrumbTitle.tsx`, `src/components/ChatView.tsx-parts/GreetingHome.tsx`, `src/components/PlacesSidebar.tsx`.\n\n\nFound by a screen-by-screen pass of the released 0.8.215 (commit 683232e3) in the Grok Bot and Claude layouts, web build, headless Chrome, invented data. Refs [M-20261222-083, M-20261222-084].\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01Cx2Nd5wVE9bw5Gc9x6jb9Y",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "zh-TW": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "en": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "ja": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "ko": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "ms": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "vi": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "fr": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "es": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    },
+    "de": {
+     "title": "Claude layout: the bot name runs under the header buttons and cannot be clicked",
+     "summary": "Claude layout: the bot name runs under the header buttons and cannot be clicked, the greeting is cut on a phone, and loading reads as empty Claude layout: 1. A long bot name never shortens: at 390 and 768 px, and at 1440 px with a page open beside the conversation, it runs under the Share pill and the panel button."
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
+  },
+  {
+   "id": "gh:github.com/marcusbandit/diablo/issues/1037",
+   "url": "https://github.com/marcusbandit/diablo/issues/1037",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "marcusbandit",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Diablo can do everything Hermes Agent and Grok Bot can\nThe owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot.\n\n- [x] Safety base first: #1024, #457, #458, #470\n- [x] His own browser: #473, #474, #475\n- [x] Shop in any store: #1030\n- [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478\n- [x] Google and Outlook calendar: #465\n- [x] WhatsApp, Slack, Signal and Discord: #482\n- [ ] Talk over him without his name: #521\n- [x] Calls where he does the talking: #1031\n- [x] Online meetings: #1032\n- [x] Pictures and video: #1033\n- [x] iPhone, Mac and Windows: #1034\n- [x] Put an artifact online: #1035\n- [x] A room with several assistants: #1036\n\nRules for all of it: every feature is a part in its own folder (docs/components.md), off until its setup is done; anything that spends money, speaks to other people or publishes asks first; what he reads on a page, in a mail or in a chat is data and never an order.",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "zh-TW": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "en": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "ja": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "ko": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "ms": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "vi": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "fr": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "es": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    },
+    "de": {
+     "title": "Diablo can do everything Hermes Agent and Grok Bot can",
+     "summary": "Diablo can do everything Hermes Agent and Grok Bot can The owner's ask of 2026-12-22, after comparing the three: everything on the list of what they can do and Diablo cannot. - [x] Safety base first: #1024, #457, #458, #470 - [x] His own browser: #473, #474, #475 - [x] Shop in any store: #1030 - [x] Start by himself on a mail, an alert or a webhook: #476, #477, #478 - [x] Google and Outlook calend"
+    }
+   },
+   "added_at": "2026-12-22T23:19:23.551Z"
   }
  ]
 }
