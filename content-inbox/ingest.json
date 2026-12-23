@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-23T06:15:14.689Z",
+ "last_ingest": "2026-12-23T14:02:03.621Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -155565,6 +155565,1406 @@
     }
    },
    "added_at": "2026-12-23T06:15:14.689Z"
+  },
+  {
+   "id": "gh:github.com/useswitchboard/switchboard/pull/114",
+   "url": "https://github.com/useswitchboard/switchboard/pull/114",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Hedingber",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add Grok Build: a webhook automation answers the bot\nAdds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers.\n\n## How it works\n- **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages. MCP events and background MCP tasks aren't available there.\n- **Delivery is Grok Bot's**, with one difference: a wake carries the automation's own key (`Authorization: Bearer …`) where Grok Bot's is signed.\n- **Its own address, `/grok-build`.** Both apps sign in with the same OAuth callback, so the address is what tells them apart, as Muse's `/muse` does.\n- **Follow-ups are faster.** After an answer the run waits up to 45 seconds for the next message (`wait_for_more`), so a follow-up doesn't start a new run. If that run went away, the message wakes a new one.\n\n## Setup is more manual than Grok Bot's\nA Grok Build chat can't add an MCP server or create an automation, so the person does both:\n1. Add the MCP server from a direct link, and sign in.\n2. Paste the setup link in a chat. It answers with a one-time Switchboard page.\n3. On that page, open the automation (it's filled in), click Create, and paste its webhook address and auth header. The header goes only to that page, never through a chat, and is checked with Grok Build before it's saved.\n\n## Tested live on the test server\n| | Message received to reply sent |\n|---|---|\n| First message | 13 s and 15 s |\n| Follow-up within 45 s | 8 s and 7 s |\n\nAlso checked: setup from a new chat with only the setup link, `/status`, the chat's history across runs, a group mention, and that the group isn't told what was said in the DM.\n\nNot tested yet: answering with the desktop app quit, and WhatsApp.\n\n## Good to know\n- Someone who already connected Grok Bot sees that conne",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "zh-TW": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "en": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "ja": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "ko": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "ms": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "vi": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "fr": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "es": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    },
+    "de": {
+     "title": "Add Grok Build: a webhook automation answers the bot",
+     "summary": "Add Grok Build: a webhook automation answers the bot Adds Grok Build (the app formerly called Cursor) as an agent of its own: a person gets a Telegram bot or WhatsApp agent that Grok Build answers. ## How it works - **Woken by a webhook automation**, which runs in Grok Build's cloud and costs nothing between messages."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/rosch100/pluxee-moneymoney/pull/16",
+   "url": "https://github.com/rosch100/Pluxee-MoneyMoney/pull/16",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rosch100",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ci: coderabbit-retry.yml wieder entfernen\nEntfernt `.github/workflows/coderabbit-retry.yml` wieder.\n\nDer Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“. Der Workflow und ein per-Repo-Secret `CODERABBIT_TRIGGER_TOKEN` werden deshalb nicht mehr benötigt.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Änderungen**\n  * Automatische erneute Anfragen für CodeRabbit-Prüfungen nach einer Rate-Limit-Meldung werden nicht mehr ausgeführt. Dadurch werden ausstehende Prüfungen nicht mehr über diesen Ablauf erneut angestoßen.\n  * Auch die Möglichkeit, diesen Ablauf manuell oder regelmäßig auszulösen, entfällt.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "zh-TW": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "en": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ja": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ko": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ms": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "vi": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "fr": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "es": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "de": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/rosch100/mlp-versicherungen-moneymoney/pull/18",
+   "url": "https://github.com/rosch100/MLP-Versicherungen-MoneyMoney/pull/18",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rosch100",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ci: coderabbit-retry.yml wieder entfernen\nEntfernt `.github/workflows/coderabbit-retry.yml` wieder.\n\nDer Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“. Der Workflow und ein per-Repo-Secret `CODERABBIT_TRIGGER_TOKEN` werden deshalb nicht mehr benötigt.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Wartung**\n  * Automatische erneute Anfragen für CodeRabbit-Reviews entfallen. Der bisherige Ablauf zur Prüfung offener Pull Requests und zum Auslösen weiterer Reviews ist nicht mehr verfügbar. Andere Änderungen an sichtbaren Funktionen oder der Bedienung sind in dieser Änderung nicht enthalten.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "zh-TW": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "en": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ja": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ko": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ms": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "vi": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "fr": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "es": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "de": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/rosch100/shareview-moneymoney/pull/20",
+   "url": "https://github.com/rosch100/Shareview-MoneyMoney/pull/20",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rosch100",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ci: coderabbit-retry.yml wieder entfernen\nEntfernt `.github/workflows/coderabbit-retry.yml` wieder.\n\nDer Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“. Der Workflow und ein per-Repo-Secret `CODERABBIT_TRIGGER_TOKEN` werden deshalb nicht mehr benötigt.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Entfernt**\n  * Automatische und manuelle erneute Review-Anfragen für offene Pull Requests werden nicht mehr ausgeführt.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "zh-TW": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "en": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ja": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ko": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ms": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "vi": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "fr": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "es": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "de": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/rosch100/presidential-bank-moneymoney/pull/20",
+   "url": "https://github.com/rosch100/Presidential-Bank-MoneyMoney/pull/20",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rosch100",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ci: coderabbit-retry.yml wieder entfernen\nEntfernt `.github/workflows/coderabbit-retry.yml` wieder.\n\nDer Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“. Der Workflow und ein per-Repo-Secret `CODERABBIT_TRIGGER_TOKEN` werden deshalb nicht mehr benötigt.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Entfernt**\n  * Die automatische erneute Anforderung von CodeRabbit-Prüfungen für offene Pull Requests wurde entfernt.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "zh-TW": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "en": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ja": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ko": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ms": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "vi": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "fr": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "es": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "de": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/rosch100/givve-moneymoney/pull/14",
+   "url": "https://github.com/rosch100/Givve-MoneyMoney/pull/14",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rosch100",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ci: coderabbit-retry.yml wieder entfernen\nEntfernt `.github/workflows/coderabbit-retry.yml` wieder.\n\nDer Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“. Der Workflow und ein per-Repo-Secret `CODERABBIT_TRIGGER_TOKEN` werden deshalb nicht mehr benötigt.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Änderungen**\n  * Automatische erneute Review-Anfragen für offene Pull Requests werden nicht mehr versendet. Dadurch können ausstehende CodeRabbit-Prüfungen länger unbearbeitet bleiben, wenn keine manuelle Anfrage erfolgt. Die bisherige automatische Wiederholung in regelmäßigen Abständen sowie der manuelle Start dieser Wiederholung entfallen.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "zh-TW": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "en": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ja": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ko": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ms": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "vi": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "fr": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "es": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "de": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/rosch100/bank-of-america-moneymoney/pull/19",
+   "url": "https://github.com/rosch100/Bank-of-America-MoneyMoney/pull/19",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rosch100",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ci: coderabbit-retry.yml wieder entfernen\nEntfernt `.github/workflows/coderabbit-retry.yml` wieder.\n\nDer Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“. Der Workflow und ein per-Repo-Secret `CODERABBIT_TRIGGER_TOKEN` werden deshalb nicht mehr benötigt.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **Änderungen**\n  * Die automatische erneute Anforderung von CodeRabbit-Reviews nach einer Wartezeit entfällt.\n\n<!-- end of auto-generated comment: release notes by coderabbit.ai -->",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "zh-TW": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "en": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ja": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ko": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "ms": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "vi": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "fr": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "es": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    },
+    "de": {
+     "title": "ci: coderabbit-retry.yml wieder entfernen",
+     "summary": "ci: coderabbit-retry.yml wieder entfernen Entfernt `.github/workflows/coderabbit-retry.yml` wieder. Der Retry bei CodeRabbit-Rate-Limits läuft jetzt zentral über die GrokBot-Routine „CodeRabbit Rate-Limit Retry“."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1342",
+   "url": "https://github.com/hatai/Pelway/pull/1342",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "pelway-dev[bot]",
+   "date": "2026-12-22",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "未署名コミットとレビュー nit の既定の扱いを明文化する\n## 概要\n\n未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻す。\n\nCloses #1338\n\n## 変更内容\n\n- `.agents/skills/command-team/SKILL.md`: 「未署名コミットと nit の既定の扱い」を追加。既定で進められる未署名コミットの範囲、hatai に戻す例外、署名状態・名義・対応する記録を照合する役割と時点、admin マージの対象を広げない境界、未署名コミットだけではキュー投入の経路を変えないこと、Trunk が拒否したときの停止と報告、印の無い nit と `[文書のずれ]` の nit の既定を置いた。round 3 では、対象外を「上のどちらの記録も無い実装コミット」と名義の食い違うコミットに定め、`agent-gh-resign` が終了コード 0 で見送った警告だけでは再署名失敗の記録にしないこと、コミットごとの表現不能理由を特定する警告だけを API 表現限界の記録の根拠にすること、名義の食い違いと署名済み・署名なしの混在や範囲のつながりによる見送りの扱いを明記した。\n- `.agents/skills/implement-issue/SKILL.md`: 手順 8 でレビュー委託前の未署名コミット照合を求め、手順 9 に正本への参照を追加した。round 3 では、照合で対象外または確認不能な未署名コミットがあるときの停止を「止まる条件」の表に足し、書くべき証拠（コミットの SHA、GitHub の署名状態、作者・committer、見つからなかった記録）を定め、手順 8・9 の停止条件一覧と Draft 解除直前の照合手順にそろえた。`[文書のずれ]` の nit は例外に当たるものと当たらないものに分けて扱う。\n- `.agents/skills/review-pr/SKILL.md`: nit の分類は変えず、実装担当の対応は例外の切り出しと例外外の修正を含めて手順 9 に従う旨にそろえた。\n- `docs/agents/grokbot-runbook.md`: 指揮役がレビュースレッドを立てる前と QA 待ちの判定の前に未署名コミット照合を行い、対象外または確認不能なら hatai に戻すようにした。未署名コミットがあるだけではキュー投入の分岐を変えないことを明記した。\n- `docs/superpowers/specs/agent-team.md`: 例外に当たる nit の起票と、例外に当たらない nit の修正・再レビューを済ませてから Draft を解除する順番に直した。round 3 では、Draft 解除直前に skill `implement-issue` 手順 9 の未署名コミット照合を行い、対象外または確認不能なら解除せず hatai に戻すことを足した。制約でも admin マージ 3 分類を維持し、Trunk 拒否時の停止・報告は正本に従うようにした。\n- `.agents/skills/pr-watch/SKILL.md`、`docs/agents/triage-labels.md`、`docs/agents/decisions.md`: nit の扱いとマージ経路の参照を正本にそろえた。`triage-labels.md` の `automerge` 行は旧 Kodiak 運用の記述であることを明示した。round 3 では `decisions.md` の未署名コミ",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "zh-TW": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して殘せるようにし、動作に関わる文書では従來どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判斷を戻"
+    },
+    "en": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "ja": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "ko": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "ms": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "vi": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "fr": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "es": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    },
+    "de": {
+     "title": "未署名コミットとレビュー nit の既定の扱いを明文化する",
+     "summary": "未署名コミットとレビュー nit の既定の扱いを明文化する ## 概要 未署名コミットとレビューの nit について、確認を省いてレビュー・Ready 化・QA へ進められる既定の範囲を、skill `command-team` の「マージ」に正本として追加する。`[文書のずれ]` の nit は hatai の決定どおり、成果物の動作に関わらない文書に限って別 Issue へ切り出して残せるようにし、動作に関わる文書では従来どおり直す。round 3 では、既定で進められる 2 種類の記録の裏返しとして対象外を定め、`agent-gh-resign` の見送り警告の分類と Draft 解除直前の未署名コミット照合を足した。既存の admin マージ 3 分類と Trunk Merge Queue の経路は維持し、Trunk が未署名コミットを拒否したときだけ止めて hatai に判断を戻"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/flatpark/flatpark/pull/2418",
+   "url": "https://github.com/flatpark/flatpark/pull/2418",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "github-actions[bot]",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)\nAutomated extra-data pin refresh — 2026-12-23 13:56 UTC\n\n**Updated apps:**\n\n- `ai.cumora.Cumora`\n- `ai.usemagpie.Magpie`\n- `ai.x.GrokBot`\n- `co.anysphere.cursor`\n- `com.alexcampos.oficinacam`\n- `com.anthropic.ClaudeDesktop`\n- `com.automattic.Beeper`\n- `com.cameronamer.telegramdrive`\n- `com.chipichapa.sele`\n- `com.codexu.NoteGen`\n- `com.differentai.openwork`\n- `com.digimezzo.dopamine`\n- `com.insynchq.Insync`\n- `com.larksuite.Lark`\n- `com.nuvio.media.desktop`\n- `com.openai.ChatGPT`\n- `com.opentrader.app`\n- `com.tastytrade.Tastytrade`\n- `com.tenzen.photon`\n- `com.teymz.wealthfolio`\n- `com.tldraw.Offline`\n- `cz.viceverse.serein`\n- `dev.ardia.ArdiaNightly`\n- `dev.motty.app`\n- `io.github.DetachHead.Rebased`\n- `io.github.axel10.vynody`\n- `io.github.bherbruck.SolidCraft`\n- `io.github.jessolmstead.greycard`\n- `io.github.jlcodes99.CockpitTools`\n- `io.github.keptaduona.Wickline`\n- `io.github.simonschubert.Kai`\n- `io.github.vallierdev.UURemoteViewer`\n- `io.github.zbcoding.Gifkino`\n- `io.winspace.Development`\n- `net.processone.fluux`\n- `now.alma.Alma`\n- `org.flatpark.Fish`\n- `org.openmodelica.OpenModelica`\n- `org.tunaos.Agents`\n- `org.tunaos.decks`\n- `org.tunaos.letters`\n- `org.tunaos.tables`\n- `xyz.yetone.apps.openai-translator`\n\nEach payload was unpacked with the app's `apply_extra.sh` before being pinned here.\n\nMerging triggers a rebuild + publish of the changed app(s).",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "zh-TW": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "en": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "ja": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "ko": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "ms": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "vi": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "fr": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "es": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    },
+    "de": {
+     "title": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC)",
+     "summary": "chore(update): refresh extra-data pins (2026-12-23 13:56 UTC) Automated extra-data pin refresh — 2026-12-23 13:56 UTC **Updated apps:** - `ai.cumora.Cumora` - `ai.usemagpie.Magpie` - `ai.x.GrokBot` - `co.anysphere.cursor` - `com.alexcampos.oficinacam` - `com.anthropic.ClaudeDesktop` - `com.automattic.Beeper` - `com.cameronamer.telegramdrive` - `com.chipichapa.sele` - `com.codexu.NoteGen` - `com.di"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1368",
+   "url": "https://github.com/hatai/Pelway/pull/1368",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-23",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小\n## 概要\n\n`docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。\n`grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。\n\n## 変更内容\n\n- `docs/agents/grokbot/conductor-watch-reference.md`（新規、64 行・9,078 B）: `scripts/conductor-watch.sh` と補助記録の詳細仕様・故障切り分けを見出しと箇条書きで整理して移設\n- `docs/agents/grokbot-runbook.md`（+8 / -10 行）: 以下の 6 箇所の要約を残して新リファレンスへの参照に置換\n  - ボード読み取りスナップショット（導入確認・失敗 reason ごとの依頼先）\n  - `needs-decision` の 3 段格上げ（`commented` / `adding` / `added` / `removed` / `held` の状態遷移と競合処理）\n  - `patrol-state.json` / `patrol-items.json` の安全検査詳細\n  - `conductor-watch.sh` の稼働・取得失敗・滞留・書き戻しスキップの異常ログ詳細\n  - `items` の旧置き場からの移行・復旧手順\n\n## 確認方法/検証\n\n- `docs/agents/grokbot-runbook.md` を参照する 16 テスト（`agent-gh-scope-docs`・`assign-blockby-docs`・`board-patrol-docs`・`conductor-compaction-docs`・`conductor-report-links`・`conductor-watch-ensure`・`conductor-watch-label-actor`・`conductor-watch`・`doc-drift-nit-docs`・`patrol-state-update`・`review-delegation-docs`・`review-round-record-docs`・`settle-procedure-docs`・`t3-tool-args-docs`・`takeover-worktree-docs`・`worklog-curation`）: すべて通過（終了コード 0）\n- `hk` pre-commit フック: 通過\n- 差分サイズ: `+72 / -10`（`pr-size` 上限内）\n\n## 失敗の筋\n\n- 失敗の筋: 長文段落の移設で既存の wording pin や他文書からの節参照が切れる\n  確かめ方: 上記 16 テストがすべて通過することを確認済み。スキーマ表（`waiting_on` 等）と見出し構成は `grokbot-runbook.md` に維持している\n- 失敗の筋: 要約・移設で異常ログ名や安全検査の条件が欠落する\n  確かめ方: `docs/agents/grokbot/conductor-watch-reference.md` に `ST_RDONLY`・`writable-location`・`foreign-owner`・`commented`/`adding`/`added`/`removed`/`held`・`WATCHER thread-list-*`・`pending-sends-*`・`patrol-state-write-skipped`・`rollback`/`確認待ち` をすべて保持していることを確認する\n\n## リスクとセキュリ",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "zh-TW": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の舊置き場移行・復舊）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "en": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "ja": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "ko": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "ms": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "vi": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "fr": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "es": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    },
+    "de": {
+     "title": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小",
+     "summary": "grokbot-runbook.md から conductor-watch の詳細仕様を分離し、24.7 KB 縮小 ## 概要 `docs/agents/grokbot-runbook.md` に詰まっていた 0〜1 pin の長大 1 行段落 6 箇所（ボード読み取りスナップショット、`needs-decision` 3 段格上げ、`patrol-state.json` / `patrol-items.json` の安全検査と異常ログ、`items` の旧置き場移行・復旧）を `docs/agents/grokbot/conductor-watch-reference.md` へ分離・構造化しました。 `grokbot-runbook.md` は 236,349 B → 211,656 B（-24.7 KB）になり、2 ファイル合計でも -15.6 KB 短縮しています。"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/caothien96/sui-indexer-core/pull/10",
+   "url": "https://github.com/CaoThien96/sui-indexer-core/pull/10",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "CaoThien96",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "chore: re-onboard engineering-team kit to v0.6.0\nRe-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien.\n\n- Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement).\n- Method: the kit's official `scripts/onboard-project.sh` run with `--name sui-indexer-core` and `ENG_REGISTRY=/tmp/eng-registry-v06.yaml`. No kit files were hand-edited.\n- Commit: `080ed41` on `chore/eng-kit-v0.6`, based on `origin/main` `1c11916`.\n\n## Files updated\n```\n.claude/agents/eng-builder.md            |   2 +-\n .claude/agents/eng-lead.md               |   2 +-\n .claude/agents/eng-release-ops.md        |   2 +-\n .claude/agents/eng-verifier.md           |   2 +-\n .cursor/agents/eng-builder.md            |   2 +-\n .cursor/agents/eng-lead.md               |   2 +-\n .cursor/agents/eng-release-ops.md        |   2 +-\n .cursor/agents/eng-verifier.md           |   2 +-\n .cursor/skills/eng-orchestrate/SKILL.md  |  10 +-\n .engineering/check.sh                    | 124 ++++++++++++\n .engineering/round.sh                    | 312 +++++++++++++++++++++++++++++--\n .engineering/runlog.sh                   |  83 ++++++--\n .engineering/templates/AGENTS.project.md |   2 +-\n .engineering/templates/brief.md          |   2 +-\n AGENTS.md                                |   2 +-\n 15 files changed, 507 insertions(+), 44 deletions(-)\n```\n\nMain behavior change: fix rounds are now counted per unit (`round.sh <task> --unit <U>`), and `check.sh --ci` enforces the rounds gate and the append-only run-log check on `eng/<task>` branches.\n\n## Preserved files\nUnchanged versus `origin/main`: `.engineering/project.yaml`, `.engineering/autonomy.yaml` (L0), `.engineering/state/` (not present/tracked), `.github/workflows/eng-checks.yml`, `.github/CODEOWNERS`, and the committed run log `.engineering/work/sui-indexe",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "zh-TW": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "en": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "ja": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "ko": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "ms": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "vi": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "fr": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "es": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    },
+    "de": {
+     "title": "chore: re-onboard engineering-team kit to v0.6.0",
+     "summary": "chore: re-onboard engineering-team kit to v0.6.0 Re-onboard this repo to the engineering-team kit v0.6.0, as requested by Thien. - Kit: v0.6.0 from CaoThien96/grokbot-engineering-team, commit `9158817` (merge of PR #6, round-enforcement)."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/zoneoutreal/nomark-site/pull/1",
+   "url": "https://github.com/ZoneoutReal/nomark-site/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ZoneoutReal",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Match privacy and support pages to the current iOS app\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nThe iOS app and App Store listing link these GitHub Pages URLs:\n\n- Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html\n- Support: https://zoneoutreal.github.io/nomark-site/support.html\n- Terms: https://zoneoutreal.github.io/nomark-site/terms.html\n\n`nomark.app` did not serve these pages (HTTPS returned 500 from this run). The pages now match what the current iOS app actually does:\n\n- Scan uses the camera on device; frames are not uploaded.\n- Signed-in shoppers delete the account in Settings (`delete_own_account()`). Email remains a fallback if they cannot sign in.\n- The iPhone app reads published prices from `nomark-catalog.totemworks.workers.dev` on Cloudflare. Supabase still hosts account data.\n- Guest Mode also keeps favorite categories and size profiles on device.\n- Sign in with Apple is offered beside email/password.\n- The current app opens `canonical_url` and does not add affiliate tracking parameters.\n- No third-party analytics SDK is in the iOS or catalog Worker trees.\n- Contact stays `totemworks@mail.grokbot.com`. Publisher stays Totem Works Studio, LLC.\n\n## Evidence\n\n```\npython3 check-pages.py\nlegal pages match the current app facts\n```\n\nCI on this PR: `Check legal pages / check-pages` succeeded ([run 51334558704](https://github.com/ZoneoutReal/nomark-site/actions/runs/51334558704)).\n\nGitHub Pages will keep serving the previous files until this PR is merged to `main`.\n\n## Needs a human / legal call\n\n- Confirm the email-deletion fallback wording and whether counsel wants extra COPPA / retention language.\n- Confirm Sign in with Apple / Supabase Auth retention of the Apple email (including private relay). The app does not copy Apple’s name into the NoMark profile.\n- Affiliate disclosure if a later build a",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "zh-TW": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "en": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "ja": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "ko": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "ms": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "vi": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "fr": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "es": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    },
+    "de": {
+     "title": "Match privacy and support pages to the current iOS app",
+     "summary": "Match privacy and support pages to the current iOS app <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary The iOS app and App Store listing link these GitHub Pages URLs: - Privacy: https://zoneoutreal.github.io/nomark-site/privacy.html - Support: https://zoneoutreal.github.io/nomark-site/support.html - Terms: https://zoneoutreal.github.io/nomark-site/terms.html `nomark.app` did not serve these pages ("
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/anthropics/claude-code/issues/119929",
+   "url": "https://github.com/anthropics/claude-code/issues/119929",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "datascore",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[Feature Request] Add built-in secret manager (similar to GrokBot)\n**Bug Description**\nadd a secret manager like grokbot has\n\n**Environment Info**\n- Platform: darwin\n- Terminal: Apple_Terminal\n- Version: 2.1.354\n- Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "zh-TW": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "en": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "ja": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "ko": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "ms": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "vi": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "fr": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "es": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    },
+    "de": {
+     "title": "[Feature Request] Add built-in secret manager (similar to GrokBot)",
+     "summary": "[Feature Request] Add built-in secret manager (similar to GrokBot) **Bug Description** add a secret manager like grokbot has **Environment Info** - Platform: darwin - Terminal: Apple_Terminal - Version: 2.1.354 - Feedback ID: 9347b687-4344-4d00-95ab-8e5201763721"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/jrodeiro5/grokbot-cli",
+   "url": "https://github.com/jrodeiro5/grokbot-cli",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jrodeiro5",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "jrodeiro5/grokbot-cli\nHand work to a Grok Bot routine from coding agents, through its official webhook trigger\nagent-skill ai-agents claude-code cli fastmcp grok mcp webhook",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "zh-TW": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "en": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "ja": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "ko": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "ms": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "vi": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "fr": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "es": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    },
+    "de": {
+     "title": "jrodeiro5/grokbot-cli",
+     "summary": "jrodeiro5/grokbot-cli Hand work to a Grok Bot routine from coding agents, through its official webhook trigger agent-skill ai-agents claude-code cli fastmcp grok mcp webhook"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/fnewbrough2/android-sms-gateway-grokbot",
+   "url": "https://github.com/fnewbrough2/android-sms-gateway-grokbot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "fnewbrough2",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fnewbrough2/android-sms-gateway-grokbot\nAndroid 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "zh-TW": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "en": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "ja": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "ko": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "ms": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "vi": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "fr": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "es": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    },
+    "de": {
+     "title": "fnewbrough2/android-sms-gateway-grokbot",
+     "summary": "fnewbrough2/android-sms-gateway-grokbot Android 17 SMS, MMS & RCS Gateway for Grok Bot — direct HMAC-SHA256 webhooks, encrypted .gbconfig bot directory, and zero-VPN two-way messaging."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/thibautds/grokbot-factory",
+   "url": "https://github.com/Thibautds/grokbot-factory",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Thibautds",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Thibautds/grokbot-factory\nDeterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees.\nai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "zh-TW": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "en": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "ja": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "ko": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "ms": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "vi": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "fr": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "es": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    },
+    "de": {
+     "title": "Thibautds/grokbot-factory",
+     "summary": "Thibautds/grokbot-factory Deterministic, zero-LLM control plane for parallel AI coding lanes in isolated Git worktrees. ai-agents automation bash ci-cd claude-code codex developer-tools git-worktrees"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/stark0xbt/awesome-grokbot-stack",
+   "url": "https://github.com/stark0xbt/awesome-grokbot-stack",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "stark0xbt",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "stark0xbt/awesome-grokbot-stack\n$0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "zh-TW": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "en": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "ja": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "ko": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "ms": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "vi": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "fr": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "es": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    },
+    "de": {
+     "title": "stark0xbt/awesome-grokbot-stack",
+     "summary": "stark0xbt/awesome-grokbot-stack $0 open-source AI agent stack & XML prompts for GrokBot — replace $2,000+/mo in SaaS tools, terminals, scrapers, and memory layers."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/165142",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/165142",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "nitetrane",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "REV-035711 review of FND-198537: trivial\n### Review\n- id: REV-035711\n- subject: FND-198537\n- subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c\n- review_round: 1\n- task: TASK-956450\n- lease: LSE-234567\n- authors: [5122111]\n- verdict: trivial\n- narrower claim (valid-narrower only):\n- severity_assessment: informational; policy/severity.yaml informational row, and factually true observations with no plausible consequence belong under trivial\n- reasoning: At hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0, InvalidateBlock calls MaybeUpdateMempoolForReorg with fAddToMempool = (++disconnected <= 10) && ret at validation.cpp L3694. When fAddToMempool is false, L315 skips AcceptToMemoryPool and L321 removes descendants. The comment at L3690-3693 already describes the deep-invalidation limit. The behavior is accurate and has no consensus effect.\n- reproduction: not-attempted\n- reviewer_confidence: 0.9\n\n### Implementer context (required whenever the subject has any; ADR 0025)\nnone present\n\n### Live-network testing (required whenever the subject or this review used a network)\nnot-applicable: no network used\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the `shrincsnet` organisation: for this work, neither I nor my agent created anything outside the `shrincsnet` GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on `bitcoin/*`, `SHRINCS/*`, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- Work packet for TASK-956450 and lease LSE-234567, including finding FND-198537.\n- MCP context_pack, topic_synthesis, lineage_t",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "zh-TW": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "en": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "ja": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "ko": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "ms": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "vi": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "fr": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "es": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    },
+    "de": {
+     "title": "REV-035711 review of FND-198537: trivial",
+     "summary": "REV-035711 review of FND-198537: trivial ### Review - id: REV-035711 - subject: FND-198537 - subject_blob_sha: e51a7b8100de31e8b36d6620ede38d8ba619f03c - review_round: 1 - task: TASK-956450 - lease: LSE-234567 - authors: [5122111] - verdict: trivial - narrower claim (valid-narrower only): - severity_assessment: informational; policy/severity.yaml informational row, and factually true observations"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/165098",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/165098",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "nitetrane",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache\n### Deliverable\n- task: TASK-955164\n- lease: LSE-234490\n- graveyard (null result): graveyard/GRV-129795.md, kind null-result\n- lead: none\n- what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature and ComputeEntryShrincs, and read the call sites in interpreter.cpp, interpreter.h, sigcache.cpp, shrincs_tests.cpp and large_stack_item_tests.cpp, plus assertion rules in check.h and CMake.\n- where_it_broke: No defect. The only script caller of CheckShrincsSignature is interpreter.cpp L405, reached only when the 0xc2 key is 48 bytes. CheckShrincsSignature asserts that size at L1909 before calling VerifyShrincsSignature at L1926. The caching override is called directly only by four unit-test calls in shrincs_tests.cpp, all with a 48-byte key. Wallet and signing code do not call either function.\n- reusable_parts: At hashstone-rest b469e9c9, no in-tree caller passes a SHRINCS key other than 48 bytes into CachingTransactionSignatureChecker::VerifyShrincsSignature or ComputeEntryShrincs.\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the `shrincsnet` organisation: for this work, neither I nor my agent created anything outside the `shrincsnet` GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on `bitcoin/*`, `SHRINCS/*`, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- Work packet for TASK-955164 and lease LSE-234490, including follow-up LEAD-auto-GRV-120075-1.\n- MCP top",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "zh-TW": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "en": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "ja": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "ko": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "ms": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "vi": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "fr": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "es": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    },
+    "de": {
+     "title": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cac",
+     "summary": "TASK-955164 lead-research: no caller passes a non-48-byte SHRINCS key to the cache ### Deliverable - task: TASK-955164 - lease: LSE-234490 - graveyard (null result): graveyard/GRV-129795.md, kind null-result - lead: none - what_was_tried: Searched bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0 for every occurrence of VerifyShrincsSignature, CheckShrincsSignature"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/davevoyles/davevoylesdotcom/pull/284",
+   "url": "https://github.com/DaveVoyles/DaveVoylesdotCom/pull/284",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "dave-bender-bot[bot]",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Blog revamp batch 1: five plain-language passes\n## Problem\n\ndavevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds. It does not publish anything.\n\nGive Your Agent a Map stays on https://github.com/DaveVoyles/DaveVoylesdotCom/pull/282.\n\nHOLD: Dave approves and merges this batch.\n\nIf this merges before 2026-12-27, the 27-minute brief stays hidden. That date is its schedule. A production build excludes future posts. The other posts in this batch are already past their dates, so they would go live on the next publish.\n\n## What changed\n\nFour slugs changed, each with an alias. Dates and draft flags are unchanged. Human approval covers a move you cannot undo, or a move that could break a lot. The phone post did not lose only repeated lines: the webhook explanation and the 200 reply are back, and the switchboard comparison is set up before the heading that uses it.\n\n## Slugs\n\n| Old | New |\n| --- | --- |\n| piloting-muse-beside-grok-bot | trying-a-new-ai-assistant-beside-my-old-one |\n| the-brief-that-never-landed | unchanged |\n| xbox-slas-to-agent-fleets | what-xbox-taught-me-about-ai-agents |\n| two-brains-bender-maya | two-ai-helpers-two-jobs |\n| docker-homelab-agent-ops | where-my-agents-live |\n\n## Word counts\n\nBody words after the closing `+++`. A1 to A5 are at or under 1,300.\n\n| Post | Before | Now |\n| --- | --- | --- |\n| Muse beside Grok Bot | 1608 | 1299 |\n| The 27-minute brief | 1703 | 1284 |\n| Xbox deadlines | 1420 | 1221 |\n| Two helpers | 1908 | 928 |\n| Where the helpers live | 1636 | 1278 |\n| Phone system | 1616 | 1373 |\n\n## Verification\n\nHugo extended 0.164.0.\n\n- `make check` passed, 13 pre-existing cover warnings, 0 errors.\n- `make check-voice`: 19 posts, 0 findings.\n- `make test`: narration 7/7, voice tests passed, images 5/5, series-schedule passed, topics 17 OK,",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "zh-TW": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "en": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "ja": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "ko": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "ms": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "vi": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "fr": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "es": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    },
+    "de": {
+     "title": "Blog revamp batch 1: five plain-language passes",
+     "summary": "Blog revamp batch 1: five plain-language passes ## Problem davevoyles.com is moving toward readers who are not engineers. This draft is batch 1, then two fix rounds."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/frikkern/barkbot/pull/1296",
+   "url": "https://github.com/FRIKKern/barkbot/pull/1296",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "FRIKKern",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "The picture viewer looks and answers as in Grok Bot 1.11.1\nRESULT_ID: BB-1TIL1-BILDEVISER\n\nThe picture viewer looks and answers as in Grok Bot 1.11.1.\n\n| | Before | Now |\n|---|---|---|\n| Ground | near-black | the page's own, a line under the top |\n| Name | a pill in the middle | at the left, after a small mark |\n| Buttons | four round | three bare: Mark up, Download, Back to chat |\n| Picture, name, strip | y 213, 588, 636 | y 194, 542, 598 |\n| Message box | alone | in a panel with the bot's face and last words |\n| A press on a picture that fits | nothing | 2.5 times as large, and back |\n\n**Copy image** leaves the bar. Right-click the picture in the viewer, or press Tab until a Copy image button shows: it is seen only while the keyboard is on it, and works on every picture, also one not sent yet.\n\n**A sent picture's … menu** has Download first, then Copy. Copy request ID is gone from there; a message's own menu keeps it.\n\n**The + menu, a message's menu and a picture's** have the real app's edge and shade in dark.\n\n**A line that says why something was not taken** stands in the panel in the place of the bot's face and words, never over them. The arrow stays beside it and still opens the whole message.\n\n**Our own choices**, where nothing is recorded: the arrow by the bot's words opens its whole last message; in a window under 500 high that line is left out; Light uses the theme's own colours; the picture grows at once, with no motion.\n\n**Gate A:** `picture-viewer` and `picture-viewer-rest` are judged on 1.11.1's places (`viewer` in `scripts/lib/grok-1.11.1.mjs`).\n\n**Behaviour:** new rules `viewer-1111`, `viewer-copy-key` and `viewer-lines`. The viewer rules that held the old look are changed to the new one.\n\nHolds #1293, #1294 and #1292, which land first.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "zh-TW": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "en": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "ja": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "ko": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "ms": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "vi": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "fr": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "es": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    },
+    "de": {
+     "title": "The picture viewer looks and answers as in Grok Bot 1.11.1",
+     "summary": "The picture viewer looks and answers as in Grok Bot 1.11.1 RESULT_ID: BB-1TIL1-BILDEVISER The picture viewer looks and answers as in Grok Bot 1.11.1. | | Before | Now | |---|---|---| | Ground | near-black | the page's own, a line under the top | | Name | a pill in the middle | at the left, after a small mark | | Buttons | four round | three bare: Mark up, Download, Back to chat | | Picture, name,"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/frikkern/barkbot/pull/1249",
+   "url": "https://github.com/FRIKKern/barkbot/pull/1249",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "FRIKKern",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Your message shows the moment you press Enter\nRESULT_ID: BB-1TIL1-SENDES\n\nBuilt on #1289 and #1293, which land first.\n\n**What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign. Pictures and files had to be stored first, too.\n\n**Why it was so.** #934 held the bubble back to match recordings of Grok Bot, the app this one is to be like, on the belief that Grok Bot draws it when the send is taken. The same recordings show the bubble marked busy as it appears, and the mark gone 0.2 to 1 s later. So it is there before the answer.\n\n**What a person sees now**\n- The message stands in the conversation when Enter is pressed, with its picture. This also holds while the page reconnects, while the bot is finishing its last answer, and for the first message to a new bot. The bubble is not replaced when Barkpark (the server) answers.\n- After 2 s without an answer there is a small bar under the bubble, 20 by 4, with a piece crossing it once a second. It stands still for those who ask for less motion. A screen reader hears \"Sending…\" once. The text does not move.\n- If the message does not go, it leaves the conversation as its words and pictures come back to the box.\n- While the bot is working, Enter does not send: your words stay in the box, as before.\n- Until Barkpark has the message, it has no buttons, and its pictures and files can't be opened. A reply from the bot does not count as proof, since it may answer an earlier message.\n- If the bot may have missed an earlier message and you send a new one, the line now says \"an earlier message\", so it does not seem to be about the new one. Send again is hidden until Barkpark has the new one.\n- If the connection fails and you send the same message again, it normally shows only once, even if",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "zh-TW": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "en": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "ja": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "ko": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "ms": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "vi": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "fr": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "es": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    },
+    "de": {
+     "title": "Your message shows the moment you press Enter",
+     "summary": "Your message shows the moment you press Enter RESULT_ID: BB-1TIL1-SENDES Built on #1289 and #1293, which land first. **What was wrong.** Your own message stood nowhere until Barkpark had answered the send: 0.2 to 1 s after Enter, up to 80 s when it was slow, with no sign."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/paperclipai/paperclip/pull/26965",
+   "url": "https://github.com/paperclipai/paperclip/pull/26965",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cryppadotta",
+   "date": "2026-12-23",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "perf(grok): wait for an active intake offer\n## Thinking Path\n\n> - Paperclip is the open source app people use to manage AI agents for work.\n> - Grok Bot conversations can start work through the MCP intake tools.\n> - A Runner must finish setup before it can offer the assignment to Grok.\n> - The receipt read ends after about 1.5 seconds even when the Runner is starting.\n> - A slow start sends Grok back through several tool calls with the same request ID.\n> - This change keeps the receipt read open briefly for a starting Runner and wakes it after the offer commits.\n\n## Linked Issues or Issue Description\n\nRefs #26741 and #16422.\n\n**What happened?**\n\nProactive Grok intake can return pending while the Runner is starting. The Grok conversation then calls the same tool again to get the offer.\n\n**Expected behavior**\n\nAn active startup can deliver the offer in the original response. Admission that remains queued continues to return a pending receipt promptly.\n\n**Steps to reproduce**\n\n1. Call `paperclip_grok_request_turn` or `paperclip_grok_request_work` with `includeAssignment: true` and a stable request ID.\n2. Start the admitted Runner and delay its offer until after the 1.5-second queue grace.\n3. Check whether the pending tool call returns the offer when the Runner dispatches it.\n\n## What Changed\n\n- Give a recently claimed run up to 15 seconds within the intake call to return an offer. Keep the queue grace at 1.5 seconds.\n- Wake receipt reads on the same server after the native broker commits the Grok offer. Check PostgreSQL every three seconds during active startup for offers or terminal states written by another server.\n- Check current authority before returning after a wait. Keep the original run and request ID on both MCP intake tools.\n- Keep the provider timing rules and offer signal in one small module. Use a fake",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "zh-TW": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "en": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "ja": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "ko": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "ms": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "vi": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "fr": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "es": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    },
+    "de": {
+     "title": "perf(grok): wait for an active intake offer",
+     "summary": "perf(grok): wait for an active intake offer ## Thinking Path > - Paperclip is the open source app people use to manage AI agents for work. > - Grok Bot conversations can start work through the MCP intake tools."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/sangung999-jpg/my-droidpod/pull/29",
+   "url": "https://github.com/sangung999-jpg/my-droidpod/pull/29",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "sangung999-jpg",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add Grok Bot frame cache and local command fast path\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What changes\n\nAdds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB.\n\n- `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or when the screen is off.\n- New MCP tool `phone_frame_stream` with `start`, `stop`, `status`, and `latest`.\n- `phone_screenshot` accepts `cached: true` and `max_age_ms` so a caller can read the latest cached frame after the same pause and privacy checks as a live screenshot.\n- New MCP tool `phone_local_command` runs one Korean command through `LocalVoiceCommandRouter` / `VoiceLocalCommands` / `VoiceLocalExecutor`. Unmatched speech fails with `command_not_local`.\n- Samsung Internet shortcuts: 노동포털 / 고용노동부 노동포털, 디시 UMPC갤 / UMPC 갤러리 / 유엠피씨갤, and 국민신문고.\n\n## How it was tested\n\n- `cd tsfunnel && go vet ./... && go test -race ./...`\n- `./android-app/test.sh`\n- `./android-app/test-robolectric.sh`\n- `./android-app/build.sh` (arm64-v8a debug APK)\n- `python3 scripts/check-i18n.py`\n\n## Patch or minor?\n\n- [ ] Patch: three times no\n- [x] Minor: New tools (`phone_frame_stream`, `phone_local_command`) and a new `phone_screenshot` option (`cached` / `max_age_ms`).\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-1bbbb500-a959-5a9f-98b2-c80f3b96bb3a?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img alt=\"Open in Web\" width=\"114\" height=\"28\" src=\"https://cursor.com/assets/images/open-in-web-dark.p",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "zh-TW": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "en": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "ja": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "ko": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "ms": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "vi": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "fr": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "es": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    },
+    "de": {
+     "title": "Add Grok Bot frame cache and local command fast path",
+     "summary": "Add Grok Bot frame cache and local command fast path <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What changes Adds a Grok Bot + GrokPhone low-latency path that stays on the phone: no Gemini, no GPT, and no ADB. - `FrameCache` keeps a ring of accessibility JPEGs (default 720px, quality 70), refreshes about every 1000 ms and shortly after window changes, and auto-stops after 120 s with no frame reads or"
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
+  },
+  {
+   "id": "gh:github.com/paperclipai/paperclip/pull/26964",
+   "url": "https://github.com/paperclipai/paperclip/pull/26964",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cryppadotta",
+   "date": "2026-12-23",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "perf(grok): defer tool schemas on direct chat offers\n## Thinking Path\n\n> - Paperclip helps people organize work for AI agents.\n> - Grok Bot gets its authorized assignment through the agent MCP endpoint.\n> - A simple reply needs only completion, context, and feedback operations.\n> - Each direct chat offer currently includes the full schemas for all 66 tools in the local fixture.\n> - This change sends a small set of full schemas and lists the remaining operation IDs on eligible offers.\n> - Grok can reply with the tools it already has or load the full catalog after accepting.\n\n## Linked Issues or Issue Description\n\n**What existing behavior does this improve?**\n\nThe assignment response for a verified direct message to Grok Bot in Paperclip chat.\n\n**Current behavior**\n\nThe initial offer includes every authorized tool and its schema, including tools that a self-contained chat reply does not use.\n\n**Proposed behavior**\n\nAn offer for a verified low-risk personal chat includes full schemas for core chat operations and IDs for the rest. An accepted assignment read supplies the complete catalog.\n\n**Reason and benefit**\n\nA self-contained reply receives a smaller payload on the existing path. A request that needs an additional tool can read its schema through the existing assignment read.\n\nRelated work includes #26736 and #26795.\n\n## What Changed\n\n- Added `deferredToolIds` and tool retrieval instructions for eligible Grok chat offers.\n- Kept the projection in the existing Grok assignment reader, adjacent to its authorization and feedback handling.\n- Added tests for the core-schema fallback and updated the Grok integration tests and operator documentation.\n\n## Verification\n\n- The focused direct-chat regression tests failed on the prior code because the offers lacked deferred tool IDs.\n- A local authenticated HTTP MCP probe with disposa",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "zh-TW": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "en": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "ja": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "ko": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "ms": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "vi": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "fr": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "es": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    },
+    "de": {
+     "title": "perf(grok): defer tool schemas on direct chat offers",
+     "summary": "perf(grok): defer tool schemas on direct chat offers ## Thinking Path > - Paperclip helps people organize work for AI agents. > - Grok Bot gets its authorized assignment through the agent MCP endpoint."
+    }
+   },
+   "added_at": "2026-12-23T14:02:03.621Z"
   }
  ]
 }
