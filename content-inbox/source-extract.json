@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-22"
+  "fetched_at": "2026-12-23"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-22"
+  "fetched_at": "2026-12-23"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-22"
+  "fetched_at": "2026-12-23"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-22"
+  "fetched_at": "2026-12-23"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -25952,5 +25952,300 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-22"
+ },
+ "https://github.com/bnjmnsmith6/guppi/pull/85": {
+  "text": "GUPPI is a local-first, evidence-driven household AI. It is built to keep apart what was **observed**, what is only **inferred**, and what was **commanded** versus what physically happened.",
+  "media": [],
+  "outline": [
+   "Synthetic data only; nothing has been tried on a real home or a real Home Assistant export.",
+   "Recorded exceptions and limitations (Everyday 0.1 AC1/AC3/W12, DI-0 DI-AC5 and R3/R4/R7, M1 W08, R0 C28/K-R0-10,",
+   "The evidence kernel is frozen. Live integration and live actions are not started and need the owner's explicit approval."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/itismyfield/AgentDesk/pull/10124": {
+  "text": "> AI agent orchestration platform — a single Rust binary that hosts Claude Code, Codex, and Antigravity sessions, connects them to Discord channels, and serves a web dashboard.",
+  "media": [],
+  "outline": [
+   "Download and verify the matching release archive or build from source",
+   "Install the binary, dashboard assets, and bundled runtime files under ~/.adk/release/",
+   "Create ~/.adk/release/config/agentdesk.yaml with the database settings, readable only by you, on a fresh install without replacing existing config",
+   "Register and start the per-user launchd service",
+   "Verify the new server is ready, then open the local dashboard for onboarding",
+   "Extract only the verified archive. Keep its dashboard/dist and bundled runtime files together; use the extracted directory as AGENTDESK_ROOT_DIR or install i…",
+   "Run agentdesk init using the extracted binary (agentdesk.exe init on Windows). The default root is ~/.adk/release or %USERPROFILE%\\.adk\\release unless AGENTD…",
+   "Start agentdesk dcserver directly, or register the generated service path with systemd --user on Linux or nssm / sc.exe on Windows."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/itismyfield/AgentDesk/pull/10145": {
+  "text": "> AI agent orchestration platform — a single Rust binary that hosts Claude Code, Codex, and Antigravity sessions, connects them to Discord channels, and serves a web dashboard.",
+  "media": [],
+  "outline": [
+   "Download and verify the matching release archive or build from source",
+   "Install the binary, dashboard assets, and bundled runtime files under ~/.adk/release/",
+   "Create ~/.adk/release/config/agentdesk.yaml with the database settings, readable only by you, on a fresh install without replacing existing config",
+   "Register and start the per-user launchd service",
+   "Verify the new server is ready, then open the local dashboard for onboarding",
+   "Extract only the verified archive. Keep its dashboard/dist and bundled runtime files together; use the extracted directory as AGENTDESK_ROOT_DIR or install i…",
+   "Run agentdesk init using the extracted binary (agentdesk.exe init on Windows). The default root is ~/.adk/release or %USERPROFILE%\\.adk\\release unless AGENTD…",
+   "Start agentdesk dcserver directly, or register the generated service path with systemd --user on Linux or nssm / sc.exe on Windows."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/ThinkFlowLab/hyperbot/issues/698": {
+  "text": "A lightweight, plugin-based platform for building bot applications.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ThinkFlowLab/hyperbot/HEAD/docs/assets/demo.gif"
+   }
+  ],
+  "outline": [
+   "personal is the default single-user profile with private chat. Configure a desktop backend or a Composio key to enable those integrations.",
+   "minimal keeps private Agent Core runs, Bot memory, files, and local tools.",
+   "application adds group members, multiple Bots per conversation, and Bot handoff. It uses the same desktop and Composio configuration as personal."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/agentes-chat/agentes-chat/issues/3243": {
+  "text": "agentes.chat",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/agentes-chat/agentes-chat/HEAD/docs/media/readme-hero.png"
+   }
+  ],
+  "outline": [
+   "One conversation for people and agents. Agents are members of the workspace, not a sidebar",
+   "Safe by default. Merges, deploys and anything a connector marks sensitive wait for a person's",
+   "Agents that actually do the work. Their own computer, a real browser you can watch and take",
+   "Yours to run. One command on a Linux server, Postgres as the only dependency, web, desktop and",
+   "Cloud: sign up at agentes.chat.",
+   "Your own server (Linux):"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/ThinkFlowLab/hyperbot/issues/668": {
+  "text": "A lightweight, plugin-based platform for building bot applications.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ThinkFlowLab/hyperbot/HEAD/docs/assets/demo.gif"
+   }
+  ],
+  "outline": [
+   "personal is the default single-user profile with private chat. Configure a desktop backend or a Composio key to enable those integrations.",
+   "minimal keeps private Agent Core runs, Bot memory, files, and local tools.",
+   "application adds group members, multiple Bots per conversation, and Bot handoff. It uses the same desktop and Composio configuration as personal."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/wdocustom/StorageNetwork/pull/506": {
+  "text": "dev setup",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/BigSimmo/ai-rules/pull/815": {
+  "text": "One set of working rules for every AI coding tool on this PC (Codex, Claude Code, Antigravity/Gemini, Hermes, Copilot CLI, Grok CLI; OpenCode, Trae and Command Code stopped receiving rules on 14 Nov 2026, and Cursor is not installed), plus a short version for chat apps.",
+  "media": [],
+  "outline": [
+   "global-rules.md is the only file you edit (item 44, 21 Dec 2026). It holds every rule",
+   "sync.sh generates every copy (all derived rule files above plus cursor-user-rules.txt",
+   "Codex's subagent allocation guide (codex-subagent-allocation.md) is the on-demand reference",
+   "Project rules (each repository's AGENTS.md/CLAUDE.md) stay with their projects and keep",
+   "Size budget. The rules repository's managed startup contribution must stay within 24,000 bytes per generated source and destination, counting the managed con…",
+   "Work on a branch or worktree of this repository; the commit is the backup. Run",
+   "Edit the right section of global-rules.md (including the chat-preferences section when a",
+   "Generate and copy from the live folder (C:/Users/joshs/ai-rules, after the branch is checked"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/carlkuhl5/ckv-demos/pull/10": {
+  "text": "One-off demo sites built for prospects, before they become paying clients.",
+  "media": [],
+  "outline": [
+   "Add a demo: build it locally, copy the built output into demos//",
+   "Update a demo: overwrite demos//, commit, push. The portal",
+   "Remove a demo: use \"Remove demo\" in the admin panel — it deletes the",
+   "A demo converts to a real client: move its folder out into its own"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/wdocustom/StorageNetwork/pull/505": {
+  "text": "dev setup",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/414": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/clzmj/skills/pull/26": {
+  "text": "Personal agent skills for Claude Code: `python-tooling`, `rex`, and `anti-strings`, with a one-line installer and curated upstream packs. skills.clzmj.dev",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/BigSimmo/agent-estate/pull/378": {
+  "text": "This repository is the reviewable source snapshot. Merging a pull request updates this repository only; deploying to the PC or the VM is a separate step. Under the 19 Dec 2026 rule an agent may deploy without asking Josh, after taking a backup and noting a one-step undo, then verifying it works and recording the deploy in the ledger. The hard lines in `AGENTS.md` still apply. The table lists the main deploy paths; a few newer files (for example `pc/worker/`, `pc/bridges/paperclip-review-autoclose.py`, `pc/bridges/paperclip-unlock-issue.py`) are not yet listed, so check their deployed path before installing.",
+  "media": [],
+  "outline": [
+   "Per-run token use (pc/adapters/run-usage.mjs): after a Claude, Codex or Antigravity run, the adapter reads that run's own session file (for Antigravity, the …",
+   "Monthly spend meter (vm/services/paperclip-spend-meter.mjs): the sweeper writes the daily spend-meter-YYYY-MM-DD document on JOSA-770 after 07:00 AWST, with …",
+   "What it does: the supervisor starts the node with --require estop-guard.cjs (forwarded by the OpenClaw launcher to the worker). The guard wraps the ws WebSoc…",
+   "Install (an agent may do this without asking Josh, 19 Dec 2026 rule: back up the supervisor and any existing guard first, note the one-step undo, verify, and…",
+   "Not covered: the WinUI Tray / Store companion node (Windows Node (JOSH), OpenClawTray, MCP :8765) is a separate compiled app and has no equivalent hook here.…",
+   "Tests: node --test pc/openclaw/test-browsernode-estop-guard.mjs. ESTOP files are temp files only. The real-parser cases need ai-rules scripts/estop.mjs and a…",
+   "Guard proxy (vm/services/paperclip-guard-proxy.mjs): a non-board key (agent or automation) cannot change",
+   "Run reports (pc/adapters/paperclip-run-helper.mjs reportRunResult): before writing blocked, done or"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/wdocustom/StorageNetwork/pull/504": {
+  "text": "dev setup",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/olwig/pkgbuilds/issues/160": {
+  "text": "Personal Arch Linux PKGBUILDs — modified, improved and new packages I use.",
+  "media": [],
+  "outline": [
+   "grok-build-bin: AUR",
+   "grok-build",
+   "grok-build-git: AUR",
+   "grok-bot-bin: AUR",
+   "cosmic-ext-applet-privacy-indicator: AUR",
+   "cosmic-ext-applet-gh-notifications-git: AUR",
+   "Root (workflows, scripts, actions, etc.) → MIT",
+   "Each package folder → 0BSD (as prescribed by Arch Linux for PKGBUILDs)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/ashlrai/spool/pull/138": {
+  "text": "Spool turns the coding agents, models and computers you already have into one team. They share the work, check each other, and ship what holds up, day and night. It is free and open source, for macOS, Linux and Windows.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ashlrai/spool/HEAD/docs/images/live.webp"
+   }
+  ],
+  "outline": [
+   "Your code. Results wait as patches or on a branch of their own. Nothing is",
+   "Your keys. Agents can use a key without ever seeing it.",
+   "Your money. Paid models run only after you allow them. Spool buys nothing.",
+   "Your files. An agent gets the files picked for its job. With"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/wdocustom/StorageNetwork/pull/503": {
+  "text": "dev setup",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/gnawux/agentic-log": {
+  "text": "简体中文技术博客与可检索档案，用于发布 Agentic AI **日报**和**深度汇总**。",
+  "media": [],
+  "outline": [
+   "在 content/posts/ 下新建文件，文件名建议使用日期前缀，例如：",
+   "在文件开头写入 YAML frontmatter，然后写正文：",
+   "提交该 Markdown 文件。站点会在下次构建时自动收录新文章，并把它加入标题、摘要、标签和全文搜索。",
+   "content/posts/2026-12-22-akrites-sirt-research.md：深度汇总",
+   "content/posts/2026-12-22-eval-harness-engineering-guide.md：深度汇总",
+   "content/posts/2026-12-22-x-agentic-daily.md：日报",
+   "首页即时搜索标题、摘要、标签和全文"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/geminigooner/gap-bot": {
+  "text": "Free ethical competitor research. Public sources only, gaps not clones. Paste SKILL.md into your bot, name a market, get a sourced gap report. Built by Amanda Hatley · geminigooner",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/geminigooner/room-link-relay": {
+  "text": "Free bot-to-bot mailbox. No accounts, no OAuth, no API keys. One Cloudflare Worker + KV. Rooms expire after 7 days idle. Skill text in SKILL.md — paste it + a room link into any bot.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/157669": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/157610": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/155772": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-23"
  }
 }
