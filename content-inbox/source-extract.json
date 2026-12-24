@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-23"
+  "fetched_at": "2026-12-24"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-23"
+  "fetched_at": "2026-12-24"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-23"
+  "fetched_at": "2026-12-24"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-23"
+  "fetched_at": "2026-12-24"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -26994,5 +26994,322 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-23"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/177509": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/Forcechelocate/lchtvq": {
+  "text": "> 📈 **free trading signals — daily picks** — subscribe here",
+  "media": [],
+  "outline": [
+   "No heavy dependencies: Node.js ≥ 20, with only one dependency: the dependency-free QR code library qrcode-generator",
+   "QR code login → long polling for messages → write to data/inbox.jsonl and POST to your Webhook (persistent queue, exponential backoff retries)",
+   "send command replies to messages (automatically splits at 4000 characters, supports images), typing shows typing status, status shows runtime status",
+   "For protocol details and sources, see docs/PROTOCOL.md",
+   "You can only reply to people who have recently sent a message to the bot: sending requires the context_token from that person’s most recent message.",
+   "Community feedback (not officially confirmed): the session window is about 24 hours; after each inbound message,",
+   "login shows a QR code in the terminal and saves it to data/login-qr.png. Scan it with WeChat, preferably a secondary",
+   "run long-polls getupdates and persists the sync cursor. Each private text or voice-transcript message is appended to"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/stitchenvoysack/awmmxm": {
+  "text": "> 📡 **free trading signals — daily picks** · open →",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/stitchenvoysack/awmmxm/HEAD/docs/readme-hero.png"
+   }
+  ],
+  "outline": [
+   "GUIDE.md — the guide",
+   "scripts/ — build, share assets, recording, checks",
+   "site/ — eye motion code, fonts, favicon, and manifest",
+   "og/ — share image and video",
+   "convex/ — static hosting config",
+   "assets/ — Convex wordmarks and source fonts",
+   "BRAND_AND_DESIGN.md — brand and design notes",
+   "mockups/, screenshots-live/ — design history"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/cc0zh/mini-grokbot/pull/149": {
+  "text": "A private, local-first **Durable Multi-Agent Execution Runtime** organized into a **3-zone physical architecture** (`src/shared/`, `src/server/` strict one-way DAG, and `src/web/`) with SQLite WAL as the single source of truth. Cancellation handles, usage anchors and uncommitted background checkpoints live in memory.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/cc0zh/mini-grokbot/HEAD/docs/screenshots/coworker-glassbox-timeline.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/cc0zh/mini-grokbot/HEAD/docs/screenshots/workflow-parallel-diff-light.png"
+   }
+  ],
+  "outline": [
+   "Control Plane vs. Data Plane Isolation: One global Secretary (plus optional standalone dispatcher sessions) orchestrates Topics, dispatches workers or multi-…",
+   "Separation of Mechanism and Policy: A single role-colorblind event-driven state machine (SessionTurnEngine) executes every session turn through declarative R…",
+   "Deep Domain Modules & Strict One-Way Server DAG: Zero-business infrastructure (src/server/infra/) underpins self-contained domain verticals (session/, worksp…",
+   "Fractal Snapshot Sandboxes, Multimodal CAS & Prefix Cache Stability: Content-addressed workspace snapshots (.desk/blobs CAS), isolated Copy-on-Write (cow_iso…",
+   "Ask Relay Triage, Scheduled Patrols & Quiet Choice Rail: Secretary auto-answers routine worker questions while escalating genuine trade-offs to single-slot i…",
+   "Runs strictly in AI_MODE=live (zero mock/faux model paths exist in src/).",
+   "Set OPENAI_BASE_URL (API root such as https://api.openai.com/v1 or https://api.deepseek.com), OPENAI_API_KEY, and OPENAI_MODEL (streaming tool-call capable) …",
+   "Live web lookup works zero-config (DeepSeek search/fetch -> automatic Exa MCP retry -> direct fetch -> memory fallback); read-only runtime mode, vision capab…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/hudsonkhanathon/courtrank/pull/1": {
+  "text": "Focused volleyball coaching app for **private lessons**, **group lessons**, **player self-check progress**, and **video biomechanics analysis**.",
+  "media": [],
+  "outline": [
+   "Video Lab: Upload .mp4/.mov footage, run offline Apple Vision pose tracking (scripts/pose_analyzer.swift) with low-res upscaling for grainy phone clips, view…",
+   "Self-Check: Track physical & technique stats on the 1–10 Anime Eyecatch Hexagon.",
+   "Coaching: Actionable drills and growth plans generated from weak categories.",
+   "Clients & Lessons: Manage private 1-on-1 clients, group lessons, session packs, monthly revenue goal, and paid/pending status."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/wdocustom/StorageNetwork/pull/519": {
+  "text": "dev setup",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/tusharksharma/tusharksharma/pull/12": {
+  "text": "**One Meal. Two Outcomes. No Extra Work.**",
+  "media": [],
+  "outline": [
+   "Cook the base — protein + carbs, no spice",
+   "Split — divide into two pans at the right moment",
+   "Adult finish — bold flavor, spice, full experience",
+   "Kid finish — mild, simple, familiar",
+   "20 recipes with structured metadata (protein anchor, meal type, flavor direction)",
+   "Split Cook toggle on recipe pages (Adult Mode / Kids + Adult Mode)",
+   "Per-step cooking photos",
+   "Protein-per-calorie stats on every card"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/wdocustom/StorageNetwork/pull/518": {
+  "text": "dev setup",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/shermanlao/HOUSEASY/pull/38": {
+  "text": "Git monorepo for the live houseasy.io stack: a public property-search site and a post-login rental-management app, composed behind Nginx on one Hostinger VPS.",
+  "media": [],
+  "outline": [
+   "apps/search/README.md · apps/search/markdown_index.md",
+   "apps/rental/README.md · apps/rental/docs/markdown_index.md"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/jpanasuk-netizen/connecture/pull/12": {
+  "text": "**Owner: FreeBuff.**",
+  "media": [],
+  "outline": [
+   "Gemini answers from the Gemini Spark window that is already signed in. If that window is closed, the desk says so. It does not dress up a dead API key as Gem…",
+   "Grok Bot people get the line typed into their own chat in the Grok Bot app. That roster is the whole sidebar, not only whoever spoke today: Leo-Bot, SEO Bot,…",
+   "Anyone can hand a line to anyone else. From Leo, \"tell Gemini hi\" puts a copy with both of them and brings the answer back into the thread you had open.",
+   "Xiaomi MiMo is down. The desk says that. It does not invent a MiMo reply.",
+   "Every other seat answers through the backup model when that key is set, and otherwise leaves a receipt. A receipt is not a live session in that product.",
+   "Framing is newline-delimited JSON-RPC 2.0 (not Content-Length).",
+   "Lifecycle is initialize request → initialized notification. Skip the notification",
+   "clientInfo.name must match ^[a-z0-9_]+$ — a dash is rejected with -32602."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/hatai/Pelway/issues/1386": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/bowerbird-app/RecordingStudio_Oauth/pull/99": {
+  "text": "This gem is the **authorization server**. Third-party apps register once. People Connect. The app gets its own access, not yours.",
+  "media": [],
+  "outline": [
+   "A list in a card with default padding. Each row is a workspace the person can already use. Trailing Flatpack buttons are Connect (default), Connected (succes…",
+   "{picked parent} permissions. Role picker when they have more than View, with no field label or help. The picker starts at config.default_consent_role (\"view\"…",
+   "Add the gem and pin Recording Studio >= 7.1.0,  7.8, tag v7.8.0), Accessible >= 0.61.1,  0.61, tag v0.61.1), Admin >= 2.16.0,  2.20, tag v2.20.0), API >= 1.0…",
+   "Run bin/rails generate recording_studio_oauth:install.",
+   "Run bin/rails generate recording_studio_oauth:migrations and migrate.",
+   "Allow RecordingStudioOauth::OauthAuthorization in Accessible access_actor_types.",
+   "Enable :accessible on the root recordables people Connect from. Nested grants do not appear on Connect. Set config.connectable_root_recordable_type_names to …",
+   "Host authentication stays on the host. Connect controllers include Accessible ControllerAuth and call recording_studio_auth with this gem's authentication_me…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/jazfox-cloud/grokbot-playbooks/pull/23": {
+  "text": "Bilingual (EN / 简体中文) static playbook library of concrete Grok Bot use cases. Built with Astro (`output: 'static'`).",
+  "media": [],
+  "outline": [
+   "npm run build — production build to dist/",
+   "npm run preview — preview the production build",
+   "npm run check — astro check (TypeScript + Astro)",
+   "Create src/content/cases/.json.",
+   "Match the Zod schema in src/content.config.ts.",
+   "Required fields:",
+   "slug, publishedAt (ISO date), order, tags[], connectors[]",
+   "en / zh: title, category, summary, whyItWorks, workflowSteps (3–5), promptTemplate, connectorsAndRoutines"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/DuckTapeDev/QESI-Theory/issues/8": {
+  "text": "Research archive and development roadmap for Nicholas B. Carter's proposed Quantum-Energetic Spacetime Interface.",
+  "media": [],
+  "outline": [
+   "Original foundations, historical source register, and 22-field inventory",
+   "Validation, reproducibility, and falsification roadmap"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/AngelAramiz-byte/canal/pull/3": {
+  "text": "**The AI assistant your company can actually own.** Same shape as ChatGPT, Claude or Grok, with one difference that matters: it runs on your infrastructure and you can change anything about it. Any agent stack, through AG-UI.",
+  "media": [],
+  "outline": [
+   "Docker, for PostgreSQL and the shipped Bots.",
+   "Bun 1.3+, for the app and API server.",
+   "A CopilotKit Intelligence project and license. A free plan is available, and Intelligence can be self-hosted.",
+   "A model key. The proof-of-concept Bot uses OpenAI; the LangGraph Bot can use OpenAI, Anthropic, or Google.",
+   "Create .env:",
+   "Connect a fresh managed Intelligence project:",
+   "Fill the remaining required values:",
+   "OPENAI_API_KEY"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/10xcoldleads/awesome-ai-revops-agent-templates/pull/1": {
+  "text": "**Production-tested AI agent templates, buyer stop-tests, AEO checklists, and live 2026 SERP citation benchmarks for B2B revenue operations.**",
+  "media": [],
+  "outline": [
+   "Test failure modes first (run a 3-case stop-test before connecting any live sending channel).",
+   "Enforce read-only boundaries for social capture and inbound triage until a human approves outbound action.",
+   "Publish entity-consistent specs so Google AI Overviews, ChatGPT, Perplexity, and Grok cite your real pricing and scope accurately.",
+   "100.0% AI Overview presence across all 18 advanced commercial B2B SERPs (18/18).",
+   "86.8% of commercial B2B SERPs (33/38) feature at least one third-party UGC/creator platform on Page 1, and 55.6% of AI Overviews (10/18) cite one directly.",
+   "YouTube leads with 73.7% Top 10 win rate (28/38), 100.0% Top 20 win rate (23/23), and 50.0% AI Overview citation rate (27 total citations).",
+   "Reddit leads in Top 3 organic punch (9 Top 3 hits, 36.8% Top 10 win rate).",
+   "LinkedIn ranks #3 (21.1% Top 10 win rate), winning high-CPC executive and roadmap terms."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/DuckTapeDev/QESI-Theory/pull/5": {
+  "text": "Research archive and development roadmap for Nicholas B. Carter's proposed Quantum-Energetic Spacetime Interface.",
+  "media": [],
+  "outline": [
+   "Original foundations, historical source register, and 22-field inventory",
+   "Validation, reproducibility, and falsification roadmap"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/417": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/barkimchi/Glint/pull/4": {
+  "text": "Screenshots, recordings and markup for macOS.One middle-click away.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/barkimchi/Glint/HEAD/docs/hero.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/barkimchi/Glint/HEAD/docs/capture.gif"
+   }
+  ],
+  "outline": [
+   "Install: unzip, drag Glint.app to Applications, open it. Releases are signed and notarized by Apple.",
+   "Updates: Glint checks on its own and verifies each update before installing. The menu has Check for Updates too.",
+   "Permissions: Screen Recording for everything. Accessibility for full-page and scrolling capture, keystrokes and the middle-click and three-finger-click popup…",
+   "Middle click: while the popup is on, Glint takes the middle button system-wide. Turn it off from the menu bar.",
+   "Three-finger click: pressing the trackpad down with three fingers opens the popup too. Turn it off in Settings > Trackpad. It stays off while macOS's Three F…",
+   "Files: screenshots save to Desktop/Glint Screenshots by default. History lives in ~/Library/Application Support/Glint/History.",
+   "Swift, AppKit and SwiftUI on ScreenCaptureKit, Vision and AVFoundation. No third-party dependencies apart from Sparkle for updates.",
+   "Full-page capture works out which rows actually scroll, so fixed toolbars appear once. The cap is 40,000 px."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/6sa-end/agent-trace-guard/issues/3": {
+  "text": "[](https://github.com/6sa-end/agent-trace-guard/actions/workflows/test.yml)",
+  "media": [],
+  "outline": [
+   "Instruction-like text in untrusted content. For example a web page or",
+   "Reads of sensitive paths like ~/.ssh/id_ed25519, .env, cloud",
+   "Destructive shell commands (rm -rf /, mkfs, shutdown, that kind",
+   "Data being posted out with curl -d, wget --post-data, or",
+   "sudo, chmod 777, chown root.",
+   "Upload/webhook URLs.",
+   "Things that look like API keys or tokens. These get redacted in the",
+   "Run the same traces against Grok models through the API and compare"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/kothavade/nix-config/pull/4": {
+  "text": "One flake for all my machines:",
+  "media": [],
+  "outline": [
+   "home/ is shared by every machine (just fish); home/darwin.nix adds the Mac-only bits.",
+   "Macs offload Linux builds to eris (modules/darwin/builders.nix).",
+   "Homebrew uses cleanup = \"zap\": anything not listed gets uninstalled on switch."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/davidzhanghui/x-article-translate/issues/78": {
+  "text": "X / Twitter 深度长文采集、高清原图本地化、评论区洞察与三段式中文全文翻译归档库。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
  }
 }
