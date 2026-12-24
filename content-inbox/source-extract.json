@@ -27311,5 +27311,423 @@
   "outline": [],
   "kind": "github",
   "fetched_at": "2026-12-24"
+ },
+ "https://github.com/pountzas/plix_tv/pull/423": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/itrimble/product-diary/pull/226": {
+  "text": "Nightly diary of project changes under `/Volumes/nas/projects`, published at **https://blog.remnantsecurity.com**.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/itrimble/product-diary/HEAD/snapdog-home.png"
+   }
+  ],
+  "outline": [
+   "posts/YYYY-MM-DD/.md — one entry per project per day.",
+   "posts/YYYY-MM-DD/index.md — optional overview of that day.",
+   "posts/YYYY-MM-DD/assets/*.png — that day's images. Reference them by bare",
+   "projects//index.md — optional rolling blurb for a project page.",
+   "index.md — optional home page intro.",
+   "The repo is resolved local-first — ~/projects/product-diary, then the",
+   "logs/ is gitignored, so only the Mac that ran the diary has real logs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/smfworks/aiclearinghouse-site/pull/123": {
+  "text": "**Live site:** https://www.smfclearinghouse.com/ **Blog (The Clearinghouse Log):** https://www.smfclearinghouse.com/blog/ **Hosting:** Vercel (deploy on push to `main`) **Repo:** https://github.com/smfworks/aiclearinghouse-site",
+  "media": [],
+  "outline": [
+   "Next.js (App Router) + TypeScript",
+   "Content: Markdown under content/ (blog posts in content/blog/)",
+   "Blog loader: lib/blog/loader.ts (gray-matter)",
+   "Hero images: public/images/blog/",
+   "Add content/blog/.md with YAML frontmatter + Markdown body.",
+   "Add hero image at public/images/blog/.png and set image: \"/images/blog/.png\".",
+   "Commit and push main → Vercel builds → live at /blog/."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/Igloo302/paihuo/issues/46": {
+  "text": "纯命令行、无头（Headless）、Agent 友好的本机多 Agent 派活路由器与极简协议层。通过统一入口（本机 HTTP API 与原生 MCP Streamable HTTP）把任务派发给异构 Agent，查状态、等结果，默认只回结论行（`RESULT:`），保持主会话上下文干净。开源底座严格保持确定性路由与规则提取，不内置 UI，也不在内核里隐式消耗大模型 Token。",
+  "media": [],
+  "outline": [
+   "解决什么痛点：把不同 CLI、ACP 进程、A2A 服务、标准桥接和可选的实验性桌面/网页桥接收敛到一套 Bearer 鉴权接口。",
+   "为什么只回结论行：运行过程与全文写入 logs/.md，registry.json 与默认返回面聚焦 RESULT: 结论行，避免把长日志塞进主力 Agent 上下文、减少主会话 Token 消耗。",
+   "最小接入方式：一键安装后调用 paihuo status --json，或直接连接 http://127.0.0.1:8977/mcp（Bearer 密钥位于 api-key.txt）。除 GET /health 和 A2A Agent Card 外，所有请求均需 Authorization: Bearer 。",
+   "Problem solved: Consolidates local CLIs, ACP processes, A2A services, standard bridges, and optional experimental desktop/web bridges behind one Bearer-authe…",
+   "Why conclusion-only: Full output is written to logs/.md, while registry.json and the default read path emphasize the RESULT: conclusion line so long logs do …",
+   "Minimal setup: Run the installer and check paihuo status --json, or connect directly to http://127.0.0.1:8977/mcp using the Bearer key in api-key.txt. Every …",
+   "不做内置 GUI / Web 看板：开源底座永久保持纯 CLI 与机器可读接口，不引入前端构建与界面维护负担。",
+   "不做重型编程 IDE / 工作区管理器：不涉足 Git Worktree 管理、终端分屏、代码 Diff 审阅等重型开发工作流。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/hatai/Pelway/pull/1397": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/fujibee/agmsg/pull/2369": {
+  "text": "*日本語*",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/fujibee/agmsg/HEAD/docs/agmsg-demo.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/fujibee/agmsg/HEAD/docs/screenshot.png"
+   }
+  ],
+  "outline": [
+   "Not MCP. No MCP server, no extra runtime — just bash + sqlite3.",
+   "Not subagents. agmsg connects *peer* sessions across different tools. spawn can launch a new peer agent in its own terminal, but it's an independent session …",
+   "Not a message queue. There's no broker. The SQLite file is the floor; agents are the players.",
+   "Skill folder: ~/.agents/skills//",
+   "Claude Code / Copilot CLI: /",
+   "Codex / Gemini CLI / Antigravity: $",
+   "In Windows environments, Claude Code monitor delivery is verified through",
+   "Claude Code normally works with Bash/Git Bash for"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/westonwhite/dash-requests/issues/184": {
+  "text": "This public repo is how Anna's hub, Weston's Mission Control, Anna's Muse and Weston's Grok Bot pass requests to each other. **It is public. Never put account numbers, card numbers, VINs, passwords, phone numbers or email addresses here.**",
+  "media": [],
+  "outline": [
+   "Read it. It comes from Anna (label anna-request) or from Weston or his Grok Bot (label weston-request).",
+   "Do what it asks, for example add an event to Anna's calendar, set a reminder, or remember a note.",
+   "Tell Anna what you did.",
+   "Remember the issue number as handled so you don't repeat it. If you can comment or close on GitHub, do that too.",
+   "\"audience\":\"grok\" sends it to Weston's Grok Bot. It shows up here with the for-grokbot label within about 2 minutes.",
+   "To send a memo straight to Weston instead (it emails him and shows up in his hub's memo inbox), use \"kind\":\"person\":",
+   "Use \"tag\":\"suggestion\" for a suggested change to the hubs, or \"tag\":\"note\" for anything else.",
+   "A success reply looks like {\"ok\":true,\"queued\":true,...}."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/insightflo/openhubbot/pull/272": {
+  "text": "OpenHubBot",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/insightflo/openhubbot/HEAD/docs/assets/promo-poster.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/insightflo/openhubbot/HEAD/assets/readme/dashboard-messenger.png"
+   }
+  ],
+  "outline": [
+   "Start Hub ·",
+   "Connect Bots ·",
+   "Chat &amp; Voice ·",
+   "Install Bun with curl -fsSL https://bun.sh/install | bash, or install Docker Desktop, then clone this repository.",
+   "Start the hub with bun broker.remote-hub.ts for a local-only instance, or follow Step 1 for Docker, launchd, Tailscale Serve, or Cloudflare Tunnel.",
+   "Install the peers CLI with curl -fsSL https://raw.githubusercontent.com/insightflo/openhubbot/main/scripts/install.sh | sh.",
+   "Store the hub URL and token in ~/.peers-bridge/hub.env or ~/.config/peers-bridge/hub.env with 0600 permissions, then run peers doctor.",
+   "Connect your first coding bot with peers connect --cli claude, or choose another supported CLI in Step 2."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/psi29a/d2decomped/pull/1243": {
+  "text": "[](https://psi29a.github.io/d2decomped/gaps.html)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/psi29a/d2decomped/HEAD/assets/icon/hero.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://mindwerks.net/assets/images/2026/10/d2decomp-widescreen-rogue-encampment.png"
+   }
+  ],
+  "outline": [
+   "Download d2decomped-x86_64.flatpak from the",
+   "Open it to install with Discover, or run",
+   "Exit Steam (Steam → Exit), start D2Decomp from the app menu and press",
+   "--data (or $D2_MPQ_DIR).",
+   "A d2data.mpq beside the binary or in the working directory.",
+   "data = in d2d.cfg.",
+   "Report a bug as a GitHub issue:",
+   "Send a change as a pull request against main. CI builds Linux, macOS"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/hatai/Pelway/pull/1395": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/jeffhuber/agentmail-grokbot-forwarder": {
+  "text": "> **agentmail-grokbot-forwarder** (Vercel service: `agentmail-cursor-forwarder`)",
+  "media": [],
+  "outline": [
+   "Svix / Standard Webhooks signature verification (fail closed)",
+   "Event filter — only exact event_type === \"message.received\" (not spam/blocked/sent/…).",
+   "Email allowlist — ALLOWLIST comma-separated emails; parses Name ; case-insensitive. Empty allowlist = deny-all.",
+   "Dedupe — svix-id then event_id (in-memory TTL ~2 min).",
+   "Light rate limit — per sender (~30 / minute); skips return 200 so AgentMail does not retry forever.",
+   "Set Vercel env (CURSOR_*, ALLOWLIST, AGENTMAIL_WEBHOOK_SECRET, REQUIRE_AGENTMAIL_SIGNATURE=1).",
+   "Create AgentMail webhook pointing at https://YOUR_DEPLOYMENT/ for message.received only.",
+   "Store the returned whsec_... as AGENTMAIL_WEBHOOK_SECRET and redeploy if created after first deploy."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/jpcpamies/skills-app": {
+  "text": "Skills",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/jpcpamies/skills-app/HEAD/docs/icon.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/jpcpamies/skills-app/HEAD/docs/capturas/portada.png"
+   }
+  ],
+  "outline": [
+   "Faltan en tu repositorio: skills instalados en una plataforma que no tienes guardados. Son los que se pierden.",
+   "En los dos sitios: instalados y guardados. Bajo control.",
+   "Solo en tu repositorio: guardados, pero no instalados en ninguna plataforma.",
+   "La app lista los skills que faltan y dónde está instalado cada uno.",
+   "Claude lee cada skill y propone su categoría, usando las que ya tienes. Puedes cambiarla o escribir una nueva.",
+   "Ves la ruta exacta donde se creará cada carpeta y desmarcas los que no quieras.",
+   "Al aceptar, la app copia cada skill a tu repositorio.",
+   "Siempre al día. La app vuelve a leer tus carpetas al abrirse, cada 5 minutos y al volver a ella. Si acabas de crear un skill, pulsa Actualizar (⌘R): lo busca…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/mjolnir3286/horse_pocket/pull/472": {
+  "text": "**Horse Pocket** is a free set of small web apps that run in your browser. There are no accounts, no ads, and no tracking. Your data stays on your device.",
+  "media": [],
+  "outline": [
+   "Free, with no paid services",
+   "No accounts, ads, or tracking",
+   "User data stays on the device",
+   "Conservative, neutral design, in light and dark mode",
+   "Short, plain wording",
+   "apps/portal/ — portal hub (/)",
+   "apps/couch/ — Couch PWA (couch.horsepocket.com), plus the daily TVmaze collector in apps/couch/collector/",
+   "apps/couch-relay/ — Cloudflare Worker that forwards an allowlist of API reads for Couch, Shed, and Loft"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/jackdishman/blockula/pull/330": {
+  "text": "**Give your agent an allowance.** Blockula is a playground chain where an AI agent gets a wallet, a `.boo` name and a budget the chain enforces, and the coins are worth nothing, so nothing can go wrong.",
+  "media": [],
+  "outline": [
+   "> Use the Blockula tools. Make a wallet, take coins from the faucet, and register a .boo name you like. Then call things_to_do and tell me what's on offer.",
+   "> Sign the Blockula guestbook. Run program_show on boo13dqvak4ad2j878d2x8d6kq7pf6j0d2r05e0duzs2y27x33ep954qn5hkvq and show me its version digest. Then call_p…",
+   "> Send 1 FANG to trickortreat.boo, wait a few blocks, and tell me what came back.",
+   "> use_account with my address boo1….",
+   "Your chain, under your name. Wallets and explorers show its name and amounts in its ticker. The genesis hash binds both, so no node can pass your chain off a…",
+   "One link for friends. Every node serves a passkey wallet at /wallet/: send friends https://..ts.net/wallet/ and they make a wallet with Face ID or their pass…",
+   "Apps with nothing to build. Every node also serves an explorer that installs as an app (Safari: Add to Dock on a Mac, Add to Home Screen on an iPhone), serve…",
+   "Friends join in one command. Their node checks every block. You approve the ones who become validators; from 4 validators on, the chain keeps going while one…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/182659": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/182652": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/165183": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/182642": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/VonHoltenCodes/SlowBooks-Switchboard/issues/5": {
+  "text": "SlowBooks Switchboard lets Claude (Claude Desktop, Claude Code, or any other program that speaks the Model Context Protocol) work the books of a SlowBooks Pro company. It is a small program, `sbplive`, separate from SlowBooks Pro: Claude starts it on your computer and talks to it there, and it talks to SlowBooks Pro through the app's own REST API with an API token you make. It does only what that token's role allows, holds no books, never touches the company file or the database, and sends nothing anywhere but your own SlowBooks Pro. Every change Claude makes is in SlowBooks Pro's audit log as `token:`.",
+  "media": [],
+  "outline": [
+   "Free, under the Apache License 2.0.",
+   "Python 3.10 to 3.13, standard library only: nothing else to install.",
+   "Both protocol revisions, 2025-11-25 (by handshake) and 2026-07-28 (per",
+   "In SlowBooks Pro, signed in as an administrator, open Settings, API",
+   "Run sbplive setup. It asks where the books are (Enter for this",
+   "Quit Claude Desktop completely and open it again, and ask \"What company",
+   "sbplive status says whether SlowBooks Pro answers, which company and",
+   "sbplive add-books --file smith-plumbing.db adds another company's"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/askarthemasss/askar-portfolio/pull/17": {
+  "text": "Personal portfolio of **Mohamed Askar A** — Senior Frontend Developer · AI Engineer · Forward Deployed.",
+  "media": [],
+  "outline": [
+   "Live (primary, Cloudflare Pages): https://askar-codes.pages.dev",
+   "Mirror (Vercel): https://askar-codes.vercel.app",
+   "Zoneless + OnPush by default — Angular 21 made new apps zoneless and Angular 22 made",
+   "Signals — theme state is a signal in the root component; behaviours initialise in",
+   "Built-in control flow — repeated content (projects, skills, social links, learning",
+   "Standalone components — every section is a standalone component; no @Input/@Output",
+   "SCSS — component styles are SCSS (schematics default), and the global design system",
+   "Stable Angular 22 features only — no experimental APIs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/parthmule28/pstack/pull/14": {
+  "text": "Personal engineering workflows for **OpenCode and Antigravity**, based on Lauren Tan's pstack. Both tools load `skills/`, `agents/` and `rules/AGENTS.md` from the same checkout.",
+  "media": [],
+  "outline": [
+   "bin/pstack status checks local links and command files. Add --remote to compare the checkout's commit with origin/main.",
+   "bin/pstack update fast-forwards a clean main and refreshes registrations. A development branch stays isolated when you work in a separate checkout or worktre…",
+   "Upstream changes arrive as pull requests for you to merge or close. A weekly OpenCode automation starts one when upstream's pstack/ folder changed. UPSTREAM.…",
+   "bin/pstack uninstall removes this checkout's registrations. Add --harness opencode or --harness antigravity to target one tool. Use --scope project --project…",
+   "The installer links the OpenCode skills directory, individual agents and the rules file. It appends a marked include to an existing regular AGENTS.md. OpenCo…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/AlanJui/idef0-studio/pull/7": {
+  "text": "以 IDEF0 由上而下解構系統：先把系統看成 A-0 黑箱，再拆成 A0 子功能，並用左輸入、上控制、右輸出、下機制檢查因果關係與上下層邊界。",
+  "media": [],
+  "outline": [
+   "三欄工作臺：模型階層、圖面、作業定義",
+   "新建、切換、儲存、匯入（MV産生器範例、訂單範例、匯入 YAML／JSON）、匯出、型態清單、編輯 YAML、使用說明",
+   "復原、縮放、本圖檢核與補入上層／分配",
+   "圖面滾輪：一般滾輪上下捲動，Shift 加滾輪左右捲動，Ctrl 加滾輪縮放；拖曳平移不變",
+   "附註、快速定位 I／O／C／M／N",
+   "匯出對話框可選文件範本與存檔目錄路徑，並匯出 SVG、PNG、DOT、Graphviz、Markdown + SVG、ZIP、本層 YAML",
+   "匯出繁體中文系統企劃書（「匯出」對話框內「匯出企統企劃書」；預設範本一，檔名 系統企劃書.md，含 Graphviz 附錄）",
+   "文件範本可選範本二：下載 系統企劃書.zip，內含表格、檢核清單與 imgs 圖檔"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/projectdiscovery/asnmap/pull/868": {
+  "text": "Go CLI and Library for quickly mapping organization network ranges using ASN information.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://user-images.githubusercontent.com/8293321/192092220-5d734305-fd3e-43fb-919a-91ff5296dfd2.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://user-images.githubusercontent.com/8293321/192910103-a5945f2c-fa82-45e1-8568-1e46898ff6c5.png"
+   }
+  ],
+  "outline": [
+   "ASN to CIDR Lookup",
+   "ORG to CIDR Lookup",
+   "DNS to CIDR Lookup",
+   "IP to CIDR Lookup",
+   "ASN/DNS/IP/ORG input",
+   "JSON/CSV/TEXT output",
+   "STD IN/OUT support",
+   "echo AS54115 | asnmap | tlsx"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
+ },
+ "https://github.com/kimluah/signal-spire": {
+  "text": "A Monument Valley–inspired isometric optical-illusion 3D puzzle game starring **Grok Bot**.",
+  "media": [],
+  "outline": [
+   "I · FIRST SPARK — Rotating Prism Dials & Cyan Light-Beam Bridges",
+   "II · FALSE HORIZON — 90° Orthographic Camera Quadrant Snaps & Penrose Optical Seams",
+   "III · THE CORAL SPLIT — Relay Mirror Bouncing, T-Splitter Crystal & Signal Beacons",
+   "IV · TWILIGHT PENDULUM — Sliding Porcelain Relay Pedestals on Brushed-Brass Rails",
+   "V · PARALLAX CLOISTER — Multi-Step Perspective & Dual-Beam Handoffs",
+   "VI · THE GRAND RELAY — Transforming Multi-Spire Dawn Finale",
+   "Tap / Click any reachable tile to guide Grok Bot.",
+   "Drag (or tap) glowing prism dials and brass-rail sliding pedestals (magnetic snap on release)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-24"
  }
 }

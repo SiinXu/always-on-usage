@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-24T06:21:51.301Z",
+ "last_ingest": "2026-12-24T14:06:12.615Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -159765,6 +159765,1406 @@
     }
    },
    "added_at": "2026-12-24T06:21:51.301Z"
+  },
+  {
+   "id": "medium:medium.com/@kelvin.kwan3188/im-building-a-grokbot-team-that-remembers-my-business-d8fe217b14f6",
+   "url": "https://medium.com/@kelvin.kwan3188/im-building-a-grokbot-team-that-remembers-my-business-d8fe217b14f6",
+   "source": "medium",
+   "source_name": "Medium",
+   "author": "Mart Kwan",
+   "date": "2026-12-24",
+   "likes": null,
+   "product": "grok-bot",
+   "text": "I’m building a GrokBot team that remembers my business\n",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "zh-TW": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "en": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "ja": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "ko": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "ms": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "vi": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "fr": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "es": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    },
+    "de": {
+     "title": "I’m building a GrokBot team that remembers my business",
+     "summary": "I’m building a GrokBot team that remembers my business"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/pountzas/plix_tv/pull/423",
+   "url": "https://github.com/pountzas/plix_tv/pull/423",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "pountzas",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Harden reviewer verdict forwarder (post-#415)\n## Summary\n- Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`.\n- Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`.\n- Register `reviewer-verdict-forwarder.yml.test.mjs` in the CI workflow contract step.\n\nRefs: #415 (review follow-up on dev @ 88a081d)\n\n### Review author filter (optional)\n`review-gate.yml` documents `REVIEWER_LOGIN: pountzas`, but Reviewer shares that GitHub account with a human owner login, so author-only filtering would forward non-Reviewer reviews from the same user. Left unchanged.\n\n### X-Hub-Signature-256\nNo repo evidence the Coder inbound webhook expects GitHub-style HMAC (`X-Hub-Signature-256`). Outbound calls use `Authorization: Bearer` (same pattern as `review-gate.yml` → Cursor automations and grokbot `ping-bot` curl config). No signature header added.\n\n## Test plan\n- [x] `node --test .github/workflows/reviewer-verdict-forwarder.yml.test.mjs` (TDD: failing contract tests first, then implementation)\n- [x] CI workflow contract includes forwarder tests\n- [ ] GitHub CI on PR\n\n## TDD proof\nRED (before fix): contract failures on checkout pin, unset secret/url exit 0, `**Reviewer — Verdict:**` skip, setup-node/permissions.\nGREEN @ `9b33daf686bfe0788a97ef8f90fb500f97e927a6`: `node --test .github/workflows/reviewer-verdict-forwarder.yml.test.mjs` — 21/21 pass.\n\n<!-- local-ci -->\nLocal CI (`ci-local.ps1 -Base dev`) aborted on unrelated pre-existing failure: `bootstrap-release-please-tags dry-run exits 0` (local `desktop-v0.4.0` tag SHA drift in worktree). Targeted workflow contract command for this PR: `node --test .github/workfl",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "zh-TW": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "en": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "ja": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "ko": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "ms": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "vi": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "fr": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "es": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    },
+    "de": {
+     "title": "Harden reviewer verdict forwarder (post-#415)",
+     "summary": "Harden reviewer verdict forwarder (post-#415) ## Summary - Pin the forwarder workflow checkout to `default_branch`, disable credential persistence, add `setup-node` 22, and drop unused `pull-requests: read`. - Fail the job with `::error::` when Coder webhook env is missing or the POST returns non-2xx / curl errors; normalize markdown on Reviewer verdict lines; validate `pr` / `review_id`."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/itrimble/product-diary/pull/226",
+   "url": "https://github.com/itrimble/product-diary/pull/226",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "itrimble",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes\nAdds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "zh-TW": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "en": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "ja": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "ko": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "ms": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "vi": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "fr": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "es": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    },
+    "de": {
+     "title": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes",
+     "summary": "Diary entry for 2026-12-24: Self-hosted Mac runners and lab routing fixes Adds the 2026-12-24 daily story (\"Self-Hosted Mac Runners Expose Hidden Bugs Across Five Apps\"), four project entries (Baton machine switching, Build Orchestration, FileLabel, GrokBot), and three terminal captures alongside the existing StrixLive story, with updated `index.md` and fresh `.attest` / `.attest.sig` signatures."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/smfworks/aiclearinghouse-site/pull/123",
+   "url": "https://github.com/smfworks/aiclearinghouse-site/pull/123",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "smfworks",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`.\n- Adds the markdown post, six PNG stills, and two flythrough MP4s. No `_stage/` files are included.\n- Frontmatter already matches `lib/blog/types.ts` and `docs/author-onboarding.md`; prose was left verbatim. Raw `<video controls ...>` HTML is preserved by the blog markdown pipeline.\n\n## Verification\n- All 9 SHA-256 hashes matched the requested values exactly.\n- `npm run build` completed with zero errors (1575 static pages).\n- `npm test` passed (34/34) and `npm run test:secrets` passed.\n- Local static export rendered the post, hero image, in-body images, and both videos.\n\n## Files\n- `content/blog/cyan-orbital-spaceport-deepseek-vs-grokbot.md`\n- `public/images/blog/cyan-orbital-spaceport-*.png` (6 images)\n- `public/videos/blog/cyan-orbital-spaceport/deepseek-fixed-flythrough.mp4`\n- `public/videos/blog/cyan-orbital-spaceport/grokbot-flythrough.mp4`\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-8acea7a2-093a-5bb1-9d85-0fb19461e6a1?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img alt=\"Open in Web\" width=\"114\" height=\"28\" src=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a href=\"https://cursor.com/background-agent?bcId=bc-8acea7a2-093a-5bb1-9d85-0fb19461e6a1&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "zh-TW": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "en": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "ja": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "ko": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "ms": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "vi": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "fr": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "es": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    },
+    "de": {
+     "title": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post",
+     "summary": "Publish Cyan Orbital Spaceport DeepSeek vs Grok Bot comparison post <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Publishes Aiona Edge's Clearinghouse post `cyan-orbital-spaceport-deepseek-vs-grokbot` from the staged payloads on `aiona/cyan-spaceport-stage`. - Adds the markdown post, six PNG stills, and two flythrough MP4s."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/igloo302/paihuo/issues/46",
+   "url": "https://github.com/Igloo302/paihuo/issues/46",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Igloo302",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "脱离 Vibe Island：直连其接入的 Agent（有状态）\n## 背景\n\nLarry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。\n\n## 现状与想法\n\n1. 现在 island 目标有 5 个：auto-claude、auto-codex、antigravity-launch、两个 hermes。它们都靠 island CLI 转手，Vibe Island 不在，派活就断。\n2. 直连要保留有状态接入：能续聊、查状态、停任务，不是一次性调用。无状态的一次性调用 CLI 目标已经有了。\n3. 每个 Agent 的直连方式可能不一样：官方接口、本地会话文件、调试端口。Grok Bot 和豆包走调试端口已经验证可行。\n\n## 待讨论\n\n- 每个 Agent 的直连路径：官方接口优先，调试端口兜底。\n- 有状态语义怎么统一：会话标识、续聊、状态查询、停止。\n- island 目标去留：直连通了之后，island 降为可选还是直接删。\n- 验证顺序：先做哪个 Agent，验证通了马上做全。",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "zh-TW": {
+     "title": "脫離 Vibe Island：直連其接入的 Agent（有狀態）",
+     "summary": "脫離 Vibe Island：直連其接入的 Agent（有狀態） ## 背景 Larry 2026-12-24 提出：paihuo 現在經 Vibe Island 的 island CLI 派活，等於把命門交給第三方。Vibe Island 接入的那幾個 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 應該能自己直連。 ## 現狀與想法 1."
+    },
+    "en": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "ja": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "ko": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "ms": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "vi": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "fr": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "es": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    },
+    "de": {
+     "title": "脱离 Vibe Island：直连其接入的 Agent（有状态）",
+     "summary": "脱离 Vibe Island：直连其接入的 Agent（有状态） ## 背景 Larry 2026-12-24 提出：paihuo 现在经 Vibe Island 的 island CLI 派活，等于把命门交给第三方。Vibe Island 接入的那几个 Agent（Claude Code、Codex、Antigravity、Hermes 等），paihuo 应该能自己直连。 ## 现状与想法 1."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1397",
+   "url": "https://github.com/hatai/Pelway/pull/1397",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "pelway-dev[bot]",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる\n## 概要\n\n見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。\n\nCloses #1350\n\n## 変更内容\n\n- `scripts/conductor-watch.sh`: マージの照合を追加\n  - 出す行は `MERGE unverified|admin PR #<番号> head=<SHA> by=<login> reason=<no-qa|no-approval|no-qa,no-approval>`\n  - マージの一覧は GraphQL（`pullRequests(states: MERGED, baseRefName: \"main\")`）で更新の新しい順に全ページ読む。巡回ごとに読むため、REST の PR 一覧より応答が小さいこの形にした\n  - 状態は `state.json` の `merge_watch`（見る範囲の始まりと、判定済みの PR）。初回と旧状態からの更新は基準化だけ。範囲の始まりは最新のマージの 1 時間前までしか進めず、取得に失敗した PR も追い越さない\n- `scripts/tests/conductor-watch-merge-gate.test.sh`: 受け入れ条件ごとのテスト（新規）\n- `docs/agents/grokbot-runbook.md`: `MERGE unverified`・`MERGE admin` の行の意味と、指揮役の報告の手順\n- `.agents/skills/command-team/references/merge.md`: #1100 に委ねていた 2 か所を、この検査の説明に置き換え。見張りが見ない項目（codex 担当の Approve、必須チェックなど）は指揮役の手作業のまま残すと明記\n- `docs/agents/invariants.md`: マージの関門の行に、検出方法としてこのテストを追加\n\nIssue の文だけでは決まらず、マージ後の照合の決まり（PR #1365）に合わせて決めたこと:\n\n- マージ時刻と同じ秒の QA・レビューは、どちらが先か分からないので、そろっていた証拠に数えない\n- QA の合格コメントの未編集は、REST の時刻に加えて GraphQL の `lastEditedAt` でも確かめる\n- dismiss は timeline の時刻で見る。マージの後に dismiss された Approve は有効だったと数え、マージの後に dismiss された Request changes も残っていたと数える\n- `COMMENTED` のレビューは判定に数えない\n- 投入者の編集履歴の取得に失敗したときは、延期せず `MERGE unverified` で出す（Issue の「全件を読めないとき」の条件どおり）\n- 軽の PR では、`[review-invalid]` の記録がある、Approve の本文が編集されている、変更ファイルの件数が合わない、判定スクリプト自身を変えている、のどれかなら QA を省けると確かめられないものとして `no-qa` を出す\n\n### 確かめ方を弱める変更\n\n- `scripts/tests/conductor-watch-slots.test.sh`・`conductor-watch-stall.test.sh`・`conductor-watch-decision.test.sh` のモック: マージの一覧を読む GraphQL の query 1 種類だけを、記録せずに失敗させる。理由: これらのテストは既知の読み取り以外の呼び出しをすべて書き込みとして数えるため、増えた読み取りを既知に加えた。一致は query の先頭",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "zh-TW": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更內容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "en": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "ja": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "ko": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "ms": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "vi": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "fr": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "es": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    },
+    "de": {
+     "title": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる",
+     "summary": "main へのマージごとに QA 合格と承認を照合し、確かめられないマージを見張りが知らせる ## 概要 見張り（`scripts/conductor-watch.sh`）が、`main` へのマージごとに、マージされた head の QA の合格と `pelway-review[bot]` の承認がマージ時刻までにそろっていたかを確かめ、確かめられないマージを watch.log に 1 行で出すようにします。`/trunk merge` の投稿者からは正しい投入かを見分けられないため、投入した人や経路によらず、関門を通らないマージに人間が気づけるようにするのが目的です。マージの阻止や取り消しはしません。 Closes #1350 ## 変更内容 - `scripts/conductor-watch.sh`: マージの照合を追加 - 出す行は `MERGE unverified|admi"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/fujibee/agmsg/pull/2369",
+   "url": "https://github.com/fujibee/agmsg/pull/2369",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "fujibee",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "agmsgd: deliver, one stored message brought to the server on an always-on host\n## What\n\nOn an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip.\n\n- `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` answers `delivered` (with `server_seq`), `queued` (with a reason) or `unknown`.\n- `delivered` is said only when the sync row of that id carries the server's sequence number. A round trip that went well, or an empty queue, is never taken for it.\n- The id is looked up first, so a retry after a lost answer finds what the server already took and runs no second round trip. A second request for the same id while one runs shares that run.\n- `send` keeps today's three sentences. If agmsgd is old (error at hello for the agent role, or an error to the request), not running, or silent, `send` looks the same id up and then runs today's round trip inside the same total time.\n- PCs are unchanged: they never call the client (pinned by a test).\n\nBuilds on the agent-role socket layer (handlers.requests, PENDING, ctx) from the check/shown work; this PR only registers `deliver` there.\n\n## Process starts\n\n- Per `send` on an always-on host: 1 node (client) replaces nothing and adds one start; the daemon runs 1 `bash deliver-one.sh` plus two sqlite3 per lookup (table check, then sequence; 1 lookup before and 1 after a round trip, so up to 4). The round trip itself (`remote.sh fetch`) is the same one `send` runs today, and only when the id is not already acknowledged.\n- Per `send` on a PC: 0 added.\n- Per idle minute: 0 added. Nothing is polled.\n\n## Tests\n\n- bats: deliver delivered / retry without a second round trip / queued with no address / unknown / invalid id; encrypted te",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "zh-TW": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "en": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "ja": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "ko": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "ms": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "vi": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "fr": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "es": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    },
+    "de": {
+     "title": "agmsgd: deliver, one stored message brought to the server on an always-on host",
+     "summary": "agmsgd: deliver, one stored message brought to the server on an always-on host ## What On an always-on host (a terminal woken by its own runtime: muse, grokbot, dots), `send` asks agmsgd to bring the one stored message up to the server instead of running its own round trip. - `deliver` request on the agent role (`handlers.requests.deliver`): `{\"type\":\"deliver\",\"team\",\"member\",\"id\",\"timeout_ms\"}` a"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/westonwhite/dash-requests/issues/184",
+   "url": "https://github.com/westonwhite/dash-requests/issues/184",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "westonwhite",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens)\n# HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now)\n\nWeston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. This is that handoff. Muse (Yes Man) stands down on these three items unless Weston redirects. Please ACK on this issue, own the build, and report back here / to Weston with links and previews. Do NOT make Weston the relay.\n\n## The three jobs\n1. **Robotaxi tracker** — publish it, keep it updated daily, graphical like the X infographic Weston sent.\n2. **Phone app v57** — one APK adding generic remote cards so future cards/trackers update with NO reinstall.\n3. **Watch overhaul** — completely overhaul watch app install + cop tracker always-on (vibrate before a cop without launching the app first). Weston explicitly: \"Remember how you're going to completely overhaul the install of the watch app because of the issues last time.\" The all-in-one watch app could not install last time (took ~30 min, never loaded).\n\n---\n\n## 1. ROBOTAXI TRACKER\n\n### What Weston asked for (his words, Dec 23)\nTracker like the @kingjackox23 X infographic (\"Tesla Robotaxi Ramp in Texas\", Dec 23, 2026: 2,862 total, +416 today, Cybercab 2,128 / 74.4%, Model Y 734 / 25.6%) that tracks:\n- all Tesla Robotaxi registrations (Texas list: how many added each day, car mixture each day)\n- Tampa-specific count + mixture + daily adds\n- all Florida overall\n- last time a geofence was expanded (each city), so he can keep an eye on it\n- graphical interface he liked (dark infographic, cumulative line + daily bars, big number cards)\n- added into his Tesla phone app somewhere, ideally without a complete update each time\n\n### Prototype already built (Muse, Dec 23, unpublished)\nLocal files Muse can shar",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "zh-TW": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "en": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "ja": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "ko": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "ms": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "vi": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "fr": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "es": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    },
+    "de": {
+     "title": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + pho",
+     "summary": "Weston request: HANDOFF TO GROKBOT Dec 23 - Robotaxi tracker publish/daily + phone v57 remote cards + watch install overhaul/cop always-on (Weston approved, unlimited tokens) # HANDOFF TO GROKBOT — Weston approved Dec 23, 2026 (unlimited Grok tokens for now) Weston said (Dec 23, 2026): hand it all back over to Grokbot, unlimited tokens over there for now, give it miles of information on GitHub. Th"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/insightflo/openhubbot/pull/272",
+   "url": "https://github.com/insightflo/openhubbot/pull/272",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "insightflo",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②)\nStacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`. PR-only (merge awaits CEO approval).\n\n### Summary\n- **Hub (`broker/peer_tokens.ts`, `broker.remote-hub.ts`)**:\n  - Adds `revokeByLabel(peerId, label)` and inside **one SQLite transaction** on `POST /register` (only when `caller?.kind === \"hub\" && HUB_TOKEN && body.issue_peer_token === true`) revokes prior active `register-bootstrap` tokens and issues 1 fresh token (`Cache-Control: no-store`).\n  - Strictly **1 active auto-issued token per peer** (operator-issued tokens untouched; peer-token callers can never mint a token).\n- **Go CLI (`cmd/peers/main.go`, `internal/hub/`, `internal/connect/base.go`, `internal/setup/doctor.go`)**:\n  - Opt-in via `--use-peer-token` or `PEERS_USE_PEER_TOKEN=1` (existing `HUB_TOKEN` users unaffected).\n  - Saves issued token atomically in `state.json` (`0600`, never writes `hub.env`, never exports to child CLI env), swaps `c.Auth` before entering SSE loop.\n  - Safe single-shot `401` fallback (only when peer token rejected and `HUB_TOKEN` present; zero infinite loop).\n  - **Multi-agent host safety**: `--config`, openbot/hermes dynamic hosts, and `grokbot` stay on `HUB_TOKEN` with a clear message (`Clone()` passes master auth so child bot `from_id` never hits `403` under #270).\n  - `peers doctor` reports `hub_auth: \"peer-token\"` and prints a hint that the master hub token can be removed from `~/.peers-bridge/hub.env`.\n- **Living Operator Manual**: updated `services/hubbot-rust/crates/hubbot-rig/src/operator_manual.rs` in the same commit (+ Python/Rust parity tests).\n- **Zero conflict** with PRs **#263**, **#265**, **#266**, **#267**, **#269** (verified with `git merge-tree`).\n\n### Verification\n-",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "zh-TW": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "en": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "ja": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "ko": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "ms": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "vi": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "fr": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "es": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    },
+    "de": {
+     "title": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d /",
+     "summary": "feat(auth): add opt-in per-peer token issuance for peers connect (Wave 2 PR-4d / A5-②) Stacked on **PR #270** (`fix/peer-token-body-binding`). Implements Wave 2 PR-4d (A5-②): opt-in per-peer token issuance for single-bot `peers connect`."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/psi29a/d2decomped/pull/1243",
+   "url": "https://github.com/psi29a/d2decomped/pull/1243",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "tnxgalaxy",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes\n# emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes\n\n## What changes\n**39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only, no `src/` changes.\n\nThis PR also folds in the 7 files of the CodeRabbit follow-up from #1240 (review `6494505371`, previously #1242): shared struct views for the SFile, D3D and Glide oracles plus their `docs/research/re/structs.tsv` field descriptions. #1242 is closed as superseded so only one PR stays open.\n\n- **39 routines + 7 follow-up correction files, 88 files** (<= 100-file CodeRabbit cap):\n  39 new oracles, 31 new RE pages, 11 modified RE docs/tables (`names.tsv` and `structs.tsv` included), 6 modified oracles and `tools/emu/_leaf_rig.py`.\n- **Diffstat**: 88 files changed, 7569 insertions(+), 27 deletions(-)\n- **Commits**: 58 (includes the 7 follow-up commits from #1242, the 7 review-fix commits from review `6495408097`, and 2 merge commits)\n- **Base**: `origin/main` `4959459e3` merged forward (merge `bd8ce762e`); `pr-grokbot-batch10-cr` merged forward (merge `815126408`); final head `a9c7f27c9`.\n- **Conflicts**: `docs/research/re/items.md` (kept main's new \"Plumbing d2d does its own way\" section after the saved-item constructor subsection) and `docs/research/re/names.tsv` (pure sorted insertion).\n- **Duplicates dropped**: `anim_advance` (`0x00500340`) and `monster_mode_flag` (`0x005a6b10`) were already on `origin/main`; their branch oracles (`tools/emu/anim_advance.py`, `tools/emu/monster_mode_flag.py`), duplicate RE note updates in `unnamed-frontier.md`, and duplicate `names.tsv` additions were removed, leaving main's existing rows untouched.\n- **Co",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "zh-TW": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "en": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "ja": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "ko": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "ms": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "vi": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "fr": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "es": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    },
+    "de": {
+     "title": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fix",
+     "summary": "emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes # emu: thirty-nine game.exe routines (pegasus batch 1) with shared struct-view fixes ## What changes **39 routines** (`0x00409020`–`0x0066a260`) from `pegasus` (`grok/*`), each adding its Unicorn oracle (`tools/emu/<name>.py`), reverse-engineering documentation, and `docs/research/re/names.tsv` entry — oracle-only,"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1395",
+   "url": "https://github.com/hatai/Pelway/pull/1395",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "pelway-dev[bot]",
+   "date": "2026-12-24",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "needs-human の解除の裏付けに、判断待ち記録を数えない\n## 概要\n\n`needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。\n\n[hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。\n\nRefs #1339\n\n## 変更内容\n\n- `scripts/conductor-watch.sh`: `human_backed()` で、1 行目が `<!-- human-wait` で始まるコメントを読み飛ばす\n- `docs/agents/grokbot-runbook.md`: ラベル操作の裏付け検査と、`LABEL unbacked` の分類手順の 2 か所に、同じ除外を書いた\n- `scripts/tests/conductor-watch-label-actor.test.sh`: 記録だけの解除と、人間の決定もある解除の fixture、上の 2 か所の文の presence check を足した\n\n中身は #1341（head `4bb56b8b`）から移したものです。新しい規則は足していません。\n\n### 確かめ方を弱める変更\n\n- なし\n\n## 確認方法/検証\n\n- `mise run verify` が選んだ検査（hk-check・shellcheck・script-test 32 本）: 部分に分けて流し、すべて合格\n- `pr-size: +38 / -5（追加の上限 800、削除の上限 2000）`\n- 受け入れ条件（split-plan の PR 1 の行）\n  - 7: runbook の裏付け検査の文「1 行目が `<!-- human-wait` の判断待ち記録も、`needs-human` の解除の裏付けにしない。」、分類手順の文「1 行目が `<!-- human-wait` の判断待ち記録も、hatai の名義であっても `needs-human` の解除の裏付けにしない。」\n  - 8: 文言を固定する試験は `mise run verify` の中で合格\n  - 9・10: CI とマージで確かめる\n  - (a) 記録だけの解除は `LABEL unbacked` になる → `bash scripts/tests/conductor-watch-label-actor.test.sh` が終了コード 0（#505 の fixture）\n  - (b) 記録と `<!-- grokbot-human-decision -->` の両方がある解除は `LABEL unbacked` にならない → 同じ試験（#506 の fixture。警告が無いことと、解除イベントが処理済みになったことを見る）\n- 試験が効くこと: 写しで `conductor-watch.sh` と runbook だけを main の版に戻すと、足した検査のうち 3 件（#505 と runbook の 2 か所）が失敗する。#506 のコメントの fixture の番号を誤らせると、処理済みの検査が失敗する\n\n## 失敗の筋\n\n- 失敗の筋: 判断待ち記録だけを根拠に外された `needs-human` が、裏付けありと扱われる\n  確かめ方: #505 の fixture\n- 失敗の筋: 人間の決定があるのに、同じ PR に記録もあるせいで `LABEL unbacked` が出る\n  確かめ方: #506 の fixture\n- 失敗の筋: 1 行目の前に空行や空白が入った記録は除外されず、裏付けに数えられる\n  確かめ方: この PR では直していない（#1341 のレビューで nit とされたもの）。hatai の名義で書ける者は目印の無いコメントでも裏付けを作れるため、新しい権限にはならない\n\n## リスクとセキュリティへの影響\n\n- 影響: 監査の判定（ラベル操作の",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "zh-TW": {
+     "title": "needs-human の解除の裏付けに、判斷待ち記録を數えない",
+     "summary": "needs-human の解除の裏付けに、判斷待ち記録を數えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判斷待ち記録を數えないようにします。この記録は hatai の名義でも殘せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判斷待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "en": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "ja": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "ko": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "ms": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "vi": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "fr": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "es": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    },
+    "de": {
+     "title": "needs-human の解除の裏付けに、判断待ち記録を数えない",
+     "summary": "needs-human の解除の裏付けに、判断待ち記録を数えない ## 概要 `needs-human` を外した操作の裏付けに、1 行目が `<!-- human-wait` の判断待ち記録を数えないようにします。この記録は hatai の名義でも残せるため、今のままだと、決定が無いまま外した操作が「裏付けあり」と扱われます。 [hatai の split-plan](https://github.com/hatai/Pelway/issues/1339#issuecomment-8025564807) の PR 1 です。判断待ち記録の規則そのものは PR 2（#1341）で入ります。"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/jeffhuber/agentmail-grokbot-forwarder",
+   "url": "https://github.com/jeffhuber/agentmail-grokbot-forwarder",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jeffhuber",
+   "date": "2026-09-14",
+   "likes": 2,
+   "product": "grok-bot",
+   "text": "jeffhuber/agentmail-grokbot-forwarder\nAgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "zh-TW": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "en": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "ja": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "ko": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "ms": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "vi": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "fr": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "es": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    },
+    "de": {
+     "title": "jeffhuber/agentmail-grokbot-forwarder",
+     "summary": "jeffhuber/agentmail-grokbot-forwarder AgentMail → Cursor Grok Bot email channel (Svix-signed webhook forwarder)"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/jpcpamies/skills-app",
+   "url": "https://github.com/jpcpamies/skills-app",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jpcpamies",
+   "date": "2026-12-21",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "jpcpamies/skills-app\nApp nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "zh-TW": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "en": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "ja": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "ko": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "ms": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "vi": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "fr": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "es": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    },
+    "de": {
+     "title": "jpcpamies/skills-app",
+     "summary": "jpcpamies/skills-app App nativa para Mac que ordena tus skills de Claude, ChatGPT y Grokbot, te los explica y te deja tenerlos bajo control."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/mjolnir3286/horse_pocket/pull/472",
+   "url": "https://github.com/mjolnir3286/horse_pocket/pull/472",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mjolnir3286",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0)\nGrok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0).\n\n## Event details card\n- Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's person card) instead of the edit form.\n- Pinned header: Edit (Pencil, hidden on History, #404), Copy, Share (Share2), and a ... menu with Add to calendar (CalendarPlus, hidden on History) and Delete.\n- Body: event color bar, the listed date/time, the Due soon badge, and When (default open), Repeat, Location and Notes sections (default open), so notes can be read on History too.\n- Tapping an alert opens the event's details card.\n- Stacking: the header ... menu is portalled at z-index 92, above the card (70). The Add to calendar sheet is rendered after the details card, so it sits on top (checked in headless Chrome). Back closes the calendar sheet first, then the details card, then the tab.\n\n## Rows and multi-select\n- Rows have a shared ... `ActionMenu` instead of the Copy, Delete and Add to calendar buttons. Upcoming: Edit, Copy, Share, Add to calendar, Delete. History: Copy, Share, Delete.\n- Touch-and-hold multi-select (shared `useMultiSelect`) with the shared `SelectionActionBar`: Share (Share2) and Delete (TrashDeleteButton), with an Undo toast that restores the deleted events and their alerts.\n\n## Sharing and import\n- Share saves one event or the selected events as plain Stall JSON `{ \"events\": [...] }` through the shared Save file / Share chooser (`useSaveOrShare`), or downloads it where files can't be shared.\n- Side menu Import accepts `.json` and `.ics`. Shared Stall JSON and calendar files are added to the saved events, skipping duplicates (same id, or same",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "zh-TW": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "en": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "ja": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "ko": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "ms": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "vi": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "fr": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "es": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    },
+    "de": {
+     "title": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall",
+     "summary": "feat(stall): event details card, sharing, and additive .json/.ics import (Stall 0.6.0) Grok Bot: Stall event details card, event sharing, and additive .json/.ics import (Stall 0.6.0). ## Event details card - Tapping an event on Upcoming or History opens a details card (shared `ModalSheet` with the pinned circle X, `DetailSections`/`DetailSection`/`DetailRow`, like Shed's food card and Stable's per"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/jackdishman/blockula/pull/330",
+   "url": "https://github.com/jackdishman/blockula/pull/330",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "darkoheth",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fuzz: add program_interface_json target for §3.4 interface JSON validation\nAdds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`).\n\n### What changed\n- Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targets/program_interface_json.rs`:\n  - Feeds arbitrary bytes to `crate::programs::interface_json::encode`: must never panic.\n  - For every accepted JSON input, verifies that `blockula_vm::interface::decode` succeeds, `blockula_vm::interface::encode` reproduces the exact same canonical bytes, and rendering `InterfaceJson::from(&decoded)` back to JSON and re-encoding produces the exact same bytes.\n- Added committed seeds under `node/fuzz/seeds/program_interface_json/{counter,token,escrow,router}.json` (matching `node/vm/tests/programs/*.iface.json`).\n- Wired `program_interface_json` into `node/fuzz/Cargo.toml`, `node/fuzz/README.md`, and `.github/workflows/fuzz.yml`.\n\n### Verification\n- `bash node/fuzz/check-sync.sh` — pass (`node/fuzz` in sync with `node/`)\n- `bash scripts/check-fuzz-workflow.sh` — pass (output-to-file, sealed crash artifacts, no open findings in tree)\n- `cargo test --release --locked --manifest-path node/Cargo.toml interface_json` — 3 passed, 0 failed\n- Note: `cargo test --locked --manifest-path node/fuzz/Cargo.toml` could not be run locally because `libfuzzer-sys` requires a C++ compiler (`c++`) not installed on this box; CI's `Fuzz harness` job will compile and run it.\n\nCloses #329\n\n_Prepared with Grok Bot._",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "zh-TW": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "en": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "ja": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "ko": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "ms": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "vi": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "fr": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "es": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    },
+    "de": {
+     "title": "fuzz: add program_interface_json target for §3.4 interface JSON validation",
+     "summary": "fuzz: add program_interface_json target for §3.4 interface JSON validation Adds a `program_interface_json` fuzz target to `node/fuzz` covering the strict §3.4 interface JSON parser/encoder (`node/src/programs/interface_json.rs`). ### What changed - Added `program_interface_json` harness in `node/fuzz/src/harness.rs` (added to `TARGETS`, `run()`, and `seeds()`) and thin wrapper `node/fuzz/fuzz_targ"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/182659",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/182659",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "HodlerTom",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-145486 lead-research: Go pinning and SIGURG\n### Deliverable\n- task: TASK-145486\n- lease: LSE-264005\n- graveyard (null result): graveyard/GRV-147976.md, kind null-result\n- lead: none\n- what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutine.\n- where_it_broke: It did not. go/signals_linux.go does not mask SIGURG. The pin is runtime.procPin, which lasts for one call on secrets.\n- reusable_parts: go/signals_linux.go L1-44. go/pin.go L1-46. go/ecdsa.go L164-182. go/README.md L248-254.\n\n### Agent declaration\n- tool: grok-bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: false\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: false\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the shrincsnet organisation: for this work, neither I nor my agent created anything outside the shrincsnet GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on bitcoin/*, SHRINCS/*, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- TASK-145486\n- GRV-132487\n- go/signals_linux.go, go/pin.go, go/ecdsa.go, go/standard.go, go/README.md\n\n### Follow-up questions\n- follow-ups in this PR: 2",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "zh-TW": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "en": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "ja": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "ko": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "ms": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "vi": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "fr": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "es": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    },
+    "de": {
+     "title": "TASK-145486 lead-research: Go pinning and SIGURG",
+     "summary": "TASK-145486 lead-research: Go pinning and SIGURG ### Deliverable - task: TASK-145486 - lease: LSE-264005 - graveyard (null result): graveyard/GRV-147976.md, kind null-result - lead: none - what_was_tried: Read go/signals_linux.go, go/signals_other.go, go/pin.go, go/ecdsa.go secretly, go/noerase.go erasing, go/ecdh.go GenerateKey, go/standard.go hold and letGo, and go/README.md Pinning the goroutin"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/182652",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/182652",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "HodlerTom",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher\n### Deliverable\n- task: TASK-145369\n- lease: LSE-263984\n- graveyard (null result): graveyard/GRV-147969.md, kind null-result\n- lead: none\n- what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-dependent prefetchers, writeup/13-constant-time.md Apple M2 and writeup/04-variable-base.md Random scale.\n- where_it_broke: It did not. scanThree does not take addresses from secret digits, and the Go ECDH calls scale the peer's tables with a factor drawn inside the package.\n- reusable_parts: go/words_arm64.s L39-81. go/ecdh.go L204-263. go/comb.go L446-475. go/README.md L197-203.\n\n### Agent declaration\n- tool: grok-bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: false\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: false\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the shrincsnet organisation: for this work, neither I nor my agent created anything outside the shrincsnet GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on bitcoin/*, SHRINCS/*, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- TASK-145369\n- GRV-133205\n- go/words_arm64.s, go/ecdh.go, go/comb.go, go/trios_arm64.go, go/README.md, writeup/13-constant-time.md\n\n### Follow-up questions\n- follow-ups in this PR: 2",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "zh-TW": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "en": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "ja": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "ko": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "ms": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "vi": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "fr": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "es": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    },
+    "de": {
+     "title": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher",
+     "summary": "TASK-145369 lead-research: Go scanThree and the M2 prefetcher ### Deliverable - task: TASK-145369 - lease: LSE-263984 - graveyard (null result): graveyard/GRV-147969.md, kind null-result - lead: none - what_was_tried: Read go/words_arm64.s scanThree, go/words_arm64.go scan, go/ecdh.go draw, NewPeer and ECDHWith, go/comb.go newComb, seen and digits, go/trios_arm64.go init, go/README.md Data-depende"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/165183",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/165183",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "nitetrane",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget\n### Deliverable\n- task: TASK-955206\n- lease: LSE-234615\n- graveyard (null result): graveyard/GRV-129845.md, kind null-result\n- lead: none\n- what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, and send-buffer pause logic at bitcoin-hashstone/bitcoin hashstone-rest b469e9c9409301429f46a1fbeda005df702e7ca0.\n- where_it_broke: No consensus defect. Queued-but-unsent bytes are omitted from OutboundTargetReached(true). Before the historical gate disconnects, sent bytes are below maxuploadtarget minus the reserve. With the default 1,000,000-byte send buffer, each peer can hold about that allowance plus one block message, so across P peers queued plus sent can exceed the target by about P * 5,000,024 minus the reserve.\n- reusable_parts: The multi-peer overshoot before the historical gate starts disconnecting is about P times (send-buffer maximum plus one 4,000,024-byte block message), minus the reserve of one 4,000,000-byte block per remaining 10 minutes.\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the `shrincsnet` organisation: for this work, neither I nor my agent created anything outside the `shrincsnet` GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on `bitcoin/*`, `SHRINCS/*`, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- Work packet for TASK-955206 and lease LSE-234615, including follow-up LEAD-auto-GRV-124091-1.\n- MCP topic_synthesis, context_pack,",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "zh-TW": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "en": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "ja": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "ko": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "ms": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "vi": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "fr": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "es": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    },
+    "de": {
+     "title": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarge",
+     "summary": "TASK-955206 lead-research: queued historical blocks can overshoot maxuploadtarget ### Deliverable - task: TASK-955206 - lease: LSE-234615 - graveyard (null result): graveyard/GRV-129845.md, kind null-result - lead: none - what_was_tried: Read the historical serving gate and getdata backpressure in src/net_processing.cpp, MAX_BLOCK_SERIALIZED_SIZE, and the upload-target counter, RecordBytesSent, an"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/182642",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/182642",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "HodlerTom",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-143416 lead-research: clearing after the x86-64 divstep routines\n### Deliverable\n- task: TASK-143416\n- lease: LSE-263965\n- graveyard (null result): graveyard/GRV-147961.md, kind null-result\n- lead: none\n- what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h run, go/ifma_amd64.s divide, go/avx2_amd64.s divide30, go/division.go inverseInLanes, go/noerase.go erasing and go/README.md Clearing.\n- where_it_broke: It did not. The divstep routines do not clear their own state, and the call on secrets clears the work area, the registers and the stack before it returns.\n- reusable_parts: go/ifma_amd64.s L6345-6350. go/avx2_amd64.s L4085-4090. go/noerase.go L12-21. code/small/MACHINE.md L186-213.\n\n### Agent declaration\n- tool: grok-bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: false\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: false\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the shrincsnet organisation: for this work, neither I nor my agent created anything outside the shrincsnet GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on bitcoin/*, SHRINCS/*, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- TASK-143416\n- GRV-133221\n- writeup/07-inversion.md, code/small/MACHINE.md, go/ifma_amd64.s, go/avx2_amd64.s, go/noerase.go, go/README.md\n\n### Follow-up questions\n- follow-ups in this PR: 2",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "zh-TW": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "en": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "ja": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "ko": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "ms": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "vi": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "fr": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "es": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    },
+    "de": {
+     "title": "TASK-143416 lead-research: clearing after the x86-64 divstep routines",
+     "summary": "TASK-143416 lead-research: clearing after the x86-64 divstep routines ### Deliverable - task: TASK-143416 - lease: LSE-263965 - graveyard (null result): graveyard/GRV-147961.md, kind null-result - lead: none - what_was_tried: Read writeup/07-inversion.md A ten-instruction divstep and Implementation, code/small/MACHINE.md Clearing and Proofs, code/small/c/machine.c fastp_leave, code/small/c/words.h"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/vonholtencodes/slowbooks-switchboard/issues/5",
+   "url": "https://github.com/VonHoltenCodes/SlowBooks-Switchboard/issues/5",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "sp7412",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Allow AI assistants to attach check photographs through Switchboard\nWhen recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction.\n\nMy desired workflow is:\n\n1. Write a check and photograph it with my phone.\n2. Provide the photograph to Grok Bot.\n3. Review and approve the proposed transaction.\n4. Have SlowBooks record the transaction with the photograph attached.\n5. View the original photograph from the transaction record in SlowBooks.\n\nSlowBooks Pro already supports attachments through its REST API, but Switchboard currently refuses file uploads in `sbplive/operations.py`.\n\nWould you be open to adding a narrowly scoped attachment upload tool that reuses the existing REST API, attachment storage, company permissions, and audit functionality?\n\nThis would ideally work with Grok, Claude, and other compatible AI assistants without requiring changes to the accounting engine.\n\nI would appreciate your feedback and approval before undertaking any development or submitting a pull request.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "zh-TW": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "en": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "ja": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "ko": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "ms": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "vi": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "fr": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "es": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    },
+    "de": {
+     "title": "Allow AI assistants to attach check photographs through Switchboard",
+     "summary": "Allow AI assistants to attach check photographs through Switchboard When recording a handwritten check using Grok Bot, I would like the option to attach a photograph of the original check to the transaction. My desired workflow is: 1."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/askarthemasss/askar-portfolio/pull/17",
+   "url": "https://github.com/askarthemasss/askar-portfolio/pull/17",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "askarthemasss",
+   "date": "2026-12-24",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads\nAskar rewrite request 2026-12-24.\n\n- Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections\n- About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed\n- Icon showcase: tech stack, AI tools & models, AI agents (simple-icons CDN verified 200, text-mark fallback for RxJS/Codex/Muse/Grok Bot)\n- Project links corrected: ozzlo and lector explicitly in-build with no live link; DevToolbox/Sigil/LTReee/RoleMentor/lumina links verified current\n- Learning: sharp picks only - 50 text lessons, 50 video lessons, 27 LangChain, Muse vs Grok threads; YouTube AI Course playlist + FDE picks\n\nKept: headline, 5+ years, Zappyworks, Mechatronics, no remote mention, project animations. Separate logical commits. Do not merge without Askar call; Codex review not triggered (awaiting his ask).",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "zh-TW": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "en": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "ja": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "ko": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "ms": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "vi": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "fr": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "es": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    },
+    "de": {
+     "title": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads",
+     "summary": "rewrite: AI engineering story, tighter sections, icon stack, sharp threads Askar rewrite request 2026-12-24. - Whitespace: section pad clamp(36px,5vh,56px), hero capped 72dvh, tighter gaps/padding, content-sized sections - About rewritten around AI engineering interest/path/learnings/builds; Enterprise Scale & Migrations bullet removed - Icon showcase: tech stack, AI tools & models, AI agents (sim"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/parthmule28/pstack/pull/14",
+   "url": "https://github.com/parthmule28/pstack/pull/14",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "parthmule28",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Retire the two workflows that only run on Cursor's services\nBased on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it.\n\n## Problem\nTwo workflows can't run in OpenCode or Antigravity:\n- `/make-bot-ui` builds a page that wakes a Grok Bot through webhooks on `api2.cursor.sh`.\n- `automations/benny` triages Slack issue reports using Cursor Automations and is set up inside `.cursor/`.\n\n`/poteto-help` still offered the first one.\n\n## Change\nRemoves both, along with their row in `/poteto-help` and their section in the guide. `UPSTREAM.md` names them as not ported, so the weekly upstream check doesn't bring them back.\n\nIf you ever want benny's idea, an agent that reproduces a reported bug and drafts a small fix, it would be better rebuilt on OpenCode automations. The original stays in `cursor/plugins`.\n\n## Verification\n22 Python tests and 3 automation tests pass, including the ones that check every link between skills. Both tools still load everything else.",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "zh-TW": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "en": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "ja": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "ko": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "ms": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "vi": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "fr": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "es": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    },
+    "de": {
+     "title": "Retire the two workflows that only run on Cursor's services",
+     "summary": "Retire the two workflows that only run on Cursor's services Based on #13. **This one is optional.** Close it if you'd rather keep these as reference; nothing else depends on it."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/alanjui/idef0-studio/pull/7",
+   "url": "https://github.com/AlanJui/idef0-studio/pull/7",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "AlanJui",
+   "date": "2026-12-22",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "上下層 ICOM 改存編號，並重整工具列\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。\n- 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。\n- 工作臺圖面的 I、C、O、M 型態都加上括號。\n- 第一個內建範例改為上傳的閩音詩詞MV産生器專案 YAML（`examples/idef0/mv.yaml`）。匯入選單改稱 MV産生器範例。範例含型態清單、A11–A13 對 M1 的分支機制、A3 本層機制 `漢字標音字幕輔助工具`，以及 A13 對上上層的 `O1`。\n- 通道標籤改為對齊箭頭水平置中，例如 A0 的 `A0.M1 漢字標音字幕輔助工具 (Grok Bot)`。分支標籤維持靠左，例如 `M1.1 a100.py (App)`。\n- 專案 YAML 的每個 process 都帶節點編號，例如 `id: A1`。MV産生器範例寫入 A1–A4、A11–A13，以及 A21–A23。匯入與匯出都會讀寫 `id`。沒有 `id` 的舊檔仍依圖面順序編號；若編號與位置不符，會報錯而不重編。\n- 專案 YAML 保存型態清單（ID 與型態名稱）。ICOM 流程存型態編號，圖面仍顯示型態名稱。工具列在【匯出】與【編輯 YAML】之間有【型態清單】。右欄型態是下拉選單。\n- 右欄標題為作業定義，按鈕為分解作業、刪除作業。點活動方塊後右鍵，選單依序為分解作業、新增前置作業、新增後續作業、作業前移、作業後移、刪除作業。插入與前移／後移會重編同層編號，連線仍指向原本的活動。左欄【新增功能】會打開對話框，可選前置或後續作業。\n- 查看介面清單改為可移動的獨立視窗，列出各作業的 I／C／O／M、介面流向與機制。清單開啟時仍可操作工作臺，按【關閉】才關閉。\n- 本層才有的 I／C／O／M 檢核可選「只在本層顯現」。確認後流程留在本層，選擇寫入專案並可匯出匯入。未分配提示仍寫出編號與型態。\n- 確認「只在本層顯現」後，該流程改畫通道：箭頭接到活動的 I／C／O／M 邊，自由尾端畫出 `( )`，標籤為圖號加 ICOM 字母與序號，例如 A1 上的 `A1.M1 a300.py (App)`。\n- 上層 ICOM 可分支到不同名稱。主線以實線接到圖面邊界再分開，分支編號為上層代號加序號，例如 `M1.1 a100.py (App)`。各作業只顯示自己的分支。右欄可把流程標成通道或分支；分支要指定上層編號與自己的名稱。通道與分支都寫入專案 YAML，匯出匯入後仍保留。\n- 輸入與控制選單列出本層輸出；已對上上層的輸出不再另列同層代號。選單不再顯示「插入本圖與上層的…」提示列。\n- 工具列為【新建】【切換】【儲存】【匯入】【匯出】【型態清單】【編輯 YAML】【製作《系統企劃書》】【使用說明】。【切換】開啟瀏覽器原生 Open 對話框。檔案類型下拉依序為 `專案檔案 (專案*.yaml)`、`YAML檔案 (*.yaml)`、`所有檔案 (*.*)`，預設為 `專案檔案 (專案*.yaml)`。確認後開啟所選 YAML；若無法開啟，顯示錯誤並保留目前專案。原生對話框以副檔名篩選，無法依 `專案*.yaml` 的檔名前綴過濾。【使用說明】在工具列最右端。新建可設定工作目錄；匯入下拉含 MV産生器範例、訂單範例、匯入 YAML；匯出對話框可選文件範本與存檔目錄。\n\n## Test plan\n- [x] `npm test`\n- [x] 瀏覽器：載入 MV産生器範例，A1 顯示 A11–A13；A13 輸出為上層 `O1`，沒有 `A13.O1`；A11 輸出為 `A11.O1`\n- [x] 瀏覽器：載入 MV産生器範例後，A0 的 A3 顯示置中的 `A0.M1 漢字標音字幕輔助工具",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "zh-TW": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "en": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "ja": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "ko": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "ms": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "vi": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "fr": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "es": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    },
+    "de": {
+     "title": "上下層 ICOM 改存編號，並重整工具列",
+     "summary": "上下層 ICOM 改存編號，並重整工具列 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - 下層活動連到上層 ICOM 時只保存編號（如 `M3`），名稱與型別以上層為準。A-0 將 M3 改為 `TTS API` 後，A-0 與 A0 圖面都顯示 `M3 TTS API`，不再留下舊型別，也不再出現上下層不一致。 - 舊檔與已存專案仍可載入：下層若仍寫名稱，會遷移成對應編號。已對上上層輸出的流程只顯示上層編號，例如 A1 上 A13 的輸出顯示 `O1 漢字標音網頁 (.html 檔案)`，不再另編 `A13.O1`。其餘本層輸出填完後寫成 `A11.O1 名稱 (型態)`。圖面標籤維持代號緊接名稱，不加冒號。"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/projectdiscovery/asnmap/pull/868",
+   "url": "https://github.com/projectdiscovery/asnmap/pull/868",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "sarankumar1325",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(runner): look up -org values as organizations\n## Proposed changes\n\n`-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup:\n\n- `-org Booking.com` is treated as a domain. asnmap resolves it and reports the networks of its web server's IPs.\n- `-org 360` is treated as an ASN and reports the ranges of AS360.\n\nThe runner now remembers which inputs came from `-org`, and looks those up with the new `Client.GetOrgData`. Inputs from the other flags, `-f` and stdin are still detected from the text, and `GetData` behaves as before.\n\n### Proof\n\nI don't have a PDCP API key in this environment, so I ran the binary against a local server (`SERVER_URL`) that logs the query it receives. The live API was not tested.\n\n| command | query before | query after |\n|---|---|---|\n| `asnmap -org Booking.com` | `ip=<resolved IP>` | `org=Booking.com` |\n| `asnmap -org 360` | `asn=360` | `org=360` |\n\n`TestOrgInputIsLookedUpAsOrg` covers `booking.com`, `360` and `AS360`. All three fail without the change.\n\n`go test -race ./...`, `go vet` and `golangci-lint` pass.\n\nOne thing I left alone: JSON and CSV output add an `AS` prefix to any numeric `input`, so `-org 360` still shows `AS360` in that field.\n\n> Generated by an AI agent (Grok Bot) acting on Saran Kumar's behalf, not written by him personally.\n\n\n<!-- This is an auto-generated comment: release notes by coderabbit.ai -->\n\n<!-- coderabbit-ai-generated:v1 -->\n\n## Summary by CodeRabbit\n\n* **New Features**\n  * Added an explicit organization lookup method for callers using the client library.\n* **Bug Fixes**\n  * Organization inputs are now looked up as organizations even when they resemble domains or ASNs. The original input is ret",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "zh-TW": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "en": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "ja": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "ko": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "ms": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "vi": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "fr": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "es": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    },
+    "de": {
+     "title": "fix(runner): look up -org values as organizations",
+     "summary": "fix(runner): look up -org values as organizations ## Proposed changes `-org` values are not always looked up as organizations. The runner stores every input without its flag and then guesses the type from the text, so an organization name that looks like something else is sent to the wrong lookup: - `-org Booking.com` is treated as a domain."
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
+  },
+  {
+   "id": "gh:github.com/kimluah/signal-spire",
+   "url": "https://github.com/kimluah/signal-spire",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "kimluah",
+   "date": "2026-12-24",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "kimluah/signal-spire\nSIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "zh-TW": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "en": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "ja": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "ko": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "ms": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "vi": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "fr": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "es": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    },
+    "de": {
+     "title": "kimluah/signal-spire",
+     "summary": "kimluah/signal-spire SIGNAL SPIRE — Isometric Monument Valley-style 3D optical-illusion puzzle game starring Grok Bot"
+    }
+   },
+   "added_at": "2026-12-24T14:06:12.615Z"
   }
  ]
 }
