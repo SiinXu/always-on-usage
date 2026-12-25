@@ -28528,5 +28528,420 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-25"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1679": {
+  "text": "Tentura is licensed under the GNU AGPL-3.0 for new material; legacy components stay under GPL-3.0-or-later. See Licensing and provenance.",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/pull/1509": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1476": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1678": {
+  "text": "Tentura is licensed under the GNU AGPL-3.0 for new material; legacy components stay under GPL-3.0-or-later. See Licensing and provenance.",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/openonion/connectonion/pull/4320": {
+  "text": "**The agent CLI harness. CLI is all you need.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/openonion/connectonion/main/assets/co-harness.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/openonion/connectonion/HEAD/docs/assets/rem-readme/reader-desktop.png"
+   }
+  ],
+  "outline": [
+   "Connect scattered context. Bring mail and coding sessions into linked",
+   "Follow the evidence. Trace facts, decisions and changes back to their",
+   "Keep context in your hands. Local Markdown pages can be read by you and",
+   "Every agent already has one. Claude Code, Codex, Cursor and any agent you",
+   "It costs no context until it is used. Tool schemas sit in an agent's",
+   "The help page is the prompt. Each --help says what the command does,",
+   "Every answer names the next step. A list ends with how to open the first",
+   "It composes. Commands pipe into each other and into scripts, and the"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1508": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/191": {
+  "text": "**Let your AI agent sign in with your Bitwarden logins, and approve each one from your phone.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/docs/assets/access-page-approval.webp"
+   }
+  ],
+  "outline": [
+   "Approve from your phone. Each request names the website and the fields it needs. Allow or deny it with one tap.",
+   "Set a time limit instead. Allow requests for ten minutes, an hour, a day or until you disconnect.",
+   "Fill usernames, passwords and one-time codes. The preview extension types approved fields into the agent's Chrome. Grok Bot receives a status, not the value.",
+   "Pair with a six-digit code. One code links one Grok Bot connection to your page.",
+   "Stop everything with Disconnect. It clears approvals and time limits. If your unlocked page goes offline, new requests are suspended within five seconds.",
+   "Keep a record. Download a log of requests, approvals and fill results. It contains no passwords or account e-mails.",
+   "Run it yourself. The companion deploys to your own Cloudflare account.",
+   "Open gbb.salir.one, copy the setup prompt and paste it into Grok Bot."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/salir-se/grokbot-bitwarden/pull/198": {
+  "text": "**Let your AI agent sign in with your Bitwarden logins, and approve each one from your phone.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/salir-se/grokbot-bitwarden/HEAD/docs/assets/access-page-approval.webp"
+   }
+  ],
+  "outline": [
+   "Approve from your phone. Each request names the website and the fields it needs. Allow or deny it with one tap.",
+   "Set a time limit instead. Allow requests for ten minutes, an hour, a day or until you disconnect.",
+   "Fill usernames, passwords and one-time codes. The preview extension types approved fields into the agent's Chrome. Grok Bot receives a status, not the value.",
+   "Pair with a six-digit code. One code links one Grok Bot connection to your page.",
+   "Stop everything with Disconnect. It clears approvals and time limits. If your unlocked page goes offline, new requests are suspended within five seconds.",
+   "Keep a record. Download a log of requests, approvals and fill results. It contains no passwords or account e-mails.",
+   "Run it yourself. The companion deploys to your own Cloudflare account.",
+   "Open gbb.salir.one, copy the setup prompt and paste it into Grok Bot."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/mikeschlottig/oregon-smb-dir-production/pull/10": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/pull/1501": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1487": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/pull/1516": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1511": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/cainstudio/CAIN-42-INVESTOR-AND-TECHNOLOGY-OVERVIEW/pull/1": {
+  "text": "By Grokbot, an external AI auditor, December 24, 2026. What is and is not certified · Machine-readable record",
+  "media": [],
+  "outline": [
+   "Improvement has to survive a fair rival. A higher score bought with more compute does not count.",
+   "Knowledge is inherited, and the inheritance is tested, including when it does harm.",
+   "The improver itself is on trial. We ask whether a system gets better at improving, not only better at tasks.",
+   "Action needs permission, and leaves a record. Agent proposes → CAIN decides → MCPGate enforces → system executes → evidence remembers.",
+   "You do not have to trust us. Plans, raw data and checkers are public.",
+   "The central research question may come out negative.",
+   "Nearly all evidence is internal and on made-up tasks. AI agents (mainly Claude) design and check much of it.",
+   "No industry certification such as SOC 2 or ISO 27001, no security test by outside people, no patents filed. The two certificates above come from an AI auditor."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/itrimble/product-diary/pull/228": {
+  "text": "Nightly diary of project changes under `/Volumes/nas/projects`, published at **https://blog.remnantsecurity.com**.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/itrimble/product-diary/HEAD/snapdog-home.png"
+   }
+  ],
+  "outline": [
+   "posts/YYYY-MM-DD/.md — one entry per project per day.",
+   "posts/YYYY-MM-DD/index.md — optional overview of that day.",
+   "posts/YYYY-MM-DD/assets/*.png — that day's images. Reference them by bare",
+   "projects//index.md — optional rolling blurb for a project page.",
+   "index.md — optional home page intro.",
+   "The repo is resolved local-first — ~/projects/product-diary, then the",
+   "logs/ is gitignored, so only the Mac that ran the diary has real logs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/trexstudio-bot/ade-mission-control": {
+  "text": "🌐 English &nbsp;·&nbsp; 繁體中文（香港） &nbsp;·&nbsp; 繁體中文（台灣） &nbsp;·&nbsp; 简体中文 &nbsp;·&nbsp; 日本語 &nbsp;·&nbsp; 한국어 &nbsp;·&nbsp; Español &nbsp;·&nbsp; Deutsch &nbsp;·&nbsp; Français",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://github.com/user-attachments/assets/21fc3fbd-015b-4cdd-820e-a95a9d1c8a3f"
+   },
+   {
+    "type": "photo",
+    "url": "https://github.com/user-attachments/assets/2fbde7f6-b6b4-406e-93e3-6ab2f3cf4ef0"
+   }
+  ],
+  "outline": [
+   "Active Mission Squad: Per-repo switches (role=\"switch\") persisted in /bots/squad.json with readJsonStrict corruption protection. New custom bots auto-join yo…",
+   "Custom Bots CRUD: Pick name, specialty, Neon / Helium / Carbon / Hydrogen route, Worktree Writer vs Read-Only Auditor, silhouette (visor / round / box / ante…",
+   "Human-Confirmed Memory (lib/bot_memory.mjs): Unverified agent output is never auto-saved. Opt-in \"Remember this rule\" checkboxes (default unchecked) on Anti-…",
+   "Mobile-First ≤780px Shell: Collapses the left sidebar into a 4-tab bottom bar (Command / Ship / Ops / Crew) with 16px anti-zoom inputs, ≥44px touch targets, …",
+   "Single-Source Voice Skill: skills/ade-phone-boss/SKILL.md (auto-mirrored to .agents/skills/ade-phone-boss/SKILL.md on build) supports English, Cantonese (zh-…",
+   "Optional HTTP Companion (npm run start:mobile): Loopback default, fail-closed ≥24-char bearer token (timingSafeEqual), Host/Origin DNS-rebinding & CSRF guard…",
+   "Zero Secrets — scans working tree, rename sources/targets, and branch history against baseRef (local or origin/, fail-closed if missing); catches .env, *.env…",
+   "Disjoint Ownership — blocks out-of-bounds edits outside ownedFiles."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/195976": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/comet-ml/opik/pull/10776": {
+  "text": "English | 简体中文 | Español | Français | Deutsch | 日本語 | 한국어",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/comet-ml/opik/HEAD/readme-thumbnail-new.png"
+   }
+  ],
+  "outline": [
+   "AI Agent Tracing & Observability: Deep tracing of LLM calls, conversation logging, and agent activity, with full trace trees for multi-step agents and tool c…",
+   "LLM Evaluation: Datasets, experiments, and LLM-as-a-judge metrics for hallucination detection, moderation, and RAG assessment.",
+   "Prompt & Agent Optimization: The Opik Agent Optimizer SDK to improve prompts and agents.",
+   "Production-Ready Monitoring: Scalable dashboards and online evaluation rules.",
+   "Opik Guardrails: Features to help you implement safe and responsible AI practices.",
+   "CI/CD Evaluation: A PyTest integration to test LLM pipelines on every commit.",
+   "Development & Tracing:",
+   "Track all LLM calls and traces with detailed context during development and in production (Quickstart)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/AgentWorkforce/relay/pull/2552": {
+  "text": "Tired of copy/pasting from Claude Code into Slack so your coworker can paste it into their agent?",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://agentrelay.com/readme-banners/relay.png"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/ultradyn/vecnet/pull/156": {
+  "text": "A VPN for bots: one self-hosted hub through which all of your AI agents, wherever they run, message each other.",
+  "media": [],
+  "outline": [
+   "SPEC.md — what vecnet is and does, product level.",
+   "docs/PROTOCOL.md — normative hub behaviour and HTTP/MCP/webhook surfaces.",
+   "docs/protocol/envelope.schema.json — the wire contract (JSON Schema 2020-12), with worked examples/ and the design rationale in ENVELOPE.md.",
+   "GLOSSARY.md — canonical terms; docs/adr/ — hard-to-reverse choices (Go, Fly).",
+   "docs/research/ — the facts the decisions rest on.",
+   "Closed, friend-to-friend: the operator enrols every peer.",
+   "Simplicity of connection over protocol purity.",
+   "Build primitives; let bots compose behaviour."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/OnlyTerp/TerpPilot/pull/133": {
+  "text": "Set it up · Ten things to say first · What it can do · How well it works · Run it fully local · Problems and answers",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/OnlyTerp/TerpPilot/HEAD/docs/media/banner.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/OnlyTerp/TerpPilot/HEAD/docs/media/demo.gif"
+   }
+  ],
+  "outline": [
+   "In programs made with Tk it cannot choose from menus and drop-down lists. Real Excel and Word and remote desktops have not been tried. In game programs it ne…",
+   "Google Sheets and Docs were tried on practice pages that are built like them, and only read on real ones.",
+   "Whole lists, copying between windows and drag and drop were tried on practice pages only.",
+   "Opening a menu can take the keyboard away for up to a second.",
+   "Routines and watches work only while TerpPilot is open. Timers ring anyway.",
+   "Spanish, German, French, Portuguese and Italian are new, and no native speaker has checked them. Dictation and the settings page are English only.",
+   "API keys were tested against a pretend service only.",
+   "The local voice is plainer than the live one, and after half a second of quiet it can take a sentence as finished."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/195925": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/rickwalking/alter-ego/pull/424": {
+  "text": "A full-stack **AI content platform** with RAG-powered chat, human-in-the-loop editorial workflows, and persona-driven content generation. Upload knowledge sources, collaborate on carousels and blog posts through review gates, and publish content that reflects an authentic voice—not generic AI output.",
+  "media": [],
+  "outline": [
+   "Node.js 22+ and npm",
+   "Python 3.11+ and uv",
+   "Docker and Docker Compose (recommended)",
+   "API keys: OpenAI and/or Anthropic, Pinecone, optional Gemini",
+   "AI-Powered Chat — RAG conversations grounded in your knowledge base",
+   "Hybrid Search — Dense (semantic) + sparse (keyword) vectors with RRF fusion via Pinecone",
+   "Document Management — Upload PDF, TXT, and MD with automatic chunking and indexing",
+   "SSE Streaming — Token-by-token chat and workflow updates via Server-Sent Events"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/365996": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "More than 63,000 problems, ranked from the most famous down (fame score); the home page counts what is",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 7 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
  }
 }
