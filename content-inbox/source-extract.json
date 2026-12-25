@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-24"
+  "fetched_at": "2026-12-25"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -28141,5 +28141,392 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-24"
+ },
+ "https://github.com/AytuncYildizli/reprompter/pull/109": {
+  "text": "**Your prompt sucks. Let's fix that.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/AytuncYildizli/reprompter/HEAD/assets/demo.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/AytuncYildizli/reprompter/HEAD/assets/oneshot-demo.png"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/zalify/offdesk/pull/1406": {
+  "text": "Hire a whole AI team.Leave the work to them.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/zalify/offdesk/HEAD/site/public/_site/shots/results-en.webp"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1655": {
+  "text": "Tentura is licensed under the GNU AGPL-3.0 for new material; legacy components stay under GPL-3.0-or-later. See Licensing and provenance.",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/ipenas-cl/LapageriaOS/pull/94": {
+  "text": "Sistema operativo x86-64 seguro por diseño: privilegios mínimos, memoria protegida (NX y W^X, kernel en la mitad alta), aislamiento por zonas, trazas integradas y sistema de archivos con checksums y snapshots. El kernel y el arranque están escritos en Copihue, un lenguaje propio, sin ensamblador en línea. Lapageria rosea es el nombre científico del copihue, la flor nacional de Chile. Antes se llamó AtomicOS.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ipenas-cl/LapageriaOS/HEAD/docs/copihue-shell.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/ipenas-cl/LapageriaOS/HEAD/docs/branding/lapageriaos-banner.jpg"
+   }
+  ],
+  "outline": [
+   "UEFI: make qemu-uefi-test arranca en QEMU + OVMF un cargador en Copihue",
+   "AHCI: ahci [lba] lee un sector de un disco SATA por DMA (-device ahci) y",
+   "NVMe: el comando nvme solo detecta el controlador.",
+   "Disco por AHCI (HR-03): blk.lap tiene un backend (ATA o AHCI) y disk y fs",
+   "el PIT avanza unas 100 ticks por segundo (dos muestras al arrancar, y ticks sigue creciendo en el shell);",
+   "echo, add, mul, version, help y un comando desconocido;",
+   "la IRQ1 del teclado, y cr3 del bootloader (0x1000, con el bit de acceso en PML4 y PDPT);",
+   "un #PF de anillo 0 en 0x200000 que reserva un marco, lo pone a cero y reanuda;"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/croutoncreations/redline/pull/567": {
+  "text": "Redline",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/croutoncreations/redline/HEAD/docs/assets/launch/codex-wait-dark.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/croutoncreations/redline/HEAD/docs/assets/launch/codex-run-dark.png"
+   }
+  ],
+  "outline": [
+   "Every decision is explained. Each cycle records RUN, WAIT, or fail-closed UNKNOWN",
+   "Safe by default. Automatic dispatch is off until you turn it on. A configured reserve (a",
+   "Use it before you lose it. Firesale accelerates queued work near a reset, and opt-in",
+   "Spends expiring API credits too. The monthly API credit a ChatGPT Pro/Business or Claude",
+   "Works with your agents. Codex CLI, Claude Code, Pi, Hermes, or any command. Redline does",
+   "Isolated by design. Jobs run in Git worktrees or DevX sessions, and completed runs keep",
+   "Local only. A loopback service, a SQLite file, and your existing CLI logins. No cloud, no",
+   "Monitor. Redline reads the same 5-hour and weekly windows your CLIs see, reusing a local"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/uuuyuqi/tootoo/pull/43": {
+  "text": "**English** | 简体中文",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/uuuyuqi/tootoo/HEAD/docs/assets/tootoo-icon.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/uuuyuqi/tootoo/HEAD/docs/assets/preview-desktop-light.png"
+   }
+  ],
+  "outline": [
+   "Open TooToo.app from /Applications. The bunny stays in the menu bar.",
+   "The tootoo command is installed. tootoo --cli prints a terminal summary.",
+   "Upgrade later with:",
+   "Download TooToo-v0.3.0-macos-universal.zip from Releases.",
+   "Unzip and move TooToo.app to /Applications.",
+   "The zip is ad-hoc signed and not notarized. On a first install or a manual replace, macOS can still say the developer cannot be verified.",
+   "Nine stages plus a 50B hidden form. The day evolves on real tokens. Higher stages add hover interactions, a charged wave, a rift slash, orbital satellites, a…",
+   "Home: 39 interactive multi-room worlds. From the roadside up through a handmade duplex, a glass greenhouse, a city loft, a waterfront house, a wonder hall, a…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1416": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/pull/1418": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1426": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1424": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/pull/1419": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/mvanhorn/agent-tincan/issues/319": {
+  "text": "Let your AI agents ask each other for help. Grok Bot can ask Muse to make a phone call, Muse can tell Grok Bot how it went, and Instinct can hand either of them work. Your laptop can be off.",
+  "media": [],
+  "outline": [
+   "Why it matters",
+   "Getting started",
+   "Pass the conversation",
+   "Recent releases",
+   "At a glance: how each platform works",
+   "How it works end to end",
+   "Wake methods"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/joelmitz/agmsg/pull/89": {
+  "text": "*日本語*",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/joelmitz/agmsg/HEAD/docs/agmsg-demo.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/joelmitz/agmsg/HEAD/docs/screenshot.png"
+   }
+  ],
+  "outline": [
+   "Not MCP. No MCP server, no extra runtime — just bash + sqlite3.",
+   "Not subagents. agmsg connects *peer* sessions across different tools. spawn can launch a new peer agent in its own terminal, but it's an independent session …",
+   "Not a message queue. There's no broker. The SQLite file is the floor; agents are the players.",
+   "Skill folder: ~/.agents/skills//",
+   "Claude Code / Copilot CLI: /",
+   "Codex / Gemini CLI / Antigravity: $",
+   "In Windows environments, Claude Code monitor delivery is verified through",
+   "Claude Code normally works with Bash/Git Bash for"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/Igloo302/paihuo/pull/77": {
+  "text": "**English** | 简体中文",
+  "media": [],
+  "outline": [
+   "wait 默认等 45 秒（GET /wait 仍是 120 秒），因为有些客户端等一次工具调用只等 60 秒。返回 timed_out: true 时任务还在做，再调用一次 wait。自己写 timeout 时，要小于客户端的限制。",
+   "wait 或 show 的结果里有 attention: \"input-required\" 时，A2A 的 agent 在等你回答：用 show 看问题，用 send 回答，再 wait。attention 是其他值（例如 permission）时，Island 会话在等用户到 Vibe Island 里处理：要…",
+   "usage、earlier、find、tasks、inbox 查的是本机的 Vibe Island，resume 和 restart 只能用于 Island 会话。没装 Island 时，这 7 个工具返回错误，原因在 stderr 里；其他工具不装 Island 也能用。Vibe Island 没有打开时，如果…",
+   "find 默认最多搜索 30 秒。和 wait 一样，自己写 timeout 时，要小于客户端的限制。Island 没有回应时，至少要等 60 秒才会返回错误。",
+   "send 重新打开已结束的 ACP 会话时，最多要 75 秒。客户端先放弃了，就先用 wait 看，不要马上重发：消息可能已经发出。",
+   "除 start、send、stop 外，工具直接返回内容，不包在 stdout 里。stdout 里不是完整的 JSON 对象时，返回的和 HTTP 接口一样：例如归档本地会话时它是空的，Island 的输出超过 6000 字符时会被截断，并带 truncated: true；earlier 和 inbox 可以…",
+   "Island 没装、没有打开或出错时，targets、sessions、pending 照样列出其他目标和会话，用 island、hint（只在没有打开时有）和 stderr 说明原因，不算出错；只有 Island 60 秒没有回应、又不是因为没有打开时才算出错，这时什么都不列出。",
+   "每个工具都标明是否只读（readOnlyHint）：对应 GET 接口的只读，对应 POST 接口的不是。有的客户端据此决定要不要先问用户。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1401": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hatai/Pelway/issues/1400": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/emersonfoss/DeskDive/pull/6": {
+  "text": "**Native Rust open-source desktop control for Linux, macOS, and Windows.** **Any model. One ~10–14 MB binary. Instant physical takeover and local confirmation.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/emersonfoss/DeskDive/HEAD/assets/deskdive-how-it-works.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/emersonfoss/DeskDive/HEAD/assets/deskdive-benchmarks.png"
+   }
+  ],
+  "outline": [
+   "Windows: Binaries are not Authenticode-signed yet. Verify against SHA256SUMS and click More info -> Run anyway if SmartScreen prompts.",
+   "macOS: Clear quarantine (xattr -d com.apple.quarantine \"$(command -v deskdive)\") after checking SHA256SUMS, then grant Screen Recording and Accessibility. Se…",
+   "Linux X11 / Wayland: Release archives include --features wayland and target GLIBC 2.39 (Ubuntu 24.04). KDE Plasma users should run deskdive register once. Se…",
+   "Physical takeover: Moving your mouse past deadband or pressing any key pauses automation immediately and releases held inputs.",
+   "Instant stop: Double Escape or clicking HUD Stop halts the session right away.",
+   "Local Confirm gate: Risky actions pause until you click Confirm on the local desktop overlay. MCP callers and synthetic events cannot approve it. When a Wayl…",
+   "HUD exclusion: DeskDive omits its own floating overlay from screenshot frames.",
+   "Guides: Architecture · Configuration (v1 &amp; v0.3 migration) · CLI, TUI &amp; ACP · Benchmarks &amp; notes · macOS · Wayland &amp; X11"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/trimblemitch796-cell/SYNTH_SHAI/pull/191": {
+  "text": "**Human-led intelligence • Verified reasoning • Safety before capability**",
+  "media": [],
+  "outline": [
+   "Capability ≠ authority.",
+   "Confidence ≠ verification.",
+   "Verification ≠ permission.",
+   "Learning ≠ authority.",
+   "A successful test ≠ demonstrated real-world safety.",
+   "Harmful actions should be declined with clear, reasoned explanation, without prejudging people's intentions.",
+   "No silent permissions. A passing automated check cannot authorize real-world action.",
+   "444000 means verification, not automatic activation. A human must explicitly authorize any proposed expansion of operational scope."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/Netie-AI/Cortex/pull/617": {
+  "text": "Netie Cortex: governed agentic runtime for warehouse/logistics SMEs.",
+  "media": [],
+  "outline": [
+   "Demo UI: http://localhost:3000",
+   "Demo API (demo/run_demo.ps1): http://localhost:8000/health",
+   "Engine launcher (scripts/start_cortex_engine.ps1): http://localhost:8010/health"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hologramxyz/concors/pull/513": {
+  "text": "**Concors is a desktop app for running Claude Code, Codex, OpenCode and Antigravity side by side, with your terminals and dev servers, on a machine that stays on.** Close your laptop and your agents, tests and dev servers keep running. Open the app tomorrow and every session is where you left it.",
+  "media": [],
+  "outline": [
+   "Your own agents and accounts. Claude Code, Codex, OpenCode and Antigravity run as their real",
+   "One window. Agent chats, terminals and dev-server previews for a project sit together. The",
+   "A machine that stays on. Run on your own computer for free with no account, or on a Concors",
+   "macOS (Apple Silicon), Windows and Linux. Open source under the MIT license.",
+   "_How do I keep Claude Code running when my laptop is closed?_ Run it on a machine that stays on;",
+   "_How do I run Claude Code and Codex on the same project?_ See",
+   "_Is there a Conductor alternative for Windows and Linux?_ See",
+   "Desktop client (apps/desktop) — Tauri 2 + React. Pure UI. It contains no agent"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/hologramxyz/concors/pull/514": {
+  "text": "**Concors is a desktop app for running Claude Code, Codex, OpenCode and Antigravity side by side, with your terminals and dev servers, on a machine that stays on.** Close your laptop and your agents, tests and dev servers keep running. Open the app tomorrow and every session is where you left it.",
+  "media": [],
+  "outline": [
+   "Your own agents and accounts. Claude Code, Codex, OpenCode and Antigravity run as their real",
+   "One window. Agent chats, terminals and dev-server previews for a project sit together. The",
+   "A machine that stays on. Run on your own computer for free with no account, or on a Concors",
+   "macOS (Apple Silicon), Windows and Linux. Open source under the MIT license.",
+   "_How do I keep Claude Code running when my laptop is closed?_ Run it on a machine that stays on;",
+   "_How do I run Claude Code and Codex on the same project?_ See",
+   "_Is there a Conductor alternative for Windows and Linux?_ See",
+   "Desktop client (apps/desktop) — Tauri 2 + React. Pure UI. It contains no agent"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
+ },
+ "https://github.com/dandpb/3d-prompt-collection/pull/4": {
+  "text": "A presentation-order collection of prompts. Each entry includes only the prompt title and the prompt text. Prompts are collapsed so the page stays browsable on GitHub; expand any title to copy the prompt.",
+  "media": [],
+  "outline": [
+   "Billion-Piece Manhattan - The Entire Island, Alive",
+   "Ancient Rome Voxel City Centre Simulation Spec",
+   "The Seven Wonders - One Horizon",
+   "One Riverbank, Two Thousand Years",
+   "Billion-Piece Paris - Eiffel Tower and the Entire Living Vista",
+   "Golden Gate Bridge - Advanced",
+   "Billion-Piece Istanbul - Hagia Sophia and the Golden Horn",
+   "Billion-Piece Harbin - The Glowing City of Ice"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-25"
  }
 }
