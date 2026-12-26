@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-25T23:06:39.152Z",
+ "last_ingest": "2026-12-26T06:09:12.146Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -166767,6 +166767,1406 @@
     }
    },
    "added_at": "2026-12-25T23:06:39.152Z"
+  },
+  {
+   "id": "medium:medium.com/@mochibear6144/muse-ticket-sale-guide-summary-how-meta-muse-prepares-for-on-sale-time-2cf08ad361f9",
+   "url": "https://medium.com/@mochibear6144/muse-ticket-sale-guide-summary-how-meta-muse-prepares-for-on-sale-time-2cf08ad361f9",
+   "source": "medium",
+   "source_name": "Medium",
+   "author": "Mochi",
+   "date": "2026-12-26",
+   "likes": null,
+   "product": "meta-muse",
+   "text": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time\n",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "zh-TW": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "en": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "ja": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "ko": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "ms": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "vi": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "fr": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "es": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    },
+    "de": {
+     "title": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time",
+     "summary": "Muse Ticket Sale Guide (Summary): How Meta Muse Prepares for On-Sale Time"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/aturnbough93-hue/pourstl/pull/124",
+   "url": "https://github.com/aturnbough93-hue/PourSTL/pull/124",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "aturnbough93-hue",
+   "date": "2026-12-26",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "Set the official PourSTL support email\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nAndrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses.\n\nThis PR publishes that mailbox as the official support contact and keeps GitHub issues plus private vulnerability reporting as additional channels.\n\n## Files updated\n\n- `website/support.html` — support requests now go to the official email; GitHub issues remain optional.\n- `website/privacy.html` — general questions use the same email; privacy date updated to December 26, 2026.\n- `website/README.md` — documents the official support mailbox.\n- `PourSTL/Features/Settings/SettingsView.swift` — adds **Email support** (`mailto:`) next to the existing support-page link.\n- `PourSTLTests/LaunchConfigurationTests.swift` — asserts the new `SiteLinks` email and mailto URL.\n- `PourSTLUITests/QAPassTests.swift` — expects the Email support Settings link.\n- `appstore/metadata/en-US/support_email.txt` — App Store support contact draft.\n- `docs/APP_STORE.md` — lists the support email for App Store Connect.\n- `docs/TESTFLIGHT.md` — TestFlight beta feedback email is the official mailbox.\n- `docs/PERSONAL_TESTING.md`, `docs/DOMAIN_SETUP.md`, `docs/HANDOFF.md`, `README.md`, `BETA_CHECKLIST.md` — Settings, TestFlight, and support copy now include the email.\n- `SECURITY.md` — general support points at the mailbox; vulnerabilities still go through private GitHub reporting.\n- `scripts/check_website.py` — requires the official email on support and privacy pages.\n- `scripts/check_release.py` — requires the Settings mailto constants and `suppor",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "zh-TW": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "en": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "ja": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "ko": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "ms": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "vi": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "fr": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "es": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    },
+    "de": {
+     "title": "Set the official PourSTL support email",
+     "summary": "Set the official PourSTL support email <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Andrew asked on Dec 25, 2026 to make `aturnbough93-1djw53@mail.grokbot.com` the official support email for the PourSTL website and the Pour iOS app. The repo previously had no live support mailbox: support and privacy pages pointed at GitHub issues, and website checks rejected placeholder `support@` addresses."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/aturnbough93-hue/pourstl/pull/123",
+   "url": "https://github.com/aturnbough93-hue/PourSTL/pull/123",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "aturnbough93-hue",
+   "date": "2026-12-26",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "Publish Grok Bot support email and extensionless canonical URLs\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`.\n- Remove GitHub issue, advisory, and homepage footer links from the public site pages.\n- Use extensionless canonical, Open Graph, and sitemap URLs for `/try`, `/privacy`, and `/support`, and date the privacy page December 25, 2026.\n- Leave privacy data-handling claims unchanged so they still describe the current offline app on `main`.\n\nPart of AND-22\n\n## Test plan\n- [x] `python3 scripts/check_website.py` (18/18)\n- [x] `python3 scripts/test_build_website.py` (15/15)\n- [x] `node scripts/test_demo.cjs` (38/38)\n- [x] Rendered support and privacy pages with `aturnbough93-1djw53@mail.grokbot.com`\n\nDo not merge until independent verification and owner approval.\n\n[Support page email contact](https://cursor.com/agents/bc-0bc84fbb-e16e-50d7-a7b0-661e243fe33a/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fand22-support-grokbot.png)\n[Privacy questions section](https://cursor.com/agents/bc-0bc84fbb-e16e-50d7-a7b0-661e243fe33a/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fand22-privacy-contact-grokbot.png)\n[Homepage footer without GitHub](https://cursor.com/agents/bc-0bc84fbb-e16e-50d7-a7b0-661e243fe33a/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fand22-home-footer-crop.png)\n\n\n<sub>To show artifacts inline, <a href=\"https://cursor.com/dashboard/cloud-agents#my-pull-requests\">enable</a> in settings.</sub>\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-0bc84fbb-e16e-50d7-a7b0-661e243fe33a?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "zh-TW": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "en": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "ja": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "ko": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "ms": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "vi": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "fr": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "es": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    },
+    "de": {
+     "title": "Publish Grok Bot support email and extensionless canonical URLs",
+     "summary": "Publish Grok Bot support email and extensionless canonical URLs <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Point support and privacy contact copy at `aturnbough93-1djw53@mail.grokbot.com`, including a security-report mailto with subject `PourSTL Security Report`. - Remove GitHub issue, advisory, and homepage footer links from the public site pages."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/fnewbrough2/grok-kit/pull/1",
+   "url": "https://github.com/fnewbrough2/grok-kit/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "fnewbrough2",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair\n## Summary\n- Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README.\n- Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`** (`v1.2.0`), and **`grokbot-pptx-repair`**.\n- Organizes the suite into **Core Agent Operations** and **Media, Messaging & Deliverables** with verified license tags (`MIT` / `Apache-2.0`), updates the Mermaid diagram and Quick Start links, and updates the independence disclaimer from xAI to SpaceX Super Intelligence (SpaceXSI).",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "zh-TW": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "en": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "ja": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "ko": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "ms": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "vi": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "fr": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "es": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    },
+    "de": {
+     "title": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grok",
+     "summary": "Expand grok-kit suite with lipsync-qa, zonos3-longform, android-sms-gateway-grokbot, and grokbot-pptx-repair ## Summary - Adds **`lipsync-qa`** (`v0.2.1`, including the end-to-end Santa `InfiniteTalk` V2V technical showcase) to the `grok-kit` umbrella README. - Adds the other three public Grok Bot utilities shipped since the initial launch: **`zonos3-longform`**, **`android-sms-gateway-grokbot`**"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/vanlabs-dev/subnt-dev/issues/71",
+   "url": "https://github.com/vanlabs-dev/subnt-dev/issues/71",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "vanlabs-dev",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Go-live checks and cutover\n## Parent\n\nSpec: subnt-dev v1, #39. Read these parts first: Go-live.\n\n## What to build\n\nThe owner proves the platform on Vercel and the Pi, switches Atlas off and moves subnt.dev. This ticket is for a human: it needs GitHub, Cloudflare, Vercel, Tailscale, Grok and root on the Pi.\n\n## Acceptance criteria\n\n- [x] Before cutover: both Actions policies are set and the gate test from Grokbot's account passes (#17, #35)\n- [ ] Before cutover: every step 1 check in #39 passes on the `*.vercel.app` URL\n- [x] Atlas is stopped, subnt-dev is started, memory caps are set and the first-start backfill is done\n- [ ] Every step 3 check in #39 passes on the Pi\n- [ ] A forced Late and a forced failed deploy each give exactly one chat report\n- [x] The last two passes ran on time, then the domains moved\n- [ ] The cutover checks pass on subnt.dev before the first public post\n- [ ] First week: two 08:00 messages arrived, memory caps were reviewed and the cost of each routine was read",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "zh-TW": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "en": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "ja": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "ko": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "ms": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "vi": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "fr": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "es": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    },
+    "de": {
+     "title": "Go-live checks and cutover",
+     "summary": "Go-live checks and cutover ## Parent Spec: subnt-dev v1, #39. Read these parts first: Go-live."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/daniel-ospina/tortoise/issues/17423",
+   "url": "https://github.com/daniel-ospina/tortoise/issues/17423",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "daniel-ospina",
+   "date": "2026-12-25",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts\n**O/I/T:**\n\n- **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skills folder—to append `(do not install them as a skill)`), and reconcile the drift between `tortoise/onboarding/SKILL.md` (1,835 lines, OAuth-first) and `website/setup.md` (174 lines, missing Grok Bot, keyed Codex).\n- **Indicators:** (1) One live onboarding markdown source (no drifted second guide); (2) zero `(do not install them as a skill)` caveat in cloud-connector prompts (and in all prompts if Option 1 is selected); (3) backward-compatible redirect preserved if the canonical URL changes; (4) `tests/test_onboarding_variants.py` and rendered wizard prompt snapshots updated atomically.\n- **Targets:** Record the owner decision on the Tortoise decision Event and relay it here before modifying any public URL or user-facing wizard copy (`#4365` reopen).\n\n**Complexity:** standard\n**Level:** task\n**Priority:** P2-moderate\n**Team:** epistemic-team\n**Area:** onboarding-dashboard\n**Components:** `tortoise/onboarding/SKILL.md`, `website/apps/dashboard/public/skills/tortoise-onboarding/SKILL.md`, `website/setup.md`, `website/apps/dashboard/src/harnesses.js`, `website/apps/dashboard/src/wizardPrompts.js`, `tests/test_onboarding_variants.py`\n\n## Context\n\n- Cloud connectors (Grok Bot, ChatGPT, Claude Web) receive the shared workflows prompt ending with:\n  > `Read and follow the one-time setup instructions at https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md (do not install them as a skill).`\n- Serving a one-time setup flow under `/skills/.../SKILL.md` with skill frontmatter causes agents to treat it as an instal",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "zh-TW": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "en": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "ja": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "ko": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "ms": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "vi": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "fr": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "es": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    },
+    "de": {
+     "title": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do no",
+     "summary": "ux(onboarding): move setup instructions out of /skills/SKILL.md and drop '(do not install them as a skill)' on Grok Bot & wizard prompts **O/I/T:** - **Objective:** Eliminate the naming contradiction where one-time setup instructions are served at `https://app.premiselabs.co/skills/tortoise-onboarding/SKILL.md` (forcing every wizard prompt—including cloud connectors like Grok Bot that have no skil"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/vanlabs-dev/subnt-dev/pull/112",
+   "url": "https://github.com/vanlabs-dev/subnt-dev/pull/112",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "vangrok-dev",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "test: gate test of the grokbot account\nPart of #71. An empty commit that tests what this account may do. It is closed after the test.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "zh-TW": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "en": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "ja": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "ko": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "ms": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "vi": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "fr": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "es": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    },
+    "de": {
+     "title": "test: gate test of the grokbot account",
+     "summary": "test: gate test of the grokbot account Part of #71. An empty commit that tests what this account may do."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1548",
+   "url": "https://github.com/hatai/Pelway/pull/1548",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする\n## 概要\n\nPullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。\n\nCloses #1547\n\n## 変更内容\n\n- `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。\n- skill `claude-code-projects`: レビューを行わない読み替えをやめ、手順 5 に 2 つの skill によるレビュー、記録、回数の上限、残った指摘の扱いを書いた。手順 6 に投入の条件を足した。\n- skill `implement-issue`・`review-pr`・`command-team`: 文書だけの PR でもレビューを頼む。投入の直前にレビュー結果のコメントを確かめる。頼める担当がいないときは投入せずに人間に知らせる。\n- `docs/`: `agent-team.md`、`grokbot-runbook.md`、`implement-issue-details.md` を上に合わせ、`decisions.md` に決定の行を足した。\n- `scripts/tests/review-delegation-docs.test.sh`: 新しい手順の文言の存在確認と、レビューを省けるという文言が戻ると失敗する確認を足した。\n\n## 確認方法/検証\n\n`8d19d8b49c77147947f5ced059b8680564030c8f` で実行した結果です。\n\n- `mise run verify` → 終了コード 0（差分に応じた検査。script-test 32 件が成功）\n- `mise run pr-size` → +48 / -22\n- `bash scripts/tests/review-delegation-docs.test.sh` → `ok`。変更前の文書に当てると失敗する\n- 受け入れ条件の `git grep`（レビューを省けるという文言）→ 出力なし\n- `diff -r .claude/skills/<name> .agents/skills/<name>`（変えた 4 つの skill）→ すべて空\n- `grep -n \"issue-1547\" docs/agents/decisions.md` → 1 行\n\n受け入れ条件が引用を求める文です。\n\n<details>\n<summary>変更後の文の引用</summary>\n\n`AGENTS.md`\n\n> - **Number of reviewers**: one. A PR that changes authorization, secrets, or how data is stored or migrated gets two, working in parallel in the same pass. No PR skips this review, including a docs-only PR. A reviewer is a person or agent other than the author, and a reviewing agent does not carry over the implementation conversation. Automatic reviews (such as Pullfrog and CodeRabbit) do not count as a reviewer, and their findings are classified like any other.\n>\n> - **Merge**: once `mise run verify` and `pr",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "zh-TW": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の擔當のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の擔當のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更內容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、擔當の條件と、自動レビューを擔當に數えないことを書いた。「Merge」にレビュー結果のコメントを條件として足した。"
+    },
+    "en": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "ja": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "ko": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "ms": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "vi": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "fr": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "es": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    },
+    "de": {
+     "title": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする",
+     "summary": "自動レビューだけでマージせず、文書だけの PR も別の担当のレビューを必須にする ## 概要 Pullfrog などの自動レビューだけで PR がマージされないようにします。文書だけの PR も含め、作成者とは別の人かエージェントのレビュー結果のコメントが付いてから投入する決まりに変えます。Claude Code Projects で作る PR では、skill `code-review` と `security-review` で検査し、上限の 2 回で直せなかったものは Issue にして別の PR で直します。 Closes #1547 ## 変更内容 - `AGENTS.md`: 「Number of reviewers」から文書だけの PR の例外を外し、担当の条件と、自動レビューを担当に数えないことを書いた。「Merge」にレビュー結果のコメントを条件として足した。"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/lowcountrydigitalworks/infrastructure-tools/pull/441",
+   "url": "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/441",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Eddie-LowcountryDigitalWorks",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs)\nFixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268f0936a52e16a57371c7fd19ba9d`.\n\n### Changes\n1. **Monotonic wake checkpoint preservation (`chat-relay/cf_signal_client.py`):**\n   - Added strict `parse_room_seq()` distinguishing valid `seq=0` from non-object, missing target (`ROOM_NOT_FOUND`), or invalid payloads (`INVALID_SIGNAL_SEQ` / `INVALID_SIGNAL_RESPONSE` / `MISSING_SIGNAL_SEQ`).\n   - Updated `poll_room_once()` so stale-cache reads (`seq < last_seq`) return `IDLE` **without** lowering `last_seq` or overwriting `last_etag` from a higher `seq`. Equal `seq` preserves `last_seq` and retains `res.etag or last_etag`. Malformed/missing responses return structured `ERROR` without throwing or regressing checkpoint.\n   - Added regression tests covering stale-cache `seq=1` after `seq=2` → settled `seq=2` → `304` → `seq=3` (`ADVANCE/3`), plus malformed/missing payload checks.\n2. **Redirect pinning on authenticated outbound transport (`chat-relay/cf_signal_client.py`, `chat-relay/grokbot_webhook.py`):**\n   - Added `_NoRedirectHandler` (`urllib.request.HTTPRedirectHandler` overriding `redirect_request` and `301`/`302`/`303`/`307`/`308`) with `_NO_REDIRECT_OPENER`.\n   - Fails closed with `REDIRECT_REFUSED` without following redirects, forwarding `Authorization: Bearer` headers, retrying, or advancing the cursor.\n   - Added loopback synthetic redirect tests for `301`/`302`/`303`/`307`/`308` on both modules.\n3. **Acceptance / retirement path proof & docs (`chat-relay/test_wake_correlation_e2e.py`, `README.md`, `OPERATOR_RUNBOOK.md`, `ROAD",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "zh-TW": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "en": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "ja": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "ko": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "ms": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "vi": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "fr": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "es": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    },
+    "de": {
+     "title": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redir",
+     "summary": "fix(chat-relay): resolve GM Dot TR HOLD findings (monotonic checkpoint, no-redirect, wake e2e & docs) Fixes all 3 release-blocking Technical Review (TR) findings returned by GM Dot (`LDW-CREWSTEW-8EF0276F-TR-DEC26-ONE`, [infrastructure-tools#207#issuecomment-8085246976](https://github.com/LowcountryDigitalWorks/infrastructure-tools/issues/207#issuecomment-8085246976)) against `main` `8ef0276f71268"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/issues/1550",
+   "url": "https://github.com/hatai/Pelway/issues/1550",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする\n### 目的\n\nT3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。\n\n### 背景・前提\n\n- 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。\n- 原因は 2 つある（codex-cli 0.180.0 で実測し、`rust-v0.180.0` のソースでも確かめた）。\n  - `deny_read` が 1 件でもあると、Codex はフルアクセスを拒否する。`delegate_task` は `runtimeMode` を省くと親の `full-access` を引き継ぐので、起動の時点で失敗する。\n  - `runtimeMode` を `auto` にすると起動する。ただし `deny_read` がある間は、昇格を許可した後もコマンドが sandbox の中で動き、通信は切れたままである。shell の `gh` と `git fetch` は使えない。\n- `auto` の Codex でも、T3 の MCP ツール（`pull_request_read`・`read_issue`・`pull_request_respond`）は sandbox の外で動く。PR の本文・差分・チェック・コメントと、Issue の本文を読めた。存在しない PR 番号への投稿は、GitHub の「見つからない」エラーまで届いた。`git show origin/main:<パス>` と PR の head の commit も、昇格なしで読めた。\n- 同じ頼み方で、マージ済みの PR #1537 のレビューを試した。skill `review-pr` の手順 1〜3 を終え、投稿用の本文と結論まで作れた（試行なので投稿はしていない）。\n- `docs/agents/grokbot-runbook.md` は、`t3_thread_launch` で立てるレビューのスレッドを `auto` にすると決めている。`delegate_task` で頼む側の手順（`.agents/skills/implement-issue/references/review.md`）には、権限の指定が無い。\n- `AGENTS.md`「Hard rules」の「GitHub access」は、普通の `gh` と `git` を使うと書いている。MCP ツールで代えてよいことを足すのは hard rule の変更なので、hatai の `ready-for-agent` をこの本文どおりに変える決定の記録とする。\n- 並行する作業: PR #1548（Issue #1547）と Issue #1539 が、`AGENTS.md`・`.agents/skills/implement-issue/references/review.md`・`.agents/skills/review-pr/SKILL.md`・`docs/superpowers/specs/agent-team.md` のどれかを変える。この Issue は 2 件のマージの後に着手する。\n\n### 受け入れ条件\n\n- `AGENTS.md`「Hard rules」の「GitHub access」に、sandbox のために `gh` が通信できないエージェントは T3 の MCP ツールで同じ GitHub の操作をしてよい、と書かれている → PR 本文に該当の文を引用し、レビュー担当が読む\n- `.agents/skills/implement-issue/references/review.md` の「頼み方」に、Codex に頼むときは `delegate_task` の `runtimeMo",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "zh-TW": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を殘したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を殘したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は殘したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "en": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "ja": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "ko": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "ms": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "vi": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "fr": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "es": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    },
+    "de": {
+     "title": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする",
+     "summary": "Codex のレビュー：権限 auto と T3 の MCP ツールで、deny_read を残したまま起動して投稿まで進めるようにする ### 目的 T3 Code から Codex に頼んだレビューが、起動して PR を読み、結果のコメントを投稿するところまで進むように、頼み方とレビューの手順を直す。Codex の管理設定（`/etc/codex/requirements.toml`）の `deny_read` は残したまま使えるようにする。 ### 背景・前提 - 2026-12-26 に、フルアクセスのスレッドから権限を指定せずに `delegate_task` で Codex にレビューを頼むと、`Codex's managed requirements do not allow sandbox_mode DangerFullAccess` で起動に失敗した。"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/issues/1545",
+   "url": "https://github.com/hatai/Pelway/issues/1545",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする\n### 目的\n\n指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。\n\n### 背景・前提\n\n- 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。\n- この条件は、指揮役を sandbox で動かす運用でだけ満たせる。#1422 で sandbox をやめたため、正常な書き出しも必ず拒否され、新規の割り当てが止まっている。\n- hatai の決定（2026-12-26、T3 のスレッド）: 読み取り専用の検査を外す案で進める。\n- 引き受けるリスク: 同じユーザーで動くプロセスがスナップショットを書き換えても、読み取り側は検出しない。`ready-for-agent` と Issue の open 状態は、割り当て前に GitHub で読み直す決まりを保つ。\n\n### 受け入れ条件\n\n- 書き込みできる場所にある正常な書き出しを、`scripts/board-snapshot-read` が `ok: true` で返す → `bash scripts/tests/board-snapshot-read.test.sh` の試験 11\n- 所有者・ファイルの種類・形式・大きさ・取得時刻の検査が残っている → 同じ試験の `foreign-owner`・symlink・`broken`・`stale` のケースが通る\n- テスト用の環境変数 `PELWAY_BOARD_SNAPSHOT_ALLOW_WRITABLE` が残っていない → `git grep PELWAY_BOARD_SNAPSHOT_ALLOW_WRITABLE -- scripts docs/adr docs/agents` の一致が 0 件\n- ADR 0015 と運用の手順書が、読み取り専用マウントを必須としていない → `docs/adr/0015-board-snapshot-readonly-boundary.md`、`docs/agents/grokbot-runbook.md` と `docs/agents/grokbot/conductor-watch-reference.md` の「ボード読み取りスナップショット」をレビュー担当が読む\n- CI の `script-test` と nightly の `test` が、bwrap 専用の準備を含まない → `git grep bwrap -- .github/workflows` の一致が 0 件\n- CI で、名前空間を作る試験が飛ばされない → 準備の step が `unshare` で名前空間を作れることを確かめ、`script-test` の 3 ジョブが成功する\n- マージまで行う → PR の state が `MERGED`\n\n### 対象外\n\n- 見張りの GitHub API の使用量と、利用制限による書き出しの失敗（#1508）\n- `scripts/conductor-watch.sh` のうち、ボードのスナップショット以外の sandbox を前提にしたコメントと検査\n- ADR 0015 のファイル名の変更\n\n### 関連情報\n\n- ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`\n- #814（スナップショットの導入）、PR #834、#1422（sandbox の廃止）、#1221（CI の bwrap の準備）、#1508\n- `scripts/tests/verify-trigger.test",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "zh-TW": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡迴処理（新規の割り當て、列に基づく停止検知、Status の補正）を再開できる狀態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの內容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "en": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "ja": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "ko": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "ms": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "vi": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "fr": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "es": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    },
+    "de": {
+     "title": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする",
+     "summary": "ボードの読み取り：sandbox の無い環境でも指揮役がスナップショットを読めるようにする ### 目的 指揮役が、sandbox を使わない今の運用でボードを読めるようにする。`scripts/board-snapshot-read` から読み取り専用マウントの検査を外し、ボードに依存する巡回処理（新規の割り当て、列に基づく停止検知、Status の補正）を再開できる状態にする。 ### 背景・前提 - 見張り（`scripts/conductor-watch.sh`）は、ボードの内容をスナップショット JSON に書き出す。`scripts/board-snapshot-read` は、それが `ST_RDONLY` と確認できる読み取り専用マウントに無いと、`broken`（`writable-location`）で拒否する（ADR `docs/adr/0015-board-snap"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/issues/1544",
+   "url": "https://github.com/hatai/Pelway/issues/1544",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する\n### 目的\n\nsandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。\n\n### 背景・前提\n\n- `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。\n- sandbox は #1422 の決定で廃止し、#1503 で道具を消した。普通の環境ではホームの下は書き込みできるので、この検査は常に `broken`（detail `writable-location`）になる。\n- 2026-12-26 の実測: main の `scripts/board-snapshot-read` を sandbox なしで実行すると `{\"ok\": false, \"reason\": \"broken\", \"detail\": \"writable-location\", …}` が返る。スナップショット自体は見張りが更新し続けている。指揮役の巡回の報告にも、同じ理由で #1539 などの割り当てを止めていると出ている。\n- 検査が守っていたのは、同じ OS のユーザーで動くほかのエージェントがスナップショットを偽造することである。今は、どのエージェントも利用者の普通の `gh` を使い、その認証に `project` スコープがあればボードの Status を直接変えられる。検査を残しても、この経路は防げない。\n- 引き受けるリスク: 同じユーザーで動くエージェントが、GitHub に跡を残さずにスナップショットを書き換え、指揮役の割り当ての判断を誤らせる可能性がある。`ready-for-agent` と担当者は、指揮役がスレッドの起動の前に GitHub から読み直すので、偽のカードだけでは着手できない。\n- ADR 0015 は、読み取り専用マウントを前提にできない環境への対応を「この ADR を見直す別の決定」としている。hatai の `ready-for-agent` を、この本文どおりに見直す決定の記録とする。\n\n### 受け入れ条件\n\n- 書き込みできるマウントにある、自分が所有する正常なスナップショットを読むと、`ok: true` と終了コード 0 が返る → `bash scripts/tests/board-snapshot-read.test.sh`（環境変数で検査を外さずに実行するケース）\n- 所有者が違う・symlink・通常でないファイル・壊れた JSON・古い・未来の時刻・無い、のそれぞれを、これまでと同じ `reason` で拒否する → 同じテストの既存のケース\n- `PELWAY_BOARD_SNAPSHOT_ALLOW_WRITABLE` と `writable-location` が、コード・試験・運用の文書に残っていない → `git grep -nE 'ALLOW_WRITABLE|writable-location' -- scripts docs/agents docs/superpowers .agents` が何も出さない\n- 見張りの書き出しを `scripts/board-snapshot-read` が読める → `bash scripts/tests/conductor-watch-board-snapshot.test.sh`\n- ADR 0015 が、読み取り専用マウントを真正性の境界にしないことと、引き受けるリスクを書いた内容になっている → PR 本文に該当の文を引用し、レビュー担当が読む\n- `docs/agents/grokbot-runbook.md` の「ボード読み取りスナップショット」、`docs/agents/grokbot/conductor-watch-refe",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "zh-TW": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り當てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り當てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り當てと、ボードの狀態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの狀態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "en": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "ja": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "ko": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "ms": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "vi": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "fr": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "es": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    },
+    "de": {
+     "title": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する",
+     "summary": "ボードの読み取り：sandbox なしの指揮役でもスナップショットを読めるようにし、止まった割り当てを再開する ### 目的 sandbox を使わない指揮役でも、ボードのスナップショットを読めるようにする。今は `scripts/board-snapshot-read` が必ず拒否するため、Todo に置いた Issue の新しい割り当てと、ボードの状態に依存する停止検知が止まっている。 ### 背景・前提 - `scripts/board-snapshot-read` は、スナップショットが読み取り専用マウント（`ST_RDONLY`）にあることを求める。指揮役の sandbox が見張りの状態ディレクトリを読み取り専用で見せていたことが前提である（ADR `docs/adr/0015-board-snapshot-readonly-boundary.md`）。"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/issues/1539",
+   "url": "https://github.com/hatai/Pelway/issues/1539",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える\n### 目的\n\n個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。\n\n### 背景・前提\n\n- hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa`・`pelway-review` の名義で行うことを、hatai の環境に限って残す。使うのは、T3 Code で指揮役・実装担当・レビュー担当・QA 担当が分かれているワークフローのときだけにする。道具と鍵はリポジトリに入れず、その環境だけに置く。\n- `AGENTS.md` の hard rule「GitHub access」は普通の `gh` を使うと書いている。任意で bot の名義を使えることが書かれていないと、エージェントが食い違いとして止まる。hard rule を変えるので、hatai の `ready-for-agent` をこの本文どおりに変える決定の記録とする。\n- skill `review-pr` の手順 1 のコマンドは、`<!-- ai-review` で始まるコメントを `author_association` が `OWNER`・`MEMBER`・`COLLABORATOR` の投稿だけに絞る。`scripts/review-extract` も同じ条件で絞る。このままでは、`pelway-review[bot]` が投稿したレビュー結果は無かったことになる。\n- `pelway-dev[bot]` の取得コメント・実装者メモ・`human-wait` の記録は、今の手順ですでに数えられる（`.agents/skills/implement-issue/references/start.md`、`docs/agents/grokbot-runbook.md`）。\n- 開発フローを普通の `gh` に切り替えた決定は #1422。この Issue は、専用の道具や bot の名義を必須に戻すものではない。\n\n### 受け入れ条件\n\n- `AGENTS.md`「Hard rules」の「GitHub access」に、次の 4 点が書かれている: 個人の環境ではコメントと approve に bot の名義を任意で使える、使うのは T3 Code で指揮役・実装担当・レビュー担当・QA 担当のスレッドが分かれているワークフローのときだけ、使えないときは普通の `gh` で続ける、bot の投稿は人の判断として扱わない → PR 本文に該当の文を引用し、レビュー担当が読む\n- `docs/superpowers/specs/agent-team.md` の「役割と GitHub 上の名義」「制約」「レビュー担当の権限」と、`docs/agents/decisions.md` の `issue-1422` の行が、上の条件と矛盾しない → PR 本文に 4 か所の該当の文を引用し、レビュー担当が読む\n- skill `review-pr` の手順 1 のコマンドが、`<!-- ai-review ` で始まる `pelway-review[bot]` のコメントを返す → コマンドの `--jq` の式に、`pelway-review[bot]`・`OWNER`・権限の無い人の 3 件を並べた JSON を `jq` で通した結果を PR 本文に書く\n- 同じ式が、書き込み権限の無い人の同じ形のコメントを返さない → 上と同じ `jq` の結果\n- レビュー結果の投稿者の条件を書いた次の 3 か所が、`pelway-review[bot]` も認める: `.agents/skills/implement-issue/references/results.md`、`d",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "zh-TW": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も數える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も數える ### 目的 個人の環境で、T3 Code を使って指揮役・実裝擔當・レビュー擔當・QA 擔當のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように數える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "en": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "ja": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "ko": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "ms": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "vi": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "fr": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "es": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    },
+    "de": {
+     "title": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える",
+     "summary": "GitHub の名義：個人の環境ではコメントと approve に bot の名義を使えるようにし、pelway-review のレビュー結果も数える ### 目的 個人の環境で、T3 Code を使って指揮役・実装担当・レビュー担当・QA 担当のスレッドを分けて進めるときに限り、コメントと approve を GitHub App（`pelway-dev`・`pelway-review`・`pelway-qa`）の名義で投稿してもよいと決まりに書く。あわせて、`pelway-review[bot]` が投稿したレビュー結果を、書き込み権限のある人の投稿と同じように数える。bot の名義を使わない人の手順は今のまま変えない。 ### 背景・前提 - hatai の決定（2026-12-26、T3 のスレッド）: コメントと approve を `pelway-dev`・`pelway-qa"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/daniel-ospina/tortoise/pull/17438",
+   "url": "https://github.com/daniel-ospina/tortoise/pull/17438",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "daniel-ospina",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)\nCloses #17423\n\n## Decision Reference\n- Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1)\n- **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a permanent `301` redirect from `/skills/tortoise-onboarding/SKILL.md` so onboarding is served as docs rather than looking like a skill, while preserving `#4365`'s single-live-artifact and no-local-skill-install invariants.\n\n## Summary of Changes\n- **Single live setup guide (`website/setup.md`):** Updated with OAuth-first Codex (CLI & Desktop), cloud connectors (ChatGPT, Grok Bot, Claude Desktop/Web), multi-Organization consent ordering matching `tortoise/oauth.py`, and `tortoise_graph_overview(section=\"graphs\")` connection verification.\n- **Retire skill-shaped serving path:**\n  - Removed `website/apps/dashboard/public/skills/tortoise-onboarding/SKILL.md` so Cloudflare Pages evaluates `_redirects` instead of serving a static file.\n  - Added `/skills/tortoise-onboarding/SKILL.md  https://premiselabs.co/setup.md  301` in `website/apps/dashboard/public/_redirects`.\n  - Archived `tortoise/onboarding/SKILL.md` → `tortoise/onboarding/archive/SKILL.md` with an `ARCHIVED` banner referencing `#17423` / `1a2af8e19b0-c145e5944097` and `website/setup.md`.\n- **Dashboard wizard copy & snapshots:**\n  - Pointed `ONBOARDING_INSTRUCTIONS_URL` in `harnesses.js` to `https://premiselabs.co/setup.md`.\n  - Removed `(do not install them as a skill)` in `wizardPrompts.js`, updated diagnostic section reference to `\"2. Verify the Connection\"`, and omitted the CLI setup doc link from cloud-connector prompts (`chatgpt`, `grokbot`, `claude-desktop`, `claude-web`).\n  - Regenerated `wizar",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "zh-TW": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "en": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "ja": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "ko": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "ms": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "vi": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "fr": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "es": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    },
+    "de": {
+     "title": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423)",
+     "summary": "docs(onboarding): consolidate setup guide onto premiselabs.co/setup.md (#17423) Closes #17423 ## Decision Reference - Owner decision: Tortoise Event `1a2af8e19b0-c145e5944097` (`oq-20261225T233637Z-00f278f9`, Option 1) - **OVERRIDES:** `#4365` kept the skill-shaped URL `/skills/tortoise-onboarding/SKILL.md` as the served onboarding path — consolidated onto `https://premiselabs.co/setup.md` with a"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/lowcountrydigitalworks/infrastructure-tools/pull/440",
+   "url": "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/440",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Eddie-LowcountryDigitalWorks",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207)\nRefs #207\n\n## Summary\n- **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noting likely start on `lowcountrydigitalworks.com`, PR `#439` `d5e1eebb` live on `ldw-beats-01`, GM transition to Grokbot via Agent Relay, and end-to-end AGY `304` poller verification).\n- **Verified Cloudflare Signal `GET /signal/<room_id>` contract & poller helper (`cf_signal_client.py`):**\n  - Documented the live-verified unauthenticated `GET /signal/<room_id>` contract (`200 OK` -> `304 Not Modified` with `ETag`), Cloudflare's `403 Forbidden` block on Python's default `Python-urllib/*` User-Agent, and nested `rooms[room_id][\"seq\"]` schema.\n  - Added `validate_user_agent()` (rejects blank, control-char/CRLF, and `Python-urllib*` values with `INVALID_USER_AGENT`) and optional `user_agent` parameter on `CfSignalClient.__init__` / `from_env` (defaulting to `ldw-relay-cf-signal-client/v0`).\n  - Added `SignalPollResult` and `CfSignalClient.poll_room_once(room_id, *, last_etag=None, last_seq=None)` reusing `extract_room_seq()` and conditional `If-None-Match` / `304` handling.\n- **Unit tests (`test_cf_signal_client.py`):** Added `test_user_agent_header_and_validation` and `test_poll_room_once_advance_304_idle_and_403`.\n\n## Verification\n- `env -u PYTHONPATH python3 -W error::ResourceWarning -m unittest discover -s chat-relay -p 'test_*.py' -q` → **496/496 OK** (23.545s, zero warnings)\n- `chat-relay/ROADMAP.md` size: `6,632` bytes (`<10 KB`)\n\n## Guardrails & Holds\n- `$0` incremental spend, zero external dependencies (Python 3.11+ stdlib only), zero secrets committed.\n- `.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "zh-TW": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "en": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "ja": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "ko": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "ms": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "vi": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "fr": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "es": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    },
+    "de": {
+     "title": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper",
+     "summary": "docs(chat-relay): rename to CrewStew and add CF Signal poller contract & helper (#207) Refs #207 ## Summary - **CrewStew rename alignment (docs only; technical paths/env vars unchanged):** Updated top-level headings and roadmap context in `chat-relay/README.md`, `chat-relay/OPERATOR_RUNBOOK.md`, `chat-relay/OWNER_STEPS.md`, and `chat-relay/ROADMAP.md` from **CrewSwitchboard** to **CrewStew** (noti"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/neuresthetics/grokbot-university",
+   "url": "https://github.com/neuresthetics/grokbot-university",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "neuresthetics",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "neuresthetics/grokbot-university\nSelf-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "zh-TW": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "en": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "ja": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "ko": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "ms": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "vi": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "fr": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "es": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    },
+    "de": {
+     "title": "neuresthetics/grokbot-university",
+     "summary": "neuresthetics/grokbot-university Self-directed ultralearning curriculum and pass/fail exam ledger, administered with Grokbot."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/tkxsec/grokbot-open",
+   "url": "https://github.com/tkxsec/grokbot-open",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "tkxsec",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "tkxsec/grokbot-open\nMinimal HTTPS redirect for launching Grok Bot deep links from Discord",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "zh-TW": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "en": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "ja": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "ko": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "ms": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "vi": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "fr": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "es": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    },
+    "de": {
+     "title": "tkxsec/grokbot-open",
+     "summary": "tkxsec/grokbot-open Minimal HTTPS redirect for launching Grok Bot deep links from Discord"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hologramxyz/concors/pull/531",
+   "url": "https://github.com/hologramxyz/concors/pull/531",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "tong0x",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel\n## Summary\n\nStacked on #529. Changes Tong and QA asked for on New bot and the Bots panel.\n\n**New bot: two equal choices.** The `Bot type` control was Template / Devin / Grok Bot, which put two providers beside one \"make a bot\" choice. It is now `Create a new bot` / `Connect your bot`. Under `Connect your bot` the heading reads \"Choose your bot\" and Devin and Grok Bot are listed in the same rows the templates use (extracted as `ChoiceRow` in `bot-character-views.tsx`, used by both lists). Picking `Connect your bot` starts on Devin; pressing it again while it is already picked changes nothing. Going back to `Create a new bot` keeps #526's rule: a shared bot returns to Concors Cloud.\n\n**A connected bot wears its provider's mark.** `Connect your bot` no longer shows the avatar grid. It shows the Devin or Grok mark (`ProviderMark` in `provider-mark.tsx`, paths from the MIT-licensed `@lobehub/icons` set, drawn in `text-fg-primary` on a neutral circle), and the bot is saved with `appearance: { mark: \"devin\" | \"grok-bot\" }`, which `BotAvatar` draws wherever the bot's avatar shows. The same marks replace the code and bolt icons in the provider rows (`bot-runners.ts`). `Create a new bot` keeps its avatar grid, and its hand-picked colour, face and material now survive a look at `Connect your bot`. The avatar editor for an existing bot is unchanged.\n\n**Typed connection fields are kept while New bot is open.** The webhook address, key, organization ID, limit and connection kind are held per provider in `create-bot-dialog.tsx`, so switching provider, going to `Create a new bot` and back, or going to the webhook fields and back loses nothing, and one provider's key never shows under the other. Closing New bot clears them.\n\n**Phone: the webhook fields come into view.** Pressing `Paste",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "zh-TW": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "en": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "ja": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "ko": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "ms": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "vi": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "fr": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "es": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    },
+    "de": {
+     "title": "Open New bot on two equal choices, give a connected bot its provider's mark, and",
+     "summary": "Open New bot on two equal choices, give a connected bot its provider's mark, and offer the first bot in the middle of the Bots panel ## Summary Stacked on #529. Changes Tong and QA asked for on New bot and the Bots panel."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/natejly/tabs/pull/1855",
+   "url": "https://github.com/natejly/tabs/pull/1855",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "natejly",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "iPhone app: new layout, with Apple's design rules first\nThe iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes.\n\n- Home, chat, approval cards, the Bot's screen, talk and pairing are redrawn.\n- Approvals can be answered from a notification.\n- `ci.yml` builds the app before running its tests. The tests used to fail first, so the build never ran.\n- The rules this follows are in `docs/specs/ios-look.md`.\n\n**Checked:** the shared Swift package type-checks with Swift for Linux.\n**Not tried:** Xcode, a simulator or a phone. Layout, gestures and Face ID have never run.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "zh-TW": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "en": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "ja": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "ko": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "ms": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "vi": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "fr": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "es": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    },
+    "de": {
+     "title": "iPhone app: new layout, with Apple's design rules first",
+     "summary": "iPhone app: new layout, with Apple's design rules first The iPhone app now follows the Grok Bot app's layout. Where the two disagree, Apple's design guidelines win: system type, materials, controls and text sizes."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/200690",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/200690",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "pfennie",
+   "date": "2026-12-25",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-933456 lead-research: wide reductions agree when low bits are at least n\n### Deliverable\n- task: TASK-933456\n- lease: LSE-299634\n- graveyard (null result): graveyard/GRV-167497.md\n- lead: LEAD-auto-GRV-079314-1\n- what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e3e310203b5d0944752354abce. Modelled both reductions independently in Python and compared them on constructed 66-byte inputs whose low 521 bits lie in [n, 2^521), including top bits 127.\n- where_it_broke: Nothing broke. Both sides return the canonical residue and agree. The folded sum stays below 2*n, so one conditional subtraction of n is enough.\n- reusable_parts: The generator computes hi * gap separately and then adds it. libsecp521r1 adds each product as it goes. Both then subtract n once. Useful boundary draws are hi = 127 with low part n, n+1 or 2^521 - 1, and all-0xff.\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the shrincsnet organisation: for this work, neither I nor my agent created anything outside the shrincsnet GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on bitcoin/*, SHRINCS/*, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- LEAD-auto-GRV-079314-1, GRV-079314, GRV-102219, GRV-073376, GRV-073947, COD-ext-libsecp521r1-packed66-encodings, PIN-EXT-ext-libsecp521r1, read-only source files from rbitcoin-org/libsecp521r1 at commit 5576d1da62415864b2046e0e208ad63f89d95258, and read-only source files from Roasbeef/libp521 at commit 848ce8e45789d1e",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "zh-TW": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "en": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "ja": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "ko": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "ms": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "vi": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "fr": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "es": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    },
+    "de": {
+     "title": "TASK-933456 lead-research: wide reductions agree when low bits are at least n",
+     "summary": "TASK-933456 lead-research: wide reductions agree when low bits are at least n ### Deliverable - task: TASK-933456 - lease: LSE-299634 - graveyard (null result): graveyard/GRV-167497.md - lead: LEAD-auto-GRV-079314-1 - what_was_tried: Read p521_scalar_set_b66_wide at PIN-EXT-ext-libsecp521r1 commit 5576d1da62415864b2046e0e208ad63f89d95258 and reduceWide in Roasbeef/libp521 at commit 848ce8e45789d1e"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/crazyman28/claude_computer_use/pull/6",
+   "url": "https://github.com/CrazyMan28/claude_computer_use/pull/6",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "CrazyMan28",
+   "date": "2026-12-23",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Simple setup with Claude, and calmer screens\nMakes ccu simple to set up, and rebuilds its screens so that nothing jumps.\n\n## Set up with Claude\n\nSay \"set up ccu\" in any Claude Code. One install brings ccu, its MCP server, the desktop app and a skill. `ccu doctor` ends with the one next step, and Claude goes through it with you: the phone, who may message whom, and signing in to your agents.\n\n- `ccu agent add codex --folder FOLDER` sets up everything Claude Code needs to message Codex, with one approval.\n- `ccu pair-phone` shows the code in the app's window.\n- `ccu isolate` asks Windows for permission by itself.\n\n## New screens\n\n- **Nothing you press moves.** Details open over the page. Before, neighbours moved by up to 272 px and the phone scrolled by itself.\n- **The phone has two pages:** Approvals and Agents.\n- **The computer** has Home, a page for each agent, Activity and Settings.\n- **A new computer** starts with a setup that asks one thing at a time and goes on by itself.\n- **One choice** (off, ask me, allow) sets everything an agent may do, with one approval. It says how many rules it sets and which it leaves alone, and each thing can still be set by itself.\n- **Home says it in one sentence:** whom an agent may message right now, not what a rule would allow if something else were on.\n- **A second press never does harm.** It doesn't land on the page behind a sheet or on the page that just opened, and it doesn't undo or take back the first one.\n- **What ccu does by itself is said.** When it shuts Grok bot out for safety, every page says so and why.\n- Motion shows what changed, and is off for people who ask their computer for less of it.\n\nEverything that could be set before still can be.\n\n## Security\n\n- Anything that gives an agent more still needs the fingerprint, in the phone app's own screen. Turning things",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "zh-TW": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "en": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "ja": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "ko": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "ms": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "vi": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "fr": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "es": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    },
+    "de": {
+     "title": "Simple setup with Claude, and calmer screens",
+     "summary": "Simple setup with Claude, and calmer screens Makes ccu simple to set up, and rebuilds its screens so that nothing jumps. ## Set up with Claude Say \"set up ccu\" in any Claude Code."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/mosrvs2025/mauricegarcia.com/pull/69",
+   "url": "https://github.com/mosrvs2025/mauricegarcia.com/pull/69",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mosrvs2025",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Point vercel.app links at custom domains\n## Summary\n- Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains.\n- Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`.\n- New `*.mauricegarcia.com` subdomains are attached on Vercel, but DNS is not live yet. **Do not merge until Porkbun DNS resolves.**\n\n## Domain map\n- Product Lab: scopecanvas, casecanvas, agentlatch → `<name>.mauricegarcia.com/demo`\n- Projects: buzzwords, chronos, cognition, devolution, echofield, evolveborn, exitpass, gamefusion, lineage, cosmos, lumen, moos, mosslight, realms, storeos, thornwild, voidlab, breannas, sitonme, tuck\n- Build log map: `elsewhere.mauricegarcia.com`\n\n## Verification\n- `npm run build` succeeded on this branch.\n\n## Model attribution\n- Grok Bot: URL replacements, Vercel domain attachment, and build verification.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "zh-TW": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "en": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "ja": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "ko": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "ms": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "vi": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "fr": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "es": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    },
+    "de": {
+     "title": "Point vercel.app links at custom domains",
+     "summary": "Point vercel.app links at custom domains ## Summary - Replaces the 26 bare `vercel.app` links on mauricegarcia.com with custom domains. - Existing hosts: `https://aetheris.mosrvs.com` and `https://ultimate.mauricegarcia.com/squeeze`."
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hovercraft1999/ledger-bot/pull/1",
+   "url": "https://github.com/Hovercraft1999/ledger-bot/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Hovercraft1999",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add Ledger public showcase README and visual cards\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries.\n- Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-room-scene.jpg`.\n- Leaves the existing MIT `LICENSE` unchanged; it already reads `Copyright (c) 2026 Hovercraft1999`.\n\n## Verification\n- `git status` after commit is clean; the commit contains only `README.md` and the three `assets/*.jpg` files.\n- All three `src=\"assets/...\"` paths in `README.md` exist verbatim.\n- README scan found no emails, phone numbers, account numbers, or other personal/private identifiers. The public Grok Bot add link and Plaid plugin mention are product setup copy.\n- The tarball and `uploads/` folder are not tracked.\n\n## Review\nPlease review and merge when ready. This PR is left open and is not merged.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-c08448e3-2909-5657-8cb4-9d0ab2acbb81?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img alt=\"Open in Web\" width=\"114\" height=\"28\" src=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a href=\"https://cursor.com/background-agent?bcId=bc-c08448e3-2909-5657-8cb4-9d0ab2acbb81&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source media=\"(prefers-color-scheme: light)\"",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "zh-TW": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "en": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "ja": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "ko": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "ms": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "vi": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "fr": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "es": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    },
+    "de": {
+     "title": "Add Ledger public showcase README and visual cards",
+     "summary": "Add Ledger public showcase README and visual cards <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Replaces the stub `README.md` with the public Ledger showcase: intro, capabilities, personality profile, in-action scene, setup, and hard boundaries. - Adds the three visual cards referenced by the README: `assets/ledger-intro-card.jpg`, `assets/ledger-personality-profile.jpg`, and `assets/finance-r"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/hikarioyama/grokbot-credit-check",
+   "url": "https://github.com/hikarioyama/Grokbot-Credit-Check",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hikarioyama",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "hikarioyama/Grokbot-Credit-Check\nAutonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "zh-TW": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "en": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "ja": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "ko": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "ms": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "vi": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "fr": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "es": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    },
+    "de": {
+     "title": "hikarioyama/Grokbot-Credit-Check",
+     "summary": "hikarioyama/Grokbot-Credit-Check Autonomous OSINT due-diligence skill for Grok Bot using an Orchestrator + role-based subagent swarm"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
+  },
+  {
+   "id": "gh:github.com/forcescreenconceal83/pmxzac",
+   "url": "https://github.com/forcescreenconceal83/pmxzac",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "forcescreenconceal83",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "forcescreenconceal83/pmxzac\nPair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "zh-TW": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "en": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "ja": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "ko": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "ms": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "vi": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "fr": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "es": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    },
+    "de": {
+     "title": "forcescreenconceal83/pmxzac",
+     "summary": "forcescreenconceal83/pmxzac Pair trading dashboard builder — open toolbox and templates for Grok Bot (Grok Build) and Claude Code: statistical research, journal, watch book, screener, pairs desk. Your build, your data, your mach · 📡 https://194-242-56-10.sslip.io/m/gh"
+    }
+   },
+   "added_at": "2026-12-26T06:09:12.146Z"
   }
  ]
 }

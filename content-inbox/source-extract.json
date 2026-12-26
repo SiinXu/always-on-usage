@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-25"
+  "fetched_at": "2026-12-26"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-25"
+  "fetched_at": "2026-12-26"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-25"
+  "fetched_at": "2026-12-26"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-25"
+  "fetched_at": "2026-12-26"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -29396,5 +29396,409 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-25"
+ },
+ "https://github.com/aturnbough93-hue/PourSTL/pull/124": {
+  "text": "**PourSTL** is a bartending app with recipes, inventory, and service tools for working bartenders. The project includes a native iPhone app and PourSTL Web, which you can open in a browser without an account.",
+  "media": [],
+  "outline": [
+   "Xcode 16.4 or newer with an installed iOS Simulator runtime (CI records the selected Xcode in the build manifest)",
+   "iOS 17.0+ deployment target",
+   "iPhone simulator or device",
+   "SwiftData persistence (recipes, ingredient lines, inventory, shopping list, venues, favorites)",
+   "~30 seeded classic cocktails with measures in oz, dashes, parts, barspoons, countables",
+   "Home: real-time recipe search across name/ingredient/tag, filter chips, \"What can I make\" module driven by inventory, drink-card grid, pull-to-refresh",
+   "Recipe detail: right-aligned monospaced measures, sticky action bar (favorite / scale / timer / share), scaling up to 24 servings, oz ⇄ ml conversion incl. d…",
+   "My Bar: categorized inventory, in/out-of-stock toggles, low-stock flag, search, quick-add missing recipe ingredients, barcode scan with confirm-before-add. C…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/aturnbough93-hue/PourSTL/pull/123": {
+  "text": "**PourSTL** is a bartending app with recipes, inventory, and service tools for working bartenders. The project includes a native iPhone app and PourSTL Web, which you can open in a browser without an account.",
+  "media": [],
+  "outline": [
+   "Xcode 16.4 or newer with an installed iOS Simulator runtime (CI records the selected Xcode in the build manifest)",
+   "iOS 17.0+ deployment target",
+   "iPhone simulator or device",
+   "SwiftData persistence (recipes, ingredient lines, inventory, shopping list, venues, favorites)",
+   "~30 seeded classic cocktails with measures in oz, dashes, parts, barspoons, countables",
+   "Home: real-time recipe search across name/ingredient/tag, filter chips, \"What can I make\" module driven by inventory, drink-card grid, pull-to-refresh",
+   "Recipe detail: right-aligned monospaced measures, sticky action bar (favorite / scale / timer / share), scaling up to 24 servings, oz ⇄ ml conversion incl. d…",
+   "My Bar: categorized inventory, in/out-of-stock toggles, low-stock flag, search, quick-add missing recipe ingredients, barcode scan with confirm-before-add. C…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/fnewbrough2/grok-kit/pull/1": {
+  "text": "**Export. Clean. Coordinate. Ship.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/fnewbrough2/grok-kit/HEAD/assets/grok-kit-readme-banner.png"
+   }
+  ],
+  "outline": [
+   "Export or migrate a bot: fnewbrough2/botmove-export",
+   "Lint and split memory facts: fnewbrough2/memfix",
+   "Set up verified archive handoffs: fnewbrough2/agent-archive-protocol",
+   "Audit & align lip-sync video renders: fnewbrough2/lipsync-qa",
+   "Synthesize long-form local TTS: fnewbrough2/zonos3-longform",
+   "Bridge Android 17 SMS/MMS/RCS to Grok Bot: fnewbrough2/android-sms-gateway-grokbot",
+   "Validate and repair PowerPoint decks: fnewbrough2/grokbot-pptx-repair"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/vanlabs-dev/subnt-dev/issues/71": {
+  "text": "**See where to look closer, when to exit and what to avoid on Bittensor.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/vanlabs-dev/subnt-dev/HEAD/docs/images/screener.png"
+   }
+  ],
+  "outline": [
+   "The time each subnet was registered, once.",
+   "The history, newest first: hourly for 30 days, then daily to 90, and every hour since the first live pass.",
+   "The first block of each UTC day, for the chain estimate of Revenue.",
+   "The events of missed blocks, at 2 to 4 blocks a second.",
+   "logos/: a 96x96 PNG for each logo, named by the hash of its content.",
+   "health.json: the running commit, and whether the collector is idle.",
+   "heartbeat: the UTC time it last showed progress. It can be 5 minutes old while an endpoint hangs.",
+   "logs/collector.log: today's log. Earlier days carry their date, for 30 days."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/daniel-ospina/tortoise/issues/17423": {
+  "text": "A graph engine for agent memory: claims are **Points**, relationships are **edges**, and belief scores are computed by propagating evidence through the graph (Evidence Propagation — EP).",
+  "media": [],
+  "outline": [
+   "State, not just static summaries: Objects carry lifecycles and queryable confidence derived from the claims supporting or refuting them.",
+   "Auditable beliefs: Claims (statement Points) link to their provenance Sources (T0–T4 credibility tiers) and connect through IMPL (support), NAND (contradicti…",
+   "Extensible domain vocabularies: Shipped and custom Expansion Packs add domain kinds, topic taxonomies, pipelines, and extraction guidance per graph via decla…",
+   "Portable knowledge: Export any graph together with its complete SKOS taxonomy to standard W3C SKOS JSON-LD 1.1 or RDF Turtle.",
+   "Hosted (managed) — no install, just connect your agent: docs/quickstart-cloud.md.",
+   "Self-hosted (recommended for teams and multiple agents): Docker Compose. Runs the daemon plus a FalkorDB sidecar (AOF everysec, named volume, healthcheck) fr…",
+   "Local evaluation only (embedded, no Docker): Requires Python ≥ 3.12. Embedded FalkorDBLite is single-writer and intended for single-agent local evaluation on…",
+   "Expansion packs: Customize your graph's domain kinds and topic hierarchies via the Dashboard (Settings → Configured packs), POST /v1/packs/manifests, or loca…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/vanlabs-dev/subnt-dev/pull/112": {
+  "text": "**See where to look closer, when to exit and what to avoid on Bittensor.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/vanlabs-dev/subnt-dev/HEAD/docs/images/screener.png"
+   }
+  ],
+  "outline": [
+   "The time each subnet was registered, once.",
+   "The history, newest first: hourly for 30 days, then daily to 90, and every hour since the first live pass.",
+   "The first block of each UTC day, for the chain estimate of Revenue.",
+   "The events of missed blocks, at 2 to 4 blocks a second.",
+   "logos/: a 96x96 PNG for each logo, named by the hash of its content.",
+   "health.json: the running commit, and whether the collector is idle.",
+   "heartbeat: the UTC time it last showed progress. It can be 5 minutes old while an endpoint hangs.",
+   "logs/collector.log: today's log. Earlier days carry their date, for 30 days."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/pull/1548": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/441": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/issues/1550": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/issues/1545": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/issues/1544": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/issues/1539": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/daniel-ospina/tortoise/pull/17438": {
+  "text": "A graph engine for agent memory: claims are **Points**, relationships are **edges**, and belief scores are computed by propagating evidence through the graph (Evidence Propagation — EP).",
+  "media": [],
+  "outline": [
+   "State, not just static summaries: Objects carry lifecycles and queryable confidence derived from the claims supporting or refuting them.",
+   "Auditable beliefs: Claims (statement Points) link to their provenance Sources (T0–T4 credibility tiers) and connect through IMPL (support), NAND (contradicti…",
+   "Extensible domain vocabularies: Shipped and custom Expansion Packs add domain kinds, topic taxonomies, pipelines, and extraction guidance per graph via decla…",
+   "Portable knowledge: Export any graph together with its complete SKOS taxonomy to standard W3C SKOS JSON-LD 1.1 or RDF Turtle.",
+   "Hosted (managed) — no install, just connect your agent: docs/quickstart-cloud.md.",
+   "Self-hosted (recommended for teams and multiple agents): Docker Compose. Runs the daemon plus a FalkorDB sidecar (AOF everysec, named volume, healthcheck) fr…",
+   "Local evaluation only (embedded, no Docker): Requires Python ≥ 3.12. Embedded FalkorDBLite is single-writer and intended for single-agent local evaluation on…",
+   "Expansion packs: Customize your graph's domain kinds and topic hierarchies via the Dashboard (Settings → Configured packs), POST /v1/packs/manifests, or loca…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/LowcountryDigitalWorks/infrastructure-tools/pull/440": {
+  "text": "The disposable CI runner candidate implements a bounded Hyper-V guest and repository-level JIT lifecycle for CI-RUNNER-EPHEMERAL-001 (#7). The trusted queue dispatcher candidate adds a reviewed synthetic profile, automatic discovery and protected runtime/task tooling (#10).",
+  "media": [],
+  "outline": [
+   "LDW Host Agent — the device-first, unelevated Windows tray/status surface with read-only local adapters plus strict-SSH Linux/off-site node contracts. Admin …",
+   "Operations Bridge — bounded read-only BRIDGE-001A source candidate for authenticated bridge protocol, transport correlation, and sanitized browser metadata o…",
+   "CI runner benchmarks and profiles — reusable capacity evidence and profile documentation.",
+   "Architecture and operations docs."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/neuresthetics/grokbot-university": {
+  "text": "**Zero tuition. Zero accreditation. Zero mercy on the oral exams.**",
+  "media": [],
+  "outline": [
+   "What counts as \"learned\":",
+   "Exam format: Tests are administered by Grokbot over voice or text (drills, scenario walkthroughs, cold-recall questions, and applied problems).",
+   "Strict scoring: Every exam is Pass / Fail. No partial credit, no curving, and no self-graded vibes.",
+   "Retakes: Unlimited. Failed topics get targeted review and a fresh exam until they pass cleanly.",
+   "A syllabus and source list of materials to review.",
+   "Notes, mental models, and drill sets.",
+   "An Exam Ledger logging every test date, mode (voice or text), topic, and PASS / FAIL result."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/tkxsec/grokbot-open": {
+  "text": "Publish the repository root with GitHub Pages. In Discord, use the HTTPS page URL as a masked link, replacing the placeholders with your own values.",
+  "media": [],
+  "outline": [
+   "Omit type or use type=agent for a hexadecimal UUID in 8-4-4-4-12 format.",
+   "Use ?type=settings&id= for 1–64 ASCII letters, digits or hyphens.",
+   "Use ?type=vault&id= for 1–32 decimal digits."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hologramxyz/concors/pull/531": {
+  "text": "**Concors is a desktop app for running Claude Code, Codex, OpenCode and Antigravity side by side, with your terminals and dev servers, on a machine that stays on.** Close your laptop and your agents, tests and dev servers keep running. Open the app tomorrow and every session is where you left it.",
+  "media": [],
+  "outline": [
+   "Your own agents and accounts. Claude Code, Codex, OpenCode and Antigravity run as their real",
+   "One window. Agent chats, terminals and dev-server previews for a project sit together. The",
+   "A machine that stays on. Run on your own computer for free with no account, or on a Concors",
+   "macOS (Apple Silicon), Windows and Linux. Open source under the MIT license.",
+   "_How do I keep Claude Code running when my laptop is closed?_ Run it on a machine that stays on;",
+   "_How do I run Claude Code and Codex on the same project?_ See",
+   "_Is there a Conductor alternative for Windows and Linux?_ See",
+   "Desktop client (apps/desktop) — Tauri 2 + React. Pure UI. It contains no agent"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/natejly/tabs/pull/1855": {
+  "text": "Everything is a tab.",
+  "media": [],
+  "outline": [
+   "Chat with Bots: streaming, replies and quotes, reactions, generative UI cards (genui), and documents, React and HTML canvases (canvas).",
+   "Crews: groups of Bots with a shared brief, files and one thread (crew).",
+   "Routines: recurring scheduled tasks (routines). Briefings: a morning digest and a pre-meeting card (briefings). Proactive nudges in the inbox (proactive).",
+   "Library: text, PDF, Word, Excel and image files a Bot knows about (files).",
+   "Memory with semantic search (memory, retrieval, optmem). Local embeddings use EmbeddingGemma 2 on a bundled llama-server; see docs/local-fallbacks.md.",
+   "Meetings (meetings, with transcription): meeting recording and notes. Transcription uses OpenAI when an OpenAI key is set, otherwise local whisper.cpp (base.…",
+   "Coding: Claude Code sessions in your repos with approvals, a live terminal and a worker tree (claude-code).",
+   "A Linux computer per Bot, on Docker or Apple containers, with a watchable screen (computer). Build the image with pnpm box:build."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/200690": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/CrazyMan28/claude_computer_use/pull/6": {
+  "text": "Two things in one install:",
+  "media": [],
+  "outline": [
+   "Computer use for Claude Code: screenshots, mouse, keyboard, on-screen text (OCR), UI Automation, Excel/Word/PowerPoint and full control of Chrome tabs.",
+   "A hub for your coding agents: Claude Code, Codex (more than one account) and Forge can start, message and stop each other in the background, where you allowe…",
+   "Windows, in PowerShell: $env:CCU_SETUP_ARGS='--no-open'; irm https://raw.githubusercontent.com/CrazyMan28/claude_computer_use/main/install.ps1 | iex",
+   "Linux: curl -fsSL https://raw.githubusercontent.com/CrazyMan28/claude_computer_use/main/install.sh | CCU_SETUP_ARGS=--no-open bash",
+   "If you may not pipe a download into a shell, download the script first, read it, and run the file.",
+   "checks that Claude Code (claude) is installed",
+   "installs uv if needed (it brings its own Python)",
+   "installs ccu"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/mosrvs2025/mauricegarcia.com/pull/69": {
+  "text": "Maurice Moe's identity, portfolio, innovation lab and business platform. Maurice is an Experience Engineer, creative technologist and independent builder. The public brand is Maurice Moe; the domain stays mauricegarcia.com. The site holds his projects in three tracks, a Learn section, short updates, writing, a Now page, seven whole-site styles, a playable version of the site, and ways to work together.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/mosrvs2025/mauricegarcia.com/HEAD/docs/screenshots/hero.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/mosrvs2025/mauricegarcia.com/HEAD/docs/screenshots/intro-1-black-hole.webp"
+   }
+  ],
+  "outline": [
+   "Instant. The overlay is painted from inline CSS before hydration (background #12100D in the default Workshop style), so nothing flashes. Scroll is locked whi…",
+   "Once per tab. It uses sessionStorage, has an 8 second failsafe, and can be skipped with a click or Esc. ?intro=1 replays it and ?intro=0 suppresses it. /stud…",
+   "Skin-aware. The disk and the three bands take their colours from the active style's own variables, so each of the seven styles has its own palette (rust to g…",
+   "Page transitions. Clicking an internal link navigates directly and no longer plays the curtain/black-hole transition (the optional ?intro=1 intro remains ava…",
+   "Reduced motion. With prefers-reduced-motion, the intro becomes a 0.3 second fade.",
+   "Learn, Updates, Writing, Now, About, Work with me: files in content/, with RSS feeds for writing, updates and learn.",
+   "Contact: a Resend-backed form with a direct-email fallback and honest failure messages. The visitor's confirmation email never repeats what they typed.",
+   "Shop, coaching, AI receptionist, ads: older pages that keep their own styles."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/Hovercraft1999/ledger-bot/pull/1": {
+  "text": "> \"It's not about the money… okay, it's 100% about the money.\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Hovercraft1999/ledger-bot/HEAD/assets/ledger-intro-card.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Hovercraft1999/ledger-bot/HEAD/assets/ledger-personality-profile.jpg"
+   }
+  ],
+  "outline": [
+   "Debt Payoff Modeling: Compares Debt Avalanche (highest APR first), Snowball (lowest balance first), and your own Custom priority order with exact numbers, pl…",
+   "30-Day Cash-Flow Radar: Maps upcoming bills, debt minimums, and paychecks across the next 30 days so you can see the low point before it arrives, and plans h…",
+   "Bill & Subscription Tracking: Keeps monthly, quarterly, and annual bills and due dates current, and flags recurring subscription creep.",
+   "Safe-to-Spend & Essential-Only Runway: Shows what is truly safe to spend above your cash floor, and how long liquid cash covers essentials only.",
+   "\"Can I Afford This?\" 4-Point Check: Tests any discretionary purchase against (1) your checking cushion above the cash floor, (2) the 30-day cash-flow low poi…",
+   "Strict Privacy & Data Isolation: Personal balances, debts, transactions, and account details stay in your private finance space and are never shared with bus…",
+   "7 AM Sync: Reviews balances, posted transactions, and upcoming unpaid bills before the day starts, and stays quiet unless a real threshold trips (a manual bi…",
+   "Zero Guessing: Never invents or estimates a missing balance, APR, minimum payment, or due date. Missing inputs are flagged explicitly."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hikarioyama/Grokbot-Credit-Check": {
+  "text": "A Grok Bot skill for running OSINT credit checks on people active on X—with startups and their founders as the main use case.",
+  "media": [],
+  "outline": [
+   "X social graph & background (interactions, circles, past projects, stealth collaborators)",
+   "Corporate registries & financial filings",
+   "Infrastructure & DNS reality (shared IPs, marketing vs. docs vs. job postings)",
+   "Pricing, terms/SLA & real user feedback"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/forcescreenconceal83/pmxzac": {
+  "text": "> 📡 **free trading signals — daily picks** · open →",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/forcescreenconceal83/pmxzac/HEAD/github/images/hero-pair-page.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/forcescreenconceal83/pmxzac/HEAD/github/images/watch-book.webp"
+   }
+  ],
+  "outline": [
+   "Point your bot at MANIFEST.md — the index of",
+   "Pick a recipe from guidance/recipes/ (journal, research",
+   "The bot assembles and verifies — it bolts parts to the Spine",
+   "free trading signals — daily picks → https://194-242-56-10.sslip.io/m/gh",
+   "Get the picks →"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
  }
 }
