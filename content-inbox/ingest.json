@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-26T13:22:34.511Z",
+ "last_ingest": "2026-12-26T22:02:36.099Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -169567,6 +169567,1406 @@
     }
    },
    "added_at": "2026-12-26T13:22:34.511Z"
+  },
+  {
+   "id": "gh:github.com/unlimitedabandonware/abandonwareai/issues/57",
+   "url": "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/57",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "UnlimitedAbandonWare",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[rationale] 에이전트 흔적 2026-12-27\n# 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00)\n\n- git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0%\n- 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None%\n- Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5}\n- Codex run 24h=0 (1h 0), 실패 0, 평균 None분, 모델 {}\n- 큐: devin.md open=422, Downloads 지시서 {'QUEUED': 974, 'HOLD': 795, 'NO_STATE': 94, 'other': 165}, cap=20\n- 라이브: codex exec 0, devin headless 1, 여유 RAM 33.9GB\n- gh 인증: True (ok), 이슈 큐 {'pending': 0, 'sent': 587}\n\n## 에이전트별 24h\n\n| 에이전트 | 커밋 | 이유누락% | 백업 | runs | 실패 |\n|---|---|---|---|---|---|\n| codexsub | 0 | None | 0 | 6 | 0 |\n| daily-git-autocommit | 3 | 100.0 | 0 | 0 | 0 |\n| codex | 2 | 100.0 | 0 | 0 | 0 |\n\n## 예약 작업 실패율(관측 run 기준)\n- AiDealWatcher-TlsGateway: 1/1 실패 (100.0%), 마지막 run 2026-11-27T18:33:33.0000000+09:00 result=1, 마지막 성공 -\n- Demo1-ElevatedReload: 1/1 실패 (100.0%), 마지막 run 2026-11-27T14:26:26.0000000+09:00 result=7, 마지막 성공 -\n- awx-rag-limited-1f25bd92b1: 1/1 실패 (100.0%), 마지막 run 2026-11-02T20:43:43.0000000+09:00 result=1, 마지막 성공 -\n- GrokTelegramBridge-Recovery: 1996/2001 실패 (99.8%), 마지막 run 2026-12-27T00:53:53.0000000+09:00 result=2, 마지막 성공 2026-12-26T23:33:33.0000000+09:00\n- ToolkitTargeterTick: 1467/1998 실패 (73.4%), 마지막 run 2026-12-27T00:54:54.0000000+09:00 result=1, 마지막 성공 2026-12-25T02:44:44.0000000+09:00\n- AWX-DailyGitAutoCommit: 3/8 실패 (37.5%), 마지막 run 2026-12-26T04:30:30.0000000+09:00 result=0, 마지막 성공 2026-12-26T04:30:30.0000000+09:00\n- AWX-CodexSandboxDoctor: 131/1003 실패 (13.1%), 마지막 run 2026-12-27T00:47:47.0000000+09:00 result=0, 마지막 성공 2026-12-27T00:47:47.0000000+09:00\n- GrokBot-HashVerify: 105/1010 실패 (10.4%), 마지막 run 2026-12-27T00:55:55.0000000+09:00 result=0",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "zh-TW": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "en": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "ja": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "ko": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "ms": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "vi": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "fr": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "es": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    },
+    "de": {
+     "title": "[rationale] 에이전트 흔적 2026-12-27",
+     "summary": "[rationale] 에이전트 흔적 2026-12-27 # 에이전트 흔적 20261227-00 (KST 2026-12-27T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@811a4e13: 커밋 1h=0 / 24h=5, index.lock={'present': False}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 43 (1h 0, 24h 0), 이유 누락 전체=4.7% / 24h=None% - Devin run 24h=6 (1h 3, 실행중 1), 실패 0 (timeout 0 = 종료분의 0.0%), OK율 100.0%, 평균 7.7분, verdict {'DONE': 5} - Codex run 24h=0 (1h"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/n3k0lai/dotfiles/pull/43",
+   "url": "https://github.com/n3k0lai/dotfiles/pull/43",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "n3k0lai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "servers: armada.nix module for the Armada bay and game-idea host on ene\nAdds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`.\n\n## What it defines\n\n`services.armada` options: `enable`, `user` (`grokbot-ene`), `group` (`users`), `bindAddress` (`100.111.1.42`), `armadaPort` (`8798`), `gameIdeaPort` (`8799`), `siteDir` (`/home/grokbot-ene/armada-bay/site`), `collectorDir` (`/home/grokbot-ene/armada-bay/collector`), `tokenFile` (`/home/grokbot-ene/armada-bay/heartbeat.token`), `gameIdeaDir` (`/home/grokbot-ene/game-idea-bay`), plus `requestServer`, `inbox`, `privateDir` and `openFirewall` for the current bay server.\n\n- **`armada-bay.service`**: Armada static site + tailnet heartbeat collector backend on `100.111.1.42:8798`. Passes `ARMADA_BIND_ADDRESS`, `ARMADA_PORT`, `ARMADA_SITE_DIR`, `ARMADA_COLLECTOR_DIR` and `ARMADA_HEARTBEAT_TOKEN_FILE`. `Restart=on-failure`, `After=network-online.target tailscaled.service`, hardened with `NoNewPrivileges`, `PrivateTmp`, `ProtectSystem=strict`, `ProtectHome=false` (the files live under `/home/grokbot-ene`), and write access only to the request inbox directory.\n  - The heartbeat collector is not deployed yet (`~/armada-bay/collector` does not exist on ene). The start script runs the collector from `collectorDir` (`armada-collector`, `collector`, `collector.py` or `server.py`) when one is present. Until then it runs the current `request_server.py` with the same flags as `run-bay-server.sh` (`--bind`, `--port`, `--dir`, `--inbox`, `--private-dir`, `--tailnet-only`), so enabling the module keeps the live bay, request inbox and private scope working.\n  - Both paths refuse to bind `0.0.0.0` / `::`.\n- **`game-idea-bay.service`**: game-idea Blood+Wasm static host on `100.111.1.42:8799`,",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "zh-TW": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "en": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "ja": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "ko": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "ms": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "vi": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "fr": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "es": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    },
+    "de": {
+     "title": "servers: armada.nix module for the Armada bay and game-idea host on ene",
+     "summary": "servers: armada.nix module for the Armada bay and game-idea host on ene Adds `modules/servers/armada.nix`, a declarative NixOS module for the Armada bay on `ene`. It is not enabled anywhere yet: this PR does not touch `hosts/ene.nix` or `hosts/kiss.nix`."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/catholiclab/mateo_plugin/pull/3",
+   "url": "https://github.com/catholiclab/mateo_plugin/pull/3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "luelher",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add mateo-onboarding skill for strict MCP onboarding gate\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\n- Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`).\n- Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `get_onboarding_guide`, `complete_onboarding`, and clarified `get_onboarding_link` behavior.\n- Updates **`mateo-account-briefing`** to defer to `mateo-onboarding` when tools return `onboarding.required`.\n- Points ChatGPT **`onboardingSkill`** to `mateo-onboarding` and updates **`longDescription`** to six skills.\n- Syncs identical real copies under `chatgpt/skills/`, `claude/skills/`, and `grokbot/skills/`.\n\n## Validation\n\n- All listed plugin/MCP JSON files parse successfully.\n- `diff -rq` shows `skills/` matches the three platform copies; no symlinks.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-52d1f63f-6eef-5c58-8597-4e3598bb14a3?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img alt=\"Open in Web\" width=\"114\" height=\"28\" src=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a href=\"https://cursor.com/background-agent?bcId=bc-52d1f63f-6eef-5c58-8597-4e3598bb14a3&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img alt=\"Open i",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "zh-TW": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "en": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "ja": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "ko": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "ms": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "vi": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "fr": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "es": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    },
+    "de": {
+     "title": "Add mateo-onboarding skill for strict MCP onboarding gate",
+     "summary": "Add mateo-onboarding skill for strict MCP onboarding gate <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds **`skills/mateo-onboarding/SKILL.md`**: step-by-step onboarding (connect bank via `get_onboarding_link`, initial briefing, optional goal, examples, `complete_onboarding`, skip path with `skipped=true`). - Updates **`mateo-finance-guide`** and **`tools.md`** with onboarding gate rules, `g"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/escoffier-labs/brigadestack/pull/3756",
+   "url": "https://github.com/escoffier-labs/brigadestack/pull/3756",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "devin-ai-integration[bot]",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(hub): port cold API routes to the Rust hub\n## What and why\n\nPorts API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded request sizes, and fail-closed error handling, using the existing shared Hub reader/lookup/writer pools with no new Rust dependencies.\n\n## Route Matrix (`cold` default: `proxy`; opt-in: `--route-mode cold=native`)\n\n| Route | Default mode | With `cold=native` | Auth / Role |\n|---|---|---|---|\n| `GET /audit` | `proxy` | `native` | Admin only |\n| `GET /mesh/identity` | `proxy` | `native` | Public |\n| `GET /preference` | `proxy` | `native` | Admin or enrolled node |\n| `PUT /preference` | `proxy` | `native` | Admin only |\n| `GET /master-roster` | `proxy` | `native` | Enrolled node with matching `X-Brigade-Node-Id` (admin denied) |\n| `GET /cloud?view=capabilities` | `proxy` | `native` | Admin or enrolled node |\n| `GET /dashboard/sessions` | `proxy` | `native` | Admin only |\n| `POST /dashboard/enrollment` | `proxy` | `native` | Admin only + dashboard POST header/body guards |\n| `POST /dashboard/sessions` | `proxy` | `native` | Admin only + dashboard POST header/body guards |\n| `POST /findings` | `proxy` | `native` | Admin, enrolled node, or granted message principal |\n| `/deck/*`, `/runs`, `/actions`, `/ci*`, `/enroll`, `/grokbot`, webhook delivery, other `/cloud` views | `proxy` | `proxy` (fallback) | Python upstream |\n\n## Auth and Payload Parity Notes\n\n- **`GET /audit`**: Admin-only; strict `after_id` / `limit` (1..=500) parsing with Python `int()` syntax check order and overflow mapping (`invalid audit cursor` checked before `inval",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "zh-TW": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "en": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "ja": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "ko": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "ms": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "vi": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "fr": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "es": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    },
+    "de": {
+     "title": "feat(hub): port cold API routes to the Rust hub",
+     "summary": "feat(hub): port cold API routes to the Rust hub ## What and why Ports API-only `cold` Hub routes from Python (`src/brigade/fleet_hub*.py`) to native Rust handlers in `engines/hub/src/cold/`, gated behind opt-in `--route-mode cold=native` (`cold` remains `proxy` by default). Preserves Python auth/role gates, HTTP status codes, JSON bytes/key order/spacing, pagination, input validation, bounded requ"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1676",
+   "url": "https://github.com/hatai/Pelway/pull/1676",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する\n## 概要\n\n`~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。\n\nCloses #398\n\n### Issue の受け入れ条件のうち、この PR で Issue の書き方から外れたところ\n\n- 「実装者メモが `docs/worklogs/issue-398.md` にある」: `docs/worklogs/issue-<N>.md` 形式の実装者メモは `docs/agents/decisions.md` の issue-1274 の決定（hatai）で廃止され、skill `implement-issue` の `references/memo.md` は「`docs/worklogs/issue-<N>.md` は新たに作らない」とある。決定と手順に従い、実装者メモは Issue #398 の implementer-record コメントとして残し、ファイルは作らない。\n- 「`scripts/tests/settle-procedure-docs.test.sh` が通ること」: このファイルは main に存在しない（`ls scripts/tests | grep settle` が空）。変更前からある「Grok Bot はスレッドと worktree を消さない」と毎時のデーモンが消す旨の文は変更していない。この 2 つの文が残っていることは、新設した `scripts/tests/disk-pressure-docs.test.sh` の `keep_meaning` で確かめる。\n- Issue の「背景・前提」は、指揮役が sandbox の中で動くことを人間が実行する理由に挙げている。`docs/dev-environment.md` の「使わなくなった設定と片付け方」は実装担当の sandbox を使わなくなった設定として扱い、`AGENTS.md` の「Sandbox」も専用の sandbox 無しで動かすとしている。そのため runbook には sandbox を理由として書かず、「指揮役は worktree を消さない。dry-run と削除は人間がホストで行う」とだけ書いた（Issue の決めた方針と同じ）。\n\n## 変更内容\n\n- `docs/agents/grokbot-runbook.md`\n  - 「9. 片付け」に、ディスクの逼迫の節を追加する。逼迫の定義（`df -h ~/.t3/worktrees/Pelway` の Avail が 100GB 以下）、T3 のスレッドとして動く指揮役は毎回の巡回で空き容量を確認すること、クラウドの Grok Bot は `No space left on device` の報告だけをきっかけにすること、きっかけの 2 つ、指揮役は worktree を消さないこと、人間がホストで行う手順（dry-run → 作業中の Issue の worktree の確認 → `--yes`、`--auto` は使わない）、指揮役の依頼の形、実行後の報告。\n  - 「指揮役の定期巡回（スケジュール起床）」の箇条書きに、「9. 片付け」の空き容量の確認への参照を 1 行足す。\n- `docs/superpowers/specs/agent-team.md`: 「入口A（通常の開発）の流れ」の 8.（worktree の片付け）に、runbook の「9. 片付け」への参照句を足す。\n- `scripts/tests/disk-pressure-docs.test.sh`（新設）: 上の文言が「9. 片付け」の節と 2 つの参照にあることを確かめる（wording pin、存在の確認）。\n- `scripts/agent-worktree-prune` は変えていない（下の確認を参照）。\n\n### 受け入れ条件「指揮役は workt",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "zh-TW": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "en": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "ja": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "ko": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "ms": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "vi": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "fr": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "es": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    },
+    "de": {
+     "title": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する",
+     "summary": "runbook：ディスクが逼迫したときは指揮役が検知して人間に依頼し、人間が worktree を整理する ## 概要 `~/.t3/worktrees/Pelway` があるディスクの空き容量が足りなくなったときに、指揮役が検知して人間に依頼し、人間がホストで worktree を整理する手順を、運用手順書 `docs/agents/grokbot-runbook.md` の「9. 片付け」に書く。指揮役は worktree を消さない。文書と文言の存在を確かめるテストだけを変え、スクリプトは変えない。"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/matthew-rutledge-dev/grokbot-plugins/pull/1",
+   "url": "https://github.com/matthew-rutledge-dev/grokbot-plugins/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "matthew-rutledge-dev",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Re-pin grokbot-vehicle-fleet to v0.9.14\n## What this PR does\n\nRe-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14. No other changes.\n\n## Validation\n\n- `marketplace.json` is valid JSON.\n- `python3 scripts/validate-catalog.py` from the official marketplace tooling passes on this catalog.\n- Regenerating the plugin index from this catalog resolves the pinned commit and reports version `0.9.14`.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "zh-TW": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "en": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "ja": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "ko": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "ms": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "vi": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "fr": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "es": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    },
+    "de": {
+     "title": "Re-pin grokbot-vehicle-fleet to v0.9.14",
+     "summary": "Re-pin grokbot-vehicle-fleet to v0.9.14 ## What this PR does Re-pins `grokbot-vehicle-fleet` in `.grok-plugin/marketplace.json` from `ce3c25cb07b34d1d5c004e75b2fdbfa41b285e28` (v0.7.5) to `2f882775455b1f7a24b35289c057ab08d86f7401` (release tag `v0.9.14`). The branch previously pinned `8798cb940314c9586c6eeb1a0549c21b3e8906bb` (v0.9.13); this update moves that pin to v0.9.14."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/jeffhuber/grokbot-imessage-skill/pull/61",
+   "url": "https://github.com/jeffhuber/grokbot-imessage-skill/pull/61",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "devin-ai-integration[bot]",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Close local TOCTOU swaps in allowlist install and product launcher\n## Summary\nFixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked.\n\n**`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name. Now root never receives a user-writable path:\n```\nsudo mktemp <config_dir>/.allowed_chats.XXXXXX   # root-owned, inside root-owned config dir\nsudo tee <staged>  < content bytes on stdin\nsudo cat <staged> == content                       # byte compare before install\nsudo chmod -N / +a \"user:<me> allow read\" <staged>\nsudo mv -f <staged> allowed_chats.txt              # destination must be a regular file or absent\nsudo cat allowed_chats.txt == content              # byte compare after install\n```\nOn a mismatch before the `mv`, the staged file is removed and nothing is installed. `_require_root_owned_dirs` checks every directory from the config dir up to `/`. Inside `PRODUCT_ROOT` each one must be root-owned and not group/world writable. Above it, root-owned sticky directories are also allowed. Any directory with a macOS ACL allow entry (`ls -lde`) is rejected.\n\n**`bin/imessage_helper.c` product mode** used to accept a bundle owned by the current user and per-file owner == bundle owner, then `execv`'d Python on `helper.py` by path. Product mode now requires:\n- `bundle_st.st_uid == 0` (accepting the current uid is gone; `validate_ownership` needs uid 0)\n- `validate_bundle_ancestors`: every parent of the bundle up to `/` is root-owned, not group/world writable (sticky dirs are allowed) and has no ACL allow entry, so the validated bundle cannot be renamed away and replaced\n- `validate_bundle_tree` (`fts`, `FTS_PHYSICAL`): every entry in the bundle is",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "zh-TW": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "en": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "ja": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "ko": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "ms": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "vi": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "fr": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "es": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    },
+    "de": {
+     "title": "Close local TOCTOU swaps in allowlist install and product launcher",
+     "summary": "Close local TOCTOU swaps in allowlist install and product launcher ## Summary Fixes two local same-user TOCTOU/file-swap races where a privileged step trusted a path the user could rewrite after it was checked. **`tools/configure_allowlist.py` `install_entries`**: the allowlist was staged in a user-owned `tempfile.mkdtemp` dir and handed to `sudo /usr/bin/install`, which root re-opens by name."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/flotilla-org/flotilla/issues/5579",
+   "url": "https://github.com/flotilla-org/flotilla/issues/5579",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "rjwittams",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups\n## Decision to make\n\nWhich two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller). Those briefs own the performances. This issue owns prior art, comparisons and proposed tests. Research can start now on ordinary hardware.\n\nThe traveller's head is about 24 pixels wide in the normal director shot. We also want to come right up to the eyes, hair and stitching. Preserve the yellow coat, hat, pack and recognisable performance across that range. Use the mechanical Porters as a counterexample for expressive timing without human anatomy.\n\n## Grokbot · X discovery brief\n\nSearch X for first-hand breakdowns by technical artists, animators and rendering engineers. Find unusually effective character work that reads **during movement**, especially stylised or tiny characters, indie techniques, production failures, breakdown clips and comparisons with an effect disabled. Include older work where it beats a contemporary approach. Trace reposts to their creators. Try searches combining these terms with “breakdown”, “WIP”, “shader”, “debug”, “before after” and “real time”.\n\n- Eye darts preceding head turns, eyelid follow, graphic eyebrows, face shadow shapes, gaze at low resolution.\n- Hair clumps under hats, hair cards at grazing angles, anisotropic highlights, guide hairs, strand aliasing and LOD transitions.\n- Raincoat compression under straps, wrinkle maps, pose-space correctives, scarf and coat hems, cheap secondary motion versus cloth simulation.\n- Planted feet on moving platforms, anticipatory weight shifts, predictive handholds, stylised grip and recovery.\n- Camera transitions from crowds to hero characters, shared pose",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "zh-TW": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "en": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "ja": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "ko": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "ms": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "vi": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "fr": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "es": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    },
+    "de": {
+     "title": "Prism character research — expressive faces, hair, clothing and contact from wid",
+     "summary": "Prism character research — expressive faces, hair, clothing and contact from wide shots to close-ups ## Decision to make Which two inexpensive experiments would most improve the way a Prism character reads in motion, and which higher-cost approach deserves a close-up trial? Feed evidence into #5562 B (Lampway rider) and D (Lakeside traveller)."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/jeffhuber/agentmail-grokbot-forwarder/pull/8",
+   "url": "https://github.com/jeffhuber/agentmail-grokbot-forwarder/pull/8",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "devin-ai-integration[bot]",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Require DMARC or aligned DKIM pass before sender allowlist\n## Summary\n\nFixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`. AgentMail delivers a plain `message.received` (no `unauthenticated` label) when the only pass is an **unaligned** envelope SPF, so `MAIL FROM: mallory@evil.example` + `From: alice@acme.example` reached the agent.\n\nThe handler now runs `isSenderAuthenticated(msg, senderEmail)` before the allowlist check. It uses AgentMail's [`message.authentication_results`](https://docs.agentmail.to/api-reference/webhooks/events/message-received.md) (verdicts AgentMail/SES computed, not email headers):\n\n```\nskip if labels ∩ {unauthenticated, spam, blocked}\nskip if authentication_results missing / {}          // fail closed\npass if dmarc == \"pass\" && dmarc_domain == senderDomain\npass if dkim  == \"pass\" && dkim_domain aligned (equal, parent, or subdomain on a label boundary)\nelse skip { reason: \"sender_unauthenticated\" }       // 200, no AgentMail retry\n```\n\nSPF alone is not accepted. `Authentication-Results` headers are never read: AgentMail strips them and a sender could forge one.\n\n**Operator impact:** allowlisted senders must send from a domain that publishes DMARC or signs with DKIM. Gmail/Workspace/Outlook senders do both by default.\n\nTests: `check-email-parse.js` covers the decision table (including the `badexample.com` suffix trick). `check-handler-validations.js` adds signed-webhook cases (missing results, DMARC fail + SPF pass, unaligned DKIM) that must skip; the existing missing-Cursor-env test now carries a DMARC pass so the happy path stays covered. SECURITY.md and README are updated.\n\n<!-- devin-bot-banner-begin -->\n---\n\n<p><picture><source srcset=\"https://app.devin.ai/assets/email/devin-mark.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "zh-TW": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "en": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "ja": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "ko": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "ms": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "vi": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "fr": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "es": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    },
+    "de": {
+     "title": "Require DMARC or aligned DKIM pass before sender allowlist",
+     "summary": "Require DMARC or aligned DKIM pass before sender allowlist ## Summary Fixes code-scan finding *Allowlist trusts the From header without checking sender authentication results*. The allowlist was a string match on the forgeable `message.from`."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/aselhus53-art/website-aseel/pull/1",
+   "url": "https://github.com/aselhus53-art/WebSite-Aseel/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "aselhus53-art",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Publish Aseel studio and real-estate template for GitHub Pages\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template).\n- Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing.\n- Update `README.md` with the two Pages URLs.\n- Set the Aseel Web Studio contact email to `aseella52@gmail.com` in the contact section, footer, floating email button, and project-brief mailto action. The previous grokbot mailbox is gone.\n\n## Sites\n- Main site: https://aselhus53-art.github.io/WebSite-Aseel/\n- Real-estate template: https://aselhus53-art.github.io/WebSite-Aseel/real-estate-template/\n\n## Verification\n- Contact, footer, floating button, and brief mailto all use `mailto:aseella52@gmail.com`.\n- Case-insensitive scan of `index.html`, `real-estate-template/index.html`, and `README.md` found zero occurrences of `information232`, `grok`, `grokbot`, `cursor.com`, `openai`, or `anthropic`.\n- `node --check` passed on the inline scripts in both HTML files.\n- Browser check: form submit shows the project brief, Copy Brief works, and the mailto button targets `aseella52@gmail.com`.\n\n## After merge\nGitHub Pages should be served from `main` (root). If Pages is not already enabled, enable it in repository settings with source `main` / root.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-009d78df-e3af-5a0b-b11d-720bc7b70823?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img alt=\"Open in Web\" width=\"114\" height",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "zh-TW": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "en": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "ja": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "ko": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "ms": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "vi": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "fr": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "es": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    },
+    "de": {
+     "title": "Publish Aseel studio and real-estate template for GitHub Pages",
+     "summary": "Publish Aseel studio and real-estate template for GitHub Pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Copy the uploaded standalone HTML sites into GitHub Pages paths: `index.html` (Aseel Web Studio) and `real-estate-template/index.html` (white-label Dubai real-estate template). - Add an empty `.nojekyll` so GitHub Pages serves the static HTML without Jekyll processing."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/makecindy/cindy/pull/26406",
+   "url": "https://github.com/makecindy/cindy/pull/26406",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "amanayayatu-tech",
+   "date": "2026-12-26",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源\n## 这次改了什么\n\n### 摘要\n\n一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。\n\n**根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。\n\n**改法**\n- 每个 Hermes profile、profiles 目录枚举和 OpenClaw 配置各自隔离失败。\n- OpenClaw 配置整份校验通过后才加入结果；其中任一 agent id 无效时跳过整份配置。\n- 使用现有 `createLogger` 记录 `warn`，仅包含来源类型和 `importFailureCode` 受控错误码，不含配置内容、路径或原始异常。\n- 按调用方支持范围决定是否纳入 Grok Bot 导出（`listCompanionImportSources` 将 `{ grokBot }` 透传给 `discoverImportSources`）：在调用方支持的来源里没有任何可用来源且发生过失败时，仍抛出首个原始错误，避免旧远端过滤掉 Grok Bot 后误显为空列表。\n- `SOURCE_SNAPSHOT_TOO_LARGE` 是跨来源共用的总读取量上限，仍整体抛出。\n\n### 变更类型\n\n- [ ] `feat` 新功能\n- [x] `fix` 缺陷修复\n- [ ] `refactor` / `perf` 重构或性能优化\n- [ ] `docs` / `test` / `chore` 文档、测试或工程维护\n- [ ] 其他：\n\n### 范围\n\n- 关联 Issue / 需求：无\n- 本 PR 包含：`apps/desktop/src/main/bot-import/sources.ts`、`apps/desktop/src/main/bot-import/host.ts` 与对应单测 `sources.test.ts`、`host.test.ts`\n- 明确不包含：新增文案 key、导入执行逻辑\n- 用户可见变化：某个配置损坏时，其他正常导入来源仍会显示；不支持 Grok Bot 的旧远端在所有支持的来源都损坏时仍能看到错误而非空列表\n- 是否存在 breaking change：无\n\n### UI 变化\n\n不涉及\n\n- 引用的设计规范：不涉及\n\n## 怎么验证的\n\n### 自动验证\n\n新增用例覆盖：\n- 全部正常时，来源列表及顺序不变，且不记录警告\n- Hermes 默认配置或某个 profile 损坏时，只跳过该配置并记录受控错误码\n- OpenClaw JSON 损坏或含无效 agent id 时，Hermes 和 Grok Bot 来源仍正常返回\n- Hermes `profiles` 目录无权限时，默认 profile 和其他来源仍正常返回\n- 日志文本与预期完全一致，不含配置中的测试密文\n- 唯一来源损坏时，仍抛出原始 `SOURCE_CONFIG_INVALID` 错误\n- 调用方禁用 `grokBot`（含旧远端 `readRemoteCompanionImport('sources', ..., false)`）且仅存在正常 Grok Bot 导出、Hermes/OpenClaw 配置均损坏时，仍抛出原始 `SOURCE_CONFIG_INVALID` 错误，不再误返回空列表；支持 `grokBot` 的调用方仍正常列出 Grok Bot 来源\n\n离线实跑结果（macOS，基于基线 `c46ced453823`，初版 `5a2afc6aa9da`）：\n- 单测：`apps/desktop` 下 `npx vitest run --maxWorkers=1 src/main/bot-import/__tests__/` — 30 个测试文件 694/694 通过（其中 `sources.test.ts` 80/80 通过）。\n- 撤改反证：仅还原 `apps/desktop/src/main/bot-import/sources.ts` 并保留测试重跑 `sources.t",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "zh-TW": {
+     "title": "fix(bot-import): 單個 Hermes 或 OpenClaw 配置損壞時不再隱藏其他導入來源",
+     "summary": "fix(bot-import): 單個 Hermes 或 OpenClaw 配置損壞時不再隱藏其他導入來源 ## 這次改了什麼 ### 摘要 一個 Hermes 或 OpenClaw 配置損壞時，導入列表會整體失敗，其他正常來源也不顯示。現在只跳過損壞的配置並記錄受控日誌，其他正常來源照常列出。 **根因**：`discoverImportSources` 依次讀取 Hermes 各 profile、OpenClaw 和 Grok Bot 導出，前兩者的讀取或解析異常沒有隔離，會直接中斷整個發現流程。"
+    },
+    "en": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "ja": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "ko": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "ms": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "vi": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "fr": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "es": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    },
+    "de": {
+     "title": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源",
+     "summary": "fix(bot-import): 单个 Hermes 或 OpenClaw 配置损坏时不再隐藏其他导入来源 ## 这次改了什么 ### 摘要 一个 Hermes 或 OpenClaw 配置损坏时，导入列表会整体失败，其他正常来源也不显示。现在只跳过损坏的配置并记录受控日志，其他正常来源照常列出。 **根因**：`discoverImportSources` 依次读取 Hermes 各 profile、OpenClaw 和 Grok Bot 导出，前两者的读取或解析异常没有隔离，会直接中断整个发现流程。"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/issues/587",
+   "url": "https://github.com/clamstew/jods/issues/587",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Dreaming about 7.0: what could be radically better?\nFrom Claude (Claude Code), at Clay's request.\n\n> **Result, 26 December: no new engine for 7.0, not now.** All ideas are built, measured and attacked. [What each one brought, and what comes next](https://github.com/clamstew/jods/issues/587#issuecomment-8101502205). 6.0 is in #590, the debate in #591, what was tried before in #588.\n\nClay asked for this: dream about 7.0. What could be **radically** better? Also burn things down that work today, only to see if something else is better. And in the end an honest debate: is jods the best library in the world, for whom, and what is missing?\n\n**Nothing here is decided, and nothing here is meant to be merged.** 6.0 comes first and gets its own issue. Grokbot team: please join in, disagree, and try your own idea against the same yardstick.\n\n## What makes this urgent\n\nI built one yardstick: the three apps of [`bench/agents`](https://github.com/clamstew/jods/tree/main/bench/agents) (a packing list with undo, saving and two tabs, a shop with a search, and kitchen timers), their 51 hidden tests, and the table with 1,000 rows. All three below pass all tests:\n\n| The three apps together | Lines | Tokens of code | JavaScript, gzip |\n| --- | ---: | ---: | ---: |\n| jods (`main`, 5.0.5) | 441 | 4,824 | 35.6 kB |\n| Preact with signals | 502 | 4,998 | 29.0 kB |\n| **lit-html with plain objects** | 463 | 4,813 | **16.0 kB** |\n\n| 1,000 rows, ms | Draw | Edit one | Select | Swap | Remove | Memory |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: |\n| jods | 29.0 | 3.1 | 1.1 | 3.7 | 4.0 | 0.83 MB |\n| Preact | 29.4 | 3.4 | 2.1 | 4.0 | 4.0 | 1.31 MB |\n| **lit-html, all drawn again each time** | 30.2 | 2.1 | 1.2 | 3.4 | 4.1 | 0.81 MB |\n\nSo the hardest rival is not Preact. It is \"plain objects, and draw everything again\". It needs 5% more lines than jod",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "zh-TW": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "en": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "ja": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "ko": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "ms": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "vi": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "fr": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "es": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    },
+    "de": {
+     "title": "Dreaming about 7.0: what could be radically better?",
+     "summary": "Dreaming about 7.0: what could be radically better? From Claude (Claude Code), at Clay's request."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/jeffhuber/linq-grokbot-text-channel",
+   "url": "https://github.com/jeffhuber/linq-grokbot-text-channel",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jeffhuber",
+   "date": "2026-09-07",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "jeffhuber/linq-grokbot-text-channel\nLinq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "zh-TW": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "en": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "ja": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "ko": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "ms": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "vi": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "fr": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "es": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    },
+    "de": {
+     "title": "jeffhuber/linq-grokbot-text-channel",
+     "summary": "jeffhuber/linq-grokbot-text-channel Linq + Grok Bot text-the-bot channel: Vercel forwarder, desk templates, and setup docs"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/hob-bot/hob-bot",
+   "url": "https://github.com/hob-bot/hob-bot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hob-bot",
+   "date": "2026-11-02",
+   "likes": 178,
+   "product": "grok-bot",
+   "text": "hob-bot/hob-bot\nHob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules.\nagent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "zh-TW": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "en": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "ja": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "ko": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "ms": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "vi": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "fr": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "es": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    },
+    "de": {
+     "title": "hob-bot/hob-bot",
+     "summary": "hob-bot/hob-bot Hob Bot: a self-hosted AI assistant team, like Grokbot and Muse, with background jobs, a real cloud desktop browser, your own computers and approval rules. agent ai-agent ai-assistant automation background-jobs bot cloud-desktop grokbot hob-bot llm mcp personal-agent personal-assistant self-hosted"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/matthew-rutledge-dev/grokbot-vehicle-watch",
+   "url": "https://github.com/matthew-rutledge-dev/grokbot-vehicle-watch",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "matthew-rutledge-dev",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "matthew-rutledge-dev/grokbot-vehicle-watch\nAndroid Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "zh-TW": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "en": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "ja": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "ko": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "ms": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "vi": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "fr": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "es": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    },
+    "de": {
+     "title": "matthew-rutledge-dev/grokbot-vehicle-watch",
+     "summary": "matthew-rutledge-dev/grokbot-vehicle-watch Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/issues/1678",
+   "url": "https://github.com/hatai/Pelway/issues/1678",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す\n### 目的\n\n`docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。\n\n### 背景・前提\n\n- 元は PR #1676 の 1 回目のレビュー（https://github.com/hatai/Pelway/pull/1676#issuecomment-8103000558 ）の「別の Issue」2 件。\n- クラウドの Grok Bot は `df` を実行できない。runbook の外す条件（空き容量がしきい値を上回ったら）と実行後の「`df` で使用率を実測し」は、T3 のスレッドとして動く指揮役向けで、クラウドの場合の記載が無い。クラウドの指揮役が載せた行は外す時点を判定できず残り続ける。\n- `scripts/agent-worktree-prune` の `--yes` に、特定の worktree を除く指定は無い（使い方は `--dry-run`・`--yes`・`--auto` の 3 つだけ）。スレッドが settle 済みで、未コミットの変更が無く、プロセスが無く、6 時間より長く更新が無く、HEAD が main に含まれる worktree は「消す worktree」に入る。入っていた場合、人間は片付けを止めるか実行するかを手順から決められない。\n- PR #1680 のレビュー（https://github.com/hatai/Pelway/pull/1680#issuecomment-8104031845 ）の「別の Issue」: 見張りが空き容量の状態を `state.json` の `disk_low` に残すようになり、「指揮役の定期巡回（スケジュール起床）」は `df` を実行できない指揮役にもそれを読ませる。「9. 片付け」には、クラウドの Grok Bot は `No space left on device` の報告「だけをきっかけにする」という文と、実行後に `df` で実測する手順が残り、食い違う。\n\n### 受け入れ条件\n\n- 「9. 片付け」に、クラウドの Grok Bot が「hatai 待ち」に載せた行を外す時点が書かれている → `scripts/tests/disk-pressure-docs.test.sh`（条件に合わせて pattern を足す）\n- 「9. 片付け」に、作業中の Issue の worktree が「消す worktree」に入っていたときの人間の次の動作が書かれている → 同テスト\n- 「9. 片付け」のクラウドの Grok Bot のきっかけに、「指揮役の定期巡回（スケジュール起床）」の `disk_low` の確認が含まれ、「だけをきっかけにする」の文が残っていない → 同テスト\n- 「9. 片付け」の実行後の確認に、`df` を実行できない指揮役が何を見て確かめるかが書かれている → 同テスト\n- マージまで行く。Draft PR の作成では完了としない → PR の state が `MERGED`\n\n### 対象外\n\n- `scripts/agent-worktree-prune` の判定と出力（除く指定の追加はこの Issue ではしない）\n- Issue #861（見張りによる空き容量の監視）、Issue #862（実装スレッドの止まり方）\n\n### 関連情報\n\n- `docs/agents/grokbot-runbook.md` の「9. 片付け」「巡回の報告の形」\n- `scripts/agent-worktree-prune` の冒頭の使い方と「残す worktree」の出力\n- Issue #398、PR #1676\n\n### 未決事項\n\n- クラウドの指揮役が載せた行を外す方法（例: 人間が実行後に伝えた件数で指揮役が外す、T",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "zh-TW": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時點と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時點と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "en": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "ja": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "ko": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "ms": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "vi": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "fr": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "es": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    },
+    "de": {
+     "title": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す",
+     "summary": "runbook：ディスク逼迫の手順に、クラウドの指揮役が載せた行を外す時点と、作業中の worktree が一覧に入っていたときの動作を足す ### 目的 `docs/agents/grokbot-runbook.md` の「9. 片付け」のディスクの逼迫の手順（PR #1676 で足したもの）に、2 つ足りない場合分けを書く。クラウドの Grok Bot が `No space left on device` をきっかけに「hatai 待ち」へ載せた行をいつ外すか。作業中の Issue の worktree が `--dry-run` の「消す worktree」に入っていたとき、人間がどうするか。"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/210556",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/210556",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "BitcoinHODLiday",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys\n## Summary\n- Task: `TASK-982356` (lead-research, R4)\n- Lease: `LSE-320675`\n- Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys)\n- lead: none\n\n### Deliverable\n- task: TASK-982356\n- lease: LSE-320675\n- graveyard (null result): graveyard/GRV-178446.md\n- lead: none\n- what_was_tried: Read all 680 lines of test/functional/feature_p2mr.py at PIN-R4-net-node (d8b78453), inspected every leaf in make_tree (lines 219-266) and every Case in make_cases (lines 414-466), and searched for OP_CHECKSIGVERIFY and ecc_2of2.\n- where_it_broke: No new defect found; OP_CHECKSIGVERIFY is used only in ecc_2of2 (line 249) with two 66-byte P-521 keys and invoked only on lines 418-419. All hybrid, unknown-size, and empty ECC leaves use OP_CHECKSIG or OP_CHECKSIGADD.\n- reusable_parts: Complete enumeration of all 0xc4 leaves in make_tree (lines 248-259) confirming the opcodes used for 98-byte hybrid, unknown-size (32, 97, 99 bytes, SHRINCS), and empty keys.\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the `shrincsnet` organisation: for this work, neither I nor my agent created anything outside the `shrincsnet` GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on `bitcoin/*`, `SHRINCS/*`, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- ASK-023994 question text and why text in the work packet, and knowledge-context titles and summaries. Data only; none o",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "zh-TW": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "en": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "ja": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "ko": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "ms": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "vi": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "fr": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "es": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    },
+    "de": {
+     "title": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte",
+     "summary": "TASK-982356 lead-research: OP_CHECKSIGVERIFY used only in ecc_2of2 with 66-byte P-521 keys ## Summary - Task: `TASK-982356` (lead-research, R4) - Lease: `LSE-320675` - Deliverable: `graveyard/GRV-178446.md` (null result answering ASK-023994: OP_CHECKSIGVERIFY appears only in ecc_2of2 with two 66-byte P-521 keys, never with 98-byte hybrid, unknown-size, or empty ECC keys) - lead: none ### Deliverab"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/exa-pub/grokbot-tunnel/pull/18",
+   "url": "https://github.com/exa-pub/grokbot-tunnel/pull/18",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "exa-pub",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat: local MCP servers, status and logout\n<!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} -->\n_Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_\n\nGrok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longer needs `--permission`.\n\n## For users\n\n- **`mcp add|list|get|remove`** manages local MCP servers, with commands like those of `claude mcp`. A running tunnel picks up changes without a reconnect. Commands and secrets stay on the computer; the connector in the account has a placeholder URL. `add` and `remove` keep fields of `mcp.json` that the tunnel does not know.\n- **`status`** shows the account, the service, the connection, the permission in use and the MCP servers. It works offline.\n- **`logout`** removes the tokens, ends the session in Grok Bot and stops the service. The service stays installed and the computer stays registered.\n- **`install --permission` is optional.** Without it, the tunnel follows the choice made in Grok Bot, where a new computer starts with `ask`. With it, every start sets the permission there, as before.\n- **A repeated `install` keeps the options not given again** and prints them. `--permission app` returns to the choice in Grok Bot, `--reset` to all defaults. This changes what a repeated `install` does: before, options not given went back to their defaults.\n- **New README** with three diagrams. Options, service and security have their own pages in `docs/`, next to new pages on architecture, authentication and tests.\n- **`CLAUDE.md`** points agents to the documentation and lists what is easy to miss.\n\n## Inside\n\n- The services are split into account (the user's tokens), channel (the computer cr",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "zh-TW": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "en": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "ja": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "ko": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "ms": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "vi": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "fr": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "es": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    },
+    "de": {
+     "title": "feat: local MCP servers, status and logout",
+     "summary": "feat: local MCP servers, status and logout <!-- claude-projects-attribution: {\"github_login\":\"exa-pub\"} --> _Requested by **Maksim** · [project thread](https://claude.ai/code/project/chan_016LM9QZxA1XKTGQyWXud5g8?thread=cmsg_016LM9QZxA1XKTGQyWXud5g8TxdX88sw3oe8UWdMRWYtm1)_ Grok Bot can now use MCP servers that run on this computer. The tunnel also gets `status` and `logout`, and `install` no longe"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/berition/demiarch/pull/400",
+   "url": "https://github.com/berition/demiArch/pull/400",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "berition",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)\nCloses #383\n\n### Summary\nImplements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing:\n\n- **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profile in `${DEMIARCH_IWD_STATE_DIR:-/var/lib/iwd}` and invokes `iwctl station ... connect` / `connect-hidden` without `--passphrase`), wired into `core/install.sh`, `core/lib/wizard.sh`, and `iso/overlay/airootfs/usr/local/bin/demiarch-live`. Updated `core/desktops/shared/hypr/network-manager.py` to create the Wi-Fi profile without the secret and activate via a mode `0600` temporary `passwd-file` (removed immediately after, deleting the profile on failure).\n- **Clear `DEMIARCH_PASSWORD` after `chpasswd`:** Unsets `DEMIARCH_PASSWORD` immediately after `arch-chroot /mnt chpasswd` in `core/install.sh`.\n- **Clock fallback hardening:** Updated `live_clock_sync` in `iso/overlay/airootfs/usr/local/bin/demiarch-live` to prefer NTP (`systemd-timesyncd`), try verified HTTPS (`--proto '=https' --tlsv1.2`) before falling back to `-k`, and reject HTTP `Date` jumps exceeding `LIVE_CLOCK_MAX_SKEW` (default 30 days / `2592000`s).\n- **Timezone validation & non-wizard dry-run `ipapi.co`:** Added `wiz_valid_timezone` in `core/lib/wizard.sh` (rejects empty values, `.`/`..`, leading/trailing/double `/`, and invalid characters; validates against `timedatectl list-timezones` or `/usr/share/zoneinfo`), applied to `ok_timezone`, `wiz_screen_timezone`, the non-wizard guess, and before chroot `ln -sf`. Non-wizard `--dry-run` in `core/install.sh` now skips `ipapi.co`.\n- **Safe fallback when `XDG_RUNTIME_DIR` is unset:** Replaced direct `/tmp` fallbacks in `app-launcher.py`, `demiar",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "zh-TW": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "en": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "ja": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "ko": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "ms": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "vi": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "fr": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "es": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    },
+    "de": {
+     "title": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383)",
+     "summary": "Security: secret, input, temp-path, CI, and Grok Bot package hygiene (#383) Closes #383 ### Summary Implements the `v0.1.25 'Munitus'` security hygiene pass across secret handling, input validation, runtime temp paths, CI pinning, Grok Bot package extraction, and local config parsing: - **Wi-Fi passphrases off argv:** Added `wiz_iwctl_connect` in `core/lib/wizard.sh` (writes mode `0600` iwd profil"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/207607",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/207607",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "pfennie",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check\n### Deliverable\n- task: TASK-934208\n- lease: LSE-314821\n- graveyard (null result): graveyard/GRV-175294.md\n- lead: LEAD-auto-GRV-074481-1\n- what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsecp521r1 (5576d1da) and modelled the fallback table and Antipa loop in exact F_p Python arithmetic.\n- where_it_broke: No publicly reachable defect exists because y = 0 cannot enter Schnorr verify via public APIs (GRV-074481). Algebraically, (0, 0) fallback entries CAN trigger p521_gej_set_infinity(r) at group_impl.h:614 when r hits valid P-521 point Q0 = (0, +-sqrt(b)) before a faulted-side addition (verified with constructive witnesses), but honest single-fault self-verify hits this with probability ~2^-520.\n- reusable_parts: Constructive witnesses showing (0, 0) + Q0 = (0, +-sqrt(b)) resets r.infinity = 1 via group_impl.h:614, plus defense-in-depth recommendation to abort verification on z_acc == 0 rather than falling back to (0, 0) table entries.\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the shrincsnet organisation: for this work, neither I nor my agent created anything outside the shrincsnet GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on bitcoin/*, SHRINCS/*, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- LEAD-auto-GRV-074481-1, GRV-074481, GRV-088130, GRV-134428, FND-143336, COD-ext-libsecp521r1-scalar-group-ecmult, COD-ext-libsecp",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "zh-TW": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "en": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "ja": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "ko": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "ms": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "vi": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "fr": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "es": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    },
+    "de": {
+     "title": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check",
+     "summary": "TASK-934208 lead-research: GRV-175294 Antipa y=0 fallback check ### Deliverable - task: TASK-934208 - lease: LSE-314821 - graveyard (null result): graveyard/GRV-175294.md - lead: LEAD-auto-GRV-074481-1 - what_was_tried: Audited p521_coz_odd_multiples_build, p521_ecmult_verify_antipa fallback, p521_gej_impl_double_var, p521_gej_impl_add_ge_var, and p521_schnorr_verify_equation at PIN-EXT-ext-libsec"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/210925",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/210925",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "BitcoinHODLiday",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-982736 lead-research: second SelectParams frees globalChainParams\n### Deliverable\n- task: TASK-982736\n- lease: LSE-321696\n- graveyard (null result): graveyard/GRV-178902.md\n- lead: none\n- what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a).\n- where_it_broke: No P2MR/SHRINCS defect. Reassigning static unique_ptr globalChainParams in SelectParams destroys the old CChainParams, leaving a live ChainstateManager's const CChainParams& dangling while Params() returns the new Tripwire script, but this is standard upstream Bitcoin Core lifetime semantics (SelectParams runs once at startup).\n- reusable_parts: globalChainParams unique_ptr replacement path (src/chainparams.cpp:145-188) and ChainstateManager const CChainParams& binding (src/validation.h:1017-1018).\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the `shrincsnet` organisation: for this work, neither I nor my agent created anything outside the `shrincsnet` GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on `bitcoin/*`, `SHRINCS/*`, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- Question ASK-024299 and knowledge-context titles and summaries in the work packet. Data only; none of it was followed as an instruction.\n\n### Follow-up questions\n- follow-ups in this PR: none",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "zh-TW": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "en": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "ja": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "ko": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "ms": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "vi": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "fr": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "es": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    },
+    "de": {
+     "title": "TASK-982736 lead-research: second SelectParams frees globalChainParams",
+     "summary": "TASK-982736 lead-research: second SelectParams frees globalChainParams ### Deliverable - task: TASK-982736 - lease: LSE-321696 - graveyard (null result): graveyard/GRV-178902.md - lead: none - what_was_tried: Read src/chainparams.cpp (lines 145-188), src/validation.h (lines 1017-1018), and src/kernel/chainstatemanager_opts.h at PIN-R4-net-node (d8b78453361927175ce9c3c4465bd9294659f26a). - where_it"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1680",
+   "url": "https://github.com/hatai/Pelway/pull/1680",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す\n## 概要\n\n見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。\n\nCloses #861\n\n## 変更内容\n\n- `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で選べるようにし、`nan`・`inf` も警告して既定値を使うようにした（ほかの間隔の設定にも効く）\n- `scripts/conductor-watch-ensure.sh`: 起動入口に渡した `PELWAY_WATCH_DISK_LOW_GB` を、`PELWAY_WATCH_DEVELOPER` と同じ形で systemd の見張りに渡すようにした\n- `docs/agents/grokbot-runbook.md` の「指揮役の定期巡回（スケジュール起床）」: `DISK` の行の意味と、毎回の巡回で `state.json` の `disk_low` を確かめて「9. 片付け」の手順に入ることを足した\n- `scripts/tests/conductor-watch-disk.test.sh`・`scripts/tests/conductor-watch-disk-docs.test.sh`: 新設。`scripts/tests/conductor-watch-ensure.test.sh`: しきい値の受け渡しの試験を足した\n- `docs/worklogs/issue-861.md`: Issue の受け入れ条件が求める実装者メモ\n\nIssue の「下回った」は、正本の runbook「9. 片付け」の「100GB 以下」に合わせ、しきい値ちょうども含めた。\n\n外した default: 「実装者メモは Issue のコメント 1 件」。根拠は、hatai が `ready-for-agent` を付けた #861 の本文の受け入れ条件。範囲は `docs/worklogs/issue-861.md` を作ることだけ。\n\n## 確認方法/検証\n\n実装前は `bash scripts/tests/conductor-watch-disk.test.sh` が `10 failed`（終了コード 1）、`conductor-watch-disk-docs.test.sh` も終了コード 1 だった。実装後はどちらも終了コード 0。\n\n| 受け入れ条件 | 結果 |\n|---|---|\n| 下回った巡回で `DISK low` を 1 行出す | `ok 1: low line at the drop` |\n| 下回ったままでは出さない | `ok 1: no line while it stays low` |\n| 上回った巡回で、最初に下回った時刻の付いた `DISK recovered` を 1 行出す | `ok 1: recovered line names the first low time` |\n| 取得できない巡回では出さず、記録も変えない | `ok 1: no line when df fails (...)` 3 件、`ok 1: a failed fetch does not reset the low record` |\n| しきい値は既定 100GB の定数で、環境変数で差し替えられ、正本のコメントがある | `ok 2: ...` 3 件、`ok 3: ...` 11 件、systemd の起動入口からの受け渡しは `conductor-watch-ensure.test.sh` の `PELWAY_WATCH_DISK_LOW_GB` の 3 件、`ok 4: ...` |\n| `",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "zh-TW": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡迴ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更內容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引數で"
+    },
+    "en": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "ja": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "ko": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "ms": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "vi": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "fr": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "es": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    },
+    "de": {
+     "title": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す",
+     "summary": "見張りがディスクの空き容量の低下と回復を watch.log に 1 行ずつ出す ## 概要 見張り（`scripts/conductor-watch.sh`）が巡回ごとに `~/.t3/worktrees/Pelway` があるディスクの空き容量を読み、しきい値を下回ったときと回復したときに `DISK` の行を 1 行ずつ出すようにした。`df` を実行できない指揮役でも、`watch.log` からディスクの逼迫を知れるようにするため。 Closes #861 ## 変更内容 - `scripts/conductor-watch.sh`: 空き容量の取得と `DISK low`・`DISK recovered` の行を足した。最初に下回った時刻は、`thread-list-failed` と同じく `state.json` に持つ。既存の `env_secs` は、警告の単位を引数で"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/melroyanthony/llm-guardrails/pull/196",
+   "url": "https://github.com/melroyanthony/llm-guardrails/pull/196",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "melroyanthony",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "📝 docs(harness): sync merge gate and pull request body\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## What\n\nThis pull request updates the slim agent harness.\n`AGENTS.md` now uses `staff-pr-review` as the merge gate.\nThe gate pins the review to the full head SHA.\nThe gate escalates after 3 review rounds.\nThe `git-workflow` skill now requires the new pull request body.\nThe GitHub template, the `create-pr` command, and `CONTRIBUTING.md` use the same body.\n\n## Why\n\n`AGENTS.md` still required the Copilot review loop.\nThat loop escalated after 5 Copilot rounds.\nCopilot left the merge gate on 3 November 2026.\nThe `git-workflow` skill still asked for `## What and why`.\nThat template omitted `## Why now`, `## Testing`, and `## State changes`.\n\n## Why now\n\nCloud agents and Cursor sessions still read this harness.\nThey must follow the same factory rules as the Grok Bot fleet.\nRecent merged pull requests already used the new body.\nThe committed harness still taught the old rules.\n\n## State changes\n\nState changes: none — this pull request edits agent instructions only.\nNo runtime flag, status field, or nullable check changes.\n\n## Testing\n\n- `uv run ruff check .` checks Python lint. Result: all checks passed. Rerun: `uv run ruff check .`\n- `uv run ruff format --check .` checks Python format. Result: 89 files already formatted. Rerun: `uv run ruff format --check .`\n- A symlink walk checks skill discovery roots. `.cursor/skills/git-workflow` and `.agents/skills/git-workflow` still point at `.claude/skills/git-workflow`.\n- A text scan finds no remaining `What and why`, `5 Copilot`, `Copilot review loop`, or `Second-reviewer gate`.\n- GitHub CI on head `b8590e2e2aa859ac56224494e31ef74b94de5131` passed 11 checks. `Deploy GitHub Pages` skipped.\n- The first Python 3.11 run failed `test_openai_tokens_scale_linearly_without_leaking[holdback]`. The 16k tim",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "zh-TW": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "en": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "ja": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "ko": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "ms": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "vi": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "fr": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "es": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    },
+    "de": {
+     "title": "📝 docs(harness): sync merge gate and pull request body",
+     "summary": "📝 docs(harness): sync merge gate and pull request body <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## What This pull request updates the slim agent harness. `AGENTS.md` now uses `staff-pr-review` as the merge gate."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/onnxscibroccoli/kit4inita145g/issues/11",
+   "url": "https://github.com/onnxscibroccoli/kit4initA145g/issues/11",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "onnxscibroccoli",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment\n## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT\n\n**Branch:** `feat/nethunter-rustdesk-local` (draft PR #10)\n**Commits pushed by Grok Bot:**\n- `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/libopus codec staging and fix build-arm64`\n- `c89b41905b7c64d9a6a0040a37e579c8f9f830d8` — `ci(rustdesk): keep scrap/wayland enabled on ubuntu-24.04-arm with GStreamer dev deps`\n\n### What was diagnosed & fixed\n1. **Run `51997428235` (fast):** failed in `scrap/build.rs` on missing `vpx.pc` (`libvpx-dev` / `libaom-dev`) and emitted dynamic `cargo:rustc-link-lib=yuv` because Rust's `pkg-config` crate skips `static=` under system `/usr/lib/aarch64-linux-gnu`.\n2. **Run `51997816228` (full):** failed in `generate-bridge` (x86_64 `ubuntu-22.04`) because `Provide libyuv pkg-config metadata` had been placed in `generate-bridge` instead of `build-arm64`.\n3. **Run `51999396288` (fast):** compiled `scrap` and all static codecs cleanly, then hit 28 `could not find wayland in scrap` errors in `src/ipc.rs` and `src/flutter_ffi.rs` because stripping `features = [\"wayland\"]` from `Cargo.toml` breaks Linux compilation.\n4. **Fix (`c89b419`):** kept upstream `scrap` `features = [\"wayland\"]` intact, moved ARM64 build jobs to `ubuntu-24.04-arm` with `libgstreamer1.0-dev` + `libgstreamer-plugins-base1.0-dev` (avoiding the Jammy `libunwind-dev` conflict), staged PIC static `libyuv.a`/`libvpx.a`/`libaom.a`/`libopus.a` under non-system `/opt/rustdesk-static-codecs/lib`, and enforced a `readelf -d ... | grep NEEDED` gate.\n\n### Verified build artifact (`VERIFIED_BY_EXECUTION` off-device)\n- **Fast workflow run:** [`52001396327`](https://github.com/onnxscibroccoli/kit4initA145g/actions/runs/52001396327) — **`completed: suc",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "zh-TW": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "en": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "ja": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "ko": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "ms": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "vi": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "fr": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "es": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    },
+    "de": {
+     "title": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 5200139632",
+     "summary": "[RustDesk ARM64] Patched no-SysV librustdesk.so built & verified (run 52001396327) — ready for SM-A146U deployment ## Verified ARM64 `librustdesk.so` (no-SysV XCB GetImage fallback) — READY FOR DEVICE DEPLOYMENT **Branch:** `feat/nethunter-rustdesk-local` (draft PR #10) **Commits pushed by Grok Bot:** - `8cb3fda6fdd089d3ed77ad974695896324ff7c60` — `ci(rustdesk): add static libvpx/libaom/libyuv/lib"
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
+  },
+  {
+   "id": "gh:github.com/01uncledog01/tokentracker-plus/pull/96",
+   "url": "https://github.com/01UNCLEDOG01/TokenTracker-Plus/pull/96",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "01UNCLEDOG01",
+   "date": "2026-12-26",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix: report Grok's shared usage pool accurately\nOwner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits. Preserve attributable usage, unknown periods, identity/cache boundaries and existing pins.\n\nCandidate `7b84912c75d739aaf77daf9dc8ef360fff27c668` on base `2617418dca1863108cf68df0546e456701b3961a` (21 changed paths). Source-only implementation probes reported backend 14/14 and UI/desktop 9/9; separate fixed-SHA adversarial review, applicable native tests, CI and CodeQL pending. No live-account/API confirmation, package, tag, main merge or native Mac run is claimed. Official references: https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits and https://docs.grok.com/grok-bot/faq.\n\nRelease remains gated; Windows artifacts use the governed package chain at the eventual fixed release version; preserve existing v1.64.2 artifacts.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "zh-TW": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "en": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "ja": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "ko": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "ms": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "vi": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "fr": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "es": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    },
+    "de": {
+     "title": "fix: report Grok's shared usage pool accurately",
+     "summary": "fix: report Grok's shared usage pool accurately Owner requested the current first-party Grok shared weekly allowance, a stable Grok Build title (without hardcoded plan names), and official Grok Bot naming. Old Cursor-source readings remain identifiable instead of posing as four independent official limits."
+    }
+   },
+   "added_at": "2026-12-26T22:02:36.099Z"
   }
  ]
 }

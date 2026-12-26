@@ -30211,5 +30211,412 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-26"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/57": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/n3k0lai/dotfiles/pull/43": {
+  "text": "千举万变，其道一也 - *\"Though there are thousands of actions and ten thousand changes, the way is one\"*",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/n3k0lai/dotfiles/HEAD/local/share/assets/scrots/2023-x11.png"
+   }
+  ],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/catholiclab/mateo_plugin/pull/3": {
+  "text": "Repositorio mínimo para publicar **Mateo Finance** (MCP + skills) en las tiendas de **ChatGPT**, **Claude** y **Grok Bot / Cursor**, más notas de envío para **Gemini**.",
+  "media": [],
+  "outline": [
+   "Empaqueta solo el contenido de chatgpt/ (no commitees el ZIP):",
+   "Sube el ZIP en el flujo de revisión de plugins de OpenAI.",
+   "Requisitos habituales de revisión: verificación de identidad/marca, dominio mateofinance.com, OAuth con DCR en mcp.json, cuenta demo con bancos de prueba y c…",
+   "Repo público: https://github.com/catholiclab/mateo_plugin.",
+   "En el portal de plugins de Claude, Plugin path = claude (sin ZIP).",
+   "Si el conector MCP no aparece solo, regístralo apuntando a claude/.mcp.json / URL https://app.mateofinance.com/mcp.",
+   "Revisa claude/README.md (requerido por Claude) y las cinco skills en claude/skills/.",
+   "Envío en Submit a plugin: repo catholiclab/mateo_plugin (carpeta grokbot/) o URL del MCP; marca Grok Bot y Cursor según corresponda (sin ZIP)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/escoffier-labs/brigadestack/pull/3756": {
+  "text": "Verify coding-agent work, coordinate active sessions, and share repo context.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://github.com/solomonneas.png?size=128"
+   },
+   {
+    "type": "photo",
+    "url": "https://github.com/rahul05ranjan.png?size=128"
+   }
+  ],
+  "outline": [
+   "brigadestack memory serve-mcp --stdio serves memory cards, the work brief, and write_handoff (drafts a handoff and never edits a card).",
+   "brigadestack fleet mcp serves Fleet Hub messaging, session presence, and checkout claims over MCP.",
+   "Across machines: Agents on multiple machines can share memory cards, live session presence, checkout claims, messages, and routing policy through a self-host…",
+   "Limits: A handoff stays a draft until reviewed and filed. Reflection proposes evidence additions or duplicate merges (auto-apply runs only when a Hub is conf…",
+   "Good first issues",
+   "Help wanted",
+   "Local code graph for AI coding agents",
+   "Sync MCP servers across Claude Code, Codex, and Cursor"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/pull/1676": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/matthew-rutledge-dev/grokbot-plugins/pull/1": {
+  "text": "An unofficial, self-hosted Grok Build plugin marketplace for three Grok Bot plugins by Matthew Rutledge.",
+  "media": [],
+  "outline": [
+   "grokbot-discord-fleet",
+   "grokbuild-grokbots",
+   "grokbot-vehicle-fleet"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/jeffhuber/grokbot-imessage-skill/pull/61": {
+  "text": "> **Read, search, triage, and send iMessages** from Grok Bot via a local macOS helper bridge.",
+  "media": [],
+  "outline": [
+   "Read & Triage: \"Review my messages from the last 2 days\" → Grok Bot reads your iMessages, categorizes threads by urgency, and surfaces what needs a reply.",
+   "Search: \"Find all messages mentioning 'dinner plans' in the last month\" → Full-text search across your message history.",
+   "Chat History: \"Pull my conversation with Alex from the last week\" → Retrieves a specific thread's recent messages.",
+   "Response Stats: \"What's my average reply time to Alex over the last 24 hours?\" → Computes timing statistics.",
+   "Send (with preview-and-confirm): \"Text +1-555-123-4567: 'Running 10 minutes late'\" → Grok Bot previews the message, you approve, then it sends via AppleScript.",
+   "macOS 13 or newer",
+   "Xcode Command Line Tools (for building the helper wrapper)",
+   "Python 3.9 or newer (/usr/bin/python3 from Xcode Command Line Tools works)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/flotilla-org/flotilla/issues/5579": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/jeffhuber/agentmail-grokbot-forwarder/pull/8": {
+  "text": "> **agentmail-grokbot-forwarder** (Vercel service: `agentmail-cursor-forwarder`)",
+  "media": [],
+  "outline": [
+   "Svix / Standard Webhooks signature verification (fail closed)",
+   "Event filter — only exact event_type === \"message.received\" (not spam/blocked/sent/…).",
+   "Email allowlist — ALLOWLIST comma-separated emails; parses Name ; case-insensitive. Empty allowlist = deny-all. Senders must also pass DMARC (or same-domain …",
+   "Dedupe — svix-id then event_id (in-memory TTL ~2 min).",
+   "Light rate limit — per sender (~30 / minute); skips return 200 so AgentMail does not retry forever.",
+   "Set Vercel env (CURSOR_*, ALLOWLIST, AGENTMAIL_WEBHOOK_SECRET, REQUIRE_AGENTMAIL_SIGNATURE=1).",
+   "Create AgentMail webhook pointing at https://YOUR_DEPLOYMENT/ for message.received only.",
+   "Store the returned whsec_... as AGENTMAIL_WEBHOOK_SECRET and redeploy if created after first deploy."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/aselhus53-art/WebSite-Aseel/pull/1": {
+  "text": "Static sites hosted on GitHub Pages.",
+  "media": [],
+  "outline": [
+   "Main site (Aseel Web Studio — Bilingual AR/EN Software Development Showcase): https://aselhus53-art.github.io/WebSite-Aseel/",
+   "White-label Real Estate Showcase Template: https://aselhus53-art.github.io/WebSite-Aseel/real-estate-template/"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/makecindy/cindy/pull/26406": {
+  "text": "English · 简体中文",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/makecindy/cindy/HEAD/github/assets/hero-en.webp"
+   }
+  ],
+  "outline": [
+   "Start on your computer, keep going from your phone. Continue the conversation,",
+   "Switch from Claude Code to Codex or Pi halfway through a task. The next harness",
+   "Set a model up once, use it from every device. A provider configured on one",
+   "Pick up the same work. Open a session from another device, continue the",
+   "Share more than a screen. Use model providers configured on another",
+   "Reach your whole desktop. Built-in remote desktop on your phone lets you",
+   "Create your own companions. Give them a role, instructions, skills and",
+   "Make experience reusable. Keep useful preferences and knowledge in memory;"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/clamstew/jods/issues/587": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 16.8 and Preact 10 or later should work. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/jeffhuber/linq-grokbot-text-channel": {
+  "text": "**⚠️ Experimental**: Linq → Cursor Grok Bot webhook forwarder with signature verification and rate limiting (not a production SMS gateway product).",
+  "media": [],
+  "outline": [
+   "Supports Standard Webhooks format (webhook-id, webhook-timestamp, webhook-signature)",
+   "Accepts space-separated multiple v1,{base64} signatures (any match succeeds)",
+   "Scheme is pinned by config (LINQ_SIGNATURE_SCHEME, default standard); the untimestamped legacy X-Webhook-Signature is accepted only with LINQ_SIGNATURE_SCHEM…",
+   "Standard secrets must be whsec_ + canonical base64 of at least 24 bytes; malformed secrets reject every request",
+   "Uses constant-time comparison to prevent timing attacks",
+   "Rejects webhooks older than 5 minutes (replay protection)",
+   "Verifies against raw body bytes (never re-serializes JSON)",
+   "Fails closed: When LINQ_WEBHOOK_SECRET is not set, unsigned webhooks are rejected with 401 unless ALLOW_UNSIGNED_WEBHOOKS=1 is explicitly set. That flag is i…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hob-bot/hob-bot": {
+  "text": "A self-hosted personal assistant. Tell it what you need: it handles small things on the spot, hands longer work to background jobs, and checks with you when your rules say a decision is yours.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/hob-bot/hob-bot/HEAD/docs/screenshots/en/assistant.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/hob-bot/hob-bot/HEAD/docs/screenshots/en/home.png"
+   }
+  ],
+  "outline": [
+   "You talk to assistants. Each assistant has its own duties, rules, skills and schedules. It handles small requests itself and hands longer work to background …",
+   "Your rules decide what needs your approval. Global rules and each assistant's own rules say which actions wait for your confirmation and which go ahead. When…",
+   "Work goes to the right assistant. Assistants hand requests that belong to another assistant over to it and track them with a delegation card. When similar re…",
+   "Schedules wake an assistant only when something changed. A schedule can carry a check script that runs first; the assistant takes over only when the script f…",
+   "Finished work becomes a skill. When an approach is worth keeping, whoever did the work writes it up as a skill: the assistant for what it did itself, or the …",
+   "The assistant comes to you when it should. During the day Hob collects the things worth your attention from every assistant and hands them to the main assist…",
+   "Your own computers: run one command from Settings → Computers on a Mac, Windows or Linux machine, and assistants can run commands and edit files there, even …",
+   "Chat apps: talk to the same assistants from Telegram, WeChat or Feishu. Connect one under Settings → Channels; other platforms can be added with a plugin."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/matthew-rutledge-dev/grokbot-vehicle-watch": {
+  "text": "Android Wear OS watch app for secure Tesla Fleet API control via a hardware-key-signed HTTPS gateway.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/issues/1678": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/210556": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/exa-pub/grokbot-tunnel/pull/18": {
+  "text": "[](https://github.com/exa-pub/grokbot-tunnel/actions/workflows/ci.yml) [](https://github.com/exa-pub/grokbot-tunnel/releases/latest)",
+  "media": [],
+  "outline": [
+   "Commands and options",
+   "The service: systemd, updates, proxy, what happens when",
+   "Local MCP servers",
+   "How it works, with diagrams",
+   "Contributing: building from source, tests"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/berition/demiArch/pull/400": {
+  "text": "**A semi-declarative Arch Linux + Hyprland desktop: Nix-like reproducibility without leaving Arch.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/berition/demiArch/HEAD/docs/images/tiling.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/berition/demiArch/HEAD/docs/images/floating.webp"
+   }
+  ],
+  "outline": [
+   "Reproducible, the Arch way. The desktop is described by the demiArch",
+   "One command to stay current. demiarch update fetches the latest",
+   "Hardware picked for you. CPU microcode and graphics drivers (NVIDIA,",
+   "A desktop that looks finished. Floating demiarch-bar pills, native GTK3",
+   "dA Settings Hub — click the dA button in the top left to open a",
+   "Displays — a native Python + GTK3 multi-monitor window with a",
+   "Bar (demiarch-bar) — native GTK3 + gtk-layer-shell six-pill desktop bar with spatial",
+   "Wallpaper Manager — a native Python + GTK3 thumbnail gallery: preview"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/207607": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/210925": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/hatai/Pelway/pull/1680": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/melroyanthony/llm-guardrails/pull/196": {
+  "text": "**Rust checks for Python. Install `ferroguard`. Import `llm_guardrails`.**",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/onnxscibroccoli/kit4initA145g/issues/11": {
+  "text": "Device-specific tooling, notes, and experiments for **DirtyInit** (u:r:init:s0 temporary root) on Samsung Galaxy A14 series, focused on **SM-A146U** (Galaxy A14 5G Verizon) and related **A145G** variants.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/onnxscibroccoli/kit4initA145g/HEAD/docs/assets/sm-a146u-kernelsu-lkm-working-2026-12-23.png"
+   }
+  ],
+  "outline": [
+   "DirtyInit: https://github.com/combeng6th/DirtyInit (forked to https://github.com/onnxscibroccoli/DirtyInit)",
+   "SamsungRootKit: https://github.com/shangu2003/SamsungRootKit (forked to https://github.com/onnxscibroccoli/SamsungRootKit)",
+   "XDA Thread: https://xdaforums.com/t/root-dirtyinit-universal-no-config-u-r-init-s0-root-for-all-samsung-devices.4802242/",
+   "KernelSU Manager Status: Working [Jailbreak mode]",
+   "KernelSU Version / Mode: 32687-5 Custom (LKM)",
+   "Manager: samsung-v2.2 (32687-5)",
+   "Kernel: 6.6.127-android15-8-abA146USQUKEZJ3-4k",
+   "Device: Samsung Galaxy A14 5G (SM-A146U)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
+ },
+ "https://github.com/01UNCLEDOG01/TokenTracker-Plus/pull/96": {
+  "text": "TokenTracker Plus (TT-plus) 跨 60 款 AI 编码工具与 IDE，看清你到底在 AI 上花了多少钱与实时 Token 速率",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/01UNCLEDOG01/TokenTracker-Plus/HEAD/dashboard/public/app-icon.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/01UNCLEDOG01/TokenTracker-Plus/HEAD/docs/screenshots/dashboard-dark.png"
+   }
+  ],
+  "outline": [
+   "📊 本地 Dashboard（Windows / macOS 桌面版默认 http://localhost:17680；CLI node bin/tracker.js serve 默认 7680）—— 总花费、每日趋势、按模型明细、项目归属与会话拓扑。",
+   "⚡ 毫秒级 Token 速率流 —— 自动接入 Antigravity、DeepSeek Harness、ZCode、OpenCode、Kimi 等客户端的实时生成速率（tok/s）。",
+   "🔌 全自动扫描挂接 —— 自动识别挂接本地已安装的 60 款 AI 编码工具，零账号绑定、零 API Key 泄露风险；Windows 桌面端在本机存在 Codex CLI 登录态时，还会补采“网页发起、本机执行”的 Codex Work 无日志任务。（可选：个别限额卡需要自行刷新本地凭据，如 Qoder 限额卡…",
+   "🏆 74 枚成就全量离线判定 —— 100% 按本机用量、会话、Skill 使用记录与福利卡领取标记解锁，无需连接公网排行榜服务。同一浏览器保留已观察到的最高阶位，首次加载旧缓存也不会退阶；用量与占比仍显示真实现值。",
+   "🔌 专为多平台重度开发者打造（支持 60 款工具） —— 专为日常混合使用多款 AI 客户端的高强度极客设计。无论是终端 CLI、VS Code / Cursor 插件，还是原生桌面 IDE，一键免密挂接全部碎片化账本，无需来回切换 10+ 网站查账。",
+   "💰 全网独家：Free 模型真值计费（看清自己到底白嫖赚了多少） —— 坚决拒绝上游将 -free 路由粗暴归零！免费/限免模型一律按官方公开刊例价折算真实算力价值，清清楚楚量化自己薅到了多少真金白银的算力，专属解锁【白嫖之光】勋章与【零元精算巨匠】极客称号。Cursor Grok Bot 优先采用 Cursor…",
+   "⚡ 多源 Token 生成速率捕获 —— 自研多源速率解析与 SQLite WAL 事务感知，毫秒级流式分段，独立核算思考模型推理 tokens，精准输出会话级 tok/s。",
+   "🏠 100% 本地优先与严格隐私保护 —— 跑在本地。直接读取本机日志与数据库，代码正文、Prompt 绝不离开你的电脑，严禁收录或泄漏任何个人敏感账号信息。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-26"
  }
 }
