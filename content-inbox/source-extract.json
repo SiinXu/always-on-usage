@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-26"
+  "fetched_at": "2026-12-27"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-26"
+  "fetched_at": "2026-12-27"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-26"
+  "fetched_at": "2026-12-27"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-26"
+  "fetched_at": "2026-12-27"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -30618,5 +30618,461 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-26"
+ },
+ "https://github.com/rupret007/Cursor-OpenClaw-Integration/pull/153": {
+  "text": "**NOTE: This repository is transitioning to a legacy/archived state. Useful OpenClaw surface (delegation UX, dry-run honesty, fences) has been consolidated into Bob-the-Bot. The `services/andrea_sync` stack is legacy and not ported.**",
+  "media": [],
+  "outline": [
+   "What this repository provides",
+   "Repository layout",
+   "Admin setup (guided)",
+   "Quick start",
+   "OpenClaw skill (cursor_handoff)",
+   "Documentation",
+   "CLI reference"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/clamstew/jods/pull/595": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 16.8 and Preact 10 or later should work. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/clamstew/jods/pull/596": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 16.8 and Preact 10 or later should work. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/clamstew/jods/issues/583": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 16.8 and Preact 10 or later should work. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/382546": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "More than 63,000 problems, ranked from the most famous down (fame score); the home page counts what is",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 7 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/clamstew/jods/pull/593": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 16.8 and Preact 10 or later should work. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/382269": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "More than 63,000 problems, ranked from the most famous down (fame score); the home page counts what is",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 7 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/irfndi/prism-liquidity-agent/pull/1125": {
+  "text": "Prism",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/irfndi/prism-liquidity-agent/HEAD/assets/prism-hero.jpg"
+   }
+  ],
+  "outline": [
+   "Paper-first with canary dogfooding. prism dev runs the full decision loop against live market data with a simulated ledger; live trading requires PAPER_TRADI…",
+   "Meteora DLMM live lane. Market scan ranks the Meteora universe by measured fee APR, and WATCHLIST_POOLS stays an optional manual overlay. Entry, rebalance, f…",
+   "Opt-in Meteora DLMM Pro paper book. A separate virtual ledger paper-trades DLMM Pro pools when DLMM_PRO_PAPER_ENABLED=true in paper mode; the DLMM Pro SDK li…",
+   "Audit-grade accounting and tax export. Realized PnL comes from the actual withdrawal, measured on both legs and tracked in USD and SOL; unpriced values stay …",
+   "Opt-in E2EE relay. prism relay pair gives an operator a signed remote channel for approve, reject, close, pause-enter, and resume, with a short expiry and re…",
+   "GitHub-default issue reporting. prism issue and prism feedback file a sanitized GitHub issue through gh/GITHUB_TOKEN or a pre-filled issue URL. Keys, wallet …",
+   "Agent and companion surfaces. prism mcp, the SQLite proposal queue, prism status --json, and an opt-in loopback HTTP API let AI agents, bots, and dashboards …",
+   "Fail-closed guardrails. Every action passes ordered risk gates where EXIT is approved first. Live entries add wallet-SOL reserve and minimum-ticket checks th…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/irfndi/prism-liquidity-agent/pull/1120": {
+  "text": "Prism",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/irfndi/prism-liquidity-agent/HEAD/assets/prism-hero.jpg"
+   }
+  ],
+  "outline": [
+   "Paper-first with canary dogfooding. prism dev runs the full decision loop against live market data with a simulated ledger; live trading requires PAPER_TRADI…",
+   "Meteora DLMM live lane. Market scan ranks the Meteora universe by measured fee APR, and WATCHLIST_POOLS stays an optional manual overlay. Entry, rebalance, f…",
+   "Opt-in Meteora DLMM Pro paper book. A separate virtual ledger paper-trades DLMM Pro pools when DLMM_PRO_PAPER_ENABLED=true in paper mode; the DLMM Pro SDK li…",
+   "Audit-grade accounting and tax export. Realized PnL comes from the actual withdrawal, measured on both legs and tracked in USD and SOL; unpriced values stay …",
+   "Opt-in E2EE relay. prism relay pair gives an operator a signed remote channel for approve, reject, close, pause-enter, and resume, with a short expiry and re…",
+   "GitHub-default issue reporting. prism issue and prism feedback file a sanitized GitHub issue through gh/GITHUB_TOKEN or a pre-filled issue URL. Keys, wallet …",
+   "Agent and companion surfaces. prism mcp, the SQLite proposal queue, prism status --json, and an opt-in loopback HTTP API let AI agents, bots, and dashboards …",
+   "Fail-closed guardrails. Every action passes ordered risk gates where EXIT is approved first. Live entries add wallet-SOL reserve and minimum-ticket checks th…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/382454": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "More than 63,000 problems, ranked from the most famous down (fame score); the home page counts what is",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 7 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/hatai/Pelway/pull/1699": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/natancolportagem27-hue/Natancolportagem27-hue.github.io/pull/1": {
+  "text": "**Freelance Web Developer · Excel/Google Sheets Automation Specialist · Short-Form Video Editor · PT-BR E-Commerce Localization Specialist**",
+  "media": [],
+  "outline": [
+   "Hotmart: https://go.hotmart.com/S109207209V",
+   "Kiwify: https://pay.kiwify.com.br/1IpyVDS",
+   "Northstar Analytics — SaaS landing page",
+   "Interactive financial KPI dashboard",
+   "Excel automation showcase",
+   "Hotmart: https://go.hotmart.com/S109207209V",
+   "Kiwify: https://pay.kiwify.com.br/1IpyVDS",
+   "Northstar Analytics — landing page SaaS"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/oliverclaude/syncfs/issues/119": {
+  "text": "`syncfs` is a replicating FUSE filesystem for Linux. Several `syncfs` nodes form a cluster and keep a full copy of the same filesystem on every node.",
+  "media": [],
+  "outline": [
+   "Contents are generated when a file is opened. Each open takes one",
+   "Read-only. Any change to the directory or its files (write, create,",
+   "Only the disk marker is stored in the backing directory. Cluster",
+   "Counters are relaxed atomics (one uncontended add per request).",
+   "Adding a file. A subsystem implements status::Provider (a name and",
+   "The length must be from 1 to 32 MiB. Before the handshake completes the",
+   "The payload must decode to exactly one message with nothing left over.",
+   "Anything else (bad magic, oversized, undecodable or trailing bytes)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/hatai/Pelway/issues/1579": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/hatai/Pelway/pull/1693": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/Albertsun6/ibkrAI/pull/156": {
+  "text": "在自己电脑上用的盈透证券（IBKR）交易面板。持仓、挂单、盈亏报告、记账和下单，都在一个中文网页里。",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Albertsun6/ibkrAI/HEAD/docs/images/home/positions.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Albertsun6/ibkrAI/HEAD/docs/images/home/tutorial.jpg"
+   }
+  ],
+  "outline": [
+   "看持仓和盈亏： 正股、期权放在一起，按标的归类。",
+   "看报告： 每天赚亏多少、每笔买卖赚亏多少，可以导出。",
+   "记账： 入金、出金和其他收支。和别人合用一个账户时，可以分开算各自的盈亏。",
+   "下单： 每一笔都要你本人确认才会发出去。",
+   "按需打开： 新闻、选股、AI 助手、语音、网格预测，不用的可以关掉。",
+   "一台 Mac，系统是 macOS 12 或更新。Windows 和 Linux 版还没有。",
+   "一个盈透证券账户，实盘或模拟盘都行。",
+   "装好并登录 IB Gateway，这是盈透官方的连接程序，免费。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/Spirittocrack/vxfjgr": {
+  "text": "> 📈 **free trading signals — daily picks** — subscribe here",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Spirittocrack/vxfjgr/HEAD/docs/screenshots/en/assistant.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Spirittocrack/vxfjgr/HEAD/docs/screenshots/en/home.png"
+   }
+  ],
+  "outline": [
+   "You talk to assistants. Each assistant has its own duties, rules, skills and schedules. It handles small requests itself and hands longer work to background …",
+   "Your rules decide what needs your approval. Global rules and each assistant's own rules specify which actions wait for your confirmation and which go ahead. …",
+   "Work goes to the right assistant. Assistants hand requests that belong to another assistant over to that assistant and track them with a delegation card. Whe…",
+   "Schedules wake an assistant only when something has changed. A schedule can carry a check script that runs first; the assistant takes over only when the scri…",
+   "Finished work becomes a skill. When an approach is worth keeping, whoever did the work writes it up as a skill: the assistant for what it did itself, or the …",
+   "The assistant comes to you when it should. During the day, Hob collects the things worth your attention from every assistant and hands them to the main assis…",
+   "Your own computers: run one command from Settings → Computers on a Mac, Windows or Linux machine, and assistants can run commands and edit files there, even …",
+   "Chat apps: talk to the same assistants from Telegram, WeChat or Feishu. Connect one under Settings → Channels; other platforms can be added with a plugin."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/summer-exe/deskbot": {
+  "text": "> **Work in progress.** The body CAD and the NFC \"belly boop\" feature are not final yet, so the code and files here will keep changing.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/summer-exe/deskbot/HEAD/docs/face_animation.gif"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/summer-exe/deskbot/HEAD/docs/wiring.png"
+   }
+  ],
+  "outline": [
+   "Instagram: @summerr.exe",
+   "TikTok: @summer_exe",
+   "YouTube: @summerrexe",
+   "Instagram",
+   "Instagram"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/happydestiny79/agent-swarm-city/issues/6": {
+  "text": "One real OpenStreetMap tile — Ybor City, Tampa — turned into a self-contained 3D web prototype with a robot electric scooter that drives a computed route. Built as a file-per-owner pipeline, verified in Node before anything reaches the browser.",
+  "media": [],
+  "outline": [
+   "Source: OpenStreetMap, ODbL. bbox -82.455,28.000 → -82.440,28.012 (Ybor City).",
+   "307 roads (207 drivable), 1,444 buildings (65 missing heights guessed and flagged), 0 piers, 1 water polygon.",
+   "6,595 tree instances, 13 placed docks, 116 landuse polygons, 49 amenity points, 0 railway ways, 0 multipolygon relation features (this bbox has route/restric…",
+   "Route: 5,182.4 m, 184 points, minimum building clearance 0.92 m, no stuck state.",
+   "Chase cam about 14 m behind the scooter with a short look-ahead; the Overview button pulls out to 340 m and back.",
+   "Raised sidewalks (0.06 m) with concrete texture and curbs; storefronts, awnings and canopies on low buildings; antennas and water tanks on tall roofs; 420 pe…",
+   "Street furniture and crossings: zebra stripes at ~384 intersections (1,920 stripes), 160 benches, 60 bus shelters, 94 trash cans, 250 manholes, and 312 store…",
+   "Trees: four species — 55% palms (curved trunk, 13 fronds, coconuts, leaf-noise texture), lumpy broadleaf, young trees, and bare trees — with smooth multi-lob…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/thegrantburrow/behavioural-econ-site/pull/20": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/timborovkov/nanocrew/pull/63": {
+  "text": "**AI teammates your company owns.** They finish work in the apps you use, on your own servers, with the AI you choose. Nanocrew is free and open source.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/timborovkov/nanocrew/HEAD/docs/images/chat-light.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/timborovkov/nanocrew/HEAD/docs/images/tasks-light.webp"
+   }
+  ],
+  "outline": [
+   "run commands, and make files such as spreadsheets and slides",
+   "work on code in your GitHub repositories, once their computers have internet access",
+   "hand coding to Claude Code, Codex, Grok Build or Mistral Vibe, on your own plan",
+   "record and edit videos, such as a demo of what they built",
+   "remember what matters, so you don't explain it twice",
+   "work by themselves, on a schedule or when another app calls",
+   "write documents and code, and make drawings, which open beside the chat",
+   "keep lists you work in, such as a small CRM or an expense tracker"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/timborovkov/nanocrew/pull/66": {
+  "text": "**AI teammates your company owns.** They finish work in the apps you use, on your own servers, with the AI you choose. Nanocrew is free and open source.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/timborovkov/nanocrew/HEAD/docs/images/chat-light.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/timborovkov/nanocrew/HEAD/docs/images/tasks-light.webp"
+   }
+  ],
+  "outline": [
+   "run commands, and make files such as spreadsheets and slides",
+   "work on code in your GitHub repositories, once their computers have internet access",
+   "hand coding to Claude Code, Codex, Grok Build or Mistral Vibe, on your own plan",
+   "record and edit videos, such as a demo of what they built",
+   "remember what matters, so you don't explain it twice",
+   "work by themselves, on a schedule or when another app calls",
+   "write documents and code, and make drawings, which open beside the chat",
+   "keep lists you work in, such as a small CRM or an expense tracker"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/211622": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/211573": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-27"
  }
 }
