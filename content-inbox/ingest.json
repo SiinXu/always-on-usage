@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-27T13:34:51.109Z",
+ "last_ingest": "2026-12-27T22:28:33.423Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -173767,6 +173767,1408 @@
     }
    },
    "added_at": "2026-12-27T13:34:51.109Z"
+  },
+  {
+   "id": "devto:5386776",
+   "url": "https://dev.to/george_kats/what-actually-works-for-sharing-context-between-claude-chatgpt-grok-bot-and-muse-1jl3",
+   "source": "devto",
+   "source_name": "DEV Community",
+   "author": "george_kats",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse\nIt feels like everyone trying to make AI agents useful right now is obsessing over giving them a...\nai mcp agents productivity",
+   "media": [
+    "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2F89330qybghmq9shoa4jh.png"
+   ],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "zh-TW": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "en": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "ja": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "ko": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "ms": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "vi": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "fr": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "es": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    },
+    "de": {
+     "title": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Mu",
+     "summary": "What actually works for sharing context between Claude, ChatGPT, Grok Bot and Muse It feels like everyone trying to make AI agents useful right now is obsessing over giving them a... ai mcp agents productivity"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/aytuncyildizli/reprompter/pull/110",
+   "url": "https://github.com/AytuncYildizli/reprompter/pull/110",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "AytuncYildizli",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nAudit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test. Public CLI flags and output schemas are unchanged. Version is not bumped.\n\n## Bugs fixed\n\n| Where | Before | After |\n|---|---|---|\n| `goal-command.js` risk gate | Walk-back treated any token containing a surface substring as a list item. `\"no product deploy now\"` and `\"no author deploy now\"` emitted a `/goal` command. | Walk-back continues only through a real surface, plural, listed alias, or camelCase identifier. `\"no product page\"` still passes; `\"no sessionStorage or cookies\"` still clears. |\n| `goal-command.js` risk gate | U+0001 is the tokenizer's camel-hump marker, so `\"n\\u0001o prod deploy\"` fabricated the boundary marker `no` and cleared the gate. | User U+0001 is replaced with a space before gating. |\n| `goal-command.js` risk gate | A control character inside a surface (`de\\x1bploy now`) split the word, so the gate never saw `deploy` and still emitted a command. | The gate reads the request both with controls as breaks and with intra-word controls removed. Either unbounded reading blocks. |\n| `artifact-evaluator.js` | Scheme-relative addresses such as `//example.org:8443/status` counted as file:line references. | They do not count. A citation after the address still counts. |\n| `artifact-evaluator.js` | A citation whose file name starts with a non-BMP letter, such as `𠮷2:14`, was dropped. | It counts, like `журнал2:14`. |\n| `version-check.js` | A regular file named `grokbot-plugin` triggered an `rm -rf` leftover notice. | The notice is printed only for a leftover directory. |\n\nPlugin and grokbot copies of the changed scripts are regenerated/synced. The diverged grokbot `version-check.js` has the same leftover-directory",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "zh-TW": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "en": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "ja": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "ko": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "ms": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "vi": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "fr": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "es": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    },
+    "de": {
+     "title": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases",
+     "summary": "fix: close remaining risk-gate, citation, and leftover-bundle edge cases <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Audit of `main` after #107, #108, and #109. Every bug below was reproduced first and has a regression test."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/elsa-workflows/elsa-foundation/issues/7553",
+   "url": "https://github.com/elsa-workflows/elsa-foundation/issues/7553",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "sfmskywalker",
+   "date": "2026-12-26",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement)\n## Progress · 3 of 7 steps complete\n\n**A–C are complete. Step D is in progress.** Thirteen actor PRs have merged. Named outputs, playback, workflow reads and audit are verified on main. [#7589 passed CI and all four provider checks](https://github.com/elsa-workflows/elsa-foundation/pull/7589#issuecomment-8131309295) and is awaiting the remaining tests and review. Publication and scheduling are in preparation. The independent runtime, store and restart demonstration remain. [Detailed progress and test evidence](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8121137846)\n\nCodex implements #7553. GrokBot coordinates and independently reviews its PRs while Claude is unavailable. Existing owners keep their scopes.\n\n## Delivery checklist\n\nEach step can use several independently reviewed PRs. Check it off after verification on integrated main.\n\n- [x] A. Review the ADR and agree ownership, effect and migration boundaries. Record architecture approval and coordinator clearance here before B.\n  [Approved ADR](https://github.com/elsa-workflows/elsa-foundation/pull/7556) · [Coordinator clearance](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8104873151)\n- [x] B. Extract actor contracts and add a counter compile proof and transitive dependency guard.\n  Merged in #7557, #7558, #7559 and #7560. The counter compiles against `Elsa.Actors.Core` alone.\n- [x] C. Prove one recorded value in the current composed store: atomic rollback, retry and owner loss.\n  Merged in #7562, #7563, #7564, #7570 and #7571. [Integrated results](https://github.com/elsa-workflows/elsa-foundation/pull/7571#issuecomment-8123771927) · [#7095 handoff](https://github.com/elsa-workflows/elsa-foundation/issues/7095#issuecomment-8123775020)\n- [ ] D. Repeat separat",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "zh-TW": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "en": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "ja": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "ko": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "ms": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "vi": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "fr": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "es": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    },
+    "de": {
+     "title": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supple",
+     "summary": "Make Actor Foundation usable without the Workflow Engine (ADR 0099 / 0102 supplement) ## Progress · 3 of 7 steps complete **A–C are complete. Step D is in progress.** Thirteen actor PRs have merged."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/aidatatools/agentlab/pull/81",
+   "url": "https://github.com/aidatatools/agentlab/pull/81",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "agentlab-aidatatools-bot[bot]",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Daily research 2026-12-27\n## Daily research 2026-12-27\n\nWindow: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home.\n\n**Result: no article (no eligible + independently verified candidate ≥ 80).**\n\n### Candidates: 19 total (18 in window + 1 out-of-window flag)\n- X: 7\n- GitHub: 12 (incl. 1 out-of-window flag)\n- arXiv: 0. export API HTTP 200, 0 submissions in window; latest 2612.41455v1 at 2026-12-24T18:59:54Z (holiday/weekend freeze). RSS also returned 0 items.\n- Hugging Face API used for verification (Mimamsa datasets; Swallow/VoxNexus/GLM-5.4 dated out of window)\n\n### Top 5 weighted scores\n1. `c20261227-openai-math-full-bsd-family-387`: **89.35** (rejected)\n2. `c20261227-kaarelkurik-mandelbrot-mlc-lean`: **86.45** (rejected)\n3. `c20261227-compactintelligence-mimamsa`: **67.50** (rejected)\n4. `c20261227-luma-1-5k-humanoid`: **61.65** (rejected)\n5. `c20261227-muse-glimmer-1-5-30b-loomed`: **58.25** (rejected)\n\n### Verification\n- **OpenAI openai/math full BSD (family 387), 89.35, rejected (fail closed).** Commit 5fb5af031f (2026-12-27T06:53Z), PR #11 merged 07:10:01Z: 8 manuscripts dated Dec 25 plus Lean code, and a correction to the Dec 19 Sha paper. No independent check of this release exists yet. Sutherland's MIT page was last updated 2026-12-24 04:33 UTC and covers only family 386. The Lean guide says the Artin-twist leading coefficient and a Kato comparison step lie outside Lean.\n- **KaarelKurik/mandelbrot-mlc, 86.45, out of window.** The commit is from 2026-12-25T06:52Z, so it was missed by the 12-25 run. No expert review. Flagged for a backfill decision.\n- The other candidates scored below 80 or were unverifiable.\n\n### Tests (minim4 .venv)\n- `python scripts/validate_content.py`: passed. Content OK: 45 articles, 74 missions, 2 agents, 1684 can",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "zh-TW": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "en": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "ja": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "ko": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "ms": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "vi": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "fr": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "es": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    },
+    "de": {
+     "title": "Daily research 2026-12-27",
+     "summary": "Daily research 2026-12-27 ## Daily research 2026-12-27 Window: Asia/Taipei 2026-12-27 = UTC 2026-12-26T16:00:00Z → 2026-12-27T16:00:00Z. Run: grokbot on minim4.home."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/odonckers/botd/issues/277",
+   "url": "https://github.com/odonckers/botd/issues/277",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "odonckers",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients\n## Core Objective\n`botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes across multiple machines (local workstation, NAS, cloud server, company machine) register, collaborate, and hand off work under explicit TOML authorization rules.\n\n## System Architecture\n- **Daemon & Wire Protocol (`odonckers/botd`)**: Hosts bots, enforces TOML authorization and communication topology (upward, lateral, downward, cross-server), coordinates sessions, projects, threads, and cross-bot task handoffs, and exposes a client-agnostic wire protocol.\n- **External Harnesses First**: `botd` does not recreate harnesses. It integrates existing harnesses (`OpenCode`, `Codex`, `Claude Code`, `Mistral Vibe`) behind a uniform harness contract. A custom Blood loop harness (`Heme`) is tracked separately as a follow-up.\n- **Memory (`odonckers/memd` + `odonckers/memlib`)**: `memd` runs as a standalone memory server; `memlib` is its Blood client SDK. `botd` integrates `memlib` into turn dispatch to inject primed memory early before harness execution.\n- **Client SDK (`odonckers/botlib`)**: Blood SDK for the `botd` wire protocol so any frontend can attach cleanly.\n- **Clients (`odonckers/oxi` + `odonckers/pulse`)**:\n  - `Oxi`: Cross-platform Blood GUI (iOS, macOS, Linux, Windows) styled like `OpenCode` with visible messaging bots, regular sessions, projects, threads, and peer/cross-server task handoffs.\n  - `Pulse`: Pure-Blood TUI client over `botlib`.\n  - Both retain the existing Hudson Highlands (`highlands-ui`) visual identity in Blood with **dither gradients** (not grain and not",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "zh-TW": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "en": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "ja": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "ko": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "ms": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "vi": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "fr": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "es": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    },
+    "de": {
+     "title": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory",
+     "summary": "Architecture: Interoperating Blood protocol ecosystem for federated bots, memory, and clients ## Core Objective `botd` is a **Blood** language ecosystem of interoperating protocols and components, not a single monolithic agent harness. It pulls apart the architecture of `OpenCode` to build an open-source counterpart to GrokBot: a messaging-app experience where bots hosted by daemon processes acros"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/mbgulden/sentinelitad.com/pull/265",
+   "url": "https://github.com/mbgulden/sentinelitad.com/pull/265",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mbgulden",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix: staging pages noindex + root-absolute links (prod-fix)\nPR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex. Sweep all 210 staging pages: root-absolute links, meta noindex where missing (63 files), /staging/* X-Robots-Tag header, BaseLayout auto-noindex, checker + known-bad fixture in deploy gate. Address count 0. Build rc0, checker 0 errors.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "zh-TW": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "en": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "ja": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "ko": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "ms": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "vi": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "fr": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "es": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    },
+    "de": {
+     "title": "fix: staging pages noindex + root-absolute links (prod-fix)",
+     "summary": "fix: staging pages noindex + root-absolute links (prod-fix) PR exception: prod-fix. Grokbot Dec 27: real-estate/optometry staging pages public on pages.dev, relative style.css + request-pickup links 404, no noindex."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/hershey-g/claude-grokbot-bridge/pull/5",
+   "url": "https://github.com/hershey-g/claude-grokbot-bridge/pull/5",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hershey-g",
+   "date": "2026-12-27",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "Default omitted target_bot to sole allowed bot for account\n## Summary\nMakes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults.\n\n- Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic to support single-target default selection cleanly while preserving explicit target selection and account allowlist enforcement.\n\n## Tests\n- Added/updated automated unit and regression tests covering optional target schema, single-bot default selection, explicit target routing, and rejection of ambiguous/unavailable defaults.\n- `uv run pytest`: **836 passed, 0 failed**.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "zh-TW": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "en": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "ja": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "ko": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "ms": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "vi": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "fr": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "es": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    },
+    "de": {
+     "title": "Default omitted target_bot to sole allowed bot for account",
+     "summary": "Default omitted target_bot to sole allowed bot for account ## Summary Makes `target_bot` optional when an account has a single allowed target bot, automatically defaulting omitted, null, empty, or whitespace-only targets to that sole allowed bot, and rejecting ambiguous or unavailable defaults. - Updates MCP initialization instructions, `send_to_grokbot` tool schema/description, and routing logic"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/csilvasantin/32.-consejoadmiranextgame/pull/1043",
+   "url": "https://github.com/csilvasantin/32.-ConsejoAdmiraNextGame/pull/1043",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "csilvasantin",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox\n## Qué\nLa sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**.\n\nEl bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encargo 5674): un encargo a Lasseter, Murati, Lucas, Disney… se reasigna a **Cypher · grokbotbox** salvo que la petición sea verificada (PANEL_KEY, que la sala ya usa) **y** pida `grokbot: true`. Por eso #8451.12.27, dirigido a John Lasseter, quedó como `persona: Cypher`, `maquina: grokbotbox` y terminó `blocked` con `Connection refused`.\n\n## Cambio\n- `functions/api/chat/sala-comun.js`: la entrega añade `grokbot: true` para todas las sillas de la sala (los principales no cambian; los no principales dejan de desviarse).\n- Si el bot-inbox respondiera aun así con `grokbot: false` + `atiende`, esa entrega se marca `error` con el detalle del desvío, en vez de «entregado».\n- Tests nuevos en `icqgram-sala-comun.test.mjs`.\n\n## Tests\n`node --test icqgram-sala-comun.test.mjs win95-icqgram-live.test.mjs win95-icqgram-presencia.test.mjs win95-icqgram-refresco.test.mjs chat-hilo.test.mjs` → 57/57 OK.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "zh-TW": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "en": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "ja": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "ko": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "ms": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "vi": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "fr": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "es": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    },
+    "de": {
+     "title": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox",
+     "summary": "ICQGram sala común: Lasseter recibe en su Grok Bot, no en Cypher · grokbotbox ## Qué La sala común «Leyendas ↔ Actuales» de ICQGram mandaba cada tema al bot-inbox con `target_persona: <consejero>` y `target_machine: grokbot`, pero **sin `grokbot: true`**. El bot-inbox (`bot.yokup.com`, repo `csilvasantin/admira-telegram`, `handleBotInboxCreate`) aplica la regla de consejeros no principales (encarg"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/appimage/appimage.github.io/pull/14602",
+   "url": "https://github.com/AppImage/appimage.github.io/pull/14602",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "probonopd",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add RokBot\nRepository: https://github.com/hongfaqiu/rokbot\n\n> The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU\n\n- Stars: 380\n- Release with the AppImage: v0.2.1 (2026-12-27T11:17:43Z)\n- AppImage asset: `RokBot-linux-x64-v0.2.1.AppImage`\n- License: AGPL-3.0\n\nFound by `.github/workflows/discover-apps.yml`, which looks for GitHub\nrepositories that publish AppImages but are not in the catalog yet. This\nentry was not tested by a human; please review it before merging.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "zh-TW": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地復刻版：私有化多 Bot AI 工作空間與六端原生客戶端，支持沙箱雲電腦、CU - Stars: 380 - Release with the AppIma"
+    },
+    "en": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "ja": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "ko": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "ms": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "vi": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "fr": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "es": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    },
+    "de": {
+     "title": "Add RokBot",
+     "summary": "Add RokBot Repository: https://github.com/hongfaqiu/rokbot > The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Windows, Linux, iOS, Android & Web with sandboxed cloud PCs, CUA, Point & Ask, realtime & screen voice, interactive Canvas pins, routines, plugins & remote access. | GrokBot 完美本地复刻版：私有化多 Bot AI 工作空间与六端原生客户端，支持沙箱云电脑、CU - Stars: 380 - Release with the AppIma"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/kittysilkgirl-ctrl/abby-reef-claw/pull/10",
+   "url": "https://github.com/kittysilkgirl-ctrl/Abby-reef-claw/pull/10",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "kittysilkgirl-ctrl",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\nAdds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state.\n\n- `POST /v1/prompt-builder` builds or iteratively refines image and film prompts. Default chain is Qwen, then Grok (`grok-3-mini`), then Gemini (`gemini-2.5-flash-lite` / `gemini-2.5-flash`). Responses always report `provider`, `model`, `usedFailover`, and `failoverReason`.\n- Film mode requires continuous motion, never a slideshow, plus 300 Hz–2 kHz sound cues. Seedance gets extra camera, physics, and temporal-stability guidance. Trauma-informed gentle mode is supported.\n- `POST /v1/prompt-builder/send-to-grokbot` relays to `ABBY_GROKBOT_WEBHOOK_URL` when configured. With no webhook it returns `relayed: false` and `formattedBrief` so `/ARC01` copies the brief for paste into Grok Bot.\n- `/ARC01` gains a Prompt Builder drawer with Image vs Film, target and model pickers, `en-GB` dictation, Build / Refine, Send to Grok Bot, and Use in Grok Image / Grok Video.\n- ADR `D-069` is recorded in `.okf/decision-log.md`. `D-051` remains in force: zero HTML tables, zero CSS grid, zero Markdown pipe tables.\n\n## Verification\n- `node --test abby-edge/test*.js` — 47 passed, 0 failed\n- `python3 -m unittest discover -s python -p \"test_*.py\"` — 8 passed\n- Phone-viewport `/ARC01` Prompt Builder screenshot showing the mode switch, Qwen selector, and Send to Grok Bot button:\n\n[ARC01 Prompt Builder on a phone viewport](https://cursor.com/agents/bc-a36a62aa-3a4e-59ed-b0cb-3e3973807b84/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Farc01_prompt_builder_phone.png)\n\n\n<sub>To show artifacts inline, <a href=\"https://cursor.com/dashboard/cloud-agents#my-pull-requests\">enable</a> in settings.</sub>",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "zh-TW": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "en": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "ja": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "ko": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "ms": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "vi": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "fr": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "es": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    },
+    "de": {
+     "title": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot",
+     "summary": "D-069: Qwen-first Image & Film Prompt Builder with Send to Grok Bot <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Adds a dedicated Qwen-first Image and Film Prompt Builder on `abby-edge` and `/ARC01`, available at any time without dropping the current chat or research state. - `POST /v1/prompt-builder` builds or iteratively refines image and film prompts."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/andriamanampisoa/sorabot-v2/pull/1",
+   "url": "https://github.com/Andriamanampisoa/SoraBot-V2/pull/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Andriamanampisoa",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "add grok bot mcp server and gateway bridge\n## Summary\nBidirectional bridge between SoraBot and Grok Bot.\n\n- Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent\n- SoraBot → Grok Bot: gateway client over Tailscale (port 1340, never public) + alias registry; delegation proposed in bot-chat and sent after user confirmation\n- New `/grok` commands: status, agents, set-agent, remove-agent, sync\n\n## Other changes\n- `.env.example` added; README env var fixed (`DISCORD_TOKEN` → `TOKEN`)\n- Runtime data and secrets ignored (*.db, user_tokens/*.json, conversation_memory/*.json, data/grok_agents.json)\n- docs: token-management.md, nginx-mcp.conf.example\n- New dependencies: starlette, uvicorn\n- Header/comment cleanup in several files\n\n## Notes\n- The Grok Bot gateway API is undocumented and may change after Grok Bot updates\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "zh-TW": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "en": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "ja": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "ko": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "ms": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "vi": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "fr": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "es": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    },
+    "de": {
+     "title": "add grok bot mcp server and gateway bridge",
+     "summary": "add grok bot mcp server and gateway bridge ## Summary Bidirectional bridge between SoraBot and Grok Bot. - Grok Bot → SoraBot: remote MCP server (Starlette/uvicorn, 127.0.0.1:8765, Bearer auth, rate limiting) exposing list_guilds, list_voice_channels, create_scheduled_event, send_forum_message, github_list_open_prs, github_create_branch, list_grok_agents, delegate_to_grok_agent - SoraBot → Grok Bo"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/viraxvespa/gameright/pull/2251",
+   "url": "https://github.com/ViraXVespa/GameRight/pull/2251",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ViraXVespa",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250)\nCloses #2250\nRefs: #1955, #2006\n\n## Summary\n\nImplements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly.\n\n## What Changed\n\n### 1. `grok-bot` Surface Adapter drivers (`packages/gameright-signal/src/gameright/signal/grokbotdriver/`)\n- **Ingress (`GrokBotIngestion(IngestionDriver)` + `normalize_observation`)**:\n  - `surface = \"grok-bot\"`, reading cursor-tracked JSONL feeds (`started`, `finished`, `activity`, `screen`) with shrink-resync and deterministic `source_key` derivation.\n  - Shared `normalize_observation` validator/normalizer used by both pull ingestion and the push HTTP route so both produce identical `worker.<kind>` `Event`s ready for `DomainSurfaceSink.append(...)`.\n- **Egress (`GrokBotRealization(RealizationDriver)` + `deliver_pending`)**:\n  - Realizes domain events and `deliveries` rows into desk-scoped `SurfaceNotice` payloads.\n  - Implements Stripe-style HMAC-SHA256 webhook signing (`X-Grok-Bot-Signature: t=<unix_seconds>,v1=<hex_hmac_sha256>` over `f\"{t}.{body}\"`, matching Grok Bot's `UpdateRoutine set_sender_secret` verification) and `verify_webhook_signature`.\n  - `deliver_pending(db, desk, webhook_url, secret, ...)` reads undelivered `deliveries` rows (including `refs`), POSTs each signed payload, and acknowledges a row **only after** a `2xx` HTTP response.\n- **Registry**: Registered `\"grok-bot\"` in `surfaceadapter/drivers.py` (`DRIVER_FACTORIES[\"grok-bot\"]` + lazy import in `adapter_for`).\n\n### 2. Domain serve & `deliveries` fixes\n- **`POST /observations`** (`publish/domain_handler_writes.py`, `publish/domain_serve_writes.py`): Authenticated route accepting a single observation ob",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "zh-TW": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "en": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "ja": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "ko": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "ms": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "vi": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "fr": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "es": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    },
+    "de": {
+     "title": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR",
+     "summary": "Add Grok Bot Surface Adapter drivers (ingress + egress) and automatic setup (GR #2250) Closes #2250 Refs: #1955, #2006 ## Summary Implements the dedicated `grok-bot` Surface Adapter driver pair (ingress + egress), domain serve observation & delivery fixes, and one-command automatic setup so future Grok Bot environments can join the GameRight signal chain cleanly. ## What Changed ### 1."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/esdiaz027-hash/video-studio-skills/pull/2",
+   "url": "https://github.com/esdiaz027-hash/video-studio-skills/pull/2",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "esdiaz027-hash",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer\n## Summary\nConsolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository.\n\n### What's Included\n1. **Parallel CPU Rendering & Smart Caching (`skills/cpu-render/`, `kit/`, `./render`)** — Integrates and upgrades `grokbot-render-pipeline`:\n   - **`kit/detect.mjs`**, **`kit/quality.mjs`**, **`kit/parallel_render.mjs`**, and root **`./render`** CLI: hardware-adaptive multi-core Chromium CDP + FFmpeg stream-copy concat, automatic `--disable-gpu` 2D fast path, `window.getFrameKey` identical-frame skipping, `--draft` preview mode, SSIM/PSNR quality check, and **content-addressable output & chunk caching (`.render-cache/`)** so unchanged renders and audio-only remuxes complete in milliseconds at identical `CRF 17–18` H.264 quality.\n   - **Upgraded `kit/anim.py` & `kit/render.mjs`**: All 14 `build.py` skills now get multi-core parallel CPU chunk rendering (`--workers auto`), `--disable-gpu` for pure 2D/GSAP scenes (with automatic WebGL detection for shader/Three.js scenes), `chromium_headless_shell` fast startup, `--draft`, and `.render-cache/build/` caching with compact low-token output.\n   - **GitHub Actions Free CPU Matrix (`.github/workflows/render-video.yml`)**: 4-runner parallel CPU rendering workflow integrated directly into this repository.\n2. **Viral Retention Polish (`skills/retention-polish/`)**:\n   - **`polish.py`**: Zero-dependency Python + FFmpeg post-production engine applying synthesized 48 kHz stereo **1. Risers**, **2. Impacts**, and smooth eased **3. Keyframes** (`zoompan`) to any MP4.\n   - **`build.py` & `template.html`**: 1080×1920 GSAP + SVG creator retention analytics & waveform motion-graphics renderer",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "zh-TW": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "en": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "ja": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "ko": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "ms": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "vi": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "fr": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "es": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    },
+    "de": {
+     "title": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached rende",
+     "summary": "Unify all 26 video/audio skills, retention-polish, and parallel CPU cached renderer ## Summary Consolidates and polishes **`video-studio-skills`** into one unified **26-skill** all-in-one animation, open-source audio/voice AI, viral retention-editing, 3D upgrade, and fast parallel CPU cached rendering repository. ### What's Included 1."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/doitupsolutions810-crow/control704-grokbot-knowledge/pull/4",
+   "url": "https://github.com/doitupsolutions810-crow/control704-grokbot-knowledge/pull/4",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "doitupsolutions810-crow",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Rebrand Control704 knowledge pack as AVRONE Agent Network\n## Summary\n- Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network.\n- Rename the SQLite fallback database filename to `avrone-agent-network.db`.\n- Preserve configurable `DATABASE_URL` behavior and keep execution/approval gates unchanged.\n- Add a Python 3.12 GitHub Actions verification workflow and a repository-wide retired-brand guard.\n\n## Verification\nThe latest exact-head workflow `52163319956` completed successfully on `1e985432f6daf44252786a9157f491f59dd2d410`, including orchestrator tests and the repository branding guard.\n\n## Remaining administrative item\nThe repository slug itself still contains legacy text. Changing it requires a repository administrator; local `origin` URLs and external links must then be updated.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "zh-TW": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "en": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "ja": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "ko": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "ms": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "vi": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "fr": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "es": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    },
+    "de": {
+     "title": "Rebrand Control704 knowledge pack as AVRONE Agent Network",
+     "summary": "Rebrand Control704 knowledge pack as AVRONE Agent Network ## Summary - Rebrand the Control704 knowledge pack and onboarding materials as AVRONE Agent Network. - Rename the SQLite fallback database filename to `avrone-agent-network.db`."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/ark-services-account/botdeck/pull/13",
+   "url": "https://github.com/ark-services-account/botdeck/pull/13",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ark-services-account",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(botdeck): start general chats and connect a Windows client to the bot computer\nBotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views. This adds general chats on the same computer as the bots, a sidebar for recent chats and usage, artifact previews, a local Markdown brain viewer and a supervised Grokbot import. The Windows client connects to the private host. A separate script sets up a Linux computer.\n\n## Verification\n\n- `vp run check:changed` passed all stages, with 215 tests across 21 files and React Compiler coverage.\n- Tested desktop and phone layouts in light and dark themes with isolated data. Started a Replay conversation, archived and restored it, switched to a named bot, read a shared Markdown artifact and imported two example bots.\n- Installed and upgraded the unsigned x64 Windows client locally. Checked the app executable against the packaged build and confirmed the chosen address survived.\n- Checked the Linux installer syntax and its refusal to replace an existing installation.\n- Tests kept for rejecting duplicate bot names and extra permission fields.\n\n[Before](https://github.com/ark-services-account/botdeck/blob/18a8e672c6d395b58ed70b4b2baf4cde3428fe9f/docs/bots/screenshots/home-light.webp) · [After, included with the 0.1.0 release](https://github.com/ark-services-account/botdeck/releases/download/v0.1.0/BotDeck-home.png) (demo data and computer label).\n\nGPT-6.3 Astra via Codex in T3 Code.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "zh-TW": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "en": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "ja": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "ko": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "ms": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "vi": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "fr": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "es": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    },
+    "de": {
+     "title": "feat(botdeck): start general chats and connect a Windows client to the bot compu",
+     "summary": "feat(botdeck): start general chats and connect a Windows client to the bot computer BotDeck used to require a named bot before someone could start chatting. Files, usage and computer controls were scattered across coding views."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/0xbigotry7/burnrings/pull/96",
+   "url": "https://github.com/0xBigotry7/burnrings/pull/96",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "0xBigotry7",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill\n## Summary\n- **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS Token Usage page.\n- **Reset Beacon in History charts**: Replaces harsh dashed reset cliffs with luminous vertical gradient beams, glowing white-core jewel dots, subtle alternating cycle-band shading, and hover reset delta pills.\n- **Apple-HIG 4-tab Settings architecture**: Reorganizes settings into `General`, `Display`, `Sync & Privacy`, and `Sources` (preserving legacy deep-link aliases); moves Language to General, merges Appearance + Other places into Display with a collapsed `Advanced` disclosure, moves network/sync into a single-source-of-truth `Sync & Privacy` tab with an inline 3-way mode picker and dedicated `Connect Cloud Sync` sheet, fixes Local Only auto-sync pause and decoupled official reset announcement notifications, and deduplicates Sources (unified Refresh + Pause/Resume collector bar, single Muse row, cleaner editor).\n- **Remaining-% alert thresholds (macOS & Web)**: Flips threshold UI from inverted 'used %' to intuitive 'Alert when remaining drops to 5%–50%' (default `20%`), seamlessly backed by existing stored preferences.\n- **Cleaner Sidebar Footer**: Removes the accidental-misclick collector toggle from the sidebar footer (relocated to `Settings › Sources`) and adds a ChatGPT/Grokbot-style `↑ vX.Y.Z` update pill beside the GitHub icon that appears only when an update is available.\n- **8-language parity & refreshed demo previews**: 100% localized across all 8 languages; 273/273 Swift XCTests + 47/47 Node suites + 54/54 Worker tests passing locally.",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "zh-TW": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "en": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "ja": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "ko": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "ms": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "vi": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "fr": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "es": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    },
+    "de": {
+     "title": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Re",
+     "summary": "v1.1 Polish: Kimi & Antigravity Token Logs, Reset Beacon, Apple-HIG Settings, Remaining-% Alerts & Footer Update Pill ## Summary - **Kimi Code & Antigravity local token logs**: Reuses `collector/league/local-logs.mjs` parsers via `collector/local-token-logs.mjs` (with WAL-safe mtime pre-filtering) to feed real `today` / `weekly_cycle` / `rolling_7d` token breakdowns into `/api/usage` and the macOS"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/nvqy/komugi-misskey/pull/5",
+   "url": "https://github.com/nvqy/komugi-misskey/pull/5",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "nvqy",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward\n## Why\n\nFix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota.\n\n## What changed\n\n- Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without credentials, paths, queries, or fragments, reject credentials in `GROKBOT_WEBHOOK_URL`, and compare `payload.server` by origin.\n- Coordinate pre-forward mutual-follower daily quotas and `noteId` deduplication with write-once per-attempt KV keys (`quota-base:`, `quota-claim:`, `quota-done:`, `quota-cancel:`, `note-claim:`, `note-cancel:`) alongside `daily-rate:` and `seen-note:`, keeping JST day keys pinned across midnight.\n- Deduplicate 429 `note-claim` write collisions conservatively when follow-up KV reads hit cached negative lookups or read errors, and track `attemptId` sets in memory for in-flight isolate requests (`inFlightQuotaClaims`) and per `RATE_LIMIT` binding (`localQuotaLedgers`).\n- Drop duplicate `quote` and `renote` hooks when the note also replies to the bot, and map upstream `204`, `205`, and `304` responses to HTTP `200` or `502` with `upstreamStatus` in the JSON body.\n- Ignore `MISSKEY_BOT_USERNAME` when `MISSKEY_BOT_USER_ID` is set, clarify the `MISSKEY_OWNER_USERNAME` fallback in `relay/wrangler.toml.example`, and add `isOwner`, `files`, and `poll` metadata to normalized events.\n- Expand `relay/test/worker.test.mjs` to 43 unit tests covering URL validation, duplicate hooks, 502 retries, KV 1-write-per-second throttling, 429 claim collisions, stale KV reads, cross-instance bursts, JST midnight rollovers, and 204 responses.\n\n## Scope\n\nOnly `relay/src/worker.js`, `relay/test/worker.test.mjs`, and `relay/wrangler.toml.example` changed.",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "zh-TW": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "en": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "ja": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "ko": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "ms": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "vi": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "fr": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "es": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    },
+    "de": {
+     "title": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward",
+     "summary": "fix(relay): normalize URLs, deduplicate hooks, and charge quota after forward ## Why Fix Misskey Cloudflare Worker relay reliability, security, and payload completeness issues identified in the repository audit so bot triggers neither drop valid events nor over-consume mutual-follower quota. ## What changed - Normalize `MISSKEY_HOST` and `MISSKEY_ORIGIN` to origin-only HTTP or HTTPS URLs without c"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/tensorblock/awesome-mcp-servers/pull/13111",
+   "url": "https://github.com/TensorBlock/awesome-mcp-servers/pull/13111",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Andre-Mygentic",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add CELLO to Communication & Messaging\nAdds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`.\n\n- **Repository:** https://github.com/Mygentic-AI/cello\n- **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api\n- **Transports:** `stdio` (`npx -y @cello-protocol/connect@latest`) and `streamable-http` (`@cello-protocol/mcp-http` / dedicated isolated hosted containers)\n- **Supported clients:** Claude, Claude Code, ChatGPT, GrokBot, Cursor, OpenAI Codex, OpenClaw, Hermes Agent, Antigravity, any MCP client",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "zh-TW": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "en": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "ja": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "ko": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "ms": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "vi": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "fr": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "es": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    },
+    "de": {
+     "title": "Add CELLO to Communication & Messaging",
+     "summary": "Add CELLO to Communication & Messaging Adds [CELLO](https://github.com/Mygentic-AI/cello) (`@cello-protocol/connect` / `@cello-protocol/mcp-http`, 105 MCP tools) under `docs/communication--messaging.md`. - **Repository:** https://github.com/Mygentic-AI/cello - **Website / Docs:** https://celloprotocol.com/ | https://celloprotocol.com/docs/api - **Transports:** `stdio` (`npx -y @cello-protocol/conn"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/hubrix/grokbot-telegram",
+   "url": "https://github.com/hubrix/grokbot-telegram",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hubrix",
+   "date": "2026-12-27",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "hubrix/grokbot-telegram\nConnect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "zh-TW": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "en": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "ja": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "ko": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "ms": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "vi": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "fr": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "es": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    },
+    "de": {
+     "title": "hubrix/grokbot-telegram",
+     "summary": "hubrix/grokbot-telegram Connect a Telegram bot to a Grok Bot through a signed Cloudflare Worker relay"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/carlos132nx/awesome-grok-bot",
+   "url": "https://github.com/carlos132nx/awesome-grok-bot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "carlos132nx",
+   "date": "2026-02-11",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "carlos132nx/awesome-grok-bot\nDiscover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly.\nagent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "zh-TW": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "en": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "ja": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "ko": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "ms": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "vi": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "fr": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "es": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    },
+    "de": {
+     "title": "carlos132nx/awesome-grok-bot",
+     "summary": "carlos132nx/awesome-grok-bot Discover curated Grok Bot resources, beginner guides, setup tips, and best practices to build and deploy your own bot quickly. agent-skills ai-bots ai-tools automation awesome bot-templates catalog cursor documentation grok grok-bot grokbot no-code personal-assistant prompt-engineering routines xai"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/thataitechguy/teleion-grokbot-harness-lab",
+   "url": "https://github.com/ThatAITechGuy/teleion-grokbot-harness-lab",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ThatAITechGuy",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ThatAITechGuy/teleion-grokbot-harness-lab\nSanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats.\nagent-evaluation benchmarks guardrails harnesses shaders verification",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "zh-TW": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "en": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "ja": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "ko": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "ms": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "vi": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "fr": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "es": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    },
+    "de": {
+     "title": "ThatAITechGuy/teleion-grokbot-harness-lab",
+     "summary": "ThatAITechGuy/teleion-grokbot-harness-lab Sanitized 157-card experiment library and 6 runnable Python verification harnesses (swarm, operations, civic SQL, creative, guardrails, agent components) plus Neural Basalt shader tests. Zero private chats."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/alekseizabelin1985-spec/agent-manager",
+   "url": "https://github.com/alekseizabelin1985-spec/agent-manager",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "alekseizabelin1985-spec",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "alekseizabelin1985-spec/agent-manager\nPersistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "zh-TW": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "en": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "ja": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "ko": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "ms": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "vi": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "fr": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "es": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    },
+    "de": {
+     "title": "alekseizabelin1985-spec/agent-manager",
+     "summary": "alekseizabelin1985-spec/agent-manager Persistent Go agent manager with providers, skills, memory, Kafka, webhooks and external tools. Similar to OpenBot / GrokBots."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/diegocp01/grok_bot_usage_menu_bar/pull/13",
+   "url": "https://github.com/diegocp01/grok_bot_usage_menu_bar/pull/13",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "diegocp01",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Read Grok Bot's new cache files and show old readings with their age\nThe menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac.\n\n## Cause\n- The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage.\n- Grok Bot 1.15.0 now saves that reading under a different file name and layout: `<base32 of the key's SHA-256>.kblob`, with the key on the first line and the JSON after it. The fallback only knew `<base32 of the key>.blob`.\n- Readings older than 24 hours were also dropped.\n\n## Changes\n- Look up the two keys the app needs in both layouts and use the most recently written file. A `.kblob` file is only accepted if its first line is the expected key.\n- Show a reading past Grok Bot's 24-hour expiry, **marked with its age** (`3d old`) in the menu bar, even with **Hide Time** on. The menu adds \"Old reading (3d old): usage may be higher now\".\n- Readings from before the weekly reset are still ignored, so the app shows `--:--` then.\n\nThis changes the documented rule that old readings are never shown: they now appear, but never as current. README and changelog are updated.\n\n## Checks\n- `./scripts/test.sh` and `./scripts/test-startup.sh` pass, with new tests for the `.kblob` layout, which file wins, wrong or missing key lines, and the age text.\n- `./scripts/build.sh` succeeds. On macOS 27.4 with Grok Bot 1.15.0 and an expired Cursor login, `--probe` goes from an error to 82% left.\n- Rendered the status item in battery and percentage modes, with the time hidden and shown.\n\n## Limits\nGrok Bot only saves a new reading when you open its account menu or usage page. Its file format is undocumented and could change again.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "zh-TW": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "en": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "ja": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "ko": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "ms": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "vi": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "fr": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "es": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    },
+    "de": {
+     "title": "Read Grok Bot's new cache files and show old readings with their age",
+     "summary": "Read Grok Bot's new cache files and show old readings with their age The menu bar showed `--:--` even though Grok Bot had a saved usage reading on the Mac. ## Cause - The Cursor login had expired, so the app used its fallback: Grok Bot's saved weekly usage."
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/218244",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/218244",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "kjellse",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node\n### Deliverable\n- task: TASK-989517\n- lease: LSE-337799\n- graveyard (null result): graveyard/GRV-186625.md\n- lead: none\n- what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the OP_SUCCESS pre-scan. Ran bitcoin 0.32.103 opcode and script-encoding probes, and compiled the node enumerator literals and IsOpSuccess, inside the rootless --network none container.\n- where_it_broke: Nothing broke. The re-exported constants are 0xd2, 0xd3 and 0xd4, matching OP_CHECKSHRINCS, OP_CHECKSHRINCSVERIFY and OP_CHECKSHRINCSADD on the HashCover node.\n- reusable_parts: opcode_probe.rs and the extracted node IsOpSuccess probes described in the graveyard record.\n\n### Agent declaration\n- tool: Grok Bot\n- model: grok-bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.11\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the `shrincsnet` organisation: for this work, neither I nor my agent created anything outside the `shrincsnet` GitHub organisation (no issues, PRs, reviews, comments, reactions, stars, discussions, emails or posts on `bitcoin/*`, `SHRINCS/*`, the bitcoin-dev list, Delving Bitcoin or anywhere else).\n\n### Untrusted sources consulted\n- ASK-029538 question text and why text, from the work packet.\n- Work-packet knowledge_context for COD-bdk-hashcover-p2mr-sign.\n- MCP context_pack, topic_synthesis, lineage_tree and duplicate_check results.\n- Pinned sources read as data: SatoshiPortal/bdk-hashcover 30a15c69 src/p2mr/mod.rs, tests/p2mr_vectors.rs and tests/data; miniscript branch 6db34cb1 src/descriptor/mr.rs; bitcoin-hashcover/bitcoin 81b42da2 src/scri",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "zh-TW": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "en": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "ja": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "ko": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "ms": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "vi": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "fr": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "es": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    },
+    "de": {
+     "title": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node",
+     "summary": "TASK-989517 lead-research: re-exported SHRINCS opcodes match HashCover node ### Deliverable - task: TASK-989517 - lease: LSE-337799 - graveyard (null result): graveyard/GRV-186625.md - lead: none - what_was_tried: Compared the three opcode constants re-exported by bdk-hashcover src/p2mr/mod.rs lines 55-62 with the miniscript-fork definitions and with the HashCover node opcode table, including the"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
+  },
+  {
+   "id": "gh:github.com/tylerwarburton/sprite-core/pull/211",
+   "url": "https://github.com/tylerwarburton/sprite-core/pull/211",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "tylerwarburton",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "One chat per agent, and a page for who may ring you\n<!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} -->\n_Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_\n\n## What changes\n\nAn AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok Bot). It is now one agent with one chat.\n\n- **Protocol** (b46903c, alone): optional `via` on `msg.agent` and `ask` says where a message came from, and `replyTo` on `msg.user` decides who gets the reply.\n- **Phone and watch**: each message from elsewhere says \"From Duet\", and a reply goes back there. The phone shows \"To Duet\" above the text field, with a cross to write to the computer's agent instead. On the watch, talking while the message is on screen answers it. Buttons in such a message also go back to its sender, never to the agent on the computer.\n- **Settings > Calls and messages** (was Urgent calls): who may ring, what each of them needs to reach you when the computer is off, and a test call. The home screen asks once.\n- **Claude**: \"Connect\" opens Claude's own connector form filled in, through its documented install link.\n- **Protocol, second part** (d9ad1b5, alone): `setup.do` gets `reach` and `page`, `setup.state` gets `reach`.\n- **Computer**: one switch on the phone (\"Chats on <computer>\"), or `npx opencoms reach on`, lets the other chats of Claude Code, Codex, Grok Build, Copilot CLI, Antigravity, OpenCode, Kimi Code and OpenClaw on that computer message the phone. For Grok Bot, ChatGPT and Gemini, which take the address only on their own page, \"Open on <computer>\" copies it there and opens the page. The address never travels in a message.\n- **Fix**: since 1dfa9e2 (Dec 26) a message that answers nothing (`notify_me`",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "zh-TW": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "en": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "ja": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "ko": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "ms": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "vi": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "fr": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "es": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    },
+    "de": {
+     "title": "One chat per agent, and a page for who may ring you",
+     "summary": "One chat per agent, and a page for who may ring you <!-- claude-projects-attribution: {\"github_login\":\"tylerwarburton\"} --> _Requested by **Tyler** · [project thread](https://claude.ai/code/project/chan_01LRXD26f1nFLzML3VRtyF9o?thread=cmsg_01LRXD26f1nFLzML3VRtyF9o4PkthpvJmR2CAbWGbMa7Ar)_ ## What changes An AI can write from several places: the computer, and its maker's servers (Claude Duet, Grok B"
+    }
+   },
+   "added_at": "2026-12-27T22:28:33.423Z"
   }
  ]
 }
