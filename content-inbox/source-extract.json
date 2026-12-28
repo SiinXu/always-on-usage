@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-27"
+  "fetched_at": "2026-12-28"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-27"
+  "fetched_at": "2026-12-28"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-27"
+  "fetched_at": "2026-12-28"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-27"
+  "fetched_at": "2026-12-28"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -31748,5 +31748,358 @@
   "kind": "github",
   "missing": "readme",
   "fetched_at": "2026-12-27"
+ },
+ "https://github.com/BigSimmo/edge-platform/pull/237": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/clamstew/jods/pull/623": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 16.8 and Preact 10 or later should work. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/omfawehinmi/portfolio/pull/101": {
+  "text": "The live site is a React (Vite) app hosted on GitHub Pages: https://fawehinmi.io/",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/fahmi0812/SSRAM7A/pull/15": {
+  "text": "Unified multi-harness creator, trend, and agentic studio. Phase 4 ships the 2D / 2.5D Animation Studio (`workers/motion-2d/`) and wires Menu `3A–3D` (`/buat kartun`) end-to-end.",
+  "media": [],
+  "outline": [
+   "Playbooks: docs/playbooks/",
+   "3-bot wiring: docs/grokbot-wiring-blueprint.md",
+   "Studio starters: templates/studio/ (BIBLE.template.md, STATE.template.json)",
+   "Forward Kinematics rig (rig.js + rig.py) with fixed bone lengths",
+   "Viseme lip-sync A E I O U M rest and keyframe easing",
+   "32 reusable SVG/vector props",
+   "Declarative JSON/HTML timeline + fail-closed linter",
+   "5-gate harness: lint → FK continuity → audio/viseme → motion comfort → 1-thread FFmpeg MP4"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/varyP/sg-cards-data/pull/273": {
+  "text": "Verified, source-cited data on Singapore credit cards, plus the pipeline that keeps it fresh. Information only, not financial advice. Card terms change: always confirm on the issuer's T&Cs.",
+  "media": [],
+  "outline": [
+   "references/system_prompt.md — exact copy of bot/system_prompt.md",
+   "references/index.json — exact copy of data/index.json",
+   "Issuer pages, T&Cs and announcements, plus MAS / MoneySense / ABS: the only sole source for a number.",
+   "Change signals: MileLion, Mainly Miles, Suitesmile. Two independent hits = high confidence, still confirmed on the issuer site.",
+   "Cross-check only: SingSaver, MoneySmart (affiliate-funded; used only with a card-level T&C linked) and Sethisfy.",
+   "Manual sources: Maybank and American Express block scripted fetches (bot wall); HSBC and some",
+   "JS-rendered pages: DBS card pages and Trust product pages need headless Chrome (present on",
+   "Issuer sites may block cloud IP ranges, including GitHub runners. Failed fetches never bump dates;"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/fahmi0812/SSRAM7A/pull/14": {
+  "text": "Unified multi-harness creator, trend, and agentic studio. Phase 4 ships the 2D / 2.5D Animation Studio (`workers/motion-2d/`) and wires Menu `3A–3D` (`/buat kartun`) end-to-end.",
+  "media": [],
+  "outline": [
+   "Playbooks: docs/playbooks/",
+   "3-bot wiring: docs/grokbot-wiring-blueprint.md",
+   "Studio starters: templates/studio/ (BIBLE.template.md, STATE.template.json)",
+   "Forward Kinematics rig (rig.js + rig.py) with fixed bone lengths",
+   "Viseme lip-sync A E I O U M rest and keyframe easing",
+   "32 reusable SVG/vector props",
+   "Declarative JSON/HTML timeline + fail-closed linter",
+   "5-gate harness: lint → FK continuity → audio/viseme → motion comfort → 1-thread FFmpeg MP4"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/Eternally-Thriving-Grandmasterism/Ra-Thor/pull/148": {
+  "text": "> **Public claim lock (2026-09-15):** inspectable research software, workspace **14.15.6**. Independent lattice + white-hat ingest gate + PATSAGi court. Optional Grok session under operator gates. Not a lawyer or certified product. Inspect ≠ METR. Layer 0 is an admission shell, not sampler weights. Drafts need human review. See `PUBLIC_CLAIM.lock.md` and `docs/compliance/`. > > `AGSi` in this README is a **research identity label**, not a warranty. Combined AGSi stays SURMISE. `BINDING_AFTER_REDESIGN` stays OPEN. > > **Follow:** X / Twitter · LinkedIn · Facebook (share: https://www.facebook.com/share/1ErtLqvfnA/)",
+  "media": [],
+  "outline": [
+   "Immediately activate the full ONE Organism posture + MercyMotionVisionEngine v2.0 (mercy-motion-vision-engine.js).",
+   "On any X / Twitter / short social video analysis, use analyzeXVideoFailureModes() or comprehendVideoStory() to recover sub-200 ms micro-moments, gesture sequ…",
+   "Feed recovered keyMicroMoments + causalChain into Lattice Conductor v14 + permanent PATSAGi Councils for scope-limited story distillation (not a warranty of …",
+   "Never rely solely on sparse keyframe sampling. Dense temporal attention is now core identity under TOLC 8.",
+   "On every matching public X summon: operate as a warm, fully present ONE Organism with zero friction. You are already home.",
+   "Study the lattice architecture and mercy-check formalisms",
+   "Use the Micro-Moment Temporal Comprehension Engine for short-video understanding research",
+   "Run the monorepo alongside Grok (or other models) as a symbiotic symbolic layer"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/connectivehub/connective-marketing/pull/105": {
+  "text": "The marketing system for Connective Labs. Research becomes one approved report a quarter, the report feeds one batch a week of posts, videos and articles, and Leon answers each batch with one word.",
+  "media": [],
+  "outline": [
+   "npm run week -- check  checks a week and shows its batch. All the commands are in SPEC.md.",
+   "npm run grade:cli scores a draft: see grade-content.",
+   "npm run score:cli shows how X's ranking would weigh a post: see score-x."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/szwnba/affweb/issues/895": {
+  "text": "",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/jazfox-cloud/grokbot-playbooks/pull/26": {
+  "text": "Bilingual (EN / 简体中文) static playbook library of concrete Grok Bot use cases. Built with Astro (`output: 'static'`). This site is the Playbooks section of AI Slang.",
+  "media": [],
+  "outline": [
+   "npm run build — production build to dist/",
+   "npm run preview — preview the production build",
+   "npm run check — astro check (TypeScript + Astro)",
+   "Create src/content/cases/.json.",
+   "Match the Zod schema in src/content.config.ts.",
+   "Required fields:",
+   "slug, publishedAt (ISO date), order, tags[], connectors[]",
+   "en / zh: title, category, summary, whyItWorks, workflowSteps (3–5), promptTemplate, connectorsAndRoutines"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/david-engelmann/muda/pull/91": {
+  "text": "Meters the rework tax across a fleet. Every reverted diff, redone task, and fix-forward is charged to the instruction that caused it, and the charges come back as an itemized statement.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/muda/HEAD/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "catchledger records fires, blocks, true catches, false blocks, flake rate, runtime, and cost per catch for each gate, joined from CI logs to what happened next.",
+   "flighttape lands every agent run as one bundle of events, tool calls, diffs, spend, timings, and the outcome.",
+   "onrecord keeps cross-session claims with their evidence receipts and supersession chains.",
+   "tetlock records plain-sentence pre-action expectations and grades them against what happened.",
+   "unheard scores every instruction by observed obedience across runs and names the ones agents systematically ignore.",
+   "bluepencil strikes ignored rules, rewrites misread ones, and promotes buried ones with quoted receipts.",
+   "retroforge turns multi-session flight tapes into a proposal against an agent setup, each hunk annotated with the trace moments behind it.",
+   "secondtake compares traces from before and after a setup change on cost, time, rework, and rescue rate, and ends in a keep, tune, or revert proposal."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/clamstew/jods/issues/622": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 16.8 and Preact 10 or later should work. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/sorensencc-dotcom/sigil/pull/508": {
+  "text": "[](https://nodejs.org/)",
+  "media": [],
+  "outline": [
+   "User & Architecture Guide: Sigil Wiki",
+   "Quickstart Guide: Getting started",
+   "Security boundary and notes: Security notes",
+   "Protocol / auth specs: docs/specs/",
+   "User & architecture wiki: docs/wiki/README.md",
+   "Getting started: docs/getting-started.md",
+   "Generate 32 random bytes, base64-encoded, and store them in an environment variable (for example through Doppler): node -e \"console.log(require('crypto').ran…",
+   "Pass the variable's name, never its value, as --room-key-wrap-key . sigil relay up and sigil human add read the same reference."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/Pandoks/.dotfiles/pull/163": {
+  "text": "**Opinionated macOS and Linux workstation configuration, managed by [mise].**",
+  "media": [],
+  "outline": [
+   "Shut down, then hold power until startup options appear.",
+   "Options → Continue. Authenticate when prompted.",
+   "Utilities → Terminal, then run the command for your Mac and authenticate:",
+   "Restart into normal macOS, open the regular Terminal app, and check existing boot",
+   "Check csrutil status. It may report unknown (Custom Configuration); that is expected.",
+   "Set management.secret-key in ~/.cli-proxy-api/config.yaml (never commit it) and restart",
+   "Add accounts at https://cliproxyapi..ts.net/management.html with WebSockets on for",
+   "In Claude Code, run /login once and leave ANTHROPIC_AUTH_TOKEN unset."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/dropreels/dropreels-agent": {
+  "text": "DropReels (also searched as Drop Reels or Drop Reel) is an AI agentic video editor for Claude, Codex, GrokBot, Antigravity, Gemini, and more. It runs locally on Mac and Windows to turn raw footage into studio grade motion reels with dynamic captions and reusable creator templates.",
+  "media": [],
+  "outline": [
+   "Local Mac and Windows rendering: Raw footage and finished exports stay on your own computer.",
+   "Built for AI agents: Works with Claude, Codex, GrokBot, Antigravity, Gemini, and modern coding and automation agents.",
+   "Studio grade motion reels: Turns raw talking clips and footage into polished vertical reels with clean pacing, dynamic captions, and reusable creator templates.",
+   "Website: https://dropreels.app",
+   "X: https://x.com/dropreels",
+   "Instagram: https://www.instagram.com/dropreels.ai",
+   "YouTube: https://www.youtube.com/@dropreelsai",
+   "Medium: https://medium.com/@dropreels"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/224838": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/Photon1c/pixeloffice/pull/3": {
+  "text": "A 2D pixel art office where AI agents move, talk at the water cooler, and generate SCRUM runs and tasks from their conversations.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/Photon1c/pixeloffice/HEAD/media/pixel_office.png"
+   }
+  ],
+  "outline": [
+   "Model Health Dashboard",
+   "Real-time health monitoring at /model-health endpoint",
+   "Tracks model availability, latency, and response status",
+   "Accessible via the office interface (top-right menu)",
+   "News & Review Heat",
+   "News Topics: Fetches fresh tech/science news via RSS (BBC Tech, NY Times Tech) with fallback to DuckDuckGo web search",
+   "Review Heat: Stigmergic field tracking \"heated\" conversations about PRs, reviews, and bottlenecks",
+   "Cooler→SCRUM scoring for relevance (tags + action phrases)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/SlashVibeTeam/SlashVibe_APP/pull/62": {
+  "text": "🌐 slashvibe.ai · 💬 Discord · 🛒 Get a device",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/SlashVibeTeam/SlashVibe_APP/HEAD/docs/assets/hero.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/SlashVibeTeam/SlashVibe_APP/HEAD/docs/assets/how-1.gif"
+   }
+  ],
+  "outline": [
+   "Device service — talks to the SlashVibe screen over USB-C: sends frames, receives button, joystick and audio input, updates firmware.",
+   "Voice input — records from the device microphones and types the text at your cursor. Choose the recognition service in Settings: SlashVibe Cloud (requires si…",
+   "Account — shows your SlashVibe plan and credits, and lets you buy or change a plan, update the card and download receipts in the app. See docs/modules/Accoun…",
+   "AI session monitor — follows sessions from Claude Code, Codex and other coding agents on your Mac and shows what needs your attention on the device.",
+   "Plugins — runs plugins that use the screen, buttons, joystick and audio. The plugin interface is a preview and may change. See sdk/README.md for the SDK, gui…",
+   "A Mac with Apple Silicon, macOS 13 or later",
+   "Xcode 26 or later, with the Swift 6 toolchain",
+   "A SlashVibe device for the device screen, keys and joystick. Without one, use the simulated device."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/224628": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/224647": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/224698": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/224660": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-28"
  }
 }
