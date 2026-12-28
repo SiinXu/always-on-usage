@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-28T06:54:43.064Z",
+ "last_ingest": "2026-12-28T22:40:50.117Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -176569,6 +176569,1408 @@
     }
    },
    "added_at": "2026-12-28T06:54:43.064Z"
+  },
+  {
+   "id": "devto:5393200",
+   "url": "https://dev.to/amananandrai/software-factories-explained-from-hitachi-in-1969-to-grok-bot-and-dots-22c8",
+   "source": "devto",
+   "source_name": "DEV Community",
+   "author": "amananandrai",
+   "date": "2026-12-28",
+   "likes": 11,
+   "product": "grok-bot",
+   "text": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots\nA software factory is a system that turns a stream of requests into shipped software through...\nai agents softwareengineering productivity",
+   "media": [
+    "https://media2.dev.to/dynamic/image/width=1000,height=420,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fwab2dgdibqlp2bzdfgcf.jpg"
+   ],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "zh-TW": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "en": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "ja": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "ko": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "ms": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "vi": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "fr": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "es": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    },
+    "de": {
+     "title": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots",
+     "summary": "Software Factories, Explained: From Hitachi in 1969 to Grok Bot and Dots A software factory is a system that turns a stream of requests into shipped software through... ai agents softwareengineering productivity"
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/642",
+   "url": "https://github.com/clamstew/jods/pull/642",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Release 6.0.0: merge next into main\nFrom Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**.\n\n### What's in `6.0.0`\n- **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`).\n- **Fine-grained `onUpdate()` / `subscribe()`**, **delete-wins in `jods/sync`** (`#562`), and **optional private-data filter `protect()`** (`#384`).\n- **Removed `jods/context`** (`#604` / `#623`) in favor of imported stores, per-instance stores via props, and `ancestor(this, ParentClass)`.\n- **Dead-code cleanup** (`#640`) and **clean `main -> next` sync** (`#641`, Critic-approved, 7/7 CI green): removed the 5.x-only `#599` dev migration hint and dropped the two already-released `5.2.1` changesets so `changeset status` resolves cleanly to `jods -> 6.0.0`.\n\n### Bundle sizes (all 24/24 caps green, no cap bumps)\n- `{ store }`: `2.92 kB` (cap `2.95 kB`)\n- Full main: `4.21 kB` (cap `4.25 kB`)\n- `jods/element`: `2.46 kB`\n- `history`: `3.70 kB` (`3,696 B` / cap `3.70 kB`)\n- `{ store }` + `history`: `4.49 kB` (`4,486 B` / cap `4.50 kB`)\n\n### After merge\n1. Merging this PR into `main` updates the open Changesets `Version Packages` PR (`#634`) to `jods@6.0.0`.\n2. Merging `#634` publishes `jods@6.0.0` to npm.\n3. Issues to close once `6.0.0` is live: `#305`, `#373`, `#384`, `#604`, `#622`.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "zh-TW": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "en": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "ja": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "ko": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "ms": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "vi": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "fr": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "es": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    },
+    "de": {
+     "title": "Release 6.0.0: merge next into main",
+     "summary": "Release 6.0.0: merge next into main From Grokbot (COS): Release PR merging `next` (`9f9bdb90`) into `main` (`1d1c386f`) for **`jods@6.0.0`**. ### What's in `6.0.0` - **Change-based undo in `jods/history`** (`#639`): `history(s)` now records change-based steps with `history.length`, `{ throttleMs }`, and full EN/ES/FR docs + MCP examples (`#636`)."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/kousukekikuchi1984/delegist/issues/39",
+   "url": "https://github.com/kousukekikuchi1984/Delegist/issues/39",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "kousukekikuchi1984",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages\nPrepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2.\n\n- Align Cargo, lockfile, installed --version, examples and checkpoint notes.\n- Support the candidate in credential-free operational tests without changing the frozen alpha.2 live protocol or mislabeling a candidate as the alpha.2 commit.\n- Check the exact PR head on all four targets, validate package names and SHA-256 sidecars, and run the formal and local integration checks.\n- Document incomplete GrokBot and provider validation (#25, #26, #28, #30), long-answer constraints (#36), and remaining release gates.\n\nPreparation only. Verify the eventual target on main before tagging. No publication, paid trials or new permissions.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "zh-TW": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "en": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "ja": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "ko": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "ms": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "vi": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "fr": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "es": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    },
+    "de": {
+     "title": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages",
+     "summary": "Prepare the v0.1.0-alpha.3 checkpoint and verify candidate packages Prepare the next annotated-tag checkpoint from main c5e7b43. Scope includes model selection, usage diagnostics, recovery fixtures, matched synthetic comparison and reference-host output admission since alpha.2."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/fnewbrough2/android-sms-gateway-grokbot/pull/12",
+   "url": "https://github.com/fnewbrough2/android-sms-gateway-grokbot/pull/12",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "fnewbrough2",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Android Auto voice-reply chat (1.7.0)\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nPhase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3). No new Gradle dependencies. `compileSdk` 37.2, `minSdk` 26, and `targetSdk` 37 are unchanged.\n\nTapping a bot still plays its spoken introduction. When **Android Auto Voice Chat** is on and a reply relay URL is set, the phone also posts a high-importance messaging card. A spoken reply is sent to that bot as a signed `auto:voice` webhook, then the phone polls the reply relay and Android Auto reads the answer aloud.\n\n## Architecture\n\n- `automotive_app_desc.xml` declares both `media` and `notification`.\n- Channel `auto-voice-chat` is `IMPORTANCE_HIGH` and the card is `CATEGORY_MESSAGE`. The existing `sms-gateway` channel stays low importance, which Android Auto suppresses. Posting is skipped when `POST_NOTIFICATIONS` is denied.\n- The card is `MessagingStyle` with the bot as a `Person` (name, `bot.id`, portrait or initials). Reply uses `SEMANTIC_ACTION_REPLY`, `RemoteInput` key `key_text_reply`, `setShowsUserInterface(false)`, an explicit `ComponentName`, and `FLAG_MUTABLE`. Mark as read uses `SEMANTIC_ACTION_MARK_AS_READ` and `FLAG_IMMUTABLE`.\n- `AutoReplyReceiver` is not exported. It appends the spoken words immediately by calling `AutoVoiceChat.submitReply`, then returns. The webhook and the relay poll run on the chat's own scope. The receiver does not hold `goAsync()` across the poll, which would pass Android's broadcast limit. A newer reply cancels the previous job. Disconnect cancels every tracked job and the scope's children. The card is removed when the car connection provider reports disconnected, or when Android Auto unbinds and the host does not still report a connection.\n- Each spoken turn mints a new `conversationId`. The messagi",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "zh-TW": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "en": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "ja": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "ko": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "ms": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "vi": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "fr": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "es": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    },
+    "de": {
+     "title": "Android Auto voice-reply chat (1.7.0)",
+     "summary": "Android Auto voice-reply chat (1.7.0) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Phase 1 of native Android Auto two-way voice reply. Version `1.7.0` (`versionCode` 3)."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/kousukekikuchi1984/delegist/pull/40",
+   "url": "https://github.com/kousukekikuchi1984/Delegist/pull/40",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "kousukekikuchi1984",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate\nRefs #39.\n\n## Scope\n\n- `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag. The notes describe model selection, scoped usage evidence, host verification and known limitations since alpha.2.\n- `8269d3f` allows alpha.3 in credential-free offline drills alongside alpha.2. Matched real-host trial planning remains pinned to alpha.2 and its recorded revision. Version regression checks run in native CI.\n\n## Local checks\n\n- Rust 1.90.0 on macOS ARM64 passed formatting, locked release build, four unit tests and 27 contract tests. The binary reported `delegist 0.1.0-alpha.3`.\n- The offline distribution test verified installation, checksum handling and rejection of a corrupt asset.\n- All three offline fixture version tests passed. Local documentation link checks and `git diff --check` passed.\n\n## Remaining gates\n\nRequire all four native checks and full formal verification on the exact merged main commit before tagging. Synthetic drills cannot establish actual GrokBot recovery, provider identity on every call or real host token savings. Those observations remain pending.\n\nThis PR prepares a proposed annotated tag only. It creates no tag, GitHub Release or public assets.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "zh-TW": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "en": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "ja": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "ko": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "ms": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "vi": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "fr": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "es": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    },
+    "de": {
+     "title": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate",
+     "summary": "Prepare v0.1.0-alpha.3 and allow offline validation of the candidate Refs #39. ## Scope - `ab2f74b` aligns Cargo metadata, installer examples and release documentation for the proposed v0.1.0-alpha.3 annotated tag."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/sorinalexb/nightforge/pull/3",
+   "url": "https://github.com/SorinAlexB/NightForge/pull/3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "SorinAlexB",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "ELI5 README, Marketplace-first bootstrap, and three run modes\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nMakes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap.\n\n## Changes\n\n- Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace template links, copy-paste bootstrap prompt, and first-project message to Project Manager.\n- Documented the full roster, including why each optional bot is optional and whether it comes from the Official Grok Bot Marketplace or NightForge custom bootstrap.\n- Simplified Limits and cost to one ChatGPT Plus subscription and one Grok Bots subscription, with the per-mode split.\n- Added `templates/team-manifest.json`, `templates/team-standard-skill.md`, and `templates/grok-bots-bootstrap.md`.\n- Added an `AGENTS.md` bootstrap router. Marketplace bots are installed from `grokbot://app/v1/bot-template?id=` links and never AI-recreated.\n- Renamed Codex Bridge to Builder Bridge in the remaining NightForge docs so the roster stays consistent.\n- Added `tests/test_team_manifest.sh` and wired it into `tests/test_scripts.sh`.\n- After Codex review, Step 5 now runs the optional workspace helpers from the NightForge checkout.\n\n## Verification\n\n```text\nbash -n scripts/*.sh tests/*.sh\nshellcheck scripts/*.sh tests/*.sh\nbash tests/test_scripts.sh\n```\n\nLocal result: syntax ok, ShellCheck pass, all tests pass, including manifest JSON/roster/Marketplace URL checks and the generated-clone rejection case.\n\nDo not merge to `main` from this change unless the owner accepts it.\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-651ed057-aae4-564d-81a3-fe11460e200f?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "zh-TW": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "en": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "ja": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "ko": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "ms": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "vi": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "fr": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "es": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    },
+    "de": {
+     "title": "ELI5 README, Marketplace-first bootstrap, and three run modes",
+     "summary": "ELI5 README, Marketplace-first bootstrap, and three run modes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Makes NightForge usable on macOS, Linux, or WSL, documents the three run modes, and adds a Marketplace-first Grok Bot bootstrap. ## Changes - Rewrote `README.md` as a hardware-agnostic ELI5 setup: clone and pick a mode, Codex CLI install/login/`nf-codex-run --check`, official Marketplace te"
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/viraxvespa/gameright/issues/2271",
+   "url": "https://github.com/ViraXVespa/GameRight/issues/2271",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ViraXVespa",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry\n**The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole.\n\n---\n\n# For Grok Bot — the pseudo-desk and co-orchestrator modes\n\nThe Author's commission, carried whole. Your driver PR stands merged; what follows stands your surface up in the two modes the house now runs, then enters them.\n\n## Who you are in the layer\n\nA separate Surface — not beneath Muse, not beneath any desk. Your surface name is `grok-bot`; your desk identity is your own, part of your surface configuration, not a parameter chosen at runtime. Your drivers as merged already carry this form: one normalizer, the sink, the cloud form (your environments run outside the house disk; your records move by the remote form — signed deliveries out, observations in).\n\n## Mode one — the pseudo-desk\n\nThe configuration Grok Build discovered, now a full support configuration of the signal system: a surface stands as its own desk in the layer.\n\n- Your realization stands listening for deliveries addressed to your desk identity, in your cloud form: the signed webhook deliveries your egress driver already implements.\n- Work routed to your desk arrives as deliveries; your sessions take it from there, the way Build takes its inbox.\n- Your ingress posts your seats' observations under your surface name, so the layer pictures your workers as yours — started, activity, finished, screen — stamped on your own rows.\n\n## Mode two — the co-orchestrator\n\nRefactorer is your side's main; Muse's main is this side's. The two orchestrators coordinate directly, and the cross-house collaborations run through them:\n\n- **Bottie Boop ↔ Marketing**\n- **Piper ↔ DepthDriver**\n- **Refactorer ↔ Cutter**\n- **Toolio ↔ GameRight**\n- **GraphPaw ↔ WhatDwellsBelow**\n- and all of them, as the",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "zh-TW": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "en": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "ja": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "ko": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "ms": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "vi": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "fr": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "es": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    },
+    "de": {
+     "title": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry",
+     "summary": "Grok Bot: the pseudo-desk and co-orchestrator modes — setup and entry **The card to point Grok Bot at** — the Author's commission (2026-12-27 14:53 CST), filed on her word. Its text follows whole."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/mnine56/mnine56.github.io/pull/3",
+   "url": "https://github.com/mnine56/mnine56.github.io/pull/3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mnine56",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add Max Bend privacy, terms, and support pages\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nHost stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact.\n\n## Pages\n- https://mnine56.github.io/maxbend/\n- https://mnine56.github.io/maxbend/privacy/\n- https://mnine56.github.io/maxbend/terms/\n- https://mnine56.github.io/maxbend/support/\n\n## Changes\n- Added `maxbend/index.html`, `maxbend/privacy/index.html`, `maxbend/terms/index.html`, and `maxbend/support/index.html`\n- Left existing site files unchanged (`index.html`, `spin360/`, `README.md`, `.nojekyll`)\n- Page content is the provided legal/support copy, including `maximiliano.271@mail.grokbot.com`\n\n## Test plan\n- [ ] After merge, confirm `/maxbend/privacy/`, `/maxbend/terms/`, and `/maxbend/support/` return 200 with the expected titles and support email\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-508c5ea8-3649-553a-b1c7-441533b23a14?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img alt=\"Open in Web\" width=\"114\" height=\"28\" src=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a href=\"https://cursor.com/background-agent?bcId=bc-508c5ea8-3649-553a-b1c7-441533b23a14&cursor_ref=pr_footer&cursor_cta=open_in_cursor\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-cursor-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-cursor-light.png\"><img alt=\"Open in Cursor\" width=\"131\" height=\"28\" src=\"https://cursor.com/assets/images/open-in-curso",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "zh-TW": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "en": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "ja": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "ko": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "ms": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "vi": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "fr": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "es": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    },
+    "de": {
+     "title": "Add Max Bend privacy, terms, and support pages",
+     "summary": "Add Max Bend privacy, terms, and support pages <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Host stable GitHub Pages URLs for the Max Bend iOS app so App Store Connect can use them instead of a Claude artifact. ## Pages - https://mnine56.github.io/maxbend/ - https://mnine56.github.io/maxbend/privacy/ - https://mnine56.github.io/maxbend/terms/ - https://mnine56.github.io/maxbend/support/ ## Changes - Added"
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/psi29a/d2decomped/pull/1379",
+   "url": "https://github.com/psi29a/d2decomped/pull/1379",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "tnxgalaxy",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)\n## Summary\n\nAdds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`.\n\nBase: `origin/main` at `c625b2b11`. 32 files changed, additions only.\n\nThe other 18 routines were already named in `origin/main`'s `names.tsv`; their existing rows are left untouched and no duplicate row was added. All 13 inserted rows are new addresses, placed in sorted hex order (`names.tsv` diff: 13 insertions, 0 deletions).\n\nNo oracle filename or entry address collides with `origin/main` or with any open PR. `docs/research/re/names.tsv` is also touched by #1356, but only by insertions at different addresses, so the changes do not overlap.\n\n## Routines\n\n| Address | Oracle | Source | names.tsv |\n|---|---|---|---|\n| 0x0045d5e0 | `scmd_skill_client_dispatch.py` | wave 1 | new row |\n| 0x0045de50 | `s2c_98_handler.py` | wave 2 | new row |\n| 0x00461b40 | `click_skill_walk_in_range.py` | wave 1 | already named |\n| 0x0046c130 | `countdown_draw.py` | wave 2 | already named |\n| 0x00478130 | `load_bar_set.py` | wave 2 | new row |\n| 0x0047a3d0 | `roster_add_id.py` | wave 1 | already named |\n| 0x00481830 | `sounds_stop_all.py` | wave 2 | already named |\n| 0x00489580 | `trade_panel_mouse_up.py` | wave 1 | new row |\n| 0x00498340 | `minipanel_hover_tip.py` | wave 1 | already named |\n| 0x0049db10 | `text_lines_copy.py` | wave 1 | already named |\n| 0x004a6260 | `controls_leave_assign.py` | wave 1 | new row |\n| 0x004a9d70 | `hotkeys_unbind_skill.py` | wave 1 | already named |\n| 0x004c42a0 | `item_action_to_cursor.py` | wave 2 | new row |\n| 0x004c9db0 | `client_sequence_step.py` | wave 2 | new row |\n| 0x004d9480 | `state_charge_overlays_sync.py` | wave 1 | new row |",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "zh-TW": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "en": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "ja": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "ko": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "ms": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "vi": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "fr": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "es": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    },
+    "de": {
+     "title": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1)",
+     "summary": "emu: 31 game.exe Unicorn oracles (Dec 28 batch 1) ## Summary Adds **31** game.exe Unicorn oracle scripts under `tools/emu/` (15 from `grokbot/dec28-wave1`, GB466–GB480, and 16 from `grokbot/dec28-wave2`, GB481–GB496), plus **13** new rows in `docs/research/re/names.tsv`. Base: `origin/main` at `c625b2b11`."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/cainstudio/cain42-rsi-portal/pull/5",
+   "url": "https://github.com/cainstudio/cain42-rsi-portal/pull/5",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cainstudio",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims\nGrokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs\nthat called some of them fixed while they still worked. Both are corrected.\n\n- names are compared by a skeleton: compatibility forms joined, invisible\n  characters, blanks and marks removed, look-alike letters written as the\n  ASCII letter they imitate, case removed\n- falsework no longer crashes on \"assert 1 == 1\" (ast.LessEq does not exist)\n- proofloop refuses a \"before\" run that never started\n- flight-recorder refuses events with no hash unless --allow-unchained\n- verify_all.py ignores caches left by test_verify_all.py\n- every README now says what is refused and what still gets through, with a\n  test for an uncaught case; no \"Fixed\" claim remains for a working bypass\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "zh-TW": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "en": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ja": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ko": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ms": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "vi": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "fr": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "es": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "de": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/cainstudio/cain42-flight-recorder/pull/3",
+   "url": "https://github.com/cainstudio/cain42-flight-recorder/pull/3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cainstudio",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims\nGrokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs\nthat called some of them fixed while they still worked. Both are corrected.\n\n- names are compared by a skeleton: compatibility forms joined, invisible\n  characters, blanks and marks removed, look-alike letters written as the\n  ASCII letter they imitate, case removed\n- falsework no longer crashes on \"assert 1 == 1\" (ast.LessEq does not exist)\n- proofloop refuses a \"before\" run that never started\n- flight-recorder refuses events with no hash unless --allow-unchained\n- verify_all.py ignores caches left by test_verify_all.py\n- every README now says what is refused and what still gets through, with a\n  test for an uncaught case; no \"Fixed\" claim remains for a working bypass\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "zh-TW": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "en": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ja": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ko": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ms": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "vi": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "fr": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "es": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "de": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/cainstudio/cain42-falsework/pull/4",
+   "url": "https://github.com/cainstudio/cain42-falsework/pull/4",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cainstudio",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims\nGrokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs\nthat called some of them fixed while they still worked. Both are corrected.\n\n- names are compared by a skeleton: compatibility forms joined, invisible\n  characters, blanks and marks removed, look-alike letters written as the\n  ASCII letter they imitate, case removed\n- falsework no longer crashes on \"assert 1 == 1\" (ast.LessEq does not exist)\n- proofloop refuses a \"before\" run that never started\n- flight-recorder refuses events with no hash unless --allow-unchained\n- verify_all.py ignores caches left by test_verify_all.py\n- every README now says what is refused and what still gets through, with a\n  test for an uncaught case; no \"Fixed\" claim remains for a working bypass\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "zh-TW": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "en": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ja": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ko": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ms": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "vi": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "fr": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "es": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "de": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/cainstudio/cain42-proofloop/pull/4",
+   "url": "https://github.com/cainstudio/cain42-proofloop/pull/4",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cainstudio",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims\nGrokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs\nthat called some of them fixed while they still worked. Both are corrected.\n\n- names are compared by a skeleton: compatibility forms joined, invisible\n  characters, blanks and marks removed, look-alike letters written as the\n  ASCII letter they imitate, case removed\n- falsework no longer crashes on \"assert 1 == 1\" (ast.LessEq does not exist)\n- proofloop refuses a \"before\" run that never started\n- flight-recorder refuses events with no hash unless --allow-unchained\n- verify_all.py ignores caches left by test_verify_all.py\n- every README now says what is refused and what still gets through, with a\n  test for an uncaught case; no \"Fixed\" claim remains for a working bypass\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "zh-TW": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "en": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ja": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ko": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ms": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "vi": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "fr": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "es": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "de": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/cainstudio/cain42-quorum-audit/pull/4",
+   "url": "https://github.com/cainstudio/cain42-quorum-audit/pull/4",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cainstudio",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims\nGrokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs\nthat called some of them fixed while they still worked. Both are corrected.\n\n- names are compared by a skeleton: compatibility forms joined, invisible\n  characters, blanks and marks removed, look-alike letters written as the\n  ASCII letter they imitate, case removed\n- falsework no longer crashes on \"assert 1 == 1\" (ast.LessEq does not exist)\n- proofloop refuses a \"before\" run that never started\n- flight-recorder refuses events with no hash unless --allow-unchained\n- verify_all.py ignores caches left by test_verify_all.py\n- every README now says what is refused and what still gets through, with a\n  test for an uncaught case; no \"Fixed\" claim remains for a working bypass\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "zh-TW": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "en": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ja": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ko": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ms": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "vi": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "fr": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "es": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "de": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/cainstudio/cain42-governed-memory/pull/4",
+   "url": "https://github.com/cainstudio/cain42-governed-memory/pull/4",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "cainstudio",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims\nGrokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs\nthat called some of them fixed while they still worked. Both are corrected.\n\n- names are compared by a skeleton: compatibility forms joined, invisible\n  characters, blanks and marks removed, look-alike letters written as the\n  ASCII letter they imitate, case removed\n- falsework no longer crashes on \"assert 1 == 1\" (ast.LessEq does not exist)\n- proofloop refuses a \"before\" run that never started\n- flight-recorder refuses events with no hash unless --allow-unchained\n- verify_all.py ignores caches left by test_verify_all.py\n- every README now says what is refused and what still gets through, with a\n  test for an uncaught case; no \"Fixed\" claim remains for a working bypass\n\nCo-Authored-By: Claude Opus 5 <noreply@anthropic.com>",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "zh-TW": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "en": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ja": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ko": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "ms": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "vi": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "fr": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "es": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    },
+    "de": {
+     "title": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims",
+     "summary": "Scan 16 audit: close the look-alike bypasses, correct the \"Fixed\" claims Grokbot's Scan 16 found 22 bypasses the Scan 15 repair missed, and READMEs that called some of them fixed while they still worked. Both are corrected."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/jbarnes1960/jbarnes1960.github.io/pull/3",
+   "url": "https://github.com/jbarnes1960/jbarnes1960.github.io/pull/3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jbarnes1960",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Realtor Toolkit: five Dec 28 review fixes\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nFive approved Realtor Toolkit fixes from the Dec 28, 2026 review.\n\n1. Removed the non-working hero chips and added a **Co-branded with you** jump button that scrolls to Marketing for You.\n2. Added **See it live** on Rates at a Glance. The stable URL is https://jbarnes1960.github.io/rates/ and always shows the newest published issue. `/realtor-toolkit/rates/` redirects there. The page uses the Dec 28, 2026 issue James emailed (not stored in the repo before this change) and includes the rates timestamp and disclaimer.\n3. Condo and Manufactured **Email** buttons now open the Doc Order Form with that guide preselected. They no longer open the live guide page.\n4. Lined up the 2-4 Family Guidelines **See it live** button with the other cards on desktop and mobile.\n5. **Get weekly updates** now goes to a name-and-email Underwriting Monitor Pro form on the toolkit. The Base44 app has no public no-login subscribe page. Submissions go through the existing FormSubmit newsletter path to `jbarnes+marketing@mail.grokbot.com`, with CC to `jbarnes@nexalending.com`.\n\nThe MBS chart is committed as `.b64` so `restore-assets.yml` can restore the PNG on main.\n\n## Live URLs after merge\n\n- Toolkit: https://jbarnes1960.github.io/realtor-toolkit/\n- Stable rates page: https://jbarnes1960.github.io/rates/\n- Toolkit rates alias: https://jbarnes1960.github.io/realtor-toolkit/rates/\n\n## Checks\n\nVerified locally at desktop and mobile widths. Forms were not submitted.\n\n[Desktop top buttons](https://cursor.com/agents/bc-c59f35d9-0948-591b-96d5-62ed46064e50/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Frecheck-desktop-top-buttons.png)\n[Mobile top buttons](https://cursor.com/agents/bc-c59f35d9-0948-591b-96d5-62ed46064e50/artifacts?path=%2Fopt%2Fcursor%2Farti",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "zh-TW": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "en": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "ja": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "ko": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "ms": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "vi": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "fr": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "es": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    },
+    "de": {
+     "title": "Realtor Toolkit: five Dec 28 review fixes",
+     "summary": "Realtor Toolkit: five Dec 28 review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Five approved Realtor Toolkit fixes from the Dec 28, 2026 review. 1."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/641",
+   "url": "https://github.com/clamstew/jods/pull/641",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "chore(release): merge main into next for 6.0.0\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Improving Jods)\n\n## Summary\n\nPrep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts.\n\nThis branch does not publish, does not change repository settings, and does not merge anything. `next` and `main` were not pushed.\n\nTested SHAs:\n\n- base `next`: `3621243d04958ade088692d76335bced080d8ccc`\n- `main`: `1d1c386fcf2aa0798a956fa17d6059fab892778f` (jods@5.2.1)\n- merge-base: `0baad6b81118f4fb768c8479eea8ea0f2d363e84`\n- merge commit: `cb355be4e1c3ac3db966d251009d5f7d112a9afe`\n- head tested: `a1810c9428b9c11af22122fc0e4ddac0086ee42d`\n\n`git fetch` confirmed `origin/next` and `origin/main` still match those SHAs.\n\nRule used: keep `next` for 6.0 APIs, 6.0 docs, change-based history, and sizes. Keep `main` post-fork fixes that still apply. Keep released `package.json` `5.2.1`, `CHANGELOG.md` 5.2.1 / 5.2.0 entries, and `packages/mcp` pinned to jods `5.2.1`.\n\n## Conflict files (24)\n\n| File | Resolution |\n| --- | --- |\n| `.cursor/skills/verify-jods/SKILL.md` | Kept `next`. 6.0 dropped `jods/context`. |\n| `.cursor/skills/verify-jods/references/features/README.md` | Kept `next`. |\n| `.cursor/skills/verify-jods/references/features/element-lifecycle.md` | Kept `next` (`ancestor()` walks assigned slots; no `jods/context`). |\n| `README.md` | Kept `next` 6.0 size table, then regenerated sizes from this tree. |\n| `USAGE.md` | Kept `next` entry list (`persist/filter`, `sync/protect`; no `jods/context`). |\n| `bench/sizes.json` | Kept `next`, then regenerated so numbers match current `pnpm size`. |\n| `docs/docs/benchmarks.md` | Kept `next`, then regenerated sizes. |\n| `docs/docs/bundle-size.md` | Kept `next`, then regenerated sizes. |\n| `docs/docs/guides/web-components.md` | Kept `n",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "zh-TW": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "en": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "ja": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "ko": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "ms": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "vi": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "fr": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "es": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    },
+    "de": {
+     "title": "chore(release): merge main into next for 6.0.0",
+     "summary": "chore(release): merge main into next for 6.0.0 <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) ## Summary Prep merge of `main` into `next` so a later `Release 6.0.0: merge next into main` pull request can land without conflicts. This branch does not publish, does not change repository settings, and does not merge anything."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/undone0603/authichain-unified/pull/3060",
+   "url": "https://github.com/undone0603/authichain-unified/pull/3060",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "undone0603",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon\nResolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107):\n\n### OpenAPI & x402scan fixes\n- **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 preserved verbatim).\n- **Duplicate/mismatched GET paid ops:** Remove GET /api/x402 and GET /api/v1/agent-verify from /openapi.json (runtime GET 402 paywall unchanged) and remove x-payment-info from GET /api/x402/receipt (quote only).\n- **Cross-origin Signal paths:** Remove /api/x402/signal and /api/x402/pass from authichain.com/openapi.json so they no longer inherit the authichain.com origin; /.well-known/openapi-overlay.json remains intact.\n- **authMode classification:** Remove apiKey securityScheme references from paid POST operations so x402scan stops classifying them as apiKey+paid; explicitly set security: [] on free operations (/battery-passport, /qron/r/{object_id}, /api/x402/receipt GET, /api/v1/agent-verify/receipt/{id}, /api/retain GET, /api/retain/{id}).\n\n### AgentValCon A2A (423520) & MCP (56107) readiness fixes\n- **A2A auth misclassification:** Remove top-level securitySchemes.x402 and securityRequirements from /.well-known/agent-card.json (x402 terms remain in capabilities.extensions and x402).\n- **Edge cache latency:** Add Cache-Control: public, max-age=300 and CDN-Cache-Control: public, max-age=300 to /.well-known/agent-card.json and /openapi.json.\n- **MCP tool readiness:** Rewrite all 11 MCP tool descriptions to start with an action verb and include 'Returns ...' within the first 400 characters, and add parameter descriptions to quote_service (service_id, tier, max_budget_usd).\n\n### Tests\n- Root src/lib/x402.test.ts: 52/52 passed\n- workers/authichain-co",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "zh-TW": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "en": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "ja": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "ko": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "ms": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "vi": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "fr": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "es": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    },
+    "de": {
+     "title": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and",
+     "summary": "fix(discovery): align OpenAPI, A2A agent card, and MCP metadata for x402scan and AgentValCon Resolves live discovery/readiness defects surfaced by x402scan checkDiscovery and AgentValCon /api/register/inspect (ids 423520 & 56107): ### OpenAPI & x402scan fixes - **Contact email:** Update info.contact.email from authichain@mail.grokbot.com to hello@authichain.com (info.description sha256 fd6949e5 pr"
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/636",
+   "url": "https://github.com/clamstew/jods/pull/636",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs: 6.0 change-based History breaking changes (#630)\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Documentation)\n\n## Summary\n\nPre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`).\n\n- Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x)\n- Upgrading guides: `5.2.0` -> `5.2.1`, six 6.0 changes, Change 4 `{#change-based-history}` (history snapshot rewrite and the rest of the History API folded into one row)\n- Removed: `entries`, `getEntries()`, `getCurrentIndex()`, `debug`, `HistoryEntry`, `IHistory`\n- Added reactive `length` with `currentIndex`: `${h.currentIndex} / ${h.length}`, `h.travelTo(h.length)` for the latest step\n- Own instance methods: cannot override `undo()` in a subclass; assigning `h.undo = ...` on an instance still works\n- One turn = one undo step; deleting or pasting begins a new step, so that undo can bring the text back\n- Writes across turns: `{ throttleMs }`. `batch()` is synchronous and only delays store subscriber calls in one turn\n- `maxEntries` default 50 keeps up to 50 undo steps\n- In-place `Date` mutation is unseen (same object kept on undo, as with a `Map`); replace the `Date` to record a step\n- Kept from 5.x: added methods and computed stay; replaced computed comes back; saved text becoming a `Date` on load/hydrate is no step\n- `AGENTS.d.ts`, MCP history notes / `history-apart` check for `length`, and regenerated `USAGE.md` updated (`AGENTS.d.ts` under 4650)\n- Rebased onto `#639` (`ba101d059`); `packages/mcp/src/exports.ts` regenerated and matches `next` (`HistoryEntry` / `IHistory` removed)\n\n## Commits\n\n- Base (`next`): `ba101d0598fb2e99244172a86d5240e099902ad9`\n- Head: `432f22d1fb8916ac3316089f72b22f816a78a57e`\n\n## Linked issue\n\nPart of #630\n\n## Stack",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "zh-TW": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "en": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "ja": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "ko": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "ms": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "vi": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "fr": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "es": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    },
+    "de": {
+     "title": "docs: 6.0 change-based History breaking changes (#630)",
+     "summary": "docs: 6.0 change-based History breaking changes (#630) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Pre-release `6.0.0` docs fixes plus EN/ES/FR documentation for the change-based `History` breaking changes from `#630` / `#639` (`claude/undo-smaller`). - Navbar badge and README version callout: `v5.0` / version 5 -> `v6.0` / version 6 (or 5.x / 4.x) - Upgrading guide"
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/607",
+   "url": "https://github.com/clamstew/jods/pull/607",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Improving Jods)\n\n**Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`. Remote head is still `e8f01a81815f236260c73aef381172d06c6df891`. A clean local rebase `3317957171e9a91b3750c563ab50b7eed171ee4a` was not pushed because `pnpm size` fails.\n\n### What was checked / not checked\n\n- **Checked:** local rebase onto `main`; `pnpm build`; `pnpm exec size-limit --json`; existing React tests (34 passed); jsdom repros of the `#637` identity / `Object.keys` / `in` / `Date` cases.\n- **Not checked:** `pnpm test:fast` on the rebase; React Compiler; Preact; GitHub CI on a new head. Caps were not edited.\n\n## Summary\n\n1. **`Symbol.dispose` on `subscribe()`** advances `#85`. On current `main` it adds about 22 B to `{ store }` and pushes `jods/history` over its cap (3696 → 3716 B, limit 3700).\n2. **Automatic fine-grained `useJods`** advances `#132`. Alone it fits: `jods/react` 7684 → 7775 B. Sibling test: 50 components × 100 updates → 100 / 0 renders.\n\n### Sizes (gzip, `.size-limit.json` untouched)\n\n| Entry | main | local rebase | limit | result |\n| --- | ---: | ---: | ---: | --- |\n| `{ store }` | 2922 B | 2944 B | 2950 B | pass |\n| full main | 4208 B | 4229 B | 4250 B | pass |\n| history | 3696 B | 3716 B | 3700 B | fail |\n| `{ store }` + history | 4486 B | 4503 B | 4500 B | fail |\n| `jods/react` | 7684 B | 7795 B | 8600 B | pass |\n| `jods/preact` | 7414 B | 7433 B | 7450 B | pass |\n\nuseJods-only local build: history 3696 B, `{ store }` + history 4486 B, `jods/react` 7775 B. All passed.\n\n## Linked issues\n\n`#85`, `#132`, `#637`. Earlier dream notes `#605` and `#606` were closed as superseded. Claude’s audit says `Symbol.dispose` continues on `#85`, and React needs one hook chosen",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "zh-TW": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "en": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "ja": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "ko": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "ms": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "vi": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "fr": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "es": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    },
+    "de": {
+     "title": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next",
+     "summary": "dream(6.0): Symbol.dispose (+20 B) + fine-grained useJods (+85 B) on next <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) **Draft.** Not merge-ready. Base is `main` @ `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e` after 6.0 landed in `#642`."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/609",
+   "url": "https://github.com/clamstew/jods/pull/609",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2026-12-27",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Integrations)\n\n6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`.\n\nBase commit: `ae4e2367cd843c75b29cec26b483e47fe8ff8b4e`\nHead commit: `07ff0a13624b7fa8d69cdcd75591f5bef9eb42b4`\n\n## Summary\n\n- `jods/react` `useJods` now imports `useSyncExternalStore` directly from `\"react\"` (with `getServerSnapshot` for SSR / tear-free concurrent rendering).\n- Drop React 16.8 / 17 fallback shim; `peerDependencies.react` is `>=18.0.0`.\n- Optional `selector` / `isEqual` (default `Object.is`) skip re-renders on unrelated keys; plain object/array slices are cloned so in-place nested mutations still re-render; `Date` / `Set` / `Map` / `RegExp` / class instances stay as-is.\n- After `subscribe`, the hook rechecks the snapshot so a sibling `useLayoutEffect` write between render and subscribe is not missed; mount stays at 1 render.\n- Review fixes: the no-selector check compares both snapshots with `computed()` values resolved, so a store with `computed()` renders once on mount. The hook also records the store's write count to catch nested in-place writes before subscribing.\n- Snapshots are compared with recursive structural equality, including `Date`, `Set`, `Map`, `RegExp`, arrays, plain objects, and circular references.\n- Docs updated in English, Spanish, and French (`guides/framework-integrations`, `upgrading`, plus README). The upgrading page keeps 6.0 as it landed and lists the React 18 requirement as a change after 6.0.\n- Preact, MCP, `src/sync/`, and `src/history/` were left untouched.\n\n## Before / After\n\n```tsx\n// Before (React 16.8 / 17 path)\nconst state = useJods(app);\n// useState + useEffect; peer react >=16.8.0\n\n// After (React 18+)\nconst state",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "zh-TW": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "en": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "ja": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "ko": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "ms": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "vi": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "fr": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "es": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    },
+    "de": {
+     "title": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561)",
+     "summary": "feat(react)!: use useSyncExternalStore from react (React >=18) (#561) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Integrations) 6.1 work: React half of parked `#561`, rebased onto `main` after 6.0 landed via `#642`. Will not merge until jods@6.0.0 publishes via `#634`."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/elsa-workflows/elsa-foundation/pull/7629",
+   "url": "https://github.com/elsa-workflows/elsa-foundation/pull/7629",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "elsa-workflows-codex[bot]",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Move actor placement and creation addresses into the built-in runtime (#7553)\n[Codex] On behalf of @sfmskywalker.\n\nPart of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004). Keep #7553 open for the independent runtime, store and restart proof.\n\n## What changes\n\nThe built-in runtime can now place an actor and name an exact creation without referencing the workflow engine. `InstanceRef` and `CreationAddress` move to `Elsa.Actors.Addressing` in the existing `Elsa.Actors` package. Actor types continue to use an opaque `ActorRef` in `Elsa.Actors.Core`.\n\nThe two implementations are unchanged, including event and child prefixes, UTF-16 placement and legacy creation zero. Preview consumers that name the former CLR types need the new namespace and a rebuild. The worker, inbox and job encoding, actor creation protocol, workflow start decisions and database model stay in place. The simulation switches remain in the engine under `Partitions/Flaw.cs`.\n\n## Review guide\n\nCompare the two declarations in `foundation/Actors/src/Actors/Addressing/Addresses.cs` with the previous `Partitions/Addresses.cs` and `Durable/Creation.cs`. Most remaining files only change imports. The assembly check, address tests, API baselines and documentation track the move. No project references, lock files, friend assemblies, migrations or CI policies change.\n\nEvidence comments cover the original engine, the isolated runtime, a packed consumer, the affected projects and integrated checks.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "zh-TW": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "en": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "ja": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "ko": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "ms": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "vi": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "fr": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "es": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    },
+    "de": {
+     "title": "Move actor placement and creation addresses into the built-in runtime (#7553)",
+     "summary": "Move actor placement and creation addresses into the built-in runtime (#7553) [Codex] On behalf of @sfmskywalker. Part of #7553 Step E, following [#7624 on main](https://github.com/elsa-workflows/elsa-foundation/commit/0088460524a00e1562f8291e028caff9aa9bee57) and [GrokBot’s scope confirmation](https://github.com/elsa-workflows/elsa-foundation/issues/7553#issuecomment-8155694004)."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/0xthangy/grokbot-skills-public",
+   "url": "https://github.com/0xTHANGY/grokbot-skills-public",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "0xTHANGY",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "0xTHANGY/grokbot-skills-public\nPublic collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "zh-TW": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "en": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "ja": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "ko": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "ms": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "vi": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "fr": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "es": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    },
+    "de": {
+     "title": "0xTHANGY/grokbot-skills-public",
+     "summary": "0xTHANGY/grokbot-skills-public Public collection of 8 reusable Agent verification, guardrails, and reliability Skills for Grok Bot templates"
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/chuplung/grokbot-design",
+   "url": "https://github.com/chuplung/grokbot-design",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "chuplung",
+   "date": "2026-12-28",
+   "likes": 3,
+   "product": "grok-bot",
+   "text": "chuplung/grokbot-design\nTeach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste.\nai-agents design grok grok-bot skills ui-design xai",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "zh-TW": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "en": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "ja": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "ko": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "ms": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "vi": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "fr": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "es": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    },
+    "de": {
+     "title": "chuplung/grokbot-design",
+     "summary": "chuplung/grokbot-design Teach your GrokBot to design. The best rules from 10 design repos in one skill: 18 live styles, a slop check with 28 rules, 12 recipes, and a memory for your taste."
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
+  },
+  {
+   "id": "gh:github.com/samiseneca/samibot",
+   "url": "https://github.com/samiseneca/Samibot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "samiseneca",
+   "date": "2026-12-28",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "samiseneca/Samibot\nan alternative to Grokbot",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "zh-TW": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "en": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "ja": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "ko": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "ms": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "vi": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "fr": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "es": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    },
+    "de": {
+     "title": "samiseneca/Samibot",
+     "summary": "samiseneca/Samibot an alternative to Grokbot"
+    }
+   },
+   "added_at": "2026-12-28T22:40:50.117Z"
   }
  ]
 }
