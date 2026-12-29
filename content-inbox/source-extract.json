@@ -32964,5 +32964,412 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-29"
+ },
+ "https://github.com/hatai/Pelway/pull/1839": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1694": {
+  "text": "Tentura is licensed under the GNU AGPL-3.0 for new material; legacy components stay under GPL-3.0-or-later. See Licensing and provenance.",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1693": {
+  "text": "Tentura is licensed under the GNU AGPL-3.0 for new material; legacy components stay under GPL-3.0-or-later. See Licensing and provenance.",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/Intersubjective/tentura/issues/1700": {
+  "text": "Tentura is licensed under the GNU AGPL-3.0 for new material; legacy components stay under GPL-3.0-or-later. See Licensing and provenance.",
+  "media": [],
+  "outline": [
+   "Copy .env.example → .env and set all secrets (JWT, Postgres, Hasura admin, S3, OAuth, Resend, Firebase, HMAC signing secrets, etc.). compose.prod.yaml passes…",
+   "VPS / staging only: copy examples/compose.override.example.yaml → compose.override.yaml and adjust non-secret per-host settings (dev Hasura console, image ta…",
+   "Local dev (infra in Docker, Tentura API on the host): docker compose up -d (includes compose.dev.yaml) — then run the server from packages/server. Production…",
+   "After changing .env, recreate affected containers: docker compose up -d --force-recreate tentura hasura (env is baked in at container create time).",
+   "The schema (tables, Hasura-facing views/functions, MeritRank-related triggers) is applied automatically: tentura-server runs the ordered Drift migrations in …",
+   "Apply Hasura metadata: ./scripts/hasura_apply_metadata.sh (with compose dev Hasura on http://127.0.0.1:8080), or upload hasura/metadata.json in the Hasura co…",
+   "DEV_GUIDELINES.md — includes layer boundaries (server ports, client use cases / cubits, tentura_lints, CI analyze).",
+   ".cursor/rules/ — AGENTS.md (always-on index + invariants) routes to scoped rules: architecture.mdc, codegen.mdc, tentura-design-system.mdc, search-tools.mdc,…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/varyP/sg-cards-data/pull/300": {
+  "text": "Verified, source-cited data on Singapore credit cards, plus the pipeline that keeps it fresh. Information only, not financial advice. Card terms change: always confirm on the issuer's T&Cs.",
+  "media": [],
+  "outline": [
+   "references/system_prompt.md — exact copy of bot/system_prompt.md",
+   "references/index.json — exact copy of data/index.json",
+   "Issuer pages, T&Cs and announcements, plus MAS / MoneySense / ABS: the only sole source for a number.",
+   "Change signals: MileLion, Mainly Miles, Suitesmile. Two independent hits = high confidence, still confirmed on the issuer site.",
+   "Cross-check only: SingSaver, MoneySmart (affiliate-funded; used only with a card-level T&C linked) and Sethisfy.",
+   "Manual sources: Maybank and American Express block scripted fetches (bot wall); HSBC and some",
+   "JS-rendered pages: DBS card pages and Trust product pages need headless Chrome (present on",
+   "Issuer sites may block cloud IP ranges, including GitHub runners. Failed fetches never bump dates;"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/AngelAramiz-byte/canal/pull/13": {
+  "text": "**The AI assistant your company can actually own.** Same shape as ChatGPT, Claude or Grok, with one difference that matters: it runs on your infrastructure and you can change anything about it. Any agent stack, through AG-UI.",
+  "media": [],
+  "outline": [
+   "Docker, for PostgreSQL and the shipped Bots.",
+   "Bun 1.3+, for the app and API server.",
+   "A CopilotKit Intelligence project and license. A free plan is available, and Intelligence can be self-hosted.",
+   "A model key. The proof-of-concept Bot uses OpenAI; the LangGraph Bot can use OpenAI, Anthropic, or Google.",
+   "Create .env:",
+   "Connect a fresh managed Intelligence project:",
+   "Fill the remaining required values:",
+   "OPENAI_API_KEY"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/clamstew/jods/pull/678": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 18 and Preact 10 or later. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/microsoft/winget-pkgs/pull/521104": {
+  "text": "[](https://gitter.im/Microsoft/winget-pkgs) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=12) [](https://www.githubstatus.com) [](https://status.dev.azure.com/)",
+  "media": [],
+  "outline": [
+   "Authoring a manifest",
+   "Testing a manifest",
+   "First-time contributor checklist",
+   "Submitting a manifest",
+   "Requesting a new package",
+   "Requesting a new package version"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/zombiebobc/novusloop/pull/1": {
+  "text": "",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/clamstew/jods/pull/671": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 18 and Preact 10 or later. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/sahilsk11/tasker/pull/127": {
+  "text": "Hosted task tracking and conversation memory for coding agents. The app runs on Cloudflare Workers with D1; this repository does not install a local Tasker UI or API daemon.",
+  "media": [],
+  "outline": [
+   "Node 24 LTS for development and tooling.",
+   "pnpm workspaces for the monorepo.",
+   "Vite + React for the frontend.",
+   "Hono on Cloudflare Workers for the hosted API.",
+   "Strict TypeScript and ESLint across all packages.",
+   "Create a task with POST /api/tasks and a JSON body containing title",
+   "Send POST /api/sessions with a provider, an optional taskId, an",
+   "taskId is optional. Without it the session is standalone"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/clamstew/jods/pull/674": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 18 and Preact 10 or later. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/osouthgate/content-skills/pull/65": {
+  "text": "Reusable content workflow plugins for Claude Code and Codex.",
+  "media": [],
+  "outline": [
+   "youtube-transcript - Extract YouTube captions/transcripts, summarize transcript files, make frame notes for slides, diagrams and demos, and fall back to Open…",
+   "podcast-transcript - Extract podcast transcripts from Spotify episode links, Apple Podcasts episode links, public RSS feeds, direct transcript/audio URLs, an…",
+   "handoff-to-agent - Hand a session to another agent harness (cursor/agent, claude, codex, agy). Writes a self-contained handoff doc, prints a paste-ready firs…",
+   "work-with-grokbot - Hand a task to your Grok Bot assistant (default claudey) via a routine webhook; the bot writes a Markdown report to ~/.claude/grokbot-inb…",
+   "worktree-cleanup - Review Git worktree sizes and integration evidence, then remove a reviewed selection. Also carries lifecycle prevention (one parent for ne…",
+   "disk-cleanup - Review disk and Docker usage; prepare approved clean-up plans for build cache, individual stopped containers/unused images and download caches…",
+   "ci-optimiser - Measure GitHub Actions time with a run ledger (commit, PR, wall, queue, job and step times), find the biggest cost and the commit where a job …",
+   "5-whys - Trace a problem to a root cause with Five Whys: an evidenced cause chain, a removal test that separates a root cause from a contributing factor, and…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/clamstew/jods/pull/677": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 18 and Preact 10 or later. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/talos-hq/clud/issues/3646": {
+  "text": "**Claude &amp; Codex CLI with safety 3rd and God Mode always: Claude, Codex and DeepSeek on the Claude Code harness.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://github.com/user-attachments/assets/4009dfee-e703-446d-b073-80d826708a10"
+   },
+   {
+    "type": "photo",
+    "url": "https://github.com/user-attachments/assets/de1e23b4-4513-4c92-ba57-3d9dcd1060b6"
+   }
+  ],
+  "outline": [
+   "Fixes the Windows performance problem with zombie git/bash processes.",
+   "Runs Codex and DeepSeek models inside the Claude Code terminal.",
+   "Claude executable missing: install Claude Code and ensure claude is on",
+   "Unsupported pair: only Codex provider through Claude is supported. Claude",
+   "Login expired: run clud codex-auth login --acknowledge-experimental;",
+   "Callback ports occupied: free 1455 or 1457, then retry login. The command",
+   "Bridge start or upstream failure: run clud --dry-run --codex --harness",
+   "Disable/rollback: pass --harness default or reset the stored harness in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/hatai/Pelway/pull/1855": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/hatai/Pelway/issues/1803": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/hatai/Pelway/issues/1779": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/BardelasMagniv/grokbot-to-claude-code-connector": {
+  "text": "An Apache-2.0 MCP server for starting and monitoring Claude Code cloud sessions and OpenAI Codex Cloud tasks. Queue follow-ups for Claude, inspect Codex diffs, attach files and receive signed status events. Any MCP host can use the same 14 tools over stdio or stateless Streamable HTTP.",
+  "media": [],
+  "outline": [
+   "Use a Linux host with Node.js 22.12+ and npm. Install Git, Bash and util-linux (/usr/bin/script) from your system packages. The PTY implementation targets Li…",
+   "Install the engines you want using the Claude Code installer and Codex CLI installer. Run the following as the account that will run the server. Skip the lin…",
+   "Connect the target GitHub repository to your provider. Enable Claude Code on the web or create a Codex Cloud environment for the repository and note its ID. …",
+   "From this checkout, install dependencies and compile.",
+   "Edit .env. Set DEFAULT_REPO to your GitHub owner/name or pass repo with each start or registration. For Codex also set CODEX_DEFAULT_ENV_ID or supply environ…",
+   "Choose one transport per process.",
+   "URLs are included in the prompt. The server never downloads them. Use accessible HTTP(S) links without credentials. Provider network policies may prevent ret…",
+   "Files, images and videos require explicit ATTACHMENT_MODE=git. For the example set ATTACHMENT_ALLOWED_DIRS=/srv/inputs too. Local paths refer to the server h…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/egawilldoit/hermes-grokbot-theme": {
+  "text": "An independent EGAWILLDOIT theme inspired by the simplicity of messaging apps. Not affiliated with xAI or Nous Research. No proprietary icons, screenshots, branding assets, or private conversation content are included.",
+  "media": [],
+  "outline": [
+   "Locate the local Hermes Desktop home. This is the computer where the desktop client runs, not the remote gateway.",
+   "Copy desktop/plugin.js to $HERMES_HOME/desktop-plugins/ega-hermes-grok-theme/plugin.js.",
+   "Reload desktop plugins, enable EGA Grok-inspired Theme and select EGA Grok Dark in Appearance.",
+   "Change back to any other theme to restore stock presentation. Disable the plugin to remove its contribution.",
+   "Redesigned: open the existing Overview pane on the right of the chat. It already includes the selected agent, needs-attention items, its screen, routines, an…",
+   "Classic: use the native Bots tab and the native Routines tile. The theme rounds and sizes real agent rows without changing canonical chat routing or pin, sta…",
+   "Grok Bot official product reference",
+   "Hermes Desktop plugin SDK (two shells, themes)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/olwig/pkgbuilds/issues/166": {
+  "text": "Personal Arch Linux PKGBUILDs — modified, improved and new packages I use.",
+  "media": [],
+  "outline": [
+   "grok-build-bin: AUR",
+   "grok-build",
+   "grok-build-git: AUR",
+   "grok-bot-bin: AUR",
+   "cosmic-ext-applet-privacy-indicator: AUR",
+   "cosmic-ext-applet-gh-notifications-git: AUR",
+   "Root (workflows, scripts, actions, etc.) → MIT",
+   "Each package folder → 0BSD (as prescribed by Arch Linux for PKGBUILDs)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/DanielEduardoBarba/Home_Base/pull/19": {
+  "text": "Home Base",
+  "media": [],
+  "outline": [
+   "Harness engineering — Factory floors for multi-agent runs with claims and proving (UI: /factory; some late proving steps are settings-gated).",
+   "Home Base Bots — Self-hosted teammate AI bots with their own workspaces, group rooms, and scheduled routines.",
+   "Work — Project control plane in the Work dock: apps, shell, files, git, and agent chat.",
+   "Agent chats & Cursor jobs — Talk to local Cursor agents; hand off longer jobs from Chat, MCP, or Self-QA.",
+   "MCP server — Streamable HTTP at /mcp for remote AI clients (Bearer tokens; mint in Settings).",
+   "View / Vision — Linux desktop capture and optional armed control (X11 / XWayland).",
+   "Remote access — Tailscale (preferred), WireGuard, or Cloudflare Tunnel from Settings — do not expose plain HTTP publicly.",
+   "Create a password and finish in-app setup (PIN, Cursor API key, remote access)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
+ },
+ "https://github.com/studiomeyer-io/studiomeyer-memory": {
+  "text": "Deutsch · Connect · Whitepaper (German PDF) · Whitepaper summary (English)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/studiomeyer-io/studiomeyer-memory/HEAD/assets/screenshots/memory-product-overview.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/studiomeyer-io/studiomeyer-memory/HEAD/assets/screenshots/memory-knowledge-graph-demo.png"
+   }
+  ],
+  "outline": [
+   "Hybrid search combines semantic vectors (text-embedding-3-large, 1,024 dimensions), trigram and full-text matches, graph traversal, time and contradiction si…",
+   "Duplicate detection skips identical learning text within the same project and category. Similar entries can be flagged for review.",
+   "10 learning categories · pattern, mistake, insight, research, architecture, and more",
+   "Decision logging · track choices with reasoning for traceability",
+   "Entities · people, tools, projects, concepts",
+   "Observations · facts attached to entities with temporal validity",
+   "Relations · typed, directional connections between entities",
+   "Graph traversal · 2-hop BFS search through connections"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-29"
  }
 }
