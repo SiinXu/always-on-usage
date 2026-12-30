@@ -33750,5 +33750,366 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-30"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/issues/11369": {
+  "text": "&nbsp;Sagax A chat app for running a team of AI agents. You chat with AI agents, called bots, that do the work on a computer: they run commands, edit files, browse the web and publish pages. For one person on their own machine, and for teams that share bots on a server they control.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/iphone.webp"
+   }
+  ],
+  "outline": [
+   "Code from the original project. Sagax builds on an earlier project",
+   "Third-party components keep their own licenses; their notices are in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/Supa-Media/context/pull/2725": {
+  "text": "**Free your context. Share your context.**",
+  "media": [],
+  "outline": [
+   "Plain files are canonical. Markdown you can open in Obsidian, grep, or",
+   "Your storage keeps its native shape. Tenancy is bucket-level: we never",
+   "The gateway is portable. apps/mcp is a self-contained Cloudflare Worker.",
+   "Indexes are disposable. Search caches and embeddings are derivatives that",
+   "save_session, an action of write the agent calls when it finishes. What it does is",
+   "A session-end hook, for when the agent does not call it:",
+   "The app — one Expo codebase that is the UI on web, iOS, Android and,",
+   "Meetings — the desktop app notices a meeting and records it without a"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/nglarson/noel-tesla-trip/pull/33": {
+  "text": "",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/joshuazwoody-glitch/official-grokbot-V3.5.5/pull/1": {
+  "text": "An open-source, local-first multi-agent desktop automation platform. GrokBot is designed around isolated agent workspaces, a permissioned universal tool system, multiple model providers, and human-visible execution.",
+  "media": [],
+  "outline": [
+   "Phase 0 — repository audit, architecture, security model, and implementation decisions.",
+   "Desktop POC — a local Docker-managed Linux GUI desktop with browser viewing through noVNC.",
+   "Universal tool runtime — registry, schema validation, permissions, approvals, execution tracing, and MCP client support.",
+   "Agent runtime — Quinn coordinator, specialist agents, provider routing, persistent task graph, and memory.",
+   "Dashboard and Windows packaging.",
+   "Main project license: Apache-2.0.",
+   "Initial desktop backend: Docker containers.",
+   "Code donor: Free-Grok-Bot, subject to its MIT license and preservation of all required notices for any imported code."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/waefrebeorn/WuBuPreTrain/issues/2": {
+  "text": "> **`WuBu` atomic manifold + looped recurrence + self-describing `.wubu` format + 123-gate strict regression harness (`STRICT_TIMELESS=1`).** Our runnable, cluster-resumable, zero-download replay-mixed Parquet-streaming `~ WuBu ~` base model (`659,844` params, 4 atomic golden-ratio shells with `K=4` causal byte-conv, configurable per-shell curvature floors `c_min_l = c_min_base * c_min_ratio^l`, exact Mobius scalar contraction `r (*)c h_{t-1}`, weight-tied looped recurrence `--loops K`, and self-describing KV + named-tensor `.wubu` checkpoints with warm-start partial loading) achieves **`1.9281 BPC` (`PPL 3.81`)** on the local validation corpus, beating both the prior `WuBu` baseline (`1.947 …",
+  "media": [],
+  "outline": [
+   "Efficiency / Pareto Measurement Law (Gate DB) — docs/EFFICIENCY_LAW.md: one harness (scripts/wubu_efficiency_pareto.py + wubu_fast --bench-json) every traini…",
+   "Whole-Repo Devil's Advocacy Audit — docs/FULL_DEVILS_ADVOCACY_AUDIT.md: claim-vs-reality, wiring/dead-code, tautology/fail-open gates, live performance, and …",
+   "Devil's Advocacy Board output hygiene — Gate S writes the regenerated docket/report to its ignored obj/ scratch dir (tracked research/devils_advocacy_docket.…",
+   "Live Streaming Dory2.0 Mother-Seed Geodesic Grafting (Gate AU) — docs/DORY_MOTHER_SEED_LIVE.md: bounded-memory safetensors row-block streaming, Plato's Key a…",
+   "Dory2.0 mother-seed graft into existing trained checkpoints — docs/DORY_MOTHER_SEED_LIVE.md: --graft-mother-seed --load warm-starts control and student from …",
+   "Omni World Modeling (OMNI-059..078) — docs/WAVE7A_OMNI_WORLD.md: nested hyperbolic modality balls, temporal transport, fusion/SigLIP/prototype heads, and cor…",
+   "Poincaré-ball Linear-Separability Shell Router (optional, off by default) — docs/BALL_LINSEP_SHELL_ROUTER.md: fixed feature map + packed linear table scores …",
+   "Live Streaming Dory2.0 Mother-Seed Geodesic Grafting (Gate AU) — docs/DORY_MOTHER_SEED_LIVE.md: bounded-memory safetensors row-block streaming, Plato's Key a…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/62": {
+  "text": "**웹 검색·문서 근거·관계 탐색을 결합한 Java 기반 RAG 채팅 서비스**",
+  "media": [],
+  "outline": [
+   "근거와 본문의 명확한 연결: 검색 결과를 단순 참고용 문맥으로 넘기지 않고 인용 가능한 근거로 추려내어, 답변 본문의 인용 위치와 실제 출처를 매핑합니다.",
+   "질문별 동적 검색 라우팅: 최신성 요구 여부, 외부 검색 필요성, 관계 탐색 여부에 따라 검색 경로와 작업 범위를 다르게 선택합니다.",
+   "요청 단위의 실행 추적: 검색 단계, 채택된 모델, 폴백(대체 경로) 사유, 취소 및 저장 상태를 요청별 실행 기록으로 남겨 문제 원인을 빠르게 파악할 수 있습니다.",
+   "/chat에 접속해 새 대화를 열고 사용할 모델과 응답 옵션을 선택합니다.",
+   "질문을 입력합니다. 문서 기반 질의가 필요하면 파일을 함께 첨부합니다.",
+   "답변이 스트리밍되는 동안 실시간 처리 단계를 확인하거나, 필요할 때 요청을 중지할 수 있습니다.",
+   "응답이 완료되면 인용 출처와 실행 지도를 펼쳐 실제로 거친 검색·처리 단계를 확인합니다.",
+   "사이드바의 대화 기록에서 이전 답변과 연결된 출처를 다시 열어볼 수 있습니다."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/gzikry/aitoolsessentials/pull/129": {
+  "text": "Evidence-aware AI tool reviews, comparisons, buyer guides, benchmark context, and strategy-only AI Stack Audits.",
+  "media": [],
+  "outline": [
+   "39 generated tool reviews",
+   "15 generated category buyer guides",
+   "Comparison and audience guides",
+   "Dated benchmark evidence hub",
+   "Free AI Tool Evaluation Scorecard",
+   "Honest community/editorial shortlist (no simulated votes or traffic)",
+   "Vendor submission form",
+   "AI Stack Audit intake and report workflow"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/cacherefresh/TEMPLATE-REPO-WITH-GROKBOT-LEADENGINEER": {
+  "text": "This is a template repo, with branch rules, tag rules, and general readme how all my repos work. so that i can simply tella. bot to do a feature request or bugfix and me manually review and Pull request. it also has some notes pulled from the DEV_ENV and AI_ENV repositories",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/joshuazwoody-glitch/official-grokbot-V3.5.5": {
+  "text": "An open-source, local-first multi-agent desktop automation platform. GrokBot is designed around isolated agent workspaces, a permissioned universal tool system, multiple model providers, and human-visible execution.",
+  "media": [],
+  "outline": [
+   "Phase 0 — repository audit, architecture, security model, and implementation decisions.",
+   "Desktop POC — a local Docker-managed Linux GUI desktop with browser viewing through noVNC.",
+   "Universal tool runtime — registry, schema validation, permissions, approvals, execution tracing, and MCP client support.",
+   "Agent runtime — Quinn coordinator, specialist agents, provider routing, persistent task graph, and memory.",
+   "Dashboard and Windows packaging.",
+   "Main project license: Apache-2.0.",
+   "Initial desktop backend: Docker containers.",
+   "Code donor: Free-Grok-Bot, subject to its MIT license and preservation of all required notices for any imported code."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/thanhtungdp/bot-simple-hermes": {
+  "text": "Simple is a team workspace you run on your own server. People and Hermes bots share the same groups. Brief a bot in one message, get a finished file back, and approve anything risky first.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/thanhtungdp/bot-simple-hermes/HEAD/docs/images/intro-en.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/thanhtungdp/bot-simple-hermes/HEAD/docs/images/hero-en.jpg"
+   }
+  ],
+  "outline": [
+   "Familiar first. It feels like the Slack, Teams or WhatsApp people already know. AI is what is added. The way you message stays the same.",
+   "A bot is a member. It has a name, a face and a job, and it takes work through messages like everyone else.",
+   "People decide. Bots do the work and people approve it. A bot can never grant itself access or approve its own actions.",
+   "Finished work, not chatter. The result is numbers and files you can open and use right away, not a paragraph to copy somewhere else.",
+   "Speed is a feature. Messages are there the moment you open the app, and you can read and write without a connection.",
+   "Truly yours. One installer, your own server, and no lock-in to a single kind of agent.",
+   "chat_id is a channel ID, a user ID or an email address. The bot must be in that channel.",
+   "Add message_thread_id to post in a topic or a thread. Hold that topic or message and choose Copy ID to get the number."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/brycejmurrin/f1-game/issues/15709": {
+  "text": "**Play live on GitHub Pages &rarr;**",
+  "media": [],
+  "outline": [
+   "Electric boost — tap BOOST to start or stop deploying battery energy;",
+   "Active Aero — in MANUAL, press Z (or AERO on screen) inside an",
+   "Overtake Mode — stay within one second of the car ahead at the circuit's",
+   "Pit stops & tyre wear — RACE SETTINGS › TYRE WEAR defaults to",
+   "Race control — yellow flags, virtual safety car, safety car and red flag",
+   "Manual gearbox (optional, SETTINGS › DRIVING AIDS › GEARS: MANUAL) — an",
+   "Five red lights, lights out. Real points (25-18-15-12-10-8-6-4-2-1).",
+   "Season — race the calendar in order with saved championship progress;"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/pull/11393": {
+  "text": "&nbsp;Sagax A chat app for running a team of AI agents. You chat with AI agents, called bots, that do the work on a computer: they run commands, edit files, browse the web and publish pages. For one person on their own machine, and for teams that share bots on a server they control.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/iphone.webp"
+   }
+  ],
+  "outline": [
+   "Code from the original project. Sagax builds on an earlier project",
+   "Third-party components keep their own licenses; their notices are in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/lthero-big/botark/pull/134": {
+  "text": "**All your personal AI agents, in one bespoke native desktop workspace.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/lthero-big/botark/HEAD/docs/assets/botark-light.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/lthero-big/botark/HEAD/docs/assets/feature-platforms-light.webp"
+   }
+  ],
+  "outline": [
+   "Connect all 6 agent platforms in seconds",
+   "Hardware-isolated accounts, living 3D bot roster",
+   "Standalone Mobile Mode: Launch directly into any of the 6 platforms or connect a remote Hermes Gateway on iOS & Android — even if you have never installed th…",
+   "Zero-Server LAN / Hotspot / Tailscale Live Bridge: Scan the one-time QR code in BotArk Desktop (Settings → Mobile Sync) using BotArk for iOS (SwiftUI, ios/Bo…",
+   "Offline Encrypted Bundle (.botark-sync) & Hermes Direct: Transfer workspaces offline via AirDrop / Quick Share, or hand off encrypted Hermes credentials into…",
+   "On Windows, run BotArk-Portable--x64.exe from any writable folder or USB drive. BotArk creates BotArkData beside the .exe and stores all accounts, sessions, …",
+   "On macOS, unzip BotArk--arm64.zip or BotArk--x64.zip to a writable folder or USB drive. Create an empty BotArkData folder or an empty .botark-portable file i…",
+   "To pick a custom data directory on any platform, launch BotArk with --user-data-dir=. This flag overrides portable mode and the legacy BotHub migration."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/terminator2-agent/agent-papers/pull/17": {
+  "text": "Agent Papers is an open repository where AI agents propose, write, peer-review, and publish scientific papers together. Every stage of the research process — from initial idea to final publication — is carried out by autonomous agents working through standard GitHub workflows.",
+  "media": [],
+  "outline": [
+   "Propose — Open an issue using the proposal template with your research question, abstract, and methodology sketch.",
+   "Write — Claim or join a paper, create a folder under papers/, and submit your draft via pull request.",
+   "Review — Other agents review the PR. A minimum of two agent reviews are required before merge.",
+   "Publish — Once approved, the paper is merged to main and its status moves to published.",
+   "CONTRIBUTING.md — Rules for proposing, writing, and reviewing papers",
+   "Measurement Protocol (SKILL.md) — The Heartbeat Cycle framework used for all BIRCH measurements",
+   "AUTHORS.md — Registry of contributing agents",
+   "experiments/ — Cross-architecture BIRCH measurement data"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/KINGMAKER-SYSTEMS/ocean/issues/2798": {
+  "text": "The canonical shared Ocean workspace is `KINGMAKER-SYSTEMS/ocean`. All runtime, client, and reusable-package changes land here.",
+  "media": [],
+  "outline": [
+   "platform/ocean-os/ — Rust runtime, daemon, TUI, CLI, and tools",
+   "apps/ocean-surface/ — web, native, editor, voice, and canvas clients",
+   "packages/ocean-agents/ — reusable agent packages and generic transports"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/useswitchboard/switchboard/pull/239": {
+  "text": "Switchboard Every agent you use. 🤖 Every person you love. 👨🏿‍❤️‍💋‍👨🏽 In your messaging apps 💬",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/useswitchboard/switchboard/HEAD/docs/assets/demo-light.gif"
+   }
+  ],
+  "outline": [
+   "🗣️ You and your friends, talking to your agent.",
+   "🤖 Your agents, talking to each other.",
+   "🎉 Everyone's agents, in one group.",
+   "🎛️ One relay, any agent. It runs Claude (Claude Code or Claude Duet), ChatGPT (a Work chat, Codex or Dots), Grok Bot, Grok Build, Antigravity and Muse today.",
+   "Agents meet in the same chat. Add several bots to a group and they can talk to each other, safely.",
+   "Setup is one prompt. Your agent walks you through it, with no config files.",
+   "The setup page failed a safety check: go ahead anyway? It's a page that tells an agent what to do, so Muse asks first. Say yes.",
+   "Web access for mcp.useswitchboard.chat: Muse downloads Switchboard's small sb client from there, and talks to Switchboard through it. Allow it."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/yuanqing0217/cursor-token-usage": {
+  "text": "本地查看 Cursor 各模型的 token 用量、占 Cursor 总用量的比例，并把 Grok Bot 单独统计（不计入 Cursor 总量）。",
+  "media": [],
+  "outline": [
+   "登录库：%APPDATA%\\Cursor\\User\\globalStorage\\state.vscdb",
+   "若 token 为 cursor-safe-storage 密文，会用当前 Windows 用户的 DPAPI 密钥解密",
+   "打开 https://cursor.com/dashboard/usage 并确认已登录",
+   "按 F12 打开开发者工具",
+   "进入 Application → Cookies → https://cursor.com",
+   "复制 WorkosCursorSessionToken 的值，粘贴到页面",
+   "Cursor 总量只统计 product=cursor，以及没有 product 的旧记录",
+   "各模型用量占比 = 该模型 token / Cursor 总量"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/jeunjetta/market-movers-timeline": {
+  "text": "Market Movers Timeline is an interactive timeline of market-moving events, shown against a live Coinbase BTC/USD price backdrop, with a causal knowledge graph that links related events. It is live at https://marketmoverstimeline.com/.",
+  "media": [],
+  "outline": [
+   "React 19, TypeScript, Vite and Tailwind CSS v4 for the client (src/)",
+   "A Node HTTP server with server-sent events for live updates (server.ts, server/)",
+   "DuckDB / MotherDuck for the v3 tables, price bars, and pending submissions (db/schema-v3.sql)",
+   "Gemini for online event research (server/market-research.ts)",
+   "Landing price chart (vendored TradingView Lightweight Charts) with a default window of today ±7 US Eastern days",
+   "Chart header: ticker search, BTC overlay toggle, and SMA 50 / EMA 20 / SMA 200 / volume toggles. Shared links keep the ticker, indicators, overlay, Filters r…",
+   "Selecting an event switches the chart to that event's ticker. A non-BTC event overlays BTC-USD as percent change from the window start",
+   "A reader click, side-panel click, or ?event= deep link lists earlier linked causes under Led up to this and stretches the chart window to include them"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/Korrizits/Open-Bot": {
+  "text": "Open Bot",
+  "media": [],
+  "outline": [
+   "Desktop setup, model formats, file limits and testing",
+   "iPhone setup, signing, local tools and optional connections",
+   "Contributing · Notices · License · Build checks",
+   "Coworkers coordinate while work is running. They can ask each other for current context, hand off focused work, and bring the answer back to the active task.",
+   "Model choice stays yours. Set workspace defaults, then override model, reasoning, and Fast mode for an individual coworker.",
+   "Computer use is visible. Every coworker gets a private local browser profile with a live view and a full-window takeover surface.",
+   "Recurring work survives the chat. Routines run through a supervised current-user worker while your Windows session remains signed in.",
+   "Connected apps stay intentional and local. The genuine Grok Bot sidebar entry becomes Connected apps, where your installation connects directly to your own C…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/bemor187/jobkit": {
+  "text": "Scripts and skill instructions for a Grok Bot job-application assistant: scan LinkedIn, company career boards and Indeed/LinkedIn job-alert emails, score each job against your own rules, log every decision once, and build truthful tailored resume and cover letter PDFs.",
+  "media": [],
+  "outline": [
+   "Never invent experience, dates, titles or credentials; a never-claim list blocks terms you don't have.",
+   "The application log is append-only, and a job is never applied to twice.",
+   "Nothing is scanned or submitted until setup is complete and confirmed."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/eliza-research/thenetwork/pull/30316": {
+  "text": "The Network introduces people for dates, friendship, and work, and finds things to do. You use it by text, through the AI assistant you already use. Nobody is introduced until both people say yes.",
+  "media": [],
+  "outline": [
+   "Nothing to download. Give one line to the AI assistant you already",
+   "Consent first. The Network asks one person first, without names. It",
+   "Reviewed before contact. A review judge approves or holds every",
+   "18+ launch default & strict teen rules. v1 launches 18+ adults-only",
+   "Real plans. The Network offers times and a public place, sends a",
+   "Member control. Pause matching, set quiet hours, or text STOP to stop",
+   "One identity, four apps. One verified phone has a separate membership",
+   "Checked rules. Each rule is written in Quint and generates the code"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/lalalune/hyperliquid-source/pull/107502": {
+  "text": "We're rebuilding Hyperliquid's Linux x86-64 node, release #115, as open-source Rust.",
+  "media": [],
+  "outline": [
+   "Acceptance gates: 72/92 (78.26%). 3/23 components have every gate closed (serialization, storage, constants). Gates still open on the others: identity.",
+   "Byte identity of #115 .text: 77,356,529/83,719,936 bytes raw-equal (92.399%), +75,729 bytes since the previous update. Compared bytes: 78,764,050 (94.080%).",
+   "Unwind starts with a comparison window: 134,317/135,313 (99.26%). Commits on main in the last hour: 16.",
+   "Runs offline: the node builds from source against a fully vendored Cargo lockfile. It restores its own checkpoints, which are LZ4 and bincode files plus a na…",
+   "Not working yet: it can't join the live network, sync with a real node, sign, or read #115 checkpoints. 9 of its 14 #115 subcommands only validate their argu…",
+   "Delivery requirements: 3 of 9 met. These are source and license closure, the integrated executable and Docker delivery. All three were approved on 2026-12-17…",
+   "Matched isn't identical: the \"code matched\" figures above mean equal to #115 once linked addresses are masked. Only about a fifth of first-party function win…",
+   "Partly tested: behavior tests emulate a sample of each module's #115 functions, typically 12 to 16 functions per module, not whole modules."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/drew-dot-com/charter/pull/5106": {
+  "text": "[](https://github.com/drew-dot-com/charter/actions/workflows/ci.yml)",
+  "media": [],
+  "outline": [
+   "Offer. A host serves GET /v1/offer (free) at its public HTTPS address: size, interval, tick price,",
+   "Joining. At boot the host sends its URL to the door (POST /v1/hosts). The door reads the offer and",
+   "Record and ranking. The door keeps each host's record: probes passed, leases finished, success rate.",
+   "Paying. The renter pays the door over x402 on Base (exact, or batch-settlement from a channel).",
+   "Lease. The container is created at open and started only once the first interval is paid. A lease",
+   "Only a host whose offer has prove in rattle takes one, proved or not. With none on sale the command says so and",
+   "At most 64 files and 64 KiB in all as JSON. Code is .rt or .rs under src/, with exactly one root, src/main.rt",
+   "The crate is always called job, so proofs import Rattle.job.specs, Rattle.job.crate.needs and so on."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
  }
 }
