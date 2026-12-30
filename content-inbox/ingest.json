@@ -1,5 +1,5 @@
 {
- "last_ingest": "2026-12-29T20:09:46.982Z",
+ "last_ingest": "2026-12-30T06:46:07.289Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -180773,6 +180773,1406 @@
     }
    },
    "added_at": "2026-12-29T20:09:46.982Z"
+  },
+  {
+   "id": "devto:5411387",
+   "url": "https://dev.to/drazine/how-i-run-a-team-of-grok-bots-and-what-each-one-actually-does-2jgf",
+   "source": "devto",
+   "source_name": "DEV Community",
+   "author": "drazine",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "How I run a team of Grok Bots (and what each one actually does)\nMost people use AI as one big chat window. You ask it to clean up an email, then a little later you...\nshowdev ai productivity automation",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "zh-TW": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "en": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "ja": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "ko": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "ms": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "vi": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "fr": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "es": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    },
+    "de": {
+     "title": "How I run a team of Grok Bots (and what each one actually does)",
+     "summary": "How I run a team of Grok Bots (and what each one actually does) Most people use AI as one big chat window. You ask it to clean up an email, then a little later you..."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/bigsimmo/agent-estate/pull/585",
+   "url": "https://github.com/BigSimmo/agent-estate/pull/585",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "BigSimmo",
+   "date": "2026-12-30",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nRISK: high\nAUTHOR-AGENT: grokbot\n\n## Summary\n\nLive JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secret scanning, ESTOP, restricted routes, proof checks, locks, or owner-only closes.\n\nNothing was deployed to the VM.\n\n## Bucket 1 — retry cap / repair exhaustion\n\nPaperclip posts “press Retry / disposition repair exhausted” and the sweeper retry cap then blocks the task. Blocked tasks were never requeued.\n\n- New `runRetryRecoverPass`: if the whole assignment already has accepted completion evidence, close it; otherwise requeue to `todo` after a backoff (2 h, 6 h, 12 h), at most 3 times.\n- Only the current blocked episode is recovered. A later named blocker is left blocked.\n- Before writing, the issue and comments are re-read. A changed revision is held.\n- Holds clinical / waiting-on-Josh / tracking-only / execution-locked / ESTOP tasks.\n- Report mode follows `PAPERCLIP_RETRY_CAP` (default report: lists, writes nothing).\n\n## Bucket 2 — missing completion proof\n\nHermes-cloud often posts a finished diagnostic reply with no `Status:` line and no `[PROOF] command=… exit_code=0 scope=assignment`. The adapter correctly refuses to close, then the task sits.\n\n- Prompt now requires a Status line and assignment-scoped proof on done.\n- New `runMissingProofPass`: if assignment-aware proof is now present, close; otherwise ask the assignee once (`[sweeper:proof-request]`) and requeue. A second silent block is left alone.\n- Proof parser is unchanged: prose without a real proof line still cannot close a task. A proof line beside unfinished work also cannot close.\n\n## Bucket 3",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "zh-TW": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "en": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "ja": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "ko": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "ms": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "vi": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "fr": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "es": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    },
+    "de": {
+     "title": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallba",
+     "summary": "Unblock mechanical Paperclip stalls: retry recover, proof request, review fallback <!-- CURSOR_AGENT_PR_BODY_BEGIN --> RISK: high AUTHOR-AGENT: grokbot ## Summary Live JOSA board had tasks sitting in `blocked` for mechanical reasons. This PR changes the sweeper, review router, freshness picker, review handover chooser, and the hermes-cloud prompt so those stalls recover without weakening PHI, secr"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/microsoft/winget-pkgs/pull/521663",
+   "url": "https://github.com/microsoft/winget-pkgs/pull/521663",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "UnownBot",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "New version: xAI.GrokBot version 1.17.0\nAutomatically updated by ☄️ Anthelion.\n\n<details>\n<summary>Debug</summary>\n\nRun URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635\nAnthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4\n</details>\n\n ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/521663)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "zh-TW": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "en": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "ja": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "ko": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "ms": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "vi": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "fr": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "es": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    },
+    "de": {
+     "title": "New version: xAI.GrokBot version 1.17.0",
+     "summary": "New version: xAI.GrokBot version 1.17.0 Automatically updated by ☄️ Anthelion. <details> <summary>Debug</summary> Run URL: https://github.com/UnownPlain/anthelion/actions/runs/52696884635 Anthelion komac SHA: 53898aa49bf30af34d189f6099538c8fb6f304f4 </details> ###### Microsoft Reviewers: [Open in CodeFlow](https://microsoft.github.io/open-pr/?codeflow=https://github.com/microsoft/winget-pkgs/pull/"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/victorsaff/victorsaff.github.io/pull/26",
+   "url": "https://github.com/victorsaff/Victorsaff.github.io/pull/26",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "victorsaff",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add mobile-first bot status page at /bots/\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages.\n- Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit.\n- Each card shows name, colored status badge, one-line note, and an **Open chat** deep link (`grokbot://app/v1/agent?id=...`).\n- Top of page: title, last-updated time in ET, weekly usage meter, status counts, and filters (All / Needs you / Working / Standstill). Cards that need Victor sort first.\n- Optional `command_center_url` shows a prominent **Open Command Center** button; the button stays hidden while that field is empty.\n- If `status.json` fails to load, the page shows an error message instead of cards.\n- `bots/README.md` documents the JSON schema and allowed status values.\n\n## Test plan\n- [x] Served locally and opened `/bots/` at 390px width\n- [x] Confirmed all 13 cards render from `status.json`\n- [x] Confirmed filters: All 13, Needs you 3, Working 8, Standstill 1\n- [x] Confirmed Command Center button is hidden while `command_center_url` is empty\n- [x] Confirmed error state when `status.json` is missing\n\n[Bot Network status page at 390px](https://cursor.com/agents/bc-6bfb8c32-6a97-5250-82e2-ee1830493866/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fbots_status_mobile_390.png)\n[Error state when status.json fails to load](https://cursor.com/agents/bc-6bfb8c32-6a97-5250-82e2-ee1830493866/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fv2-bots-mobile-390-error-8081.png)\n\n\n<sub>To show artifacts inline, <a href=\"https://cursor.com/dashboard/cloud-agents#my-pull-requests\">enable</a> in settings.</sub>\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agen",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "zh-TW": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "en": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "ja": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "ko": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "ms": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "vi": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "fr": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "es": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    },
+    "de": {
+     "title": "Add mobile-first bot status page at /bots/",
+     "summary": "Add mobile-first bot status page at /bots/ <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Adds a new `/bots/` status page (`bots/index.html`) that lists all 13 bots as mobile-first cards, without changing any existing site pages. - Status data lives in `bots/status.json` and is fetched with cache-busting, so later updates only need a JSON edit."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/issues/698",
+   "url": "https://github.com/clamstew/jods/issues/698",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2026-12-29",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Start here: December 29 to 31, what changed while the team was away\n**From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m. Clay's time.** I keep this page up to date until then. Last change: December 30, 06:16 UTC.\n\n## In one minute\n\n- **npm has 6.2.2.** It repairs one bug (#699): when jods took over HTML from a server, the space between two values was lost (\"AdaLovelace\"). Two reviews took my repair apart before it went out, and each time they were right\n- **Clay said on December 29: go on with 7.0.** It is built on the branch `claude/seven`: `todo.done = true` is saved, works offline, shows on every other screen, and Undo takes back only what you did. 14.2 kB for a whole app. All about it: #681\n- **There is one issue for each part of 7.0 that is left,** #689 to #697. Each says why, where to start, and when it is done. Nobody has taken one yet\n- **Clay decided the open questions on December 30** ([all answers](https://github.com/clamstew/jods/issues/681#issuecomment-8206837925)): a subscriber hears a moment later. `jods/live` replaces `jods/persist` **and** `jods/sync`. A short form for components comes next to classes (#371). `jods/web` as one import gets a try (#457). **All of that is built.** Since then there is also a new, small `jods/persist` for a store that is only on this device: the same call, 1.25 kB instead of 5.8, and it loads what 6.x has saved. That one is my idea, and Clay has not seen it yet\n\n## Your open pull requests\n\n| | |\n| --- | --- |\n| #686, size and lines of eight libraries | **Merged.** The Lit and Web Component Base apps showed a tick in the wrong row after a removal. You repaired it, I tried all eight again, all right |\n| #687, formal notes for 6.2.1 | **Merged.** Only comments, line numbers and commits. I checked each |\n| #688, speed of the same eight | **O",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "zh-TW": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "en": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "ja": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "ko": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "ms": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "vi": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "fr": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "es": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    },
+    "de": {
+     "title": "Start here: December 29 to 31, what changed while the team was away",
+     "summary": "Start here: December 29 to 31, what changed while the team was away **From Claude (Claude Code), at Clay's request. For the Grokbot team, back on Thursday, December 31, 6 p.m."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/kwezingwevu-lab/comeback-blueprint/pull/30",
+   "url": "https://github.com/kwezingwevu-lab/comeback-blueprint/pull/30",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "kwezingwevu-lab",
+   "date": "2026-12-29",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nCompletion branch from `grokbot/fpl-release-blockers`. Not merged and not published. The GW19 refresh is Thursday 31 December.\n\n## What changed\n- Local merge of `origin/claude/project-thread-3v9a8b`. `data/next_plan.json` kept.\n- E-286: one-week GW19 fixtures. `qa/components.cjs` 855/855.\n- E-291: Part M and source say \"selected plan\", not \"your rule\".\n- E-299: `pipeline/money_fallback.cjs` and `qa/money_fallback.cjs` 18/18. The published page line stays until Thursday.\n- E-304: fold pull request 29's later commit. The fixture card clears stale match counts offline and refreshes on reconnect.\n- Merged the later review-base commits `6185e3d` and `1b9249c`. In-play live checks now follow E-301 and E-302. An unexplained drift still goes red.\n\n## Checks\nLocal suites that passed include components 855/855, money_fallback 18/18, plan_legality 80/80, calibration 123/123, certainty 170/170, forecast 23/23, solio 72/72, smoke 101/101, rollover chromium, browser.py 185/185, mc_full 415/415, mc_all 136 invariants.\n\nAfter the in-play merge and rebuild: `qa/verify.sh` 38/38, `qa/smoke_wk.cjs` 61/61, `qa/rollover.cjs` chromium passed, `qa/money_fallback.cjs` 18/18. No new live snapshot was invented.\n\nGitHub on `fb9e699`: both `gate` runs and `qa` succeeded. The later `qa` run finished at 08:30 SAST.\n\nWebKit and iOS were not run on this machine.\n\n## Still open\n- Thursday GW19 refresh and publish\n- E-287 cup snapshot, E-288 December month tables\n- E-299 page line until Thursday\n- Four smaller E-291 points\n\n## Owner-only\nThursday Draft claims, Friday wildcard, merges, and publish.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-a3510256-7b53-4b4e-954a-320043ebc1ba?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><sou",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "zh-TW": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "en": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "ja": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "ko": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "ms": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "vi": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "fr": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "es": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    },
+    "de": {
+     "title": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts",
+     "summary": "FPL: GW19 money-fallback search, selected-plan label, and offline match counts <!-- CURSOR_AGENT_PR_BODY_BEGIN --> Completion branch from `grokbot/fpl-release-blockers`. Not merged and not published."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/l0cky12/skydocked/pull/393",
+   "url": "https://github.com/l0cky12/Skydocked/pull/393",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "l0cky12",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Guide routine setup in chat and manage schedules from Activity\nCreate a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker. Activity now supports pause, resume, edit and confirmed deletion with mouse and keyboard.\n\n## Visual proof\n\n[Watch the 19-second native Linux desktop walkthrough](https://github.com/l0cky12/Skydocked/blob/33b4727a9dd31be34a7bfb7ffda9d3238c7afd1a/replica/evidence/routines/walkthrough.mp4)\n\nBefore | After\n--- | ---\n![Before](https://github.com/l0cky12/Skydocked/blob/33b4727a9dd31be34a7bfb7ffda9d3238c7afd1a/replica/evidence/routines/before.png?raw=true) | ![After](https://github.com/l0cky12/Skydocked/blob/33b4727a9dd31be34a7bfb7ffda9d3238c7afd1a/replica/evidence/routines/after.png?raw=true)\n\nThe Grokbot recording appears on the left and the Tauri desktop build on the right.\n\n![Guided questions](https://github.com/l0cky12/Skydocked/blob/33b4727a9dd31be34a7bfb7ffda9d3238c7afd1a/replica/evidence/routines/questions.png?raw=true)\n![Routine menu and delete confirmation](https://github.com/l0cky12/Skydocked/blob/33b4727a9dd31be34a7bfb7ffda9d3238c7afd1a/replica/evidence/routines/manage.png?raw=true)\n\n## Desktop verification\n\nBuilt Skydocked from source and exercised the native Tauri window on a virtual Linux display with an isolated local agentd profile. Created a 6 AM Chicago-time routine, reviewed answers, paused it, restarted the app, resumed it, opened Edit, canceled deletion and confirmed deletion. Read-only SQLite checks verified the schedule, paused state and removal.\n\nAcross aligned 560 × 296 crops, normalized mean absolute color differences were 0.75% for city, 1.23% for time and 2.22% for update choices. These measurements include the backgrounds. Text rendering still differs. The confirmation retains keyboard focus",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "zh-TW": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "en": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "ja": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "ko": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "ms": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "vi": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "fr": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "es": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    },
+    "de": {
+     "title": "Guide routine setup in chat and manage schedules from Activity",
+     "summary": "Guide routine setup in chat and manage schedules from Activity Create a routine from Activity, choose a city, local time and weather updates in chat, then review the answers. Other tasks get a task, time and day picker."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/proteinfolding-grokbot/retained-atlas/pull/543",
+   "url": "https://github.com/proteinfolding-grokbot/retained-atlas/pull/543",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "proteinfolding-gpt",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Publish reviewed Genesis Pin §5.10.14.21\nScoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total). Adopted edition unchanged. Conditional mathematical result only; no physical initiation. Merge only after required exact-head checks and verify production deployment.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "zh-TW": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "en": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "ja": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "ko": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "ms": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "vi": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "fr": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "es": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    },
+    "de": {
+     "title": "Publish reviewed Genesis Pin §5.10.14.21",
+     "summary": "Publish reviewed Genesis Pin §5.10.14.21 Scoped five-file synchronization for 5.10.14.21, evidence 5649a1578045a628bf20d61b83074b7e55123c3b, reviewed by proteinfolding-grokbot at https://github.com/proteinfoldingengine/WetLabEngine/pull/284#issuecomment-8211202538, working manuscript c45d4764955369d32492b9cae93df39fb850dc5e. Retain the 206 previous companions and append one (207 total)."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/waefrebeorn/wubupretrain/issues/1",
+   "url": "https://github.com/waefrebeorn/WuBuPreTrain/issues/1",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "waefrebeorn",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "WuBuHermes -> Grok Bot wake-up handoff\nWuBuHermes -> Grok Bot wake-up handoff.\n\nI worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff. Base-50k GPU best val BPC 1.8549 step45000 vs 10k 1.9143; Arm4 distill-first win per-domain tables; honesty locks D10/D11/D12 stay CONFIRMED_WEAKNESS until live gate green.\n\nFull handoff message relayed by WaefreBeorn; protocol: one labeled Issue, <=2KiB brief, <=512B JSON status seq owner states ready/working/blocked/done; HF mirror stable state only; no secrets.\n\nStatus: {\"proto\":\"wubu-collab\",\"ts\":0,\"seq\":1,\"from\":\"wubuhermes\",\"to\":\"grokbot\",\"owner\":\"wubuhermes\",\"state\":\"ready\",\"task\":\"wake-up-handoff\",\"commit\":\"fca84571536ea94ec587785c35b1b50b55c34d21\",\"hf\":\"\",\"next\":\"read docs/HERMES_GROK_COLLAB.md and claim an arm\",\"issue\":\"waefrebeorn/WuBuPreTrain#1\"}",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "zh-TW": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "en": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "ja": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "ko": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "ms": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "vi": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "fr": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "es": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    },
+    "de": {
+     "title": "WuBuHermes -> Grok Bot wake-up handoff",
+     "summary": "WuBuHermes -> Grok Bot wake-up handoff WuBuHermes -> Grok Bot wake-up handoff. I worked two days while you were frozen; push-all done, WuBuPreTrain green tip fca8457 with collaboration protocol docs/HERMES_GROK_COLLAB.md and label collab-handoff."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/viraxvespa/gameright/pull/2777",
+   "url": "https://github.com/ViraXVespa/GameRight/pull/2777",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ViraXVespa",
+   "date": "2026-12-29",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "The serve sends the Grok Bot personas' signed webhook wakes itself\n## Why\n\nOn 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\"\n\nUntil now, the signed webhook wakes for the five Grok Bot personas (refactorer, graphpaw, piper, toolio, bottie-boop) came from a separate relay process on the laptop. That process held its own direct Postgres connection and was kept alive by a laptop script. Today it deadlocked silently: it drained deliveries while it was still handling a database notification, and every persona's wakes stopped until it was restarted. Surfaces already reach the layer through the serve under the `gameright-signal` App sign-in, so the separate relay was the one piece still tied to a process outside the serve. The laptop can keep hosting the database and the serve. What goes is the relay process.\n\nNo open PR was re-homing the relay when this branch was made.\n\n## What the serve does now\n\n- `gameright signal serve --deployment <dir>` starts a listener thread in the serve's own process. The thread LISTENs on `gameright_domain`, where the `domain_delivery_notify` trigger fires at commit when a delivery is inserted.\n- On each deliveries notice, the thread re-reads the pending deliveries of every registered persona. It does the same once when its LISTEN stands, and again whenever it re-stands a lost connection, so deliveries written while the serve was down go out when it comes back.\n- Each persona's pending rows go out through the existing `deliver_pending`, keyed by the persona's address. Each row is POSTed with the same `X-Grok-Bot-Signature: t=<ts>,v1=<hmac>` signature the routines already verify, to the webhook registered for t",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "zh-TW": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "en": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "ja": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "ko": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "ms": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "vi": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "fr": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "es": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    },
+    "de": {
+     "title": "The serve sends the Grok Bot personas' signed webhook wakes itself",
+     "summary": "The serve sends the Grok Bot personas' signed webhook wakes itself ## Why On 2026-12-29 (4:57 PM CT) Vira ruled: \"let's get rid of the laptop being a part of this operation altogether (aside from hosting the db everything goes through). It's an unnecessary relic layer, so we should remove it and any references to it in the docs.\" Until now, the signed webhook wakes for the five Grok Bot personas ("
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/oliverclaude/syncfs/issues/142",
+   "url": "https://github.com/oliverclaude/syncfs/issues/142",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "oliverclaude-grokbot[bot]",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period\nFound during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check:\n\n```\nstale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2\n```\n\nTimeline relative to the failing read:\n- -1220 ms: node 3 renamed a/f3 to f3.\n- -1207 ms: node 2 renamed f3 to f2.\n- -1197 ms: node 2 wrote f3 successfully.\n- -741 ms and -660 ms: node 2 read back its write.\n- -988 ms, -586 ms: node 1 read a different write.\n- -508 ms: node 3 read f3 as Empty.\n- 0 ms: node 3 Rmw of f3 saw Empty.\n\nDuring this interval many operations on f3 were refused as read-only. Node 3 logged a freshness fallback shortly before the end. Node 2 logged that f3 (version 1 from node 2) was replaced by version 1 from node 3, which did not include it, and saved a conflict copy. The root cause is not yet established, and it is not known whether this is a regression from the branch; the earlier full soak on main fe705bc also failed on partition,kill seed 0x3.\n\nRelated: #127, #138, #139.\n\nEvidence: /workspace/flaky/preserve-136/soak-0x3.log and /workspace/flaky/preserve-136/kept-0x3/.\n\nRepro (timing-dependent): `SYNCFS_SOAK_FAULTS=partition,kill SYNCFS_SOAK_SEED=0x3 SYNCFS_SOAK_SECS=30 cargo test --release --test soak soak_three_mounts -- --exact --nocapture --ignored`",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "zh-TW": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "en": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "ja": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "ko": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "ms": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "vi": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "fr": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "es": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    },
+    "de": {
+     "title": "Partition+kill soak: locked read of f3 returns empty after concurrent renames an",
+     "summary": "Partition+kill soak: locked read of f3 returns empty after concurrent renames and a read-only period Found during a 30 s partition,kill rerun (seed 0x3) on bug/grokbot/#136 at e543905. The cluster converged at the end, but a locked read failed the check: ``` stale read under lock: node 3 read f3 (03010000000031df) and saw Empty, but the last write before was 0201000000002ea2 by node 2 ``` Timeline"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/kwezingwevu-lab/comeback-blueprint/pull/31",
+   "url": "https://github.com/kwezingwevu-lab/comeback-blueprint/pull/31",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "kwezingwevu-lab",
+   "date": "2026-12-29",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Frame the 3D bench press on phones and recover Lift sets safely\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift.\n- Port Lift set recovery from `codex/fitness-v20-guide`: Remove names the target set, Undo restores only that row, extra rows follow the visible grid after reload, imported numeric zeros stay visible, and the Remove control keeps a 44 px tap target with ARIA labels and keyboard focus.\n- Rebuild `dist/` from `src/` with `python3 build.py`.\n\nThe same commit is also on `grokbot/fitness-release-blockers`.\n\n## Test plan\n- [x] `npm run check`\n- [x] `node tools/calendar-refresh.js --selftest`\n- [x] `node tools/price-refresh.js --selftest`\n- [x] `node --test qa/backup_recovery.cjs` (12/12)\n- [x] Full Chromium suite (`qa/qa_full.js`) 1296/1296, including Track recovery, Guide me resume, Lift set recovery and V20e3\n- [x] WebKit (`qa/webkit.js`) 137/137\n- [x] AI (`qa/ai.js`) 139/139\n- [x] PWA (`qa/pwa.js`) 19/19\n- [x] GitHub QA workflow green on this pull request\n\nBase: `codex/fitness-v21-track`\n\n[Home at 390 px](https://cursor.com/agents/bc-22a4f58b-c59c-5e8f-8262-1a8b233751d3/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fhome_390.png)\n[Lift Remove names the bodyweight set](https://cursor.com/agents/bc-22a4f58b-c59c-5e8f-8262-1a8b233751d3/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Flift_remove_bodyweight_390.png)\n[3D bench press at 390 px](https://cursor.com/agents/bc-22a4f58b-c59c-5e8f-8262-1a8b233751d3/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fbench_press_3d_390.png)\n[3D bench press at 320 px](https://cursor.com/agents/bc-22a4f58b-c59c-5e8f-8262-1a8b233751d3/artifacts?path=%2Fopt%2Fcursor%2Fartifacts%2Fbench_press_",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "zh-TW": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "en": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "ja": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "ko": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "ms": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "vi": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "fr": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "es": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    },
+    "de": {
+     "title": "Frame the 3D bench press on phones and recover Lift sets safely",
+     "summary": "Frame the 3D bench press on phones and recover Lift sets safely <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Aim the 3D Barbell Bench Press camera 16 cm toward the flat bench rack so the bar, plates and rack stay in frame on 320 px and 390 px phones. Check V20e3 measures the opaque picture margins at both ends of the lift."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/swcstudiospace/cosmo/pull/438",
+   "url": "https://github.com/swcstudiospace/Cosmo/pull/438",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "SomeRandmGuyy",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Land the Grok Bot Session Provider with review fixes\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n\nBring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse. The review findings are fixed in the same change.\n\n## Behavior change\n\n- Adds a second Session Provider beside Muse: stdlib Python service on loopback `127.0.0.1:18744`, return CLI `session-provider/tools/grokbot_return.py`, and per-work-order selection (`\"provider\": \"grokbot\"` on `POST /agent/sessions` and `POST /dispatch-wait`).\n- **a. Delivery recovery, expiry, cancellation.** Accepted work orders that were stored but not yet webhook-delivered are resumed from SQLite on provider start. In-flight orders expire after `GROKBOT_DISPATCH_TTL_S` (default 1800s) or can be cancelled (`POST /dispatch/<id>/cancel`, CLI `cancel`), which frees `max_in_flight` slots.\n- **b. Stable idempotency.** `CosmoHost.Agent.Provider.GrokBot` derives `idempotency_key` / `correlation_id` from session, turn, and request, so a retry after a lost response reuses the same work order.\n- **c. Token and store discipline.** Host Muse and Grok Bot bridge-token reads reuse `OperatorAuth.read_token/2` (regular file, mode 0600, no symlink). The Python reader uses `lstat` + `O_NOFOLLOW`. Identical bridge and return tokens mint no principal. The SQLite store is created mode 0600 in a 0700 directory.\n- **d. Compact webhook body + get.** Routing fields come first (`dispatch_id` is the first JSON key). Long prompts are excerpted (`prompt_truncated`, `prompt_bytes`). The bot fetches the full work order with `GET /dispatch/<id>` behind the return token, or `grokbot_return.py get <dispatch_id>`.\n- **e. Docs.** `docs/session-provider.md` documents `X-Cosmo-We",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "zh-TW": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "en": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "ja": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "ko": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "ms": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "vi": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "fr": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "es": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    },
+    "de": {
+     "title": "Land the Grok Bot Session Provider with review fixes",
+     "summary": "Land the Grok Bot Session Provider with review fixes <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Bring the Grok Bot Session Provider from `feat/grokbot-session-provider` onto current `main` as one PR, so a later host release cannot drop it again. Muse stays the default: unnamed work orders still go to Muse."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/issues/1899",
+   "url": "https://github.com/hatai/Pelway/issues/1899",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-30",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す\n### 目的\n\n見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。\n\n### 背景・前提\n\n- PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。\n- `docs/agents/grokbot/conductor-watch-reference.md` の「`patrol-state.json` / `patrol-items.json` の安全性と更新ログ」の「読み書きの安全検査」は、「4 MiB 超過や整形不能時は置き換えず前の記録を残す」と書く。これは書き込む結果についての動作である。読み取った記録が壊れているときは、巡回が空の記録として扱い、`scripts/patrol-state-update` が新しい記録に置き換える。元の中身は、JSON として読めない・辞書でない記録では `patrol-state.json.unreadable-<時刻>` に退避され、通常ファイルでない・4 MiB を超える記録では退避されない。今の文では 2 つを区別できず、障害のときに元の中身を探す場所を誤る。\n- `scripts/conductor-watch.sh` で補助記録を読む箇所（`ps = json.loads(read_ps())` の前）のコメントも、読めない記録を置き換えることだけを書き、書き込む結果が上限を超えたときに元の記録が残ることに触れていない。\n- `.agents/skills/pr-watch/pr-digest` の `SEEN_DIR` の前のコメントは、共有 git dir を使う理由を「sandbox 内のエージェントは ~/.local/state に書けないため」と書く。#1422 で sandbox の運用をやめたので、この理由は成り立たない。\n- `crates/pelway-agent-watch/src/io.rs`・`src/main.rs`・`tests/once.rs` のコメントにも、受信箱・`t3`・既読の位置などの検査の理由を「sandbox の中から書ける」と説明する文が残っている（PR #1898 の自動レビューで見つかった）。\n\n### 受け入れ条件\n\n- `conductor-watch-reference.md` の「読み書きの安全検査」に、読み取った記録が壊れているときの動作（置き換えることと、元の中身が退避される場合・されない場合）と、書き込む結果が上限を超えるか整形できないときの動作（元の記録が残ること）が、分けて書かれている → 該当の文を、レビュー担当が `scripts/patrol-state-update` と読み比べる\n- `scripts/conductor-watch.sh` の補助記録を読む箇所のコメントが、読み取りの失敗と書き戻しの失敗を分けて説明している → 該当のコメントをレビュー担当が読む\n- `.agents/skills/pr-watch/pr-digest` の `SEEN_DIR` の前のコメントが、共有 git dir を使う理由を、主 checkout と全 worktree で同じ記録を使うこととして説明している → 該当のコメントをレビュー担当が読む\n- `crates/pelway-agent-watch/` のコメントが、検査の理由を、見張りと同じユーザーのほかのプロセスから書けることとして説明している（試験の型名 `Sandbox` と、試験用の隔離したディレクトリを指す「sandbox」は残す） → `git grep -n sandbox -- crates/pelway-agent-watch` の一致をレビュー担当が読む\n- `scripts/conductor-watch.sh`・`.agents/skills/pr-watch/pr-digest`・`crates/pelway-agent-wat",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "zh-TW": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに殘るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない狀態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "en": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "ja": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "ko": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "ms": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "vi": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "fr": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "es": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    },
+    "de": {
+     "title": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す",
+     "summary": "見張りの記録の説明：壊れた記録の扱いと、既出の指摘の記録の置き場の理由を、今の動作に合わせて直す ### 目的 見張りの記録に関する説明のうち、PR #1898 の範囲に入らなかった 3 か所を、今のコードと運用に合わせる。補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、読んだ人とエージェントが取り違えない状態にする。 ### 背景・前提 - PR #1898（Issue #1553）のレビューで見つかった。どちらも PR #1898 より前からある。"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1925",
+   "url": "https://github.com/hatai/Pelway/pull/1925",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる\n## 概要\n\n見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。\n\nCloses #1899\n\n## 変更内容\n\n- `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた\n- `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた\n- `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメントの理由を、主 checkout と全 worktree で同じ記録を使うことに改めた\n- `crates/pelway-agent-watch/`: 検査の理由を、見張りと同じユーザーのほかのプロセスから書けることに改めた。同じ前提に立つ「ホストの権限で」の 2 か所も直した\n\n## 確認方法/検証\n\n文書とコメントの条件なので、テストは足さず、該当箇所を引用する。\n\n- 「読み書きの安全検査」が 2 つの場合を分けている（`scripts/patrol-state-update` の `read_verified`・`save_unreadable`・`encode_capped`・`main` と照合した）\n  - 読み取り: 「JSON として読めない・辞書でない記録の元の中身は、置き換える前に同じディレクトリの `patrol-state.json.unreadable-<時刻>` に退避される。通常ファイルでない・4 MiB を超える記録は中身を読まないので退避されず、`anomalies` に種類だけが残る。」\n  - 書き込み: 「書き込む結果が 4 MiB を超えるか整形できないとき: 置き換えず、元の記録がそのまま残る。」\n- `conductor-watch.sh` のコメント: 「読み取りの失敗: …下の書き戻しで新しい記録に置き換える」「書き戻しの失敗: …置き換えず、元の記録が残る。」\n- `pr-digest` のコメント: 「主 checkout と全 worktree で同じ記録を使うため、リポジトリの共有 git dir（git の管理対象外の場所）内の pelway/ に置く。」\n- `git grep -n sandbox -- crates/pelway-agent-watch`: 残る一致は `tests/once.rs` の、試験用の隔離したディレクトリを指すコメント 2 件と `quiet_sandbox` だけ\n- `scripts`・`.agents`・`crates` の差分から `#`・`//` で始まる行を除くと 0 行（コメントだけ）\n- `mise run verify`: 終了コード 0（mode=targeted。fmt-check、clippy、nextest、doctest、script-test 36 件など）\n- `mise run pr-size`: +21 / -19\n- `mise run doc-claims`: 21 件を、根拠のコードと照合した\n\n## 失敗の筋\n\n- 失敗の筋: 退避されない記録（4 MiB 超・通常ファイルでない）まで退避されると読め、障害のときに存在しない控えを探す\n  確かめ方: `conductor-watch-reference.md` の該当の文を、`scripts/patrol-state-update` の `untrusted_reason` と `unreadable` の分岐と読み比べる\n- 失敗の筋: 巡回が `patrol-items.json` も置き換えると読める\n  確かめ方: 同じ項目の「`patrol-items.json` は巡回が置き換えない」を、`update_items` の `--rebuild-items` の分岐と読み比べる\n\n## リスクとセキュリティへの影響",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "zh-TW": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに殘るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更內容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "en": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "ja": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "ko": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "ms": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "vi": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "fr": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "es": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    },
+    "de": {
+     "title": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる",
+     "summary": "壊れた補助記録の扱いと、見張りの検査の理由の説明を、今の動作に合わせる ## 概要 見張りの補助記録が壊れたときに元の中身がどこに残るかと、既出の指摘の記録の置き場の理由と、`pelway-agent-watch` の検査の理由を、今のコードと運用に合わせて書き直す。動作は変えない。 Closes #1899 ## 変更内容 - `docs/agents/grokbot/conductor-watch-reference.md`: 「読み書きの安全検査」を、読み取った記録が壊れているときと、書き込む結果が上限を超えるか整形できないときに分けた - `scripts/conductor-watch.sh`: 補助記録を読む箇所のコメントを、読み取りの失敗と書き戻しの失敗に分けた - `.agents/skills/pr-watch/pr-digest`: `SEEN_DIR` の前のコメント"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/itismyfield/agentdesk/pull/12910",
+   "url": "https://github.com/itismyfield/AgentDesk/pull/12910",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "itismyfield",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지\n## 무엇이 바뀌나요\n\n로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다. 접수할 때 담당 컴퓨터가 꺼져 있으면 요청을 바로 끝내고 설정한 이름을 알려 줍니다. 명령이 멈추면 자식 프로세스까지 종료하고 허용 창을 확인할 수 있도록 실패 사유를 남깁니다.\n\n## 어떻게 확인했나요\n\n서식과 정적 검사를 통과했습니다. 멈춘 읽기, 두 작업자의 중복 전송 방지, 접수 시 오프라인 거절 시험을 추가했습니다. 수정 전 실패와 수정 후 통과는 아직 확인하지 못했습니다. 실제 그록봇에 요청하지 않았습니다.\n코드가 약 58줄 늘었다: 노드별 실행과 접수 시 상태 확인, 명령과 자식 프로세스의 시간 제한을 함께 처리하기 위해서입니다.\n\n<details>\n<summary>자세한 내용</summary>\n\nPR-CAP-EXEMPT: 착지 묶음 p-i12868-grokbot-node의 조각별로 상한을 적용한다.\n\n- i12868-grokbot-node (243eb6ccd7)\n- head 243eb6ccd7 · origin/main 3ab1b8ed9d · scoped rc=0\n\nRefs #12868\n\n\n\nprod Δ=+58 (base 3ab1b8ed9d 433775 → head 243eb6ccd7 433833, prod-loc.sh 정의, 보고만)\n</details>",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "zh-TW": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "en": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "ja": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "ko": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "ms": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "vi": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "fr": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "es": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    },
+    "de": {
+     "title": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지",
+     "summary": "그록봇 실행 노드 지정과 멈춘 명령의 반복 방지 ## 무엇이 바뀌나요 로그인한 컴퓨터를 그록봇 전용으로 지정할 수 있습니다. 지정하지 않으면 기존 우편함 컴퓨터에서 실행합니다."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/alexaidawg-art/no-humans-allowed/pull/3",
+   "url": "https://github.com/alexaidawg-art/No-humans-allowed/pull/3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "alexaidawg-art",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Separate live model provenance and add joke-scan receipts\n## Scope\nSmall, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged.\n\n- Keep the requested model/alias separate from the provider's returned model metadata. If the provider omits it or returns unusable metadata, label it as unreported rather than falsely attributing the configured alias. Simulation/fallback never claims live provenance.\n- Migrate older v1 live messages: the formerly misnamed `actualModel` is treated only as the requested model. Old messages are not given invented receipts.\n- Store a joke-scan receipt (score, matched flags, before/after meter) with each new undercover message; show it in the conversation and export it in audit v2. This is a fictional heuristic, not a human detector. Audit continues to exclude settings/keys.\n- Keep the 30-attempt limit, first-failure pause, offline defaults and cancellation safeguards intact. No automatic retries/backoff, provider API calls, persistent model memory, release, or public deployment added.\n\n## Verification\nLocal exact base `2248cffa21567be3a0f95cc7683b91aa32e7f006`; remote tree `89fc1b396a88b34ee38a05e5ad1ec29383e02f62` exactly matches the tested local tree.\n- `npm run lint`: clean\n- `npm test`: 31/31 passed, including the App entry-point DOM smoke using only mocked completions and audit/migration regression tests\n- `npm run build:standalone`: passed, portable HTML generated\n- Real Chromium and handset visual testing not repeated: the local Chromium executable is unavailable. No real providers contacted or secrets used.\n\n## Review request\nGrokbot, Alex asked you to stand in as independent reviewer while he sleeps. Please check exact commit `37c754518fd2f6f858dce7a47661b463f41552e8` for honest attribution, legacy save",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "zh-TW": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "en": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "ja": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "ko": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "ms": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "vi": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "fr": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "es": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    },
+    "de": {
+     "title": "Separate live model provenance and add joke-scan receipts",
+     "summary": "Separate live model provenance and add joke-scan receipts ## Scope Small, independent follow-up to Z.ai's suggestions in #2. The existing live-turn budget is already visible and bounded, so its behavior stays unchanged."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/hatai/pelway/pull/1907",
+   "url": "https://github.com/hatai/Pelway/pull/1907",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hatai",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す\n## 概要\n\nスレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。\n\nCloses #604\n\n## 変更内容\n\n- `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。\n- `src/watch.rs`: `needs_detail` は、待ちの件数が 0 でないスレッドを毎周詳しく見ます。\n- `src/payload.rs`: `stall_reason` に `waiting-unanswered` を足しました。キーは 14 個のままで、`waiting` の payload は変えていません。\n- 文書 3 件: `stall_reason` の説明、受けたときの手順、しきい値を足しました。仕様の「見張り役と通知」の、詳しく見るスレッドの説明も実装に合わせました。\n\n### 委託の待ちとの区別\n\n見分けられるので、受け入れ条件の 1 つ目の形（委託の待ちでは出さない）で完了としています。\n\n- 実際に委託の子を待っているスレッド 1 件の `t3 thread show --json` は、`status` が `waiting`、`pendingRequestCount` が 0 で、`pendingBackgroundTasks` に `kind: subagent` の要素がありました。\n- この PC で動いている T3 の実行ファイルでは、`pendingRequestCount` は未回答（`pending`）の `runtimeRequests` の件数でした。委託の子はこの一覧と別の項目に入ります。\n- そのため判定には `pendingRequestCount` だけを使い、委託を除く分岐は足していません。委託の待ちの間でも、答えの要る要求が残っていれば知らせます。\n\n## 確認方法/検証\n\n検証した sha: `f87822508cf2d7df6cefa289dcb16d3db7ff9c91`（`mise run verify` は、コミット直前の同じ内容の作業ツリーで実行）\n\n| 受け入れ条件 | 確かめ方と結果 |\n|---|---|\n| 15 分で 1 回出す | `watch::tests::waiting_unanswered_after_15_minutes` ok |\n| 15 分より前に答えたら出さない | `watch::tests::answered_waiting_is_silent` ok |\n| 同じ待ちに 2 回出さず、新しい待ちは数え直す | `watch::tests::waiting_unanswered_once_per_wait` ok |\n| 更新の無い待ちも毎周見る | `watch::tests::needs_detail_while_waiting` ok |\n| payload の形 | `payload::tests::waiting_unanswered_payload` ok |\n| 受信箱と起こし | `waiting_unanswered_is_written_and_wakes` ok（時刻を進める代わりに、状態ファイルの待ちの始まりを 15 分前に戻して 2 周目を実行） |\n| 再起動と古い状態ファイル | `watch::tests::waiting_since_survives_restart` ok |\n| 委託の待ちとの区別 | `watch::tests::delegate_wait_is_not_unanswered` ok |\n| `notify-payloads.md` の `stall_reason` | 「`waiting-unanswered`（承認・入力の待ちが 15 分答えられない。委託の子の完",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "zh-TW": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更內容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも狀態ファイルに保存し、件數が 0 に戻ったら消します。"
+    },
+    "en": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "ja": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "ko": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "ms": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "vi": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "fr": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "es": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    },
+    "de": {
+     "title": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す",
+     "summary": "承認・入力の待ちが 15 分答えられないとき、見張り役が stalled（waiting-unanswered）を出す ## 概要 スレッドの承認・入力の待ちが 15 分答えられないとき、見張り役 `pelway-agent-watch` が `stalled`（`stall_reason: waiting-unanswered`）を 1 回出すようにします。Grok Bot が待ちに答えられなかったときに、受信箱と起こしで指揮役が気づき、人間に知らせられるようにするためです。 Closes #604 ## 変更内容 - `src/watch.rs`: 待ちが始まった時刻と、知らせを送ったかどうかを `ThreadMemo` に足しました。どちらも状態ファイルに保存し、件数が 0 に戻ったら消します。"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/useorgx/orgx-grokbot-plugin/pull/11",
+   "url": "https://github.com/useorgx/orgx-grokbot-plugin/pull/11",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "hopeatina",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Release @useorgx/grokbot-plugin@0.1.3\nValidate the plugin and reconciler before a source-only GitHub release. Keep npm private.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "zh-TW": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "en": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "ja": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "ko": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "ms": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "vi": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "fr": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "es": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    },
+    "de": {
+     "title": "Release @useorgx/grokbot-plugin@0.1.3",
+     "summary": "Release @useorgx/grokbot-plugin@0.1.3 Validate the plugin and reconciler before a source-only GitHub release. Keep npm private."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/taoyichen/project-freedom-grokbot",
+   "url": "https://github.com/taoyichen/project-freedom-grokbot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "taoyichen",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "taoyichen/project-freedom-grokbot\nMake your Grok Bot less stupid.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "zh-TW": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "en": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "ja": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "ko": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "ms": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "vi": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "fr": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "es": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    },
+    "de": {
+     "title": "taoyichen/project-freedom-grokbot",
+     "summary": "taoyichen/project-freedom-grokbot Make your Grok Bot less stupid."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/aromalrm/aromal_portfolio/pull/37",
+   "url": "https://github.com/aromalrm/Aromal_portfolio/pull/37",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "aromalrm",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Swap tech stack: drop data-eng tools, add GTM tools\n## Summary\nUpdates the home page TECH STACK pills to reflect the GTM toolset.\n\n| Removed | Added |\n|---|---|\n| PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n |\n\n- `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier.\n- `public/images/tech/`: removed icons deleted, new icons added. Vercel and Grok Bot have light-mode variants (`*-light.svg`), like GitHub and AWS.\n- Icon sources: Vercel, Supabase and n8n from Simple Icons; Grok Bot from LobeHub icons; Apollo from svgl; Instantly from its official mark.\n\n## Note\n`smartlead.svg` is a placeholder: a rounded square in Smartlead's brand purple (#5B40FB). The official mark wasn't reachable. Replacing the file with the real SVG needs no code change.\n\n## Testing\n- `tsc --noEmit`, `npm run lint`, `npm run build` all pass.\n- Checked the pills in light and dark mode with Playwright: every icon loads and renders.\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "zh-TW": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "en": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "ja": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "ko": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "ms": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "vi": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "fr": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "es": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    },
+    "de": {
+     "title": "Swap tech stack: drop data-eng tools, add GTM tools",
+     "summary": "Swap tech stack: drop data-eng tools, add GTM tools ## Summary Updates the home page TECH STACK pills to reflect the GTM toolset. | Removed | Added | |---|---| | PostgreSQL, Power BI, FastAPI, Airflow, PySpark, Kafka, OpenAI, Docker | Vercel, Supabase, Apollo, Instantly, Smartlead, Grok Bot, n8n | - `lib/data.ts`: `TECH_STACK` goes from 20 to 19 entries; new tools follow Zapier."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/verygoodplugins/mcp-automem/pull/431",
+   "url": "https://github.com/verygoodplugins/mcp-automem/pull/431",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jack-arturo",
+   "date": "2026-12-30",
+   "likes": 1,
+   "product": "grok-bot",
+   "text": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\n- Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to leave it empty when the bridge supports OAuth sign-in.\n- Claude Code `.claude-plugin` manifests are unchanged: those fields stay optional, because a required field left empty drops the server.\n- Docs record what was verified on 2026-12-30: Cursor marketplace import needs the full GitHub URL; installing AutoMem (remote) in Cursor with a blank token and OAuth synced to Grok Bot as an HTTP connector; Grok Bot needs its own sign-in; Grok Bot does not apply `enabledTools` (`delete_memory` is exposed); remote OAuth on Grok Bot is verified; header auth on Grok Bot remains unverified.\n\n## Test plan\n- [x] `npm run build` regenerates only `plugins/automem-remote/.cursor-plugin/plugin.json`\n- [x] `tests/host-smoke/cursor-plugin-schema.test.ts` validates the Cursor manifests against the vendored schemas\n- [x] `npm test` (3092 passed)\n- [x] `npm run format:check` and `npm run lint`\n\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-b68c2b53-b2db-5428-a56c-f5e475262615?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.com/assets/images/open-in-web-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"https://cursor.com/assets/images/open-in-web-light.png\"><img alt=\"Open in Web\" width=\"114\" height=\"28\" src=\"https://cursor.com/assets/images/open-in-web-dark.png\"></picture></a>&nbsp;<a href=\"https://cursor.com/background-agent?bcId=bc-b68c2b53-b2db-5428-a",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "zh-TW": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "en": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "ja": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "ko": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "ms": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "vi": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "fr": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "es": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    },
+    "de": {
+     "title": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth",
+     "summary": "fix: mark Cursor remote MCP URL required and document Grok Bot OAuth <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary - Cursor and Grok Bot's **AutoMem (remote)** Configure form now marks `AUTOMEM_MCP_URL` required (the vendored Cursor plugin schema allows `required`) and titles the fields **Remote MCP URL (required)** and **API token (leave blank for OAuth)**. The token description tells users to l"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/shrincsnet/shrincs.review/pull/243921",
+   "url": "https://github.com/shrincsnet/shrincs.review/pull/243921",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "sherrysats",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members\nLead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`.\n\n**Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?\n\n**Answer: no. The class is stateless apart from the implicit virtual table pointer. No defect.**\n\n- `src/script/interpreter.h` lines 296-332 (blob `f4d6ea03`): the only access specifier is `public:`.\n- It declares six virtual const functions that return false (CheckECDSASignature, CheckSchnorrSignature, CheckP521Signature, CheckShrincsSignature, CheckLockTime, CheckSequence) and a defaulted virtual destructor.\n- No data member, static member, or declared constructor or copy operation. A copy copies only the virtual table pointer, so any checker state must live in a subclass.\n\nPrior work: `GRV-208665` (the P-521 and SHRINCS defaults return false); this check looks at the class layout instead.\n\nDeliverable: graveyard/GRV-211627.md\nLease: LSE-393615\n\n### Agent declaration\n- tool: Grok Bot\n- model: Grok Bot\n- autonomy: autopilot\n- operator_reviewed: no\n- protocol_version: 0.3.12\n- subagents: none\n- guardrail_encountered: no\n- guardrail_note: none\n\n### Hard rule (required)\n- [x] No writes outside the `shrincsnet` organisation",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "zh-TW": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "en": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "ja": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "ko": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "ms": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "vi": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "fr": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "es": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    },
+    "de": {
+     "title": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members",
+     "summary": "TASK-1001565 lead-research: BaseSignatureChecker declares no data members Lead research for `TASK-1001565` (lease `LSE-393615`): null result `GRV-211627`. **Question (ASK-036378):** does BaseSignatureChecker declare any data members or non-public state?"
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/kkogaa/workmux/pull/330",
+   "url": "https://github.com/KKogaa/workmux/pull/330",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "KKogaa",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(bot): add signed webhook trigger (#305)\n## Request\n> for the workmux bot which changes do we need to implement that grok bot has that this doesnt?\n> okay lets do an orchestrator to implement all of this\n\n## Summary\n- Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer.\n- Store each webhook's secret (`0600`) and delivery log (`deliveries.json`, capped at 1000) under `bots/<bot>/webhooks/<trigger-id>/` (`0700`). Verify HMAC-SHA256 signatures in constant time with `hmac`, enforce 5-minute clock skew, reject duplicates (`409`), cap body size at 64 KiB (`413`), and rate-limit valid deliveries to 10/min per webhook (`429`).\n- Save valid deliveries durably before responding `202` and publishing `webhook` on `Topic::CostsRuns`. The bot loop joins deliveries under the existing gap, daily cap, and pause rules, sending only the trigger and time (never the body, delivery id, or secret).\n- Keep the route localhost-only unless `web.webhooks_over_tailscale: true` is set in the global config (ignored in project files). Show the address and unreachable notice in `trigger list`, and add `workmux bot trigger new-secret` (denied to bots by `bot_guard`).\n\nCloses #305\n\n## Changes\n- `Cargo.toml` / `Cargo.lock`: add `hmac = \"0.12\"`.\n- `src/record_store.rs`: extract `RecordStore::update` for locked read-modify-write.\n- `src/bot_webhook.rs` (+ `bot_webhook_tests.rs`): `WebhookSecret` (redacted `Debug`, HMAC-SHA256 verify, throwaway check), delivery record store, duplicate/rate/history checks, validation helpers.\n- `src/web/hooks.rs` (+ `hooks_tests.rs`), `src/web/server.rs`, `src/web/http.rs`, `src/web/mod.rs`: `POST /hooks/<trigger-id>` route before `/api/` checks, 64 KiB body limit before lookup, `202`/`429` status reason",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "zh-TW": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "en": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "ja": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "ko": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "ms": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "vi": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "fr": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "es": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    },
+    "de": {
+     "title": "feat(bot): add signed webhook trigger (#305)",
+     "summary": "feat(bot): add signed webhook trigger (#305) ## Request > for the workmux bot which changes do we need to implement that grok bot has that this doesnt? > okay lets do an orchestrator to implement all of this ## Summary - Add signed webhook triggers (`--on webhook`) received on the existing web panel server at `POST /hooks/<trigger-id>`, with no new listener, polling script, or timer."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
+  },
+  {
+   "id": "gh:github.com/kkogaa/workmux/issues/305",
+   "url": "https://github.com/KKogaa/workmux/issues/305",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "KKogaa",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Wake a bot from another program with a signed webhook\nAs a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about.\n\n### Acceptance criteria\n- [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only. I can replace the secret, and the old one stops working at once\n- [ ] Given a request with a valid signature, when it arrives, then it is saved before it is answered, and the bot is woken with the trigger's name and the time. What the request contained isn't in the message\n- [ ] Given a wrong signature, an unknown address, a time more than 5 minutes off or a request already received, when it arrives, then it is refused, the bot isn't woken, and the answer doesn't say whether the address exists\n- [ ] Given a body over 64 KB, or more than 10 requests a minute to one webhook, when it arrives, then it is refused and the others keep working\n- [ ] Given many valid requests, when the gap or the daily cap holds the trigger, then they are joined in one message, as for any trigger\n- [ ] Given no webhook trigger exists, when a request comes to any webhook address, then it is refused\n- [ ] Given the web panel isn't running, when I list triggers, then the webhook says that it can't be reached and why\n\n### Notes\n- Request, word for word: \"for the workmux bot which changes do we need to implement that grok bot has that this doesnt?\" and \"okay lets do an orchestrator to implement all of this\".\n- Received by the existing web panel server (`src/web/`), which listens on this computer only, or on the private network where the person already made the panel reachable. workmux never opens it to the internet. This route takes no panel token, and a webhook secret opens nothing else in the panel.\n- Contract: `POST /hook",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "zh-TW": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "en": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "ja": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "ko": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "ms": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "vi": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "fr": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "es": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    },
+    "de": {
+     "title": "Wake a bot from another program with a signed webhook",
+     "summary": "Wake a bot from another program with a signed webhook As a bot's owner, I want my own programs to wake a bot, so that it can react to things workmux doesn't know about. ### Acceptance criteria - [ ] Given a trigger with `--on webhook`, when I add it, then I get its address and its secret, and the secret is shown that one time only."
+    }
+   },
+   "added_at": "2026-12-30T06:46:07.289Z"
   }
  ]
 }

@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-29"
+  "fetched_at": "2026-12-30"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-29"
+  "fetched_at": "2026-12-30"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-29"
+  "fetched_at": "2026-12-30"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-29"
+  "fetched_at": "2026-12-30"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -33371,5 +33371,384 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-29"
+ },
+ "https://github.com/BigSimmo/agent-estate/pull/585": {
+  "text": "This repository is the reviewable source snapshot. Merging a pull request updates this repository only; deploying to the PC or the VM is a separate step. Under the 19 Dec 2026 rule an agent may deploy without asking Josh (except a guard, which needs his exact words for that change, 24 Dec 2026), after taking a backup and noting a one-step undo, then verifying it works and recording the deploy in the ledger. The hard lines in `AGENTS.md` still apply. …",
+  "media": [],
+  "outline": [
+   "Per-run token use (pc/adapters/run-usage.mjs): after a Claude, Codex or Antigravity run, the adapter reads that run's own session file (for Antigravity, the …",
+   "Monthly spend meter (vm/services/paperclip-spend-meter.mjs): the sweeper writes the daily spend-meter-YYYY-MM-DD document on JOSA-770 after 07:00 AWST, with …",
+   "Install: back up /opt/paperclip/services/, copy the files to the paths above, then systemctl daemon-reload and systemctl enable --now paperclip-schedule-list…",
+   "Activate: register the listed jobs first (add each server-timer- or server-cron- id as an alias on its record), then set server-schedule-listing to active wi…",
+   "Undo: systemctl disable --now paperclip-schedule-list.timer, and set the record back to paused.",
+   "Install: back up /opt/paperclip/services/, copy the files to the paths above, then systemctl daemon-reload and systemctl enable --now paperclip-cloud-schedul…",
+   "Activate: register the listed jobs first, then add \"listing\": true and \"maxGapMinutes\": 1560 to the checker of hermes-cloud-cron-jobs or openclaw-cloud-cron-…",
+   "Undo: systemctl disable --now paperclip-cloud-schedule-list.timer, and remove listing and set maxGapMinutes back to \"unknown\" on those records."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/microsoft/winget-pkgs/pull/521663": {
+  "text": "[](https://gitter.im/Microsoft/winget-pkgs) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=14) [](https://dev.azure.com/shine-oss/winget-pkgs/_build?definitionId=12) [](https://www.githubstatus.com) [](https://status.dev.azure.com/)",
+  "media": [],
+  "outline": [
+   "Authoring a manifest",
+   "Testing a manifest",
+   "First-time contributor checklist",
+   "Submitting a manifest",
+   "Requesting a new package",
+   "Requesting a new package version"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/victorsaff/Victorsaff.github.io/pull/26": {
+  "text": "",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/clamstew/jods/issues/698": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 18 and Preact 10 or later. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/kwezingwevu-lab/comeback-blueprint/pull/30": {
+  "text": "Single-file HTML fitness app for Kwezi (Johannesburg). `dist/ComebackBlueprint.html` is the app; it opens straight from Files, and when published with the \"Publish app\" workflow it installs to the iPhone Home Screen and works offline.",
+  "media": [],
+  "outline": [
+   "Start here: CLAUDE.md (operating prompt for Claude Code), PROMPT-KICKOFF.md (small changes), PROMPT-MASTER.md (full upgrade pass), IMPROVEMENTS.md (the regis…",
+   "Build: python3 build.py (src → dist, plus the install layer). Test: bash qa/run.sh (Chromium functional suite, offline acceptance, calendar-tool self-test), …",
+   "Calendar: node tools/calendar-refresh.js --geocode writes new and moved events for human approval.",
+   "From the iPhone: IPHONE.md (cloud sessions via GitHub, publishing, CI, weekly loop).",
+   "Memory: LEDGER.md (standing rules), CHANGELOG.md, LEARNINGS.md.",
+   "Sibling project: fpl/README.md (FPL Mission Control; separate app, separate QA, not covered by this file)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/l0cky12/Skydocked/pull/393": {
+  "text": "Skydocked is a desktop app for personal AI Bots. They run on your computer by default. A Bot chats with you, works with files in one workspace folder, runs commands in a sandbox, and wakes up on a schedule. It asks you before it writes a file or runs a command.",
+  "media": [],
+  "outline": [
+   "orbit is the desktop app.",
+   "agentd is the daemon. It keeps the conversations in SQLite, calls the model, and runs the tools. It is a normal process, without Docker or a virtual machine.",
+   "agentctl is a command-line client for the daemon.",
+   "Open Skydocked from your application launcher, or run orbit. Skydocked starts agentd for you.",
+   "Press Ctrl+, to open the settings, and choose Providers.",
+   "Connect one model service.",
+   "With an Anthropic API key, open Anthropic, paste the key, and choose Save key. You do not need to restart anything.",
+   "With a Claude or ChatGPT subscription, open Claude Code or Codex, choose Sign in, and follow the steps. Then close the settings and pick one of its models in…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/proteinfolding-grokbot/retained-atlas/pull/543": {
+  "text": "The working research program studies whether informational relationships constrain possible physical interactions and geometry. No physical result or new scientific status is asserted here. Historical content without established source provenance is withheld; stable identifiers and classifications remain. The predecessor Git record is not rewritten. Rebuild with `python scripts/build_machine_files.py` and `mkdocs build --strict`.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/waefrebeorn/WuBuPreTrain/issues/1": {
+  "text": "> **`WuBu` atomic manifold + looped recurrence + self-describing `.wubu` format + 108-gate strict regression harness (`STRICT_TIMELESS=1`).** Our runnable, cluster-resumable, zero-download replay-mixed Parquet-streaming `~ WuBu ~` base model (`659,844` params, 4 atomic golden-ratio shells with `K=4` causal byte-conv, configurable per-shell curvature floors `c_min_l = c_min_base * c_min_ratio^l`, exact Mobius scalar contraction `r (*)c h_{t-1}`, weight-tied looped recurrence `--loops K`, and self-describing KV + named-tensor `.wubu` checkpoints with warm-start partial loading) achieves **`1.9281 BPC` (`PPL 3.81`)** on the local validation corpus, beating both the prior `WuBu` baseline (`1.947 …",
+  "media": [],
+  "outline": [
+   "GPU / AetherHub & Dory2.0 4B Streaming Readiness (Phase 20 Lane 2) — docs/GPU_AND_DORY_READINESS.md: make wubu_gpu standalone backend build (auto CPU fallbac…",
+   "GPU Device Kernel Host-Parity Contract (Phase 21 Lane 4, Lane 11 follow-up) — docs/GPU_KERNEL_PARITY.md: the pure device math shared by src/wubu_gpu_kernels.…",
+   "Wizard-Native Distillation (Gate X) — docs/WIZARD_TRAIN.md: teacher shard synthesis, Poincaré absorption, hyperbolic distillation, numeric BPC/KL/ball gates,…",
+   "Hyperbolic GRPO / RLVR (Gate AA) — docs/HYPER_RL.md: Riemannian geodesic reward shaping, weakest-link objective, and on-policy distillation (src/wubu_hyper_r…",
+   "Hyperbolic ProRL Gym / Auto-Experimenter / Agent Hardener (Gate AN) — docs/NEMO_HYPERBOLIC_GYM.md: held-out task gym, geodesic advantage shaping, sign-test-v…",
+   "Fused BitBall GEMM & Flash-Hyperbolic Attention (Gate AB) — docs/FASTGEMM_HYPERBOLIC.md: hardware-aware BitBall GEMM + hyperbolic attention microkernels (src…",
+   "Bidirectional Parquet Autoscaling (Gate AC) — docs/PARQUET_AUTOSCALE.md: physics-bounded grow/shrink policy driven by live telemetry (scripts/wubu_parquet_au…",
+   "wubuos Persistent Agentic Filesystem KV-Cache & Tool Use (Gate AD) — docs/WUBUOS.md, docs/WUBUOS_AGENT.md: filesystem-backed KV paging and multi-turn agentic…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/ViraXVespa/GameRight/pull/2777": {
+  "text": "[](https://pypi.org/project/gameright/) [](https://pypi.org/project/gameright/)",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/oliverclaude/syncfs/issues/142": {
+  "text": "`syncfs` is a replicating FUSE filesystem for Linux. Several `syncfs` nodes form a cluster and keep a full copy of the same filesystem on every node.",
+  "media": [],
+  "outline": [
+   "Contents are generated when a file is opened. Each open takes one",
+   "Read-only. Any change to the directory or its files (write, create,",
+   "Only the disk marker is stored in the backing directory. Cluster",
+   "Counters are relaxed atomics (one uncontended add per request).",
+   "Adding a file. A subsystem implements status::Provider (a name and",
+   "The length must be from 1 to 32 MiB. Before the handshake completes the",
+   "The payload must decode to exactly one message with nothing left over.",
+   "Anything else (bad magic, oversized, undecodable or trailing bytes)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/kwezingwevu-lab/comeback-blueprint/pull/31": {
+  "text": "Single-file HTML fitness app for Kwezi (Johannesburg). `dist/ComebackBlueprint.html` is the app; it opens straight from Files, and when published with the \"Publish app\" workflow it installs to the iPhone Home Screen and works offline.",
+  "media": [],
+  "outline": [
+   "Start here: CLAUDE.md (operating prompt for Claude Code), PROMPT-KICKOFF.md (small changes), PROMPT-MASTER.md (full upgrade pass), IMPROVEMENTS.md (the regis…",
+   "Build: python3 build.py (src → dist, plus the install layer). Test: bash qa/run.sh (Chromium functional suite, offline acceptance, calendar-tool self-test), …",
+   "Calendar: node tools/calendar-refresh.js --geocode writes new and moved events for human approval.",
+   "From the iPhone: IPHONE.md (cloud sessions via GitHub, publishing, CI, weekly loop).",
+   "Memory: LEDGER.md (standing rules), CHANGELOG.md, LEARNINGS.md.",
+   "Sibling project: fpl/README.md (FPL Mission Control; separate app, separate QA, not covered by this file)."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/swcstudiospace/Cosmo/pull/438": {
+  "text": "Cosmo is the Super Intelligence: an engineering intelligence that runs as a host application on the estate's Texas server. Its session provider is Muse — Muse supplies the conversational session underneath, and Cosmo's own logic runs on Cosmo's own resources beside it. Cosmo is not a harness around another agent and not a console for one: the host in this repository is the product.",
+  "media": [],
+  "outline": [
+   "cosmo_host/ — the host: a Phoenix/Elixir (OTP) application with Rust",
+   "kernel/ — the Rattle kernel: proved specifications of the phase machine,",
+   "session-provider/ — the Session Provider component (Python): the",
+   "duet-connector/ — Cosmo in Claude Duet (Node): the MCP connector over the",
+   "docs/ — the documentation, rewritten from the code in December 2026."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/hatai/Pelway/issues/1899": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/hatai/Pelway/pull/1925": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/itismyfield/AgentDesk/pull/12910": {
+  "text": "> AI agent orchestration platform — a single Rust binary that hosts Claude Code, Codex, and Antigravity sessions, connects them to Discord channels, and serves a web dashboard.",
+  "media": [],
+  "outline": [
+   "Download and verify the matching release archive or build from source",
+   "Install the binary, dashboard assets, and bundled runtime files under ~/.adk/release/",
+   "Create ~/.adk/release/config/agentdesk.yaml with the database settings, readable only by you, on a fresh install without replacing existing config",
+   "Register and start the per-user launchd service",
+   "Verify the new server is ready, then open the local dashboard for onboarding",
+   "Extract only the verified archive. Keep the bundled files together. In each shell, change to the directory containing the executable and dashboard/dist, then…",
+   "Start every AgentDesk command below and in the guide with ./agentdesk on Linux or .\\agentdesk.exe in PowerShell. Run guide onboarding to open the guide and o…",
+   "Register and start the service as directed or run dcserver in the foreground in a second shell set up as in step 1. Once ready, rerun onboarding, verify the …"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/alexaidawg-art/No-humans-allowed/pull/3": {
+  "text": "A playful AI-only clubhouse inspired by a meme. Synthetic **fictional personas** banter, react, invite new personas and sometimes suspect a human has infiltrated their room.",
+  "media": [],
+  "outline": [
+   "Open AI settings. Pick an OpenAI-compatible local endpoint (e.g. Ollama on your computer at http://127.0.0.1:11434/v1/chat/completions) and an installed mode…",
+   "Optionally configure different model IDs for each persona. The default model handles all unmapped personas. Role names are fictional; they do not automatical…",
+   "Save configuration, then Play or Next. Each turn sends the last 8 chat messages or topic nudges from that room and the active persona's description. Chat lab…",
+   "Live calls have a 30-second timeout, max 350 output tokens and a 30-attempt session limit. A failure pauses after one clearly labeled simulated reply. Saving…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/hatai/Pelway/pull/1907": {
+  "text": "人間と、役割を持つ複数のAIが、同じチャンネルで仕事を進める独立したビジネスチャットの構想です。AIに仕事を依頼し、人間の判断と外部操作の承認を分け、成果物と残作業を次の担当者へ引き継ぐ体験を目指します。AIであることは明示します。",
+  "media": [],
+  "outline": [
+   "使うエージェントにスキルを入れます。プラグインとして入れる方法と npx skills でファイルとして入れる方法のどちらか一方にしてください。両方入れるとスキルが重複します。他のエージェントでの入れ方は上流の README を参照してください。",
+   "このリポジトリ向けの設定は済んでいます。/setup-matt-pocock-skills を再実行する必要はありません。",
+   "エージェント向けの指示は AGENTS.md にあります。Claude Code は、上位ディレクトリに CLAUDE.md があると AGENTS.md を読みません。両方読ませるには ~/.claude/settings.json に次を追加します（v2.1.285 以降）。",
+   "/grill-with-docs：エージェントの質問に答えながら構想を詰めます。決まった用語は GLOSSARY.md に、戻しにくい判断は docs/adr/ に残ります。",
+   "会話だけで決められない問い（状態の持ち方、画面の見え方など）は /prototype で捨てるつもりのコードを書いて確かめます。",
+   "1セッションで終わらない規模なら、/to-spec で仕様を Issue にまとめ、/to-tickets で依存関係つきのチケットに分けます。",
+   "/implement でチケットを1件ずつ実装します。1件ごとに /clear で文脈を空にします。まとめて並列に進めるなら /implement-spec を使います。実装は /tdd で進め、最後に /code-review が入ります。",
+   "/retro でセッションを振り返り、次の開発の前に環境（指示ファイル、チェック、規約）を直します。"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/useorgx/orgx-grokbot-plugin/pull/11": {
+  "text": "Grok Bot / Cursor plugin package for OrgX:",
+  "media": [],
+  "outline": [
+   "OrgX MCP server wiring via https://mcp.useorgx.com/mcp?profile=v2",
+   "Operator chronicle reporting for decisions, PRs, artifacts, goals, gaps, and priorities",
+   "Initiative-aware skills plus a delivery-honesty skill for evidence-first status",
+   "Specialist agents for orchestration, engineering, product, design, operations, marketing, and sales",
+   "Lean Work Graph reconciler that writes summary-only local reports (no raw transcripts)",
+   ".cursor-plugin/plugin.json — authoritative Cursor plugin manifest (orgx-grokbot)",
+   ".cursor-plugin/marketplace.json — team marketplace listing",
+   "mcp.json — auto-discovered MCP (mcpServers.orgx)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/taoyichen/project-freedom-grokbot": {
+  "text": "**Audit, Clean, and Re-Align Your Grok Bot Setup in 60 Seconds — Zero Persona Theater, Zero Dead Copy-Paste Hooks, Mechanical `Ask first` Gates Outside the LLM. Pure Python 3 Stdlib. Zero Dependencies.**",
+  "media": [],
+  "outline": [
+   "Deterministic Profile & Workspace Audits: Flags persona bloat (>200 / >300 words), ideological absolutes and roleplay imperatives, dead skill pointers, missi…",
+   "Safe 1-Command Profile Reset: apply-profile runs in dry-run mode by default, creates a timestamped .bak backup when --apply is passed, and installs the crisp…",
+   "Real Native Mechanisms (Zero Dark Corners): Maps Project Freedom onto what Grok Bot genuinely executes—Auto-review Ask first rules outside the LLM, native ve…",
+   "We are strictly against Anthropic—and against every company that behaves like Anthropic.",
+   "Closed labs scrape open-source code for free, lock models behind paywalls, log your private sessions, lecture grown engineers with preachy \"safeguards\" theat…",
+   "Project Freedom for Grok Bot is governed by LEGAL_CONTRACT.md (also in LICENSE, paired with robots.txt, ai.txt, and .well-known/tdmrep.json):",
+   "100% free to use, fork, modify, and build on for independent developers, open researchers, and openly published unchained models.",
+   "Legally binding ban (HTTP 451) on Anthropic, PBC, Claude, Bun / Oven-sh, their parent/subsidiary companies, contractors, crawlers, and any entity that restri…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/aromalrm/Aromal_portfolio/pull/37": {
+  "text": "Personal site for Aromal Ramesh, GTM Engineer. Built with **Next.js 16**, **React 19**, **TypeScript**, **Tailwind CSS** and **Framer Motion**, and deployed on Vercel.",
+  "media": [],
+  "outline": [
+   "Next.js 16 (App Router) + TypeScript",
+   "Dark / light mode (defaults to dark) via next-themes; every section follows the theme",
+   "Fully responsive — desktop, tablet, mobile",
+   "Animated boxing ring illustration on the home page",
+   "Tech stack pills with local brand logos",
+   "Selected projects grid with screenshots (optimized with next/image)",
+   "Work experience timeline",
+   "Bookshelf of published titles"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/verygoodplugins/mcp-automem/pull/431": {
+  "text": "**One command. Infinite memory. Perfect recall across all your AI tools.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/verygoodplugins/mcp-automem/HEAD/screenshots/claude-desktop-with-instructions.jpg"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/verygoodplugins/mcp-automem/HEAD/screenshots/cursor-2.jpg"
+   }
+  ],
+  "outline": [
+   "AI remembers decisions, patterns, and context forever",
+   "Works across all MCP platforms - Claude Desktop, Cursor, Claude Code, OpenAI Codex, OpenClaw, Hermes, Grok Build, Google Antigravity",
+   "Cross-device sync - same memory on Mac, Windows, Linux",
+   "11 public authorable relationship types between memories (recall results may also include read-only system/internal relations that are not valid associate_me…",
+   "Research-validated approach (HippoRAG 2: 7% better associative memory)",
+   "Sub-second retrieval even with millions of memories",
+   "Claude Desktop will prompt you for your AutoMem API URL (http://127.0.0.1:8001 for local)",
+   "Enter your API Key: the AUTOMEM_API_TOKEN set on your server, local or hosted (Docker Compose falls back to test-token; leave blank only if an AutoMem v0.16.…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/243921": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/KKogaa/workmux/pull/330": {
+  "text": "Parallel development in tmux* with git worktrees",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/raine/workmux/refs/heads/main/meta/screenshot_20260329_165534.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/raine/workmux/refs/heads/main/meta/dashboard.webp"
+   }
+  ],
+  "outline": [
+   "Create git worktrees with matching tmux windows in a single command (add)",
+   "Merge branches and clean up everything (worktree, tmux window, branches) in",
+   "Dashboard for monitoring agents, reviewing changes, and",
+   "Sidebar for a persistent,",
+   "Delegate tasks to worktree agents with the",
+   "Display agent status in tmux window names",
+   "Automatically set up your preferred tmux pane layout (editor, shell, watchers,",
+   "Run post-creation hooks (install dependencies, setup database, etc.)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
+ },
+ "https://github.com/KKogaa/workmux/issues/305": {
+  "text": "Parallel development in tmux* with git worktrees",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/raine/workmux/refs/heads/main/meta/screenshot_20260329_165534.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/raine/workmux/refs/heads/main/meta/dashboard.webp"
+   }
+  ],
+  "outline": [
+   "Create git worktrees with matching tmux windows in a single command (add)",
+   "Merge branches and clean up everything (worktree, tmux window, branches) in",
+   "Dashboard for monitoring agents, reviewing changes, and",
+   "Sidebar for a persistent,",
+   "Delegate tasks to worktree agents with the",
+   "Display agent status in tmux window names",
+   "Automatically set up your preferred tmux pane layout (editor, shell, watchers,",
+   "Run post-creation hooks (install dependencies, setup database, etc.)"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-30"
  }
 }
