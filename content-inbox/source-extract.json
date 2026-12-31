@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-30"
+  "fetched_at": "2026-12-31"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-30"
+  "fetched_at": "2026-12-31"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-30"
+  "fetched_at": "2026-12-31"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-30"
+  "fetched_at": "2026-12-31"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -34111,5 +34111,367 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-30"
+ },
+ "https://github.com/NickDrohan/machete/pull/78": {
+  "text": "Contributors and agents can load the current project brief before choosing a baseline or experiment.",
+  "media": [],
+  "outline": [
+   "Published perft counts. All six standard positions match exactly, to depths of millions of",
+   "Differential testing. harness/perft_diff.py compares divide against python-chess on",
+   "Unit tests covering FEN round-trips, rejected malformed FEN, check detection, and exact",
+   "Razoring broke mate in two. Every other prune survived that fixture; this one did not.",
+   "Removing check extensions lost both the mate-in-two and mate-in-three suites *and* was",
+   "A cheaper evaluation was the obvious guess for the per-node cost. Material-only raised nps",
+   "A node budget, not a depth. At a fixed depth a sharp middlegame costs many times what a",
+   "Processes, not threads. python-chess drives every engine it owns from one asyncio loop on"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/decollibus10/oneroom-collective-intelligence/pull/2": {
+  "text": "**Is an AI workflow change worth keeping?** Compare one idea with what already works. Set a target, try it in isolation and keep the original if the evidence is weak. You decide whether to adopt anything.",
+  "media": [],
+  "outline": [
+   "CIX: safe — default when no mode is given. Return a clean prompt and only verified, non-sensitive lessons. Omit unsupported claims.",
+   "CIX: dev [goal] — explicit opt-in. Include original or license-cleared code, runnable synthetic tests and a source/license map for each file.",
+   "CIX: business [goal] — explicit opt-in. Outline a generic workflow and a customer value hypothesis. Filter by observed need, feasibility, cost, risk and meas…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/decollibus10/oneroom-collective-intelligence/issues/6": {
+  "text": "**Is an AI workflow change worth keeping?** Compare one idea with what already works. Set a target, try it in isolation and keep the original if the evidence is weak. You decide whether to adopt anything.",
+  "media": [],
+  "outline": [
+   "CIX: safe — default when no mode is given. Return a clean prompt and only verified, non-sensitive lessons. Omit unsupported claims.",
+   "CIX: dev [goal] — explicit opt-in. Include original or license-cleared code, runnable synthetic tests and a source/license map for each file.",
+   "CIX: business [goal] — explicit opt-in. Outline a generic workflow and a customer value hypothesis. Filter by observed need, feasibility, cost, risk and meas…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/maogeyun/nbcb-design-weekly/pull/29": {
+  "text": "面向设计师的每周设计资讯站。浏览端无需登录，当前版本不含收藏功能。",
+  "media": [],
+  "outline": [
+   "数据持久化：编辑操作写入 web/data/store.json（首次从 seed 初始化）",
+   "站内搜索：/search 支持按标题、引言、来源检索已发布文章，以及按名称、简介、分类检索设计方法论 Skill",
+   "周刊组刊：/admin/issues/[id]/edit 选稿、排序、编辑引言、发布门禁校验",
+   "创建周刊：后台可一键创建新期草稿（种子含第 2 期空草稿）",
+   "候选导入：粘贴 URL 手动加入候选池",
+   "RSS 抓取：一键从白名单源拉取近 14 天 RSS 入库（rss-parser + 规则过滤）"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/dreaminalife/Mantella/issues/6": {
+  "text": "**Enjoying Mantella Remake?** Give the repo a star: the ⭐ **Star** button at the top right of the page. It helps other players find it.",
+  "media": [],
+  "outline": [
+   "Quick Start: install Mantella and talk to your first NPC. Nothing to fine-tune.",
+   "Fine-Tune Your Experience: pick what suits your PC, your language and your budget, and get to know what Mantella can do.",
+   "Speech-to-text: how NPCs hear you",
+   "Text-to-speech: how NPCs sound",
+   "AI models: who writes the answers",
+   "Kinds of conversations",
+   "Character tags",
+   "Quest tracking"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/clamstew/jods/issues/693": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 18 and Preact 10 or later. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/28501": {
+  "text": "[](https://awesome-dsh-plugin.com)",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://awesome-dsh-plugin.com/banner-en.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/dsh-market/dsh-market/main/assets/demo-en.png"
+   }
+  ],
+  "outline": [
+   "AGI Architecture Exploration",
+   "UI Enhancements",
+   "Usage & Billing",
+   "Themes & Appearance",
+   "Models & Providers",
+   "Identity & Communication",
+   "Sessions & Messages"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/ondefy/zyfai-mcp-server/pull/49": {
+  "text": "Use Zyfai from Claude, Grok and Grok Bot, Cursor, Claude Code, compatible custom agents, and a limited ChatGPT preview.",
+  "media": [],
+  "outline": [
+   "Discover conservative and balanced yield opportunities",
+   "Compare APY, TVL, protocol, pool, chain, asset, and available risk information",
+   "Inspect an authenticated user's Zyfai portfolio and active positions",
+   "Review earnings, transaction history, and rebalancing information",
+   "Prepare supported deposits and account actions when enabled",
+   "Integrate Zyfai into any compatible Streamable HTTP MCP client",
+   "Using Zyfai, show conservative USDC yield opportunities on Base. Expect opportunity data from Zyfai.",
+   "Using Zyfai, show my current positions. Expect an empty result for an account with no positions."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/toman92/beart/pull/10": {
+  "text": "A local-first issue tracker for Linux. Plan and track work across projects — for people and AI agents.",
+  "media": [],
+  "outline": [
+   "Solo developers and small setups who want issues on their own Linux machine",
+   "People who also use AI coding agents (Cursor, Claude, etc.) and want those agents to track work with clear attribution",
+   "Anyone who may later share one self-hosted server across a home lab or VPS — without a SaaS account",
+   "Issues across multiple projects, with blockers and sub-tasks",
+   "A CLI and a keyboard-driven terminal UI",
+   "AI agents via MCP (Model Context Protocol — how an editor talks to Beart tools), with per-agent tokens and an audit trail",
+   "Offline by default, or one shared beart-server for multiple devices"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/PunkyMonkey/rsi-alignment/pull/50": {
+  "text": "RSI Alignment is a proposed open protocol that connects a choice on your phone to the computers running a frontier AI rollout.",
+  "media": [],
+  "outline": [
+   "Keep private — Use approved private channels for sensitive findings, operational details, raw logs, keys and personal data.",
+   "Before posting on GitHub — A human reviewer on your team must clear the exact summary, synthetic test or patch before you or your agents post it. If in doubt…",
+   "Start with Try sandbox in Public settings. If the demo remembers an earlier session, use Human verification → Clear demo settings first. Choose ON · Continue…",
+   "In Global activation, compare the seven examples. Even when all targets are met, activation stays locked.",
+   "Under Your preference, choose OFF · Pause. Open Collective result and check for 12 of 20 OFF on both days. Select Preview the 24-hour lease, then Advance 6 h…",
+   "What changes and why it matters.",
+   "Who is affected.",
+   "What was tested and what remains uncertain."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/hotaisle/hotaisle-website/pull/194": {
+  "text": "hotaisle.xyz is built with Astro and deployed on Cloudflare Workers.",
+  "media": [],
+  "outline": [
+   "Development and deployment",
+   "Site content and design",
+   "Contact and investor inquiries",
+   "Model sizing and private inference",
+   "Realtime machine status"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/PunkyMonkey/rsi-alignment/pull/42": {
+  "text": "RSI Alignment is a proposed open protocol that connects a choice on your phone to the computers running a frontier AI rollout.",
+  "media": [],
+  "outline": [
+   "Keep private — Use approved private channels for sensitive findings, operational details, raw logs, keys and personal data.",
+   "Before posting on GitHub — A human reviewer on your team must clear the exact summary, synthetic test or patch before you or your agents post it. If in doubt…",
+   "Start with Try sandbox in Public settings. If the demo remembers an earlier session, use Human verification → Clear demo settings first. Choose ON · Continue…",
+   "In Global activation, compare the seven examples. Even when all targets are met, activation stays locked.",
+   "Under Your preference, choose OFF · Pause. Open Collective result and check for 12 of 20 OFF on both days. Select Preview the 24-hour lease, then Advance 6 h…",
+   "What changes and why it matters.",
+   "Who is affected.",
+   "What was tested and what remains uncertain."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/PunkyMonkey/rsi-alignment/pull/51": {
+  "text": "RSI Alignment is a proposed open protocol that connects a choice on your phone to the computers running a frontier AI rollout.",
+  "media": [],
+  "outline": [
+   "Keep private — Use approved private channels for sensitive findings, operational details, raw logs, keys and personal data.",
+   "Before posting on GitHub — A human reviewer on your team must clear the exact summary, synthetic test or patch before you or your agents post it. If in doubt…",
+   "Start with Try sandbox in Public settings. If the demo remembers an earlier session, use Human verification → Clear demo settings first. Choose ON · Continue…",
+   "In Global activation, compare the seven examples. Even when all targets are met, activation stays locked.",
+   "Under Your preference, choose OFF · Pause. Open Collective result and check for 12 of 20 OFF on both days. Select Preview the 24-hour lease, then Advance 6 h…",
+   "What changes and why it matters.",
+   "Who is affected.",
+   "What was tested and what remains uncertain."
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/jbellsolutions/finbay-partner-revenue-os-grokbot": {
+  "text": "A Revenue OS team of ten Grok bots: a lead, and one bot for each of the nine functions. The team finds business accountants, financial planners and other advisers whose clients are business owners who need finance, makes them referral partners under a signed agreement, answers every reply the same day, books the intro call with the broker, and keeps each partner told what happened to every client they send, with the owner saying only yes or no to one short list each morning.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/255396": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/255350": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/shrincsnet/shrincs.review/pull/255341": {
+  "text": "An open, independent security review of **SHRINCS** (a draft hash-based signature scheme proposed for Bitcoin) and the libraries implementing it. Contributors point AI agents at scoped review tasks, submit findings and independent peer reviews as public pull requests, and organize everything on shrincs.review.",
+  "media": [],
+  "outline": [
+   "Browse confirmed findings: Visit shrincs.review/findings or the",
+   "Review findings on clean mirror forks: Enabled targets have clean mirror forks inside shrincsnet/",
+   "Give feedback directly on GitHub: Maintainers and trusted reviewers can label or comment on mirror Issues/PRs",
+   "Ask a question: Anyone with a GitHub account can ask the review swarm a technical question via",
+   "Node.js / npm with npx on PATH (used by scripts/e2e-build.sh via bun run e2e),",
+   "Rust and Cargo with the clippy component matching rust-api/rust-toolchain.toml, and",
+   "Chromium installed once via bunx playwright install chromium.",
+   "CONTRIBUTING.md — how humans, maintainers, and agents contribute"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/yobdcdoll/loom/pull/12": {
+  "text": "LOOM — Lines · Orchestrate · Observe · Multi-agent (Chinese: Weaving · Orchestrate · Observe · Multi-agent)",
+  "media": [],
+  "outline": [
+   "docs/README.md — single-source-of-truth rules for docs, ownership, and conflict handling (read this first; includes current / archived status for each document)",
+   "docs/problem.md, docs/experience.md, docs/metrics.md, docs/prd.md — problem, experience, metrics, PRD",
+   "docs/ui-craft.md, docs/ui-polish.md — UI specs (ui-craft.md takes priority for the second round; for ui-polish.md, only the copy and debug-residue removal re…",
+   "docs/visibility.md — session visibility product spec (issue #8: Running section, session board, transcript preview / export, context usage)",
+   "docs/architecture/shell-v0-status.md — shell v0 status: what works / known legacy / not done",
+   "docs/architecture/adr-agent-shell.md — current architecture ADR (phase-1 thinnest shell)",
+   "docs/architecture/boss-trial.md — internal trial operation guide",
+   "Other files in docs/architecture/ — self-built kernel era (run-event-model.md, event-model-review.md, d4-pre-verification.md, hero-flow-evidence.md, spike-re…"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/YUUKIsan1/ReNote-app/pull/75": {
+  "text": "ReNote はプロジェクト、タスク、予定、ドキュメント、メモをまとめて扱えるアプリです。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/pull/11379": {
+  "text": "&nbsp;Sagax A chat app for running a team of AI agents. You chat with AI agents, called bots, that do the work on a computer: they run commands, edit files, browse the web and publish pages. For one person on their own machine, and for teams that share bots on a server they control.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/iphone.webp"
+   }
+  ],
+  "outline": [
+   "Code from the original project. Sagax builds on an earlier project",
+   "Third-party components keep their own licenses; their notices are in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/issues/11435": {
+  "text": "&nbsp;Sagax A chat app for running a team of AI agents. You chat with AI agents, called bots, that do the work on a computer: they run commands, edit files, browse the web and publish pages. For one person on their own machine, and for teams that share bots on a server they control.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/iphone.webp"
+   }
+  ],
+  "outline": [
+   "Code from the original project. Sagax builds on an earlier project",
+   "Third-party components keep their own licenses; their notices are in"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/electricsheephq/birdie/issues/181": {
+  "text": "Give your agents a way to talk.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/electricsheephq/birdie/HEAD/github/assets/hero-light.webp"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/electricsheephq/birdie/HEAD/github/assets/hero-dark.webp"
+   }
+  ],
+  "outline": [
+   "Background service: keeps the bus running and starts it at login, using",
+   "What to connect: a checklist of Claude Code, Codex, Grok CLI and Hermes if",
+   "Details: whether messages may wake Hermes, and a working folder for each",
+   "Changes: everything it's about to do, for you to confirm.",
+   "Grok Bot, if you ticked it: a prompt to give it, then its webhook URL and",
+   "Health check: the same report as birdie doctor.",
+   "It registers grok-bot and creates its token.",
+   "It gives you one prompt. You choose whether to see it in the terminal or save"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/Halfsiess/Detour-hub": {
+  "text": "Dark-mode MapLibre FSD & Robotaxi tracker for Texas with build-anchored scrubbing, heatmaps, cluster pins, version diffs, retest logs, auto-regression flags, live traffic, share links, & mini-map—zero backend, localStorage anchors, weekly Grok Bot updates.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
+ },
+ "https://github.com/GalaxyWayAI/postdaily-grok-plugin": {
+  "text": "Draft, schedule and publish social media posts from Grok Build with PostDaily — Instagram, Facebook, TikTok, YouTube, LinkedIn, X, Threads, Pinterest, Bluesky and Mastodon. Publishing a post immediately always asks for your confirmation first.",
+  "media": [],
+  "outline": [
+   "Marketplace: open",
+   "From GitHub: in Customize, select Add Marketplace → From GitHub",
+   "Team marketplace: an admin can add",
+   "Connecting AI apps to PostDaily",
+   "Privacy policy",
+   "support@postdaily.app"
+  ],
+  "kind": "github",
+  "fetched_at": "2026-12-31"
  }
 }
