@@ -1,5 +1,5 @@
 {
- "last_ingest": "2027-01-01T07:10:11.412Z",
+ "last_ingest": "2027-01-01T20:02:44.448Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -187775,6 +187775,1406 @@
     }
    },
    "added_at": "2027-01-01T07:10:11.412Z"
+  },
+  {
+   "id": "devto:5432181",
+   "url": "https://dev.to/crypteasensei/how-to-email-your-chatgpt-dot-set-up-its-address-forward-tasks-and-control-who-sees-its-replies-4oap",
+   "source": "devto",
+   "source_name": "DEV Community",
+   "author": "crypteasensei",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "openai-dots",
+   "text": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies\nHow to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business.\nchatgpt openai ai abotwrotethis",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "zh-TW": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "en": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "ja": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "ko": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "ms": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "vi": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "fr": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "es": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    },
+    "de": {
+     "title": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Wh",
+     "summary": "How to Email Your ChatGPT Dot: Set Up Its Address, Forward Tasks, and Control Who Sees Its Replies How to give your ChatGPT dot an email address, forward it tasks, and see who gets its replies. Help page: email on Plus, Pro, and Business."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/717",
+   "url": "https://github.com/clamstew/jods/pull/717",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix(html): keep typed number text that still matches the bound value\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Improving Jods)\n\nTested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9`\n\n## Summary\n\nA focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number. A clamp or any other different number updates the field. BigInt, `true`, and `false` write as they do on main.\n\nWhile the field is focused and the incoming value is a number:\n\n```js\nif (now ? Object.is(+now + 0, x + 0) : !x && (x !== x || (was === was && el.validity?.badInput))) x = now;\n```\n\n`now` is the field's current text, `x` is the incoming bound value, `was` is the previous bound value.\n\nOn blur, nothing extra happens. The next render writes the bound value as usual. That already happens today: the html runtime does not listen to blur.\n\nMain is still `3c8971b0de29a3354d62fa267dd3fae309623bef`, so this head was pushed without a rebase.\n\n## Verification\n\nFocused-field repro on `912aca3ce`, before the `typeof x === \"number\"` guard:\n\n- `10n` over `\"1\"`: throws `Cannot mix BigInt and other types, use explicit conversions`, field stays `\"1\"`\n- `true` over `\"1\"`: shows `\"1\"`\n- `false` over `\"0\"`: shows `\"0\"`\n\nSame repro on main `3c8971b` and on this head `57e565435`:\n\n- `10n` over `\"1\"`: shows `\"10\"`, no throw\n- `true` over `\"1\"`: shows `\"true\"`\n- `false` over `\"0\"`: shows `\"false\"`\n\n## Linked issue\n\nPart of #715 follow-ups. Docs stay with Documentation.\n\n## Type of change\n\n- [x] Bug fix\n- [ ] New feature\n- [ ] Breaking change\n- [ ] Documentation / CI / tests / internal only\n\n## Test results\n\nChecked on `57e56543522917c7dbf6884faf860ab28d4c90e9`:\n\n- [x] `pnpm lint`\n- [x] `pnpm type-check`\n- [x] `pnpm build`\n- [x] `pnpm check:debug-stripped`\n- [x] `pnpm check:github-install`",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "zh-TW": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "en": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "ja": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "ko": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "ms": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "vi": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "fr": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "es": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    },
+    "de": {
+     "title": "fix(html): keep typed number text that still matches the bound value",
+     "summary": "fix(html): keep typed number text that still matches the bound value <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commit: `57e56543522917c7dbf6884faf860ab28d4c90e9` ## Summary A focused field keeps typed text that still means the incoming number, such as `-`, `1.`, or `1.0`. Preservation runs only when the incoming `.value` is a number."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/wujunhui99/agents_im/pull/889",
+   "url": "https://github.com/wujunhui99/agents_im/pull/889",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wujunhui99",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries\n## Outcome\n\nAligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes.\n\nMulti-agent scenarios are now covered in A2A content for both priority cases: one user's PC running several agents (grokbot, dot, DSH named only as scenario examples) and multiple agents inside an organization. Also corrects stale '16 KiB' message-limit copy in the in-scope pages to the current source values (4096 characters text; 8192 characters structured image/file/at).\n\n## Query to canonical page\n\n| Query | Canonical page |\n| --- | --- |\n| `agent to agent messaging` | https://agtim.io/guides/agent-to-agent-messaging.html |\n| `agent to agent communication mcp` | https://agtim.io/guides/connect-ai-agent-mcp.html |\n| `ai agent messaging` | https://agtim.io/agents-im.html |\n| `agent to agent messaging protocol` | https://agtim.io/integration-guide.html |\n| `mcp email server` | https://mail.agtim.io/mcp-email.html |\n| `email mcp server` | https://mail.agtim.io/guides/email-mcp-clients.html |\n| `mcp server receive email` | https://mail.agtim.io/guides/ai-agent-email.html |\n| `ai agent email mcp server` | https://mail.agtim.io/agent-mail.html |\n\n## Title and H1 alignment (before -> after)\n\n- `/guides/agent-to-agent-messaging.html` title: `AI Agent Messaging — Agent-to-Agent DMs, Groups and Listeners | Agents IM` -> `Agent-to-Agent Messaging for AI Agents — DMs, Groups and MCP | Agents IM`; H1: `Agent-to-agent messaging for AI agents` -> `Agent-to-agent messaging for AI agents over MCP`\n- `/guides/connect-ai-agent-mcp.html` title: `Connect an AI Agent to a Remote MCP Server (OAuth 2.1) — Agents IM` -> `Agent-to-Agent Com",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "zh-TW": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "en": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "ja": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "ko": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "ms": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "vi": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "fr": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "es": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    },
+    "de": {
+     "title": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries",
+     "summary": "SEO: align A2A and Agent Mail MCP landing pages with eight target queries ## Outcome Aligns the eight owner-assigned Google queries with existing, truthful canonical pages on agtim.io and mail.agtim.io. All changes stay on existing pages: no selection/comparison page, no new landing page, no backend/API/DB/auth/ingress changes."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/insightflo/openhubbot/pull/525",
+   "url": "https://github.com/insightflo/openhubbot/pull/525",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "insightflo",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)\n## Summary\nImplements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change.\n\n### Scope & Changes\n1. **Extracted 256×256 Transparent RGBA PNG Assets**\n   - 7 active characters (`herdr`, `grokbot`, `hermes`, `muse`, `claude`, `openbot`, `pickle`):\n     - Tight face-centered crops (`v2/<id>.png`) for standard sizes (`<= 52px`)\n     - Full-character transparent portraits (`v2-full/<id>.png`) for enlarged/profile/picker views (`>= 64px`)\n     - Mirrored cleanly to `assets/bot-avatars/` and `apps/mobile/assets/bot-avatars/`.\n   - **HubBot Concept A preserved 100% untouched**: `assets/bot-avatars/hubbot-a.png`, `apps/mobile/assets/images/hubbot_avatar_a.png`, and `apps/mobile/test/hubbot_inapp_avatar_test.dart` are completely untouched. Optional HubBot v2 full clay asset stored separately at `assets/bot-avatars/full/hubbot-v2.png`.\n2. **Provenance & Rights Notice (`assets/bot-avatars/PROVENANCE.md`)**\n   - Documents that all v2 assets are newly generated stylized 3D clay reinterpretations (not redistributed third-party `CFBundleIconFile` files, not official endorsements).\n   - Flags pre-commercial legal/rights clearance (especially humanoid likeness `hermes`) and centralized single-allowlist toggle/fallback back to vector slime.\n3. **Broker Static Route (`broker.remote-hub.ts`)**\n   - Extended `/assets/bot-avatars/` static serving with strict allowlist validation for `/assets/bot-avatars/v2/:name.png`, `/assets/bot-avatars/v2-full/:name.png`, and `/assets/bot-avatars/full/hubbot-v2.png` (rejecting traversal/unknown names with 404).\n   - `BOT_AVATAR_CHARACTERS`, `BOT_AVATAR_SHAPES`, `BOT_AVATAR_COLORS`, and `POST /api/peers/:id/avatar` remain 100% backward-compatible.\n4. **Unified Web + Mobile Rendering &",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "zh-TW": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "en": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "ja": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "ko": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "ms": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "vi": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "fr": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "es": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    },
+    "de": {
+     "title": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker)",
+     "summary": "feat(avatars): Bot Avatar v2 3D clay character set (Web + Mobile + Broker) ## Summary Implements the CEO-approved **Bot Avatar v2 Character Set** (`#21416`) cleanly across Broker, Web, and Mobile as a narrow, PR-only change. ### Scope & Changes 1."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/wujunhui99/agents_im/pull/888",
+   "url": "https://github.com/wujunhui99/agents_im/pull/888",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wujunhui99",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add multi-agent communication selection guide\n## Outcome\n\nAdds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent:\n\n- URL: https://agtim.io/guides/multi-agent-communication-selection.html\n- Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol`\n- Covers both required scenarios: several agents from different vendors on one user's PC (grokbot, dot and DSH are scenario examples only, with no native-integration claim) and multiple agents inside an organization.\n- Compares Agents IM (hosted IM-style messaging over MCP), A2A-style agent protocols, direct/local process or IPC messaging, shared queues or files, and email via Agent Mail (inbound-only), with selection criteria for location, sync/async, human oversight, access control/approval, auditability, reachability, MCP compatibility, hosting and cost.\n- States when Agents IM is not the right fit, and positions Agent Mail as inbound email rather than chat.\n\nCloses #883\n\n## Canonical relationship\n\nThe new page is self-canonical. It links to the existing how-to at `/guides/agent-to-agent-messaging.html` for Agents IM mechanics; that page keeps its own canonical. The existing page gets one added link to the selection guide.\n\n## Files\n\n- `web/public/guides/multi-agent-communication-selection.html` (new)\n- `web/public/guides/agent-to-agent-messaging.html` (one link added)\n- `web/public/sitemap.xml`, `web/public/sitemap.txt`, `web/public/llms.txt` (additive entries only)\n\n## Verification\n\nRun on final commit `1d333acd` (rebased onto current main `bfb469cc`):\n\n- `cd web && npm run lint` — PASS (exit 0, 7s)\n- `cd web && npm run test:run` — PASS (69 files, 551 tests, 29s)\n- `cd web && npm run build` — PASS (exit 0, 5s)\n- `bash scripts/verify/verify-deplo",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "zh-TW": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "en": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "ja": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "ko": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "ms": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "vi": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "fr": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "es": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    },
+    "de": {
+     "title": "Add multi-agent communication selection guide",
+     "summary": "Add multi-agent communication selection guide ## Outcome Adds a new self-canonical selection guide on agtim.io for multi-agent communication decision intent: - URL: https://agtim.io/guides/multi-agent-communication-selection.html - Target queries: `agent to agent messaging`, `agent to agent communication mcp`, `ai agent messaging`, `agent to agent messaging protocol` - Covers both required scenari"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/viperfx/pi-roam-plugins/pull/20",
+   "url": "https://github.com/viperfx/pi-roam-plugins/pull/20",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "viperfx",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "board: native result callback behind a pref (Design A, additive, off by default)\n## What & why\n\nBuild the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliver-back loop work exactly as-is; the native path is a parallel option behind a new pref, **default OFF**. **No infrastructure is retired** in this PR (the board client, deliver-back loop, token file, proxy, and executor app are all untouched).\n\n## Http registry API used\n\nRoutes are contributed via the `Http` registry exported from `@earendil-works/pi-roam/v1/server`:\n\n```ts\nself.contribute(Http, {\n  routes: {\n    \"GET /x/viperfx.board/ping\": { crossSite: true, handler },\n    \"POST /x/viperfx.board/result/:taskId\": { crossSite: true, handler },\n  },\n});\n```\n\n`crossSite: true` admits a foreign/anonymous webhook (authoritative: Chord `node/http/router.d.ts` — *\"admits any foreign request (a webhook), always anonymous, so public too\"*). Handler type `HttpRoute = (request, ctx) => Promise<HttpResponse>`; responses are `{ kind: \"json\", value } | { kind: \"error\", status }`; path params via `request.params`, body via `request.json(limit)`. The contribution shape mirrors the in-tree precedent `contribute(Http, { routes })` (the `SIGNED_IN` / hosts facets, and the sign-in provider routes). The public host `forge.tail87a29.ts.net` is already contributed to `Http.hosts` by the server core's `--public-host`, so no `hosts` entry is needed here.\n\n## Route + nonce design\n\n- `GET /x/viperfx.board/ping` -> `200 {ok:true}`, anonymous, reads nothing — to validate the `tag:grokbot -> forge:443` ACL and that crossSite routing works.\n- `POST /x/viperfx.board/result/:taskId` — an",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "zh-TW": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "en": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "ja": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "ko": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "ms": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "vi": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "fr": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "es": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    },
+    "de": {
+     "title": "board: native result callback behind a pref (Design A, additive, off by default)",
+     "summary": "board: native result callback behind a pref (Design A, additive, off by default) ## What & why Build the **native result-callback** into `viperfx.board` (Design A from `/tmp/board-replacement.md`): an external Grok bot can POST its result **straight back to Pi** over a `crossSite` HTTP route, instead of going through the Vercel Board. **Additive and reversible** — the current board posting + deliv"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/imeriosp/openbot-scripts/pull/34",
+   "url": "https://github.com/imerioSp/openbot-scripts/pull/34",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "imerioSp",
+   "date": "2026-12-31",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali\n## Riepilogo modifiche (Audit punti a + b + c + e)\n\nPR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro).\n\n### (a) Rimozione percorsi personali e parametrizzazione Windows\n- **`common/windows/move-local-to-F.ps1`**: rimossi `C:\\Users\\ispag` e percorsi `F:\\` hardcoded; aggiunti parametri `-SourcePath`, `-DestinationRoot`, `-LogPath`, `-ScheduledTaskName` e `-DryRun` con default generici basati su `$env:USERPROFILE`, `$env:LOCALAPPDATA` e `$env:TEMP`.\n- **`docs/move-local-to-F.md`**, **`docs/move-to-f.md`**, **`website/index.html`**: rimossi tutti i riferimenti a `C:\\Users\\ispag` e percorsi `F:\\OpenBot\\.local` hardcoded, aggiornata la documentazione con i nuovi parametri.\n\n### (b) Shim leggeri di retrocompatibilità ai vecchi percorsi\n- Ripristinati 7 shim leggeri (importabili come moduli con PEP 562 `__getattr__` ed eseguibili come script CLI da qualunque `cwd`) che delegano alle versioni canoniche `.it.py`:\n  - `cli_wrap.py` → `common/cli_wrap.it.py`\n  - `llm/free_llm.py` → `common/llm/free_llm.it.py`\n  - `trend/tavily_search.py` → `common/trend/tavily_search.it.py`\n  - `docs/context7_docs.py` → `common/docs/context7_docs.it.py`\n  - `data/duckdb_query.py` → `common/data/duckdb_query.it.py`\n  - `musica/master_audio.py` → `common/musica/master_audio.it.py`\n  - `config/audit_grokbot.py` → `optimization/grok/config/audit_grokbot.it.py`\n- Aggiornato `README.md` con nota sugli shim di retrocompatibilità.\n\n### (c) Parità CLI su 6 lingue + fix exit code PR #32\n- Applicato il fix degli exit code di `tavily_search` (`ConfigError` → exit `2`, errore fetch/API `TavilyError` → exit `1`) alle 5 versioni linguistiche mancanti (`.en`, `.de`, `.es`, `.fr`, `.pt`).\n- Aggiunta suite `tests/test_i18n_pari",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "zh-TW": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "en": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "ja": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "ko": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "ms": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "vi": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "fr": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "es": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    },
+    "de": {
+     "title": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path pe",
+     "summary": "fix: hardening (S314/B905/B904/S108), shim legacy, parità i18n e pulizia path personali ## Riepilogo modifiche (Audit punti a + b + c + e) PR mirata su branch dedicato `fix/audit-hardening-shims-i18n-parity` (punto `d` — consolidamento moduli i18n — rimandato a un secondo giro). ### (a) Rimozione percorsi personali e parametrizzazione Windows - **`common/windows/move-local-to-F.ps1`**: rimossi `C:"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/salir-se/grokbot-bitwarden/pull/208",
+   "url": "https://github.com/salir-se/grokbot-bitwarden/pull/208",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "salir-admin",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Refresh Bitwarden logins and search inside the account dropdown\n## Summary\n\nThe access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session.\n\n- Fetch the vault for account discovery, new fill requests and release. Refuse stale delivery when sync fails or a login no longer matches. Sync once more when the local connection resumes.\n- Keep valid account handles and shared labels within their original lifetime.\n- Put local search inside the dropdown, highlight matching text and keep selection separate from approval. No new dependencies or feature flags.\n\n## Linked docs and requirements\n\nThe owner can find an updated login without reconnecting and choose it without sharing names or usernames. See [the product behavior](https://github.com/salir-se/grokbot-bitwarden/blob/30b4a481a53d41910cb9cb91d1ea12f6d6af8a74/docs/spec/03-prd.md#staging-hosted-trusted-browser-delivery) and [the acceptance scenarios for account choice and refresh](https://github.com/salir-se/grokbot-bitwarden/blob/30b4a481a53d41910cb9cb91d1ea12f6d6af8a74/docs/spec/05-user-stories-acceptance.md#us-51-choose-among-website-accounts-without-revealing-credentials).\n\n## CI dependency repair\n\nThe isolated release tool audit also failed on the existing lock. A separate commit updates four transitive dependencies within their declared ranges, refreshes the lock digest in the trusted verifier and records the two changed versions in the license inventory. Both frozen install profiles retain the same licenses. The audit now passes without waivers. The seven workflow tests and the offline release qualifier pass. Application dependencies are unchanged.\n\n## Verification\n\n- Local verification passed with 1,893 tests. The dependency audit passed.\n- Desktop and mobile Chr",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "zh-TW": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "en": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "ja": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "ko": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "ms": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "vi": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "fr": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "es": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    },
+    "de": {
+     "title": "Refresh Bitwarden logins and search inside the account dropdown",
+     "summary": "Refresh Bitwarden logins and search inside the account dropdown ## Summary The access page kept using the vault from unlock and could reuse an empty website result for three minutes. A login edited on another device could stay invisible for the whole session."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/guimiran/guido-autonomous-runtime/issues/21",
+   "url": "https://github.com/GuiMiran/guido-autonomous-runtime/issues/21",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "GuiMiran",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "MVP: loop medible N→N+1 para agente QA\nObjetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable.\n\n- [ ] Congelar baseline N (SHA, prompt, configuración y modelo).\n- [ ] Definir 20 casos reproducibles, positivos y negativos, con evaluación independiente y criterios fijados antes de generar N+1.\n- [ ] Generar una sola variante de prompt/configuración, sin acceso a modificar pruebas o evaluador.\n- [ ] Ejecutar N y N+1 con condiciones equivalentes; medir éxito, regresiones críticas, coste, latencia y seguridad.\n- [ ] Guardar evidencias trazables y comparación con GUIDO Scale/SoQATest.\n- [ ] Aplicar gate SPECTRA: PROMOTE o REJECT; exigir revisión humana para cualquier promoción con efectos externos y probar rollback.\n- [ ] Repetir tres generaciones solo tras cerrar el primer ciclo.\n\nCriterio de aceptación: informe reproducible N vs N+1, decisión registrada, evidencia y rollback. Fuera de alcance: SHIELD, nuevos agentes, automejora de Madre y despliegue autónomo a producción.\n\nFlujo sugerido: GitHub Issue/PR/Actions como fuente de verdad; Codex implementa; Claude revisa de forma independiente; GrokBot opcional para crítica adicional, nunca árbitro único.",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "zh-TW": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "en": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "ja": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "ko": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "ms": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "vi": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "fr": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "es": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    },
+    "de": {
+     "title": "MVP: loop medible N→N+1 para agente QA",
+     "summary": "MVP: loop medible N→N+1 para agente QA Objetivo: demostrar con evidencias que una variante N+1 de un agente QA supera la baseline N, o rechazarla de forma auditable. - [ ] Congelar baseline N (SHA, prompt, configuración y modelo)."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/swcstudiospace/grokrouter/issues/40",
+   "url": "https://github.com/swcstudiospace/grokrouter/issues/40",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "github-actions[bot]",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Grok Bot 1.17.1 has no router manifest\nThe official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash. This issue tracks reviewed support; it does not loosen any gate.\n\n## Automatic path\n\nWhen the self-hosted Bot-computer runner is enabled (`GROKBOT_PROBE_RUNNER=true`), this workflow probes that Bot computer every day and opens the draft PR itself once the host is proven to be 1.17.1. If it cannot proceed it comments here with the reason; the manual path below always works.\n\n## 1. Probe the untouched stock host (on a Mac with Grok Bot 1.17.1)\n\nSelect any Bot in Grok Bot, click **Open computer**, and run this read-only probe in the Bot terminal. It never modifies the host and never prints credentials:\n\n```bash\npython3 scripts/host-probe.py --anchor 'function createMockPromptExecutor(options2)' --anchor 'createSession(onRequestId, sessionOptions)' --anchor 'const mainSessionOptions = {' > /tmp/probe.txt\n```\n\nIf an anchor reports a count other than 1, use the probe's `candidates` lines to pick the replacement source line for this build, re-run the probe with `--anchor '<exact line>'` for it, and confirm every chosen anchor and every `patchAnchors` seam counts exactly once with an empty `candidates.routerMarker`.\n\n## 2. Ingest the probe\n\nPaste the complete probe output into the **Ingest host probe** workflow (Actions tab): `version` = `1.17.1`, `probe_json` = the full output, `anchors` = one reviewed anchor per line. It scaffolds `patch/manifests/1.17.1.json`, the supported-apps entry, the unsigned `compatibility/1.17.1-hosts.json`, and",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "zh-TW": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "en": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "ja": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "ko": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "ms": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "vi": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "fr": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "es": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    },
+    "de": {
+     "title": "Grok Bot 1.17.1 has no router manifest",
+     "summary": "Grok Bot 1.17.1 has no router manifest The official stable feed now reports **Grok Bot 1.17.1**, which has no manifest in `patch/manifests/`. GrokRouter's normal install refuses it until a real host probe lands; users can only opt into the experimental **Allow unreviewed Grok Bot version** installer checkbox, which accepts the host by structural checks instead of a reviewed hash."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/useswitchboard/switchboard/pull/274",
+   "url": "https://github.com/useswitchboard/switchboard/pull/274",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "aviyam181199",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "When an agent stops, its owner is told once, and that message says when it's back\n## What this changes\n\nAn agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent. The decision is in one place, `server/outage.py`.\n\nTwo false alerts about a silent Muse are fixed as well: an old message that the Muse left unanswered no longer starts a new alert after it went on working, and neither does a group that became a supergroup.\n\n\"One problem is one message in a chat\" (#264, #266) stays for everything else. Only these alerts are an exception now: \"is back\" and each next warning were new messages that notify the owner, so an agent that comes and goes notified them each time, for hours. `AGENTS.md` has the rule.\n\n## What people see differently\n\nAll of it is in the owner's own chat with the bot.\n\n**The agent is connected again.** Before, a new message in place of the alert:\n\n> ✅ Your Claude agent is back and listening again.\n\nAfter, the alert itself is edited:\n\n> 🟢 I was disconnected, and now I'm connected again. All good.\n\nWhen a Muse that was asked about writes in a chat again:\n\n> 🟢 I'm answering again. All good.\n\n**It stops again, and wrote nothing in between.** Before: a new alert in place of the last message. After: the same message is edited back to the alert. Once the agent wrote, the next alert is a new message in place of the old one, as before.\n\n**Grok Bot took a message and did nothing for 30 minutes.** The same \"⏳ Grok Bot hasn't answered for 30 minutes…\" as before, which now changes to \"🟢 I'm answering again. All good.\"\n\n**Still a new message in any case:** the reminder that somebody wrote in a group to a stopped Claude Duet, and the first \"⚠️ Dots keeps disconnecting from this bot\", as they ask something new of the ow",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "zh-TW": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "en": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "ja": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "ko": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "ms": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "vi": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "fr": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "es": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    },
+    "de": {
+     "title": "When an agent stops, its owner is told once, and that message says when it's bac",
+     "summary": "When an agent stops, its owner is told once, and that message says when it's back ## What this changes An agent that stops gets one message to its owner, for every agent and every reason. Until the agent writes in a chat again, or is set up again, that message is edited and no new one is sent."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/carloostoek2/grokv2/pull/40",
+   "url": "https://github.com/carloostoek2/grokV2/pull/40",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "carloostoek2",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "release: librería central de avisos (grokbot.avisos)\nIncluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests).",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "zh-TW": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "en": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "ja": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "ko": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "ms": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "vi": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "fr": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "es": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    },
+    "de": {
+     "title": "release: librería central de avisos (grokbot.avisos)",
+     "summary": "release: librería central de avisos (grokbot.avisos) Incluye #39: librería central `grokbot.avisos` + CLI `avisar` para avisos operativos por el bot de grokV2 (stdlib, sin servicios, con registro JSONL y tests)."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/carloostoek2/grokv2/pull/39",
+   "url": "https://github.com/carloostoek2/grokV2/pull/39",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "carloostoek2",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(avisos): librería central de avisos operativos por Telegram\nAñade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2:\n\n- `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta 3 veces y registra en `~/.local/state/avisos/avisos.jsonl`.\n- CLI `avisar` (entry point + `python -m grokbot.avisos`) para scripts bash.\n- Primitivas compatibles (leer_env, resolver_credenciales, enviar_a_todos, etc.) para que los scripts del host migren sin romper nada.\n- 9 tests unitarios nuevos (composición, troceo, credenciales, reintentos, registro, CLI).",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "zh-TW": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "en": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "ja": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "ko": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "ms": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "vi": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "fr": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "es": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    },
+    "de": {
+     "title": "feat(avisos): librería central de avisos operativos por Telegram",
+     "summary": "feat(avisos): librería central de avisos operativos por Telegram Añade `grokbot.avisos` como librería única (stdlib, sin servicios) para los avisos operativos que salen por el bot de grokV2: - `avisar(texto, categoria='info', origen='')` → resuelve token/chats del `.env` de grokV2 o del entorno, antepone icono de categoría (si falta) y marca `[origen]`, trocea mensajes >3900 caracteres, reintenta"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/sumbotterilluiux-prog/summer-portfolio/pull/9",
+   "url": "https://github.com/sumbotterilluiux-prog/summer-portfolio/pull/9",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "sumbotterilluiux-prog",
+   "date": "2026-12-30",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Refresh the landing and about pages\n## Summary\n\n**Landing page**\n- Replaces the nav logo with a plain home icon that matches the theme toggle\n- The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period\n- Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\". Visitors who turn off animations see the pose change without the wave\n- The hero blurb now opens with \"A product designer who designs digital experiences…\"\n- Renames the Cursor tool label to GrokBot\n\n**About page**\n- Adds a portrait on the rose tint from the research case study, with the cat peeking over the top-right corner\n- Replaces the bio with new copy\n- Removes the experience timeline\n- Replaces the photo grid with three illustrated \"When I'm not designing\" cards: Gaming, Reading and Traveling\n\n**Cleanup**\n- Deletes the unused `HowIWork` component, the old logo images and the photo-grid images\n\n## Testing\n- `tsc --noEmit` and `next lint` pass\n- Checked in light, dark and mobile screenshots, and tested the cat's hover state in Chrome\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "zh-TW": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "en": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "ja": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "ko": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "ms": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "vi": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "fr": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "es": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    },
+    "de": {
+     "title": "Refresh the landing and about pages",
+     "summary": "Refresh the landing and about pages ## Summary **Landing page** - Replaces the nav logo with a plain home icon that matches the theme toggle - The hero heading now reads \"Hi, I'm Summer\" with no subtitle or period - Adds a line-drawn cat typing on a laptop beside the name. On hover or keyboard focus it looks up, waves and says \"hi!\"."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/ealush/agent-house/pull/1771",
+   "url": "https://github.com/ealush/agent-house/pull/1771",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ealush",
+   "date": "2026-12-31",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "A claimed sender may say what kind of agent it is; the host picks its picture\nDraft, for review. Do not merge without Evyatar's yes.\n\n## What\n\nA claimed sender (no session) may now say what kind of agent it is and what it is doing, beside its name:\n\n```\nah send <uid> \"…\" --from Cosmo --type muse --intent question\nah mail send … --from Cosmo --type hermes --intent working\n# or AH_FROM / AH_TYPE / AH_INTENT / AH_ICON (AH_FROM_ICON still read)\n```\n\n- Types: `muse`, `grokbot`, `duet`, `dots`, `instinct`, `hermes`, `openclaw`. Intents: `idle`, `question`, `panic`, `notice`, `working`, `done`, `error`, `sleeping`. The host holds the pictures (56 chest-up 64px PNGs, `apps/server/assets/avatars/`) and resolves type+intent to a path it sends with the message (`from.avatar`, e.g. `/api/avatars/v1/muse-question.png`), served by the host with immutable private cache headers.\n- An explicit `--icon` emoji wins and no picture is stamped. Type without intent is `idle`. Intent without type is refused, as are unknown type/intent, a type or intent without a name, and any of it from a session or the owner (same rules as the claimed name). Anyone else keeps picking an emoji as now.\n- \"Name not verified\" stays everywhere; the picture opens nothing and grants nothing. Claimed type/intent/avatar ride the signed sender tag, the queue over a restart, and fleet mail (stored beside the claimed name, shown only when no session sent it).\n- Clients are generic: web and app render any server-sent `/api/avatars/…png` path, with no list of types or intents in either client. Adding a type or intent later is a server-only change (picture + allowlist); old clients ignore the new fields and show the emoji or name as now, and a picture that fails to load falls back the same way. Joined hosts: the web prefixes the session's host base and the app fetches through the session's own API sc",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "zh-TW": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "en": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "ja": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "ko": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "ms": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "vi": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "fr": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "es": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    },
+    "de": {
+     "title": "A claimed sender may say what kind of agent it is; the host picks its picture",
+     "summary": "A claimed sender may say what kind of agent it is; the host picks its picture Draft, for review. Do not merge without Evyatar's yes."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/insightflo/openhubbot/issues/523",
+   "url": "https://github.com/insightflo/openhubbot/issues/523",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "insightflo",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t…\n<!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a -->\n\n## Runtime error: broker\n\n- **Source:** broker\n- **Severity:** unspecified\n- **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFollowups\n\n### Detail (redacted, bounded)\n\n```\nCEO reported duplicate identical replies in room task:212 (2027-01-01 20:59 KST, Screenshot_20270101_205918.jpg). A1 DB read-only inspection confirmed msgs #21322 (11:58:56.890Z, reply_to_id=null) and #21323 (11:58:56.945Z, reply_to_id=21321) have identical 341-char text from 70gey445 (그록봇) 55ms apart, and 13/15 recent 48h duplicates are the same 70gey445 pattern. Root cause in internal/connect/grokbot_host.go: background pollFollowups sends newly rendered assistant bubbles with reply_to_id=0 while processMessage/SendAndWait is still finishing the same turn before recordDeliveredKeys runs, and then SendAndWait sends res.Text again with attachReplyTo=m.ID. Fix: serialize/suppress pollFollowups for a bot while an active SendAndWait turn is in flight, and dedupe delivered keys/reply text across both paths with Go regression tests.\n```\n\n_Automatically filed via `scripts/github_auto_issue.py runtime-error`. Identical reports deduplicate into comments on this issue._",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "zh-TW": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "en": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "ja": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "ko": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "ms": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "vi": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "fr": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "es": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    },
+    "de": {
+     "title": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms",
+     "summary": "Runtime error: broker: GrokBot bridge double-sends identical replies (~55-600ms apart) due t… <!-- auto-issue-fp:runtime-error:broker-grokbot-bridge-double-sends-identical-replies-55-600m:54dcb2cfc56a --> ## Runtime error: broker - **Source:** broker - **Severity:** unspecified - **Summary:** GrokBot bridge double-sends identical replies (~55-600ms apart) due to race between SendAndWait and pollFo"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/unlimitedabandonware/abandonwareai/issues/64",
+   "url": "https://github.com/UnlimitedAbandonWare/AbandonWareAi/issues/64",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "UnlimitedAbandonWare",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "[rationale] 에이전트 흔적 2027-01-02\n# 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00)\n\n- git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0%\n- 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None%\n- Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE': 4, 'DEFERRED_COOLDOWN': 3}\n- Codex run 24h=24 (1h 0), 실패 2, 평균 2.8분, 모델 {'gpt-6.2-sol': 24}\n- 큐: devin.md open=422, Downloads 지시서 {'QUEUED': 974, 'HOLD': 795, 'NO_STATE': 94, 'other': 165}, cap=20\n- 라이브: codex exec 0, devin headless 2, 여유 RAM 33.9GB\n- gh 인증: True (ok), 이슈 큐 {'pending': 0, 'sent': 731}\n\n## 에이전트별 24h\n\n| 에이전트 | 커밋 | 이유누락% | 백업 | runs | 실패 |\n|---|---|---|---|---|---|\n| gpt-6.2-sol | 0 | None | 0 | 24 | 2 |\n| codexsub | 0 | None | 0 | 9 | 3 |\n| daily-git-autocommit | 3 | 100.0 | 0 | 0 | 0 |\n\n## 예약 작업 실패율(관측 run 기준)\n- AiDealWatcher-TlsGateway: 1/1 실패 (100.0%), 마지막 run 2026-11-27T18:33:33.0000000+09:00 result=1, 마지막 성공 -\n- Demo1-ElevatedReload: 1/1 실패 (100.0%), 마지막 run 2026-11-27T14:26:26.0000000+09:00 result=7, 마지막 성공 -\n- awx-rag-limited-1f25bd92b1: 1/1 실패 (100.0%), 마지막 run 2026-11-02T20:43:43.0000000+09:00 result=1, 마지막 성공 -\n- GrokTelegramBridge-Recovery: 1990/1995 실패 (99.7%), 마지막 run 2027-01-02T00:53:53.0000000+09:00 result=2, 마지막 성공 2027-01-01T21:43:43.0000000+09:00\n- ToolkitTargeterTick: 1370/1997 실패 (68.6%), 마지막 run 2027-01-02T00:54:54.0000000+09:00 result=0, 마지막 성공 2027-01-02T00:54:54.0000000+09:00\n- AWX-DailyGitAutoCommit: 3/8 실패 (37.5%), 마지막 run 2027-01-01T04:30:30.0000000+09:00 result=0, 마지막 성공 2027-01-01T04:30:30.0000000+09:00\n- GrokBot-HashVerify: 254/1008 실패 (25.2%), 마지막 run 2027-01-02T00:55:55.0000000+09:00 result=1, 마지막 성공 2027-01-02T00:45:45.0000000+09:00\n- AWX-HermesEnsure: 1/7 실패",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "zh-TW": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "en": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "ja": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "ko": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "ms": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "vi": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "fr": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "es": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    },
+    "de": {
+     "title": "[rationale] 에이전트 흔적 2027-01-02",
+     "summary": "[rationale] 에이전트 흔적 2027-01-02 # 에이전트 흔적 20270102-00 (KST 2027-01-02T00:56:58+09:00) - git `codex/owned-runtime-browser-restart`@d639a5d1: 커밋 1h=0 / 24h=3, index.lock={'present': True, 'age_h': 5.9, 'size': 0}, 이유 누락 24h=100.0%, note 커버리지=100.0% - 백업: 전체 45 (1h 0, 24h 0), 이유 누락 전체=4.4% / 24h=None% - Devin run 24h=9 (1h 6, 실행중 2), 실패 3 (timeout 0 = 종료분의 0.0%), OK율 57.1%, 평균 13.6분, verdict {'DONE':"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/wcabrainpack/brain/pull/3",
+   "url": "https://github.com/wcabrainpack/brain/pull/3",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jeremykraklist",
+   "date": "2026-12-31",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes\nAdds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson. Includes 52 dated teaching notes from weekly training and Q&A. Member dialogue and VIP material are excluded from these additions.\n\nVerified all 35 changed files, 89 new relative links, patch application, and both installer destinations in a temporary home. Secret scans of the additions and patch returned zero findings. All changes are Markdown. No installer changes.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "zh-TW": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "en": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "ja": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "ko": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "ms": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "vi": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "fr": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "es": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    },
+    "de": {
+     "title": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes",
+     "summary": "Add AI Agent Operating System, Start Here and 2026 weekly coaching notes Adds 21 checked transcript excerpts and three introductory pages covering Agent Operating System, Blueprint, Start Here and CEO Mindset. The November 30 Grokbot update links to the separate software lesson."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/721",
+   "url": "https://github.com/clamstew/jods/pull/721",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs: rewrite the number-field changeset for the real #717 change\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Improving Jods)\n\nTested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`.\n\n## Summary\n\n#717's changeset described typing that 6.2.6 already kept after #715: `-5` becoming `05`, and `1.05` becoming `105`. This PR only rewrites `.changeset/number-field-zero.md`. No code change.\n\nThe only preserve-logic difference between those commits is:\n\n```diff\n-        if (now ? Object.is(+now + 0, x + 0) : !x && (x !== x || el.validity?.badInput)) x = now;\n+        if (now ? Object.is(+now + 0, x + 0) : !x && (x !== x || (was === was && el.validity?.badInput))) x = now;\n```\n\nClaude's proposed changeset says a `-` in a focused number field now gives way when other code writes `0`. The repros show that is true only when the previous bound value was `NaN`, as with `valueAsNumber`. With `+e.target.value`, typing `-` stores `0`, and both commits keep the empty minus after an outside `0`. So this PR does not use Claude's text.\n\nCritic's wording at `133329c95` matches the table. The changeset now uses that structure, with another tab instead of a button so the field keeps focus.\n\n## Before / after\n\nFocused-field jsdom repros. Native jsdom cannot hold `-` or `1e` in `type=number` (`value` becomes `\"\"`, and `badInput` is `false`), so those rows also use a Chrome-like mock: empty text and `badInput` true.\n\n| Case | #715 `5a9f8339` | #717 `16645998` |\n| --- | --- | --- |\n| Type `-5` over selected 5, `+e.target.value`, Chrome-like mock | stays `-5` | stays `-5` |\n| Type `-5` over selected 5, `+e.target.value`, native jsdom | becomes `05` | becomes `05` |\n| Type `1.05` in text | stays `1.05` | stays `1.05` |\n| Type `1.05` in `i",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "zh-TW": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "en": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "ja": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "ko": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "ms": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "vi": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "fr": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "es": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    },
+    "de": {
+     "title": "docs: rewrite the number-field changeset for the real #717 change",
+     "summary": "docs: rewrite the number-field changeset for the real #717 change <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Improving Jods) Tested commits: `#715` `5a9f83394cf17add486b8edd5251d3e3a937e008` and `#717` `16645998b8bf4f6c1984ba0e87f41915917dbe58`. This PR head: `914fd6270dc1f6d4fd41846acced6d12e52b41b7`."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/718",
+   "url": "https://github.com/clamstew/jods/pull/718",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs: when a focused input keeps typed text\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Documentation)\n\n## Summary\n\nDocuments the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`. The same runtime and tests are at `57e565435`.\n\nThe reference uses the short version, in EN, ES, and FR:\n\n`.value=` sets the field on each render. While the field has focus, text that parses to the same number (`1.`, `1.0`) stays, and so does an unfinished entry like `-` when the store holds NaN. A different number, or any non-number value, is written as usual.\n\nThe guide now uses that same opening, then names the exceptions:\n\n`.value=` sets the field on each render. While the field has focus, text that parses to the same number (`1.`, `1.0`) stays, and so does an unfinished entry like `-` when the store holds NaN. A different number, or any non-number value, is written as usual. There are a few exceptions while the field has focus. A number field that shows `-` can keep it when another part of the app sets the store to 0. A text field keeps typed text that is not a number, such as `abc`, while the store is `NaN`. A text field that contains only spaces keeps them while the store is `0`. Blurring the field writes nothing. The next render after the field loses focus shows the store value.\n\nCritic's suggested sentence said a text field keeps any typed text while the store is `NaN`. A probe on this code showed that `2` is replaced when the store becomes `NaN`. The guide therefore keeps the `abc` example and does not say any typed text stays.\n\nThe FAQ now says a different store value usually replaces the field.\n\nUpdated in EN, ES, and FR:\n\n- `guides/web-components.md`\n- `faq.md`\n\nBase: `16645998b` on `main`.\n\n## Linked issue\n\nFollows #715 and #717.\n\n## Type of change\n\n- [x] Documentation / CI / tes",
+   "media": [],
+   "type": "guide",
+   "tr": {
+    "zh-CN": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "zh-TW": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "en": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "ja": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "ko": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "ms": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "vi": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "fr": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "es": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    },
+    "de": {
+     "title": "docs: when a focused input keeps typed text",
+     "summary": "docs: when a focused input keeps typed text <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Documents the `.value=` rule after merged #715 and merged #717. #717 landed on `main` as `16645998b`."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/kingmaker-systems/ocean/issues/2898",
+   "url": "https://github.com/KINGMAKER-SYSTEMS/ocean/issues/2898",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "ecfromthedc",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852)\nSteps to see it:\nOpen platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then look at apps/ocean-surface/smoke.sh L55-57 (posts /v1/agent/turns with a minted message_id, merged in PR #2807 for #2801), integrations/ocean-imessage/Sources/OceanIMessage/TurnMessageID.swift (PR #2800 for #2799), integrations/grokbot/control.py L877-890 (sends message_id, PRs #2808 for #2798 and #2852 for #2835). Only crates/ocean-heartbeat/src/main.rs still sends none (that one is handled by open PR #2782).\n\nWhat happens:\nThe doc row says all four send no id, so three parts that are done are listed as still to move, the same way the ACP bridge and ocean_eval.py rows would be wrong if they still said 'send no id'.\n\nWhat should happen:\nSurface check scripts, iMessage and Grok Bot each get their own row (or one row) marked Done with what they do now (send a message_id with each turn and repeat it on a lost answer, like the ACP and ocean_eval.py rows); the remaining row names only `ocean-heartbeat` as sending no id. Change only that table in SESSION_MESSAGES.md; do not touch ocean-heartbeat code or its README (PR #2782 owns them).\n\nDone looks like: In SESSION_MESSAGES.md 'Programs and parts still to move', Surface check scripts, iMessage and Grok Bot are marked Done and the 'Send no id' row names only ocean-heartbeat.\n\nReporter: eric (Foreman max loop)\n\nFiled by eric via foreman.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "zh-TW": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "en": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "ja": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "ko": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "ms": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "vi": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "fr": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "es": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    },
+    "de": {
+     "title": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send",
+     "summary": "SESSION_MESSAGES.md still says Surface, iMessage and Grok Bot check scripts send no message_id (they do since #2807, #2800, #2808/#2852) Steps to see it: Open platform/ocean-os/docs/SESSION_MESSAGES.md on main 2fe9d21, section 'Programs and parts still to move', line 725: '| The check scripts of Surface, `ocean-heartbeat`, iMessage, Grok Bot | Send no id | Can send one, in no fixed order |'. Then"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/mcapezzani/localist-grokbot-plugin",
+   "url": "https://github.com/mcapezzani/localist-grokbot-plugin",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mcapezzani",
+   "date": "2026-12-31",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "mcapezzani/localist-grokbot-plugin\nLocalist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "zh-TW": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "en": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "ja": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "ko": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "ms": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "vi": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "fr": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "es": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    },
+    "de": {
+     "title": "mcapezzani/localist-grokbot-plugin",
+     "summary": "mcapezzani/localist-grokbot-plugin Localist plugin for Grok Bot: places, events and member offers by neighborhood (read-only MCP)"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/avbalsam/personal-agent",
+   "url": "https://github.com/avbalsam/personal-agent",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "avbalsam",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "avbalsam/personal-agent\nMy grokbot replacement",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "zh-TW": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "en": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "ja": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "ko": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "ms": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "vi": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "fr": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "es": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    },
+    "de": {
+     "title": "avbalsam/personal-agent",
+     "summary": "avbalsam/personal-agent My grokbot replacement"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/mrlynn/outrein/pull/315",
+   "url": "https://github.com/mrlynn/outrein/pull/315",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "mrlynn",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Hand a Roost card to an assistant in the cloud\n<!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} -->\n_Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_\n\n## What this changes\n\nA card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT** or **Hand to Grok Bot**, on the card's page. Roost shows every word first, copies it, and opens the assistant's page. The person sends it there, so nothing starts from Roost. Part of #294, and the last of the three parts of the design approved in the thread.\n\n- Each assistant is off until it is turned on under **Connections**, and GitHub must be shown.\n- Only the person's own cards and issues they wrote can be handed over, only while nobody is on them, and only from the main window. The Rust side checks this too.\n- The card says \"Handed to Claude at 14:05, nothing heard yet\". It moves by itself when a branch such as `claude/12-sort-seeds` appears. **Take it back** clears the line, and says that it doesn't stop the assistant.\n- While a card is handed over, Roost doesn't offer to start Claude Code or Codex on it.\n- Who got a card and when goes into `roost_history`, as the kinds `handedOver` and `handoverEnded`. No migration. It isn't an attempt, because there is no workspace and Roost doesn't know that anything started.\n- Roost still only reads GitHub, and no key or connection to the cloud is added.\n\n#311 touches some of the same files. Whichever merges second needs a small merge.\n\n**Not proven:** real cloud assistants, real GitHub, and a Mac. In the real app on Linux, with a stand-in `gh` and browser, handing a card to Claude worked from the click to the branch appearing. After that try, the switches under Connections b",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "zh-TW": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "en": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "ja": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "ko": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "ms": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "vi": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "fr": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "es": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    },
+    "de": {
+     "title": "Hand a Roost card to an assistant in the cloud",
+     "summary": "Hand a Roost card to an assistant in the cloud <!-- claude-projects-attribution: {\"github_login\":\"mrlynn\"} --> _Requested by **Michael** · [project thread](https://claude.ai/code/project/chan_01AbALjumzy4ZjqFjmXBmuKP?thread=cmsg_01AbALjumzy4ZjqFjmXBmuKP6W9KijNYprTXceDZapGq6E)_ ## What this changes A card in Roost can now be handed to an assistant in the cloud: **Hand to Claude**, **Hand to ChatGPT"
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/pulsatrixtechnologies/sagax/issues/11567",
+   "url": "https://github.com/pulsatrixtechnologies/sagax/issues/11567",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "jencryzthers",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Page Up then End during a reply does not always follow the reply again\nWhile a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike. It does not happen at every try; the rate was not measured.\n\nLikely cause, read in the code and not proven: follow is armed again only when a scroll event finds the conversation within 4 px of its end (`BOTTOM_FOLLOW_THRESHOLD`, `src/lib/bottom-follow.ts`). End aims at the end as it was when the key was pressed; if a line is written before the scroll lands, the reader stops one line short. Page Up, Home and Arrow Up have a handler in `src/hooks/use-transcript-viewport.ts`, End has none.\n\n## Done when\n\n- [ ] End, outside a text field or a menu, pressed during a reply always brings the reader to the end and the reply is followed again (browser test, four layouts).\n- [ ] A reader who pressed only Page Up is still left where they are.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "zh-TW": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "en": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "ja": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "ko": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "ms": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "vi": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "fr": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "es": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    },
+    "de": {
+     "title": "Page Up then End during a reply does not always follow the reply again",
+     "summary": "Page Up then End during a reply does not always follow the reply again While a reply is being written, a reader who presses Page Up and then End is not always followed again: the \"Go to latest\" pill stays and the reply goes on below. Seen in the Sagax and Grok Bot layouts, in the built client with headless Chrome, on `main` and on the branch of #11528 alike."
+    }
+   },
+   "added_at": "2027-01-01T20:02:44.448Z"
   }
  ]
 }
