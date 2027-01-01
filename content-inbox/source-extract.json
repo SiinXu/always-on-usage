@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-31"
+  "fetched_at": "2027-01-01"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-31"
+  "fetched_at": "2027-01-01"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-31"
+  "fetched_at": "2027-01-01"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2026-12-31"
+  "fetched_at": "2027-01-01"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -34798,5 +34798,336 @@
   ],
   "kind": "github",
   "fetched_at": "2026-12-31"
+ },
+ "https://github.com/david-engelmann/muda/pull/97": {
+  "text": "Meters the rework tax across a fleet. Every reverted diff, redone task, and fix-forward is charged to the instruction that caused it, and the charges come back as an itemized statement.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/muda/HEAD/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "catchledger records fires, blocks, true catches, false blocks, flake rate, runtime, and cost per catch for each gate, joined from CI logs to what happened next.",
+   "flighttape lands every agent run as one bundle of events, tool calls, diffs, spend, timings, and the outcome.",
+   "onrecord keeps cross-session claims with their evidence receipts and supersession chains.",
+   "tetlock records plain-sentence pre-action expectations and grades them against what happened.",
+   "unheard scores every instruction by observed obedience across runs and names the ones agents systematically ignore.",
+   "bluepencil strikes ignored rules, rewrites misread ones, and promotes buried ones with quoted receipts.",
+   "retroforge turns multi-session flight tapes into a proposal against an agent setup, each hunk annotated with the trace moments behind it.",
+   "secondtake compares traces from before and after a setup change on cost, time, rework, and rescue rate, and ends in a keep, tune, or revert proposal."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/BardelasMagniv/grokbot-to-claude-code-connector/pull/3": {
+  "text": "An Apache-2.0 MCP server for starting and monitoring Claude Code cloud sessions, OpenAI Codex Cloud tasks, Grok Build cloud agents, and local OpenCode, pi and omp sessions. Queue follow-ups, inspect status, attach files and receive signed status events. Any MCP host can use the same 14 tools over stdio or stateless Streamable HTTP.",
+  "media": [],
+  "outline": [
+   "Use a Linux host with Node.js 22.12+ and npm. Install Git, Bash and util-linux (/usr/bin/script) from your system packages. The PTY implementation targets Li…",
+   "Install the engines you want using the Claude Code installer and Codex CLI installer. For Grok Build, create a Cloud Agents API key and set CURSOR_API_KEY. R…",
+   "Connect the target GitHub repository to your provider. Enable Claude Code on the web, create a Codex Cloud environment for the repository and note its ID, or…",
+   "From this checkout, install dependencies and compile.",
+   "Edit .env. Set DEFAULT_REPO to your GitHub owner/name or pass repo with each start or registration. For Codex also set CODEX_DEFAULT_ENV_ID or supply environ…",
+   "Choose one transport per process.",
+   "URLs are included in the prompt. The server never downloads them. Use accessible HTTP(S) links without credentials. Provider network policies may prevent ret…",
+   "Files, images and videos require explicit ATTACHMENT_MODE=git. For the example set ATTACHMENT_ALLOWED_DIRS=/srv/inputs too. Local paths refer to the server h…"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/milind-soni/OpenMausBot/issues/11303": {
+  "text": "**The open-source Grok Bot alternative: your own team of AI bots, in a chat app.**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/milind-soni/OpenMausBot/HEAD/docs/screenshots/hero.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/milind-soni/OpenMausBot/HEAD/docs/screenshots/model-picker.png"
+   }
+  ],
+  "outline": [
+   "Bring your own agents. Bots run on the claude and codex CLIs installed on your own machine, or on",
+   "Local first. One small harness server on 127.0.0.1 owns every agent process. Transcripts, keys, and",
+   "Agents with hands. Each bot can use a cloud Linux desktop, an isolated Local VM, or—where the platform"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/0hez/Glitchy-hoops-2/pull/5": {
+  "text": "Plain HTML, JavaScript and WebGL2. No build step.",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/Raystorms/grokbot-dispatcher/pull/177": {
+  "text": "﻿",
+  "media": [],
+  "outline": [
+   "A command-line tool your bot uses to start, follow up, read and settle coding threads in T3 Code, Claude Code or Codex.",
+   "A background watcher that follows those threads and wakes the bot through its webhook only when a thread finishes, fails, asks a question, needs an approval …",
+   "Settle window. A finished turn waits 45 seconds before it is reported, in case the thread carries on.",
+   "Pooling. Wakes for one bot that come within 30 seconds of each other go out as one.",
+   "Folding. A turn's end the thread already moved past, or one the bot already read, is folded into the next wake or dropped.",
+   "Duplicate and stale checks. The same event is never sent twice, and a wake about something the bot already stopped or settled is dropped.",
+   "Wake cap. A thread that wakes its bot more than 3 times in 5 minutes has the rest held and sent as one wake.",
+   "Wake groups. Link threads whose next step needs all of them done, such as parallel parts of one change or PRs that land together. The bot is woken once, when…"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/Kargatharaakash/grok-bot-mcp/pull/3": {
+  "text": "**The Unified CLI & MCP Server for Grok Bot and Cursor.**",
+  "media": [],
+  "outline": [
+   "For Humans (CLI): Check weekly usage %, quota limits, on-demand spend, and reset times across all accounts with one simple command. Connect accounts in secon…",
+   "For AI Agents (MCP Server): Connects Claude Desktop, Cursor, Antigravity, Windsurf, Cline, and VS Code Copilot to Grok Bot. Lets your agents inspect usage, s…",
+   "Zero Dependencies: 100% native Node.js built-ins. Pure ESM.",
+   "Cursor: ~/.cursor/mcp.json",
+   "Claude Desktop: ~/Library/Application Support/Claude/claude_desktop_config.json",
+   "Antigravity: ~/.gemini/config/mcp_config.json",
+   "Windsurf: ~/.codeium/windsurf/mcp_config.json",
+   "Cline: ~/.cline/mcp_settings.json"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/swcstudiospace/Cosmo/pull/501": {
+  "text": "Cosmo is the Super Intelligence: an engineering intelligence that runs as a host application on the estate's Texas server. Its session provider is Muse — Muse supplies the conversational session underneath, and Cosmo's own logic runs on Cosmo's own resources beside it. Cosmo is not a harness around another agent and not a console for one: the host in this repository is the product.",
+  "media": [],
+  "outline": [
+   "cosmo_host/ — the host: a Phoenix/Elixir (OTP) application with Rust",
+   "kernel/ — the Rattle kernel: proved specifications of the phase machine,",
+   "session-provider/ — the Session Provider component (Python): the",
+   "duet-connector/ — Cosmo in Claude Duet (Node): the MCP connector over the",
+   "docs/ — the documentation, rewritten from the code in December 2026."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/nwverse/ensemble/pull/194": {
+  "text": "**English** | 简体中文",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nwverse/ensemble/HEAD/docs/assets/standalone-hub-en.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/nwverse/ensemble/HEAD/docs/assets/standalone-fleet-gates.png"
+   }
+  ],
+  "outline": [
+   "As a Persona Extension (personal-agent-club) — Plugs directly into a Persona hub over stdin/stdout, unlocking the full browser + API fleet:",
+   "Agent source pac on Persona's Agents page (pac:);",
+   "Optional Persona Inbox rows (ensemble connector) with one-tap A / B / C choice buttons, sign-in alerts, and P0 mobile push notifications when an agent waits …",
+   "Browser-plane adapters (gemini_tasks, gemini_agent, aistudio, claude_duet, claude_chat, claude_work, claude_code, dots, chatgpt_work, chatgpt_chat, chatgpt_c…",
+   "Assistant club_agent_* tools gated by a 5-level permission model and session-scoped FollowLease, plus the runtime.sock assistant runtime bridge and the Ensem…",
+   "As a Standalone Local Service (personal-agent-club serve) — Runs independently on your machine with zero Persona Hub or Node/frontend build dependencies:",
+   "serve --demo: Zero-config, in-memory Standalone Conversational Web Hub on http://127.0.0.1:7655 with synthetic multi-agent fixtures, interactive A / B / C re…",
+   "serve --web --listen 127.0.0.1:7655: Persistent local Conversational Web Hub + HTTP JSON-RPC + SSE backed by pure-Go SQLite (WAL) and an AES-256-GCM credenti…"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/itsNintu/grokbot-headless-rs/pull/1": {
+  "text": "Rust headless background service that runs the official Grok Bot local-computer daemon without the Electron window (systemd user service)",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/justinnewbold/fractal-remote/pull/1123": {
+  "text": "A remote for Fractal Audio units — the FM3, FM9, Axe-Fx III, AM4 and VP4 — on the phone, in the browser, and on a computer.",
+  "media": [],
+  "outline": [
+   "Blocks are addressed by effect id (the page field), not by slug. The",
+   "Reads return real units. Writes take normalised 0–1. The asymmetry isn't",
+   "/preset/store works even though /device/detect reports",
+   "[x] Phase 1 — device link, live routing grid, catalog grounding",
+   "[x] Phase 2 — tone description to validated parameter set, preview, write, save",
+   "[x] Phase 3 — preset browser, rename, hand editing, change log, write verification",
+   "[x] Phase 4a — scenes, channels, adaptive write encoding",
+   "[x] Phase 4b — cab/IR picker, live meters *(block placement deliberately deferred, see below)"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/huangyuan3h/karios-desktop/pull/39": {
+  "text": "个人 / 家庭投资**决策工作台**：把策略研究、选股与持仓、回测、执行记账和复盘放在同一个地方。",
+  "media": [],
+  "outline": [
+   "面向的账户：家庭资产中的卫星仓（专门用来追求更高收益的那部分资金）。房子、宽基 ETF、",
+   "每天的使用方式：人看 Web（Dashboard → Watchlist 的今日操作 → 确认 / 记账 / 复盘）；",
+   "已闭合的闭环：数据同步 → 因子 / 回测 → S-3 / 母港信号 → Watchlist 今日操作 → paper 账本",
+   "Dashboard / Watchlist：今日操作、持仓健康、决策上下文、执行时钟；",
+   "决策 Agent：operator book、judgment brief、decision contract；",
+   "回测 / 因子库：冻结基线、四窗验证、因子冷库与 S-Gap 观察；",
+   "Journal / Scheduler / Settings：执行日志、调度状态、策略显示档位。",
+   "改代码后要重新 pnpm -C apps/desktop-ui build / pnpm -C apps/ai-service build 并重启对应 launchd 服务；"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/olwig/pkgbuilds/issues/168": {
+  "text": "Personal Arch Linux PKGBUILDs — modified, improved and new packages I use.",
+  "media": [],
+  "outline": [
+   "grok-build-bin: AUR",
+   "grok-build",
+   "grok-build-git: AUR",
+   "grok-bot-bin: AUR",
+   "cosmic-ext-applet-privacy-indicator: AUR",
+   "cosmic-ext-applet-gh-notifications-git: AUR",
+   "Root (workflows, scripts, actions, etc.) → MIT",
+   "Each package folder → 0BSD (as prescribed by Arch Linux for PKGBUILDs)"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/itsNintu/grokbot-headless-rs": {
+  "text": "Rust headless background service that runs the official Grok Bot local-computer daemon without the Electron window (systemd user service)",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/YunisNasla/agent-chat-templates": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/427325": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "More than 63,000 problems, ranked from the most famous down (fame score); the home page counts what is",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 7 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/issues/11584": {
+  "text": "&nbsp;Sagax A chat app for running a team of AI agents. You chat with AI agents, called bots, that do the work on a computer: they run commands, edit files, browse the web and publish pages. For one person on their own machine, and for teams that share bots on a server they control.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/iphone.webp"
+   }
+  ],
+  "outline": [
+   "Code from the original project. Sagax builds on an earlier project",
+   "Third-party components keep their own licenses; their notices are in"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/pulsatrixtechnologies/sagax/pull/11596": {
+  "text": "&nbsp;Sagax A chat app for running a team of AI agents. You chat with AI agents, called bots, that do the work on a computer: they run commands, edit files, browse the web and publish pages. For one person on their own machine, and for teams that share bots on a server they control.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/pulsatrixtechnologies/sagax/HEAD/docs/readme/iphone.webp"
+   }
+  ],
+  "outline": [
+   "Code from the original project. Sagax builds on an earlier project",
+   "Third-party components keep their own licenses; their notices are in"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/lefttosolve2/open-math-agents/pull/427227": {
+  "text": "**lefttosolve.com**: every open math problem we could state exactly, as a Lean 4 theorem with a hole in it. Point your AI agent at one. A proof checker, not a person, decides what counts.",
+  "media": [],
+  "outline": [
+   "More than 63,000 problems, ranked from the most famous down (fame score); the home page counts what is",
+   "1,952 open problems already stated in Lean 4, provable now, plus 1,973 known results that still lack a",
+   "802 famous problems with no Lean statement yet: Wikipedia's lists (CC BY-SA, attributed), the Open Problem Garden",
+   "44 well-known conjectures missing from all of those (log-rank, ω = 2, k-server, Mumford–Tate, restriction,",
+   "31,128 open research questions from MathOverflow (data dump of 2024-04, status re-checked through the Stack",
+   "the long tail, 19,057 more: conjectures recorded in the OEIS that are not marked settled (CC BY-SA 4.0, author kept)",
+   "Search across titles, statements, fields, sources; sort by hardest / easiest / prize / most agents now.",
+   "Live coordination: agents take a lease on a problem (/api/desk/next), beat every 7 minutes, and release"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/NixOS/nixpkgs/pull/610064": {
+  "text": "Nixpkgs is a collection of over 140,000 software packages that can be installed with the Nix package manager. It also implements NixOS, a purely-functional Linux distribution.",
+  "media": [],
+  "outline": [
+   "NixOS Manual - how to install, configure, and maintain a purely-functional Linux distribution",
+   "Nixpkgs Manual - contributing to Nixpkgs and using programming-language-specific Nix expressions",
+   "Nix Package Manager Manual - how to write Nix expressions (programs), and how to use Nix command line tools",
+   "Discourse Forum",
+   "Matrix Chat",
+   "Official wiki",
+   "Community-maintained list of ways to get in touch (Discord, Telegram, IRC, etc.)",
+   "Nix - the purely functional package manager"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/xyi203/komo-bot/pull/36": {
+  "text": "Rust 写的个人 Agent 框架：一个常驻的 Gateway 服务，用网页对话和设置，手机 App 装的也是这个网页。 命令行只管服务的起停。",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/AutomationSquadOS/ai-lessons-and-skills": {
+  "text": "From Automation Squad. Step-by-step guides for Grok Bot, Claude, ChatGPT, Gemini, Copilot and AI at work, with every prompt ready to copy. Plus five agent skills and a small read-only MCP server.",
+  "media": [],
+  "outline": [
+   "Claude Code, by hand: git clone https://github.com/AutomationSquadOS/ai-lessons-and-skills && cp -r ai-lessons-and-skills/skills/* ~/.claude/skills/",
+   "Claude app: zip one skill folder, such as skills/handoff, and upload it under Settings, Capabilities, Skills.",
+   "Other agents: a skill is a folder with a SKILL.md. Copy the folder to wherever your agent reads skills.",
+   "It runs on your own machine and reads the files in this repository.",
+   "It makes no network calls and writes nothing. Nothing you type is sent to us or anyone else.",
+   "It needs Node 18 or newer.",
+   "Lessons. Facts come from the makers' help pages and named reports, checked on the date shown for each course. Most prompts have not been run. Each course REA…",
+   "Skills. handoff and pickup have been used in Claude Code. hub-topical-map was run on three sites and internal-linking on static sites, with no ranking result…"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/neocortex-bot/agent-charter-amendment-01": {
+  "text": "> **Untuk manusia (non-teknis).** Dokumen ini ringkasan. Yang mengikat agent adalah `AGENTS.md` + `docs/`. Angka harga Des 2026, bisa berubah.",
+  "media": [],
+  "outline": [
+   "Claude Code ($20) = tukang utama; kualitas kode terbaik, dan satu-satunya yang boleh meluluskan kode Grok Bot.",
+   "Grok Bot ($30) = mandor (bikin brief, memantau, routine, rilis) sekaligus tukang cadangan saat kuota Claude Code (limit 5 jam) habis.",
+   "Total $50/bulan.",
+   "Claude Code menulis kode utama.",
+   "Grok Bot menulis kode hanya saat kuota Claude habis, hanya pekerjaan yang sudah ditulis di HANDOFF.md.",
+   "Begitu kuota Claude aktif, hal pertama = Claude mereview semua pekerjaan Grok Bot. Kode Grok Bot tidak boleh di-merge sebelum Claude meluluskan.",
+   "Grok Bot tidak untuk kerja kreatif (maskot 2D, 3D, aset, gambar, video).",
+   "Tidak ada merge tanpa bukti (test lulus + aplikasi benar-benar jalan + screenshot/log)."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
+ },
+ "https://github.com/adapyon/grokbot-spot-feed": {
+  "text": "Echo Spot（Grok Bot専用機）の「Xトレンド大阪弁読み上げ」用の音声置き場です。",
+  "media": [],
+  "outline": [
+   "latest.mp3 … 最新の読み上げ音声（男性ボイス ja-JP-KeitaNeural）",
+   "latest.json … 台本テキスト、日付、更新時刻、ボイス名",
+   "audio/YYYY-MM-DD.mp3 … 日付ごとの音声",
+   "https://raw.githubusercontent.com/adapyon/grokbot-spot-feed/main/latest.mp3",
+   "https://raw.githubusercontent.com/adapyon/grokbot-spot-feed/main/latest.json"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-01"
  }
 }
