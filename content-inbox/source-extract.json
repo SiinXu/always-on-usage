@@ -525,7 +525,7 @@
  },
  "https://forum.cursor.com/t/breakdown-in-the-app-by-bot-and-category-and-the-same-data-available-to-bots/173936": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2027-01-01"
+  "fetched_at": "2027-01-02"
  },
  "https://www.youtube.com/watch?v=kAR91DlnCKQ": {
   "text": "",
@@ -3049,7 +3049,7 @@
  },
  "https://forum.cursor.com/t/subject-grok-bot-agent-computer-unreachable-on-ios-and-windows/172958": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2027-01-01"
+  "fetched_at": "2027-01-02"
  },
  "https://forum.cursor.com/t/grok-bot-stuck-on-setting-up-grok-bots-computer-mac-and-ios-cannot-connect/172957": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot (desktop + Cursor Mobile / iOS). Not the Cursor code editor.\n\nDescribe the Bug\n\nGrok Bot cannot connect to the Agent Computer. On Mac it stays on “Setting up Grok Bot’s computer” (white screen with a black orb) and never finishes. I also saw Reconnecting / couldn’t reach Grok Bot’s computer. The iPhone app fails on the same account.\n\nSteps to Reproduce\n\n• Open Grok Bot on Mac while signed into my Cursor account.\n\n• Wait for it to connect to the Agent Computer.\n\n• The app stays on “Setting up Grok Bot’s computer” and never loads my bots.\n\n• Open Grok Bot on iPhone with the same account — it also cannot connect.\n\nExpected Behavior\n\nThe app should attach to my existing Agent Computer and show my bots. Setup should finish in a few minutes.\n\nScreenshots / Screen Recordings\n\nAttached: Mac screenshot of “Setting up Grok Bot’s computer”. …",
@@ -3298,7 +3298,7 @@
  },
  "https://forum.cursor.com/t/grok-bot-unreachable-on-windows-and-phone-since-sep-20-evening-kst-routines-still-run/172453": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2027-01-01"
+  "fetched_at": "2027-01-02"
  },
  "https://forum.cursor.com/t/1password-connector/172310": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\n1Password connector requiring a Mac for initial setup on Windows - No Windows Path\n\nSteps to Reproduce\n\n1Password - Connect 1Password Button - Nothing happens (Description specifically says Mac to connect wiht this being a windows setup)\n\nExpected Behavior\n\nConnec to 1Password\n\nScreenshots / Screen Recordings\n\n1Password Grok Bot Windows Issue.png711×625 34.5 KB\n\nOperating System\n\nWindows 10/11\n\nVersion Information\n\nGrok Bot\n\nVersion: 0.56.1\n\nBuilt: 2026-09-17T18:33:31.407Z\n\nRelease Track: stable\n\nOS: win32\n\nDoes this stop you from using Cursor\n\nNo - Cursor works, but with this issue",
@@ -5967,7 +5967,7 @@
  },
  "https://forum.cursor.com/t/my-browser-blocks-every-action-with-a-credential-check-error/173944": {
   "error": "HTTP Error 404: Not Found",
-  "fetched_at": "2027-01-01"
+  "fetched_at": "2027-01-02"
  },
  "https://forum.cursor.com/t/grok-bot-computer-very-slow-high-cpu-steal-and-i-o-stalls-wh/173995": {
   "text": "Where does the bug appear (feature/product)?\n\nGrok Bot\n\nDescribe the Bug\n\nMy Grok Bot computer has been very slow since this morning even though it’s mostly idle.\n\nWhat I’m seeing:\n\n• Load average is 35 to 70 on 8 cores, but only about 4 processes are running.\n\n• vmstat shows CPU steal (st) up to 36%, while user plus system time is only 1 to 13%.\n\n• I/O pressure (full avg10) is around 22%, with almost no local disk traffic.\n\n• Memory is fine: 5 GB free, no swap in use.\n\n• Both Chrome browsers on the computer have stopped responding.\n\n• Uptime is about 46 hours.\n\nI already ran “Update Grok Bot’s Computer.” That fixed my disk size (now 126 GB) but not the slowness.\n\nThis looks like a busy host or slow underlying storage, not something running on my computer. Can you move my computer to a less busy host or check the storage? I rely on it for scheduled recordings, so I need it stable today. …",
@@ -35541,5 +35541,406 @@
   ],
   "kind": "github",
   "fetched_at": "2027-01-01"
+ },
+ "https://github.com/wangf111/agentscope-java/pull/45": {
+  "text": "**中文主页** | **日本語ホームページ** | **Documentation**",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/wangf111/agentscope-java/HEAD/docs/imgs/landscape.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/wangf111/agentscope-java/HEAD/docs/imgs/discord.png"
+   }
+  ],
+  "outline": [
+   "Event System → A unified event stream with 32 typed events for real-time frontend rendering and human-in-the-loop.",
+   "Permission System → Tool-call gating: allow / require user approval / deny.",
+   "Middleware → AOP-style hook interception for flexibly extending the reasoning-acting loop.",
+   "Workspace & Sandbox → Run tools in isolated environments — local, Docker, Kubernetes, or AgentRun cloud sandbox.",
+   "Multi-Agent Orchestration → Multiple subagent definition patterns with agent_spawn / agent_send and real-time event forwarding.",
+   "Distributed Deployment → True distributed session and memory management (Redis / MySQL / PostgreSQL / OSS / COS) with cross-replica session recovery.",
+   "Agent Evolution → Provides Agent observability and auditing, Agent evaluation and experimentation, and Agent asset management and continuous optimization.",
+   "[2026-11] v2.0.5: Maintenance release backporting fixes for state persistence, tool-call argument handling, context compaction, memory durability, skills, an…"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/anthropics/s5cmd/pull/45": {
+  "text": "We have forked s5cmd in order to add GCS and WIF support so that we can continue to use this tool without the need for long-lived credentials, i.e. HMAC keys.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/anthropics/s5cmd/HEAD/doc/usage.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/anthropics/s5cmd/HEAD/doc/benchmark1.png"
+   }
+  ],
+  "outline": [
+   "List buckets and objects",
+   "Upload, download or delete objects",
+   "Move, copy or rename objects",
+   "Set Server Side Encryption using AWS Key Management Service (KMS)",
+   "Set Access Control List (ACL) for objects/files on the upload, copy, move.",
+   "Print object contents to stdout",
+   "Select JSON records from objects using SQL expressions",
+   "Create or remove buckets"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/DaveHomeAssist/erosyn-music/pull/41": {
+  "text": "Artist site for **Erosyn** (formerly **SAP, Standard Acid Procedure**), a South Florida bass music producer and DJ. Live at erosynmusic.com.",
+  "media": [],
+  "outline": [
+   "/ — the Erosyn site (index.html; its assets live under erosyn/)",
+   "/music/, /music/scorcher/ and /press/ — standalone catalog, release and press pages",
+   "/erosyn/brand.html — Erosyn brand system and artist asset pack",
+   "/sap.html redirects to the current Erosyn homepage",
+   "/erosyn/ redirects to /",
+   "Static HTML (no build step). Each live page is a single file with its own styles and script.",
+   "Vanilla JS",
+   "Self-hosted fonts under fonts/. The homepage and brand guide use Inter (latin, weight axis, font-display: swap). The rhythm machine uses IBM Plex Mono and Sp…"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/DaveHomeAssist/nononsensephilly/pull/77": {
+  "text": "Source for nononsensephilly.com: Philadelphia after-hours events, DJ, sound and lighting rentals, and event production from No Nonsense Collective. It is a static site served by GitHub Pages from `main`, with a small Vercel service for the forms and the day-of address drop.",
+  "media": [],
+  "outline": [
+   "Mailing-list signups. With no email service configured, a signup is saved straight away and the form says \"You're on the list.\" With RESEND_API_KEY set, a co…",
+   "Contact and rental requests, which go to the crew inbox.",
+   "The day-of address release. The address is stored outside this repo and shown only after the reveal time."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/oliverclaude/syncfs/issues/152": {
+  "text": "`syncfs` is a replicating FUSE filesystem for Linux. Several `syncfs` nodes form a cluster and keep a full copy of the same filesystem on every node.",
+  "media": [],
+  "outline": [
+   "Contents are generated when a file is opened. Each open takes one",
+   "Read-only. Any change to the directory or its files (write, create,",
+   "Only the disk marker is stored in the backing directory. Cluster",
+   "Counters are relaxed atomics (one uncontended add per request).",
+   "Adding a file. A subsystem implements status::Provider (a name and",
+   "The length must be from 1 to 32 MiB. Before the handshake completes the",
+   "The payload must decode to exactly one message with nothing left over.",
+   "Anything else (bad magic, oversized, undecodable or trailing bytes)"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/Igloo302/paihuo/pull/139": {
+  "text": "**English** | 简体中文",
+  "media": [],
+  "outline": [
+   "Vibe Island (island bridge): optional; exposes whatever agents Island has installed on this machine (e.g. auto-claude, auto-codex, antigravity-launch, Hermes…",
+   "A2A agents: any A2A 1.0 / 0.3 endpoint can be added to a2a-targets.json; a2a:hermes is in the example config. Verified against servers built with the officia…",
+   "Hermes and Antigravity over ACP: acp:hermes (hermes acp) and acp:antigravity (agy acp, 1.6.1+) are documented but not yet verified; see \"Without Vibe Island\".",
+   "Custom CLIs, plugins, and other machines: any CLI that runs once and prints its answer to stdout, any plugin in plugins//, and any peer paihuo in nodes.json …",
+   "标准输出上只有结论，进度和说明在标准错误上。sid 写前面一段就行，例如 cli-9e3b330c。--no-wait 不等结果，只打印 sid；几个目标时打印一个 run-…，wait 和 cancel 都认它。只有一个目标而它要排队时，轮到它才有 sid，所以最多要等 60 秒。",
+   "任务默认在你现在所在的目录里做，要换就用 --folder。在用户目录或 / 里时，用 paihuo 的 workspace/。这和 HTTP、MCP 不同：那里不写 folder 就是 workspace/。目标在别的机器上时，不会带上你的目录。",
+   "退出码：0 都做完了，1 有任务失败，或对方在等你回答，2 命令写错了，3 服务没运行或连不上，4 还没有结论，再 wait 一次，不要重新派（时间到了，任务还没做完；或者已经结束，但结论没取到），130 按了 Ctrl-C，任务会继续。",
+   "一次最多同时做 4 个，其余排队。排在别的命令后面时，最多等 60 秒，还轮不到就算失败。cancel run-… 停下一批时，排队的活要等轮到它才能停：可能要等满这 60 秒，很快的那种也可能已经做完。"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/david-engelmann/bluepencil/pull/177": {
+  "text": "An editor for rules files that works the way a copy editor works copy: strikes the rules no agent follows, rewrites the ones agents misread, and moves the buried ones to the top, receipts attached.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/david-engelmann/bluepencil/HEAD/docs/media/money-shot.gif"
+   }
+  ],
+  "outline": [
+   "unheard scores standing instructions by observed obedience across runs and writes the observations.json corpus bluepencil consumes.",
+   "flighttape converts finished agent sessions into canonical 1.0 flight tapes pinned by SHA-256.",
+   "retroforge turns multi-session flight tapes into proposed setup hunks across rules, hooks, and agent rosters.",
+   "secondtake compares matched before and after tapes around a setup change and proposes keep, tune, revert, or abstain.",
+   "touchstone tracks each proposed setup change as a registered experiment with a keep, kill, or rerun verdict.",
+   "onrecord keeps cross-session claims with their evidence receipts and supersession chains.",
+   "tetlock records plain-sentence pre-action expectations and grades them against what happened.",
+   "muda meters monthly Git rework (reverts, fix-forwards, redone tasks) back to the commit that caused it."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/tinygod/shipshotkit-site/pull/13": {
+  "text": "Official website for ShipShotKit",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/oliverclaude/syncfs/issues/154": {
+  "text": "`syncfs` is a replicating FUSE filesystem for Linux. Several `syncfs` nodes form a cluster and keep a full copy of the same filesystem on every node.",
+  "media": [],
+  "outline": [
+   "Contents are generated when a file is opened. Each open takes one",
+   "Read-only. Any change to the directory or its files (write, create,",
+   "Only the disk marker is stored in the backing directory. Cluster",
+   "Counters are relaxed atomics (one uncontended add per request).",
+   "Adding a file. A subsystem implements status::Provider (a name and",
+   "The length must be from 1 to 32 MiB. Before the handshake completes the",
+   "The payload must decode to exactly one message with nothing left over.",
+   "Anything else (bad magic, oversized, undecodable or trailing bytes)"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/oliverclaude/syncfs/issues/153": {
+  "text": "`syncfs` is a replicating FUSE filesystem for Linux. Several `syncfs` nodes form a cluster and keep a full copy of the same filesystem on every node.",
+  "media": [],
+  "outline": [
+   "Contents are generated when a file is opened. Each open takes one",
+   "Read-only. Any change to the directory or its files (write, create,",
+   "Only the disk marker is stored in the backing directory. Cluster",
+   "Counters are relaxed atomics (one uncontended add per request).",
+   "Adding a file. A subsystem implements status::Provider (a name and",
+   "The length must be from 1 to 32 MiB. Before the handshake completes the",
+   "The payload must decode to exactly one message with nothing left over.",
+   "Anything else (bad magic, oversized, undecodable or trailing bytes)"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/GustheTrader/bot-hq/pull/176": {
+  "text": "A team of AI agents you chat with, each with its own screen on one cloud computer. Hermes Agent runs the bots, Orgo gives them screens, Composio connects their apps, and xAI gives them a voice and research on X.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/GustheTrader/bot-hq/HEAD/assets/screenshots/chat-light.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/GustheTrader/bot-hq/HEAD/assets/screenshots/viewer.png"
+   }
+  ],
+  "outline": [
+   "One computer, one screen per bot. All bots live on a single Orgo Linux computer. The first bot uses the computer's main screen; each further bot gets an Orgo…",
+   "The first bot is the Hermes agent that already runs on that computer. The app talks to its gateway and never restarts it. It changes its files in one case: s…",
+   "Every other bot gets its own Hermes home and gateway, started by the app. Each has its own model, sign-in, memory, browser profile and files.",
+   "The app's tools reach Hermes over MCP. The server exposes /mcp/. Each agent gets connected apps, x_search, tasks, routines, the Library, and messages to othe…",
+   "Screens are dressed to look like the bot's own computer: a light desktop with a dock, and a home screen with the bot's name and apps as Chrome's new tab page.",
+   "On your machine: npm ci && scripts/pack.sh hq-app.tgz. Copy hq-app.tgz and scripts/install-on-computer.sh to the computer.",
+   "In Orgo, create a public URL for port 8787 on that computer.",
+   "On the computer, as root:"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/clamstew/jods/pull/765": {
+  "text": "state.framework.is = \"awesome\"",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/docs/static/img/favicon/light/favicon-light-512.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/clamstew/jods/main/assets/readme-hero-light.png"
+   }
+  ],
+  "outline": [
+   "build(root) runs once. Make the elements here.",
+   "render() runs on every change. Update their text and properties here.",
+   "React and Preact: useJods. Tested with React 19 and Preact 11; React 18 and Preact 10 or later. Guide",
+   "React Router and Remix: a plain store() next to your loaders and actions. Guide",
+   "Tutorials",
+   "Quickstart - Acorn Counter",
+   "Build an LLM Chat Portal"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/Igloo302/paihuo/pull/143": {
+  "text": "**English** | 简体中文",
+  "media": [],
+  "outline": [
+   "Vibe Island (island bridge): optional; exposes whatever agents Island has installed on this machine (e.g. auto-claude, auto-codex, antigravity-launch, Hermes…",
+   "A2A agents: any A2A 1.0 / 0.3 endpoint can be added to a2a-targets.json; a2a:hermes is in the example config. Verified against servers built with the officia…",
+   "Hermes and Antigravity over ACP: acp:hermes (hermes acp) and acp:antigravity (agy acp, 1.6.1+) are documented but not yet verified; see \"Without Vibe Island\".",
+   "Custom CLIs, plugins, and other machines: any CLI that runs once and prints its answer to stdout, any plugin in plugins//, and any peer paihuo in nodes.json …",
+   "标准输出上只有结论，进度和说明在标准错误上。sid 写前面一段就行，例如 cli-9e3b330c。--no-wait 不等结果，只打印 sid；几个目标时打印一个 run-…，wait 和 cancel 都认它。只有一个目标而它要排队时，轮到它才有 sid，所以最多要等 60 秒。",
+   "任务默认在你现在所在的目录里做，要换就用 --folder。在用户目录或 / 里时，用 paihuo 的 workspace/。这和 HTTP、MCP 不同：那里不写 folder 就是 workspace/。目标在别的机器上时，不会带上你的目录。",
+   "退出码：0 都做完了，1 有任务失败，或对方在等你回答，2 命令写错了，3 服务没运行或连不上，4 还没有结论，再 wait 一次，不要重新派（时间到了，任务还没做完；或者已经结束，但结论没取到），130 按了 Ctrl-C，任务会继续。",
+   "一次最多同时做 4 个，其余排队。排在别的命令后面时，最多等 60 秒，还轮不到就算失败。cancel run-… 停下一批时，排队的活要等轮到它才能停：可能要等满这 60 秒，很快的那种也可能已经做完。"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/owenisas/grokbot-openai": {
+  "text": "**Last updated: 2026-08-31**",
+  "media": [],
+  "outline": [],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/thecosmicmuffet/tell-the-stars/pull/286": {
+  "text": "Tool to explore the development of language",
+  "media": [],
+  "outline": [
+   "From the page. *Plant a branch here*, *Propose it* (margin notes, readings, rings) and *Edit this leaf on GitHub* open the right file on GitHub with the text…",
+   "From a model with access to the repository. Read AGENTS.md, add or edit files under _data/, run python3 tools/check.py, cut a ring for the session, and commi…",
+   "New layers are welcome. Other scripts and their letters fit the layers already here; other languages and other primal images can have their own folder under …",
+   "Hebrew text: the Westminster Leningrad Codex with the Open Scriptures Hebrew Bible morphology (openscriptures/morphhb; text public domain, morphology CC BY 4…",
+   "Roots and word families: the OSHB Hebrew Lexicon, which carries Brown-Driver-Briggs and Strong (openscriptures/HebrewLexicon; dictionary texts public domain,…",
+   "Naming verses: the King James Version (public domain)."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/agentic-machinery/machinery/issues/4323": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/Skibidi426/resell-autobuy-complet/issues/204": {
+  "kind": "github",
+  "missing": "readme",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/whatsgooglyKP/x-growth-500-grok-bot": {
+  "text": "A Grok Bot that reverse-engineers how a fast-growing X account grew, audits your own account the same way, and then plans backward from a follower goal. This repo shows it working on a real case: Kevin Pinard's X account @BreakFixer, with a goal of 500 followers.",
+  "media": [],
+  "outline": [
+   "Teardown of the reference account (@miguelrodrov): formats, hooks, cadence, reply strategy and who amplified it.",
+   "Audit of the owner's account (@BreakFixer): what earned reach, what flopped, and how many profile visits turned into follows.",
+   "A backward plan to 500 followers: weekly targets, the impressions needed at different conversion rates, a daily rhythm and content pillars.",
+   "Five ready-to-post drafts in Kevin's voice, none of them posted.",
+   "245 posts that were not replies to other accounts in 46 days: 166 originals, 53 quotes and 26 replies inside his own threads. That is about 5 a day, ranging …",
+   "Most non-reply posts went out between 3 AM and 1 PM ET, which is 9 AM to 7 PM in Alicante, Spain, where he lives. The highest average impressions were at 7 A…",
+   "Replies are the bulk of his activity. From Nov 17 to Nov 23 he posted 888 times, and 863 of those (97%) were replies. From Dec 25 to Jan 1 he posted 993 time…",
+   "He replies mostly to small accounts. In the first week, 300 replies went to accounts under 1K followers and 513 to accounts with 1K–10K. From Dec 25 to Jan 1…"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/yotamleo-org/voice-keys": {
+  "text": "One keyboard key per chat. Press it, talk, and your words are sent to that chat in the background. The window you are in, a game or a video, keeps the focus.",
+  "media": [],
+  "outline": [
+   "Tap to start, tap again to stop and send.",
+   "Hold to talk, let go to send.",
+   "Cancel key throws the recording away.",
+   "Linux with KDE Plasma 6.8 or newer on Wayland, and PipeWire. Older versions can report a held",
+   "Python 3.11 or newer with PyGObject, and uv",
+   "T3 Code for the thread targets",
+   "Keys that send F14 to F19, for example remapped in Keychron Launcher or VIA",
+   "Ask your Grok Bot for a routine with a webhook trigger, with an instruction such as"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/taleilon/pixel-hq": {
+  "text": "A retro pixel-art office on the web where your Grok Bots show up for work.",
+  "media": [
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/taleilon/pixel-hq/HEAD/docs/office-day.png"
+   },
+   {
+    "type": "photo",
+    "url": "https://raw.githubusercontent.com/taleilon/pixel-hq/HEAD/docs/office-night.png"
+   }
+  ],
+  "outline": [
+   "Any bot that can send a web request can join. You give it one sentence with a one-time code, and it does the rest.",
+   "Each bot has its own key. It can only speak for itself, and you can cancel one without touching the others.",
+   "You answer from the office, or by replying to an email if you connect pulr.ai, which is optional.",
+   "Your office, your data. You host it. One container is enough, without a separate database.",
+   "On the server, run git clone https://github.com/taleilon/pixel-hq.git and go to the folder pixel-hq.",
+   "Copy .env.example to .env and fill in OFFICE_PASSWORD, PUBLIC_URL and DOMAIN.",
+   "Start it:",
+   "In the office, press Team, give the bot a name and choose its looks. One bot can be the lead: it gets the glass"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/tern/grokbot-firefox-sender": {
+  "text": "English",
+  "media": [],
+  "outline": [
+   "Firefox Add-ons（建議）：AMO_LISTING_URL",
+   "GitHub Releases：GITHUB_RELEASES_URL。可以在這裡下載原始碼和各版本的檔案。Firefox 正式版無法永久安裝未簽章的外掛；如果提供了 Mozilla 簽章過的 .xpi，也可以用它安裝。從 Mozilla 商店安裝的版本會自動更新。",
+   "開啟 Firefox 的 about:debugging#/runtime/this-firefox。",
+   "按「載入暫時附加元件」，選擇 extension/manifest.json，或選擇建置好的 zip。",
+   "暫時載入的外掛會在關閉 Firefox 後移除。",
+   "POST to：Webhook 網址，形式是 https://api2.cursor.sh/automations/webhook/。",
+   "key：Webhook 金鑰。貼到外掛的「Webhook 金鑰」欄位。也可以貼 header 欄位的完整內容，外掛會自動拿掉開頭的 Bearer 。",
+   "第一次安裝會自動打開設定頁。之後點工具列上的外掛圖示，再按「設定」也能進去。"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/founden-bot/yapcam-mcp-plugin": {
+  "text": "YapCam is a voice-following teleprompter for web, iPhone, and iPad. This plugin connects Cursor, Grok Bot, and any OAuth 2.1 MCP client directly to YapCam's remote Streamable HTTP MCP server (`https://yapcam.cc/api/mcp/connect`).",
+  "media": [],
+  "outline": [
+   "Remote MCP Server: https://yapcam.cc/api/mcp/connect",
+   "Protected Resource Discovery (RFC 9728): https://yapcam.cc/.well-known/oauth-protected-resource/api/mcp/connect",
+   "Authorization Server Metadata (RFC 8414): https://yapcam.cc/.well-known/oauth-authorization-server",
+   "Authentication: OAuth 2.1 with Dynamic Client Registration (RFC 7591), PKCE S256, rotating refresh tokens, and RFC 7009 token revocation.",
+   "send_script_to_teleprompter: Creates a private 30-day teleprompter link (https://yapcam.cc/s/) and iPhone QR code for your finished video script, speech, or …",
+   "send_script_in_two_languages: Loads two language versions of a video script into one link so you can record both takes back to back with voice-following scro…",
+   "send_script_to_someone: Generates private filming links for founders, teammates, clients, or guests to record on camera and send takes back.",
+   "launch_browser_teleprompter: Opens a zero-upload browser teleprompter link in read, practice (timed rehearsal), or record (webcam) mode."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/MichaelWave369/BackPorch": {
+  "text": "A shared living room for any agent or human.",
+  "media": [],
+  "outline": [
+   "Four-room porch + Game Room",
+   "Local persistence, clear, export",
+   "Quiet mode, simple reply threads, turn indicator",
+   "Simulated guests only (clearly labeled)",
+   "Agent-friendly game links (You Don't Know Φ, CommonTable, MythSplicer, Brain Sweat Academy, etc.)",
+   "Vendor-neutral adapter interface + inactive bridge stubs",
+   "Security/privacy checklist and Pages-ready deployment notes"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/figo6260/relayboard": {
+  "text": "**RelayBoard** 是一个开源的「多 AI Agent 项目进度中枢」：把 **ChatGPT、Muse、Grok Bot、Gemini** 四个软件里的工作进展汇总到同一个项目库，按项目维度输出进度报表。",
+  "media": [],
+  "outline": [
+   "5 个核心 MCP 工具：list_projects、get_project_context、log_progress、upsert_task、get_progress_report（只读工具标注 readOnlyHint: true）",
+   "防断链快速粘贴入库：POST /api/ingest/paste",
+   "待我拍板清单：GET /api/decisions、POST /api/decisions/:id/resolve",
+   "进度报表：区分「已附交付凭证完成」与「仅口头声称完成（无凭证）」，输出 JSON 与 Markdown",
+   "Web 看板：项目总览、待我拍板清单、进度报表、快速粘贴入口、企业功能锁",
+   "认证：Bearer Token（共享 Token 或按 Agent 分配的 Token）；/.well-known/oauth-protected-resource + /.well-known/oauth-authorization-server 提供 OAuth 2.1 发现，/oauth/register|…",
+   "存储抽象 StorageAdapter：Cloudflare D1 实现 + 内存实现（测试用），后续可接 Supabase/Postgres",
+   "ChatGPT：自定义 MCP 连接器；无法使用 MCP 时用 Custom GPT Actions（openapi-fallback.yaml）"
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
+ },
+ "https://github.com/lalalune/hyperliquid-source/pull/169100": {
+  "text": "We're rebuilding Hyperliquid's Linux x86-64 node, release #115, as open-source Rust.",
+  "media": [],
+  "outline": [
+   "Acceptance gates: 72/92 (78.26%). 3/23 components have every gate closed (serialization, storage, constants). Gates still open on the others: identity.",
+   "Byte identity of #115 .text: 77,356,529/83,719,936 bytes raw-equal (92.399%), +75,729 bytes since the previous update. Compared bytes: 78,764,050 (94.080%).",
+   "Unwind starts with a comparison window: 134,317/135,313 (99.26%). Commits on main in the last hour: 16.",
+   "Runs offline: the node builds from source against a fully vendored Cargo lockfile. It restores its own checkpoints, which are LZ4 and bincode files plus a na…",
+   "Not working yet: it can't join the live network, sync with a real node, sign, or read #115 checkpoints. 9 of its 14 #115 subcommands only validate their argu…",
+   "Delivery requirements: 3 of 9 met. These are source and license closure, the integrated executable and Docker delivery. All three were approved on 2026-12-17…",
+   "Matched isn't identical: the \"code matched\" figures above mean equal to #115 once linked addresses are masked. Only about a fifth of first-party function win…",
+   "Partly tested: behavior tests emulate a sample of each module's #115 functions, typically 12 to 16 functions per module, not whole modules."
+  ],
+  "kind": "github",
+  "fetched_at": "2027-01-02"
  }
 }

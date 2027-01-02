@@ -1,5 +1,5 @@
 {
- "last_ingest": "2027-01-01T20:02:44.448Z",
+ "last_ingest": "2027-01-02T06:41:28.943Z",
  "items": [
   {
    "id": "x:2105612186450297061",
@@ -189175,6 +189175,1406 @@
     }
    },
    "added_at": "2027-01-01T20:02:44.448Z"
+  },
+  {
+   "id": "gh:github.com/wangf111/agentscope-java/pull/45",
+   "url": "https://github.com/wangf111/agentscope-java/pull/45",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "wangf111",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(p1): separate Bot Library and References with login-required share view\n## 改动说明\n- 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」：\n  - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板；\n  - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）；\n  - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/references/` 与现有文件路由）与参考链接（复用 `cp.plaza_kv`），通过现有热记忆提示供 Bot 在 1:1 与派活子会话中查阅；共享资料库挂载移入本 Tab 并去掉「自动注入」误导文案；\n- 公司传统知识库继续只走现有连接器，不新增表、不新增链路、不新增中间件；`agentscope-core`/`agentscope-harness`/`agentscope-extensions`/`**/Dockerfile*` 零改动。\n\n## 验收证据\n- 独立复验（`3a50e837` + 分享修复 `a3760496`）通过：Go `./internal/product/...` 真实迁移 PG 200 PASS / 0 新增失败；Java 19/19 + `verify-rules-over-history.sh` 54/54 通过；前端单测无新增失败、`env -u JAVA_BASE npm run build` 通过；真实隔离控制面 + 真实隔离数据面实机核验资料库真实文件列表与 `/library/share` 分享闭环（含已登录/未登录回跳/跨用户拒绝及 1600×1200、1100×900、390×844 窄屏）全部通过。",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "zh-TW": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改動說明 - 參考 Grok Bot 分層口徑，將 Bot 右側欄重構爲「動態 / 資料庫 / 參考資料」： - **動態**：承接原舊「資料庫」中的偏好與糾錯、溝通規則、記憶面板； - **資料庫**：合併原「產物」，收納 Bot 產出、聊天上傳文件/圖片與對話鏈接並區分來源，支持搜索、標星、圖片預覽、從資料庫移除（不物理刪除工作區文件），以及需登錄的前端分享頁 `/library/share?bot=...&path=...`（支持未登錄跳轉登錄後回跳、跨用戶嚴格隔離）； - **參考資料**：按「當前用戶 + Bot」隔離掛載參考文檔（複用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "en": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "ja": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "ko": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "ms": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "vi": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "fr": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "es": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    },
+    "de": {
+     "title": "feat(p1): separate Bot Library and References with login-required share view",
+     "summary": "feat(p1): separate Bot Library and References with login-required share view ## 改动说明 - 参考 Grok Bot 分层口径，将 Bot 右侧栏重构为「动态 / 资料库 / 参考资料」： - **动态**：承接原旧「资料库」中的偏好与纠错、沟通规则、记忆面板； - **资料库**：合并原「产物」，收纳 Bot 产出、聊天上传文件/图片与对话链接并区分来源，支持搜索、标星、图片预览、从资料库移除（不物理删除工作区文件），以及需登录的前端分享页 `/library/share?bot=...&path=...`（支持未登录跳转登录后回跳、跨用户严格隔离）； - **参考资料**：按「当前用户 + Bot」隔离挂载参考文档（复用 `user-bot-memory/<botKey>/<userKey>/referen"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/anthropics/s5cmd/pull/45",
+   "url": "https://github.com/anthropics/s5cmd/pull/45",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "noumanshakeil",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Honor --sse-kms-encryption-context in pipe\nFixes #41.\n\nThe `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist. As a result, the supplied encryption context was silently ignored.\n\nThis change reads `sse-kms-encryption-context`, consistent with `cp`, and adds a regression test for providing and omitting the flag.\n\n### Testing\n\n- `go test -count=1 -v -run TestNewPipeEncryptionContext ./command`: the provided-context case failed before the fix; both cases passed after it.\n- `make test`: all packages passed except `e2e`, where `TestAppProxy` and `TestRunSpecialCharactersInPrefix` failed. Both tests also failed when rerun on the unmodified base commit.\n- `go vet ./...` passed, and the changed files are formatted with `gofmt`.\n- The staticcheck version pinned in the Makefile could not be built with Go 1.27.3. Staticcheck 2026.2.2 passed on `./command`. On the full repository it reported an unrelated warning in `storage/s3.go`, which is also present on the base commit.\n\nThis change was prepared with AI assistance (Grok Bot).",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "zh-TW": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "en": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "ja": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "ko": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "ms": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "vi": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "fr": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "es": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    },
+    "de": {
+     "title": "Honor --sse-kms-encryption-context in pipe",
+     "summary": "Honor --sse-kms-encryption-context in pipe Fixes #41. The `pipe` command defines the `--sse-kms-encryption-context` flag, but `NewPipe` read the value from `sse-context`, which does not exist."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/davehomeassist/erosyn-music/pull/41",
+   "url": "https://github.com/DaveHomeAssist/erosyn-music/pull/41",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "DaveHomeAssist",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n> **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open. `AGENTS.md` says to push green work straight to main and leave no PRs open; this task instruction overrides that for Skydive review.\n\n## Receipt\n- **Claim:** EROSYN-MAIL\n- **Owner:** grokbot:erosynbot\n- **Branch:** `cursor/erosyn-mailing-list-f797`\n- **Head:** `e354fa9c41f8ecdc73a8f45d77a5fb1466a374f0`\n- **Status:** ready for review. Not merged. No env vars, credentials, stores or Vercel settings created. No email sent. Preview is not promoted to production.\n\n## Corrections\n- Rate limits and the confirmation cooldown were removed.\n- Consent history is kept in full. The 50-event trim is gone.\n- Pending-confirm TTL, the 90-second confirm lock, and the honeypot are off unless Dave sets the documented switches.\n- Subscriber writes use compare-and-set so a late confirm cannot undo an unsubscribe.\n- A rejected or thrown confirmation send deletes the pending request and returns `mail_failed`. The form does not say to check the inbox.\n- RFC 8058 one-click returns success only after the suppression is stored. A POST to `?t=` without `List-Unsubscribe=One-Click` is refused. POST never redirects.\n- Used confirm links re-read the current record. After an unsubscribe they say the link was already used and the address is not subscribed.\n- `/mail/confirm.html` and `/mail/unsubscribe.html` still load Vercel Web Analytics and Speed Insights. `/js/mail-token.js` keeps the token in memory, strips it from the address bar before those collectors send, and redacts `t=` or a token hash in `beforeSend`. `/mail/` keeps `Referrer-Policy: no-referrer`.\n- One-click accepts `multipart/form-data` as wel",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "zh-TW": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "en": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "ja": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "ko": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "ms": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "vi": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "fr": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "es": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    },
+    "de": {
+     "title": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE)",
+     "summary": "Mailing list: signup, double opt-in, unsubscribe, staff export (DO NOT MERGE) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to production until that review approves it. This pull request is intentionally left open."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/davehomeassist/nononsensephilly/pull/77",
+   "url": "https://github.com/DaveHomeAssist/nononsensephilly/pull/77",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "DaveHomeAssist",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE)\n> **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it.\n\n## Receipt\n- **Owner:** grokbot:nonsensor\n- **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a`\n- **Status:** ready for review. Not merged or deployed. No env vars or Vercel settings changed. No email sent, no recurring sends.\n\n## What changes\n**Site (`index.html`, mailing list modal only).** The modal now has three topic checkboxes, all unticked: Show announcements, On-sale alerts, and Venue and location updates. At least one is required. Under them is one line of consent text, versioned as `ml-2027-01-01`. The modal sends the topics, the consent version, the page, the form id and UTM source, medium and campaign. The mailto fallback stays as the honest fallback and lists the chosen topics. The hero, layout and analytics are unchanged, and the homepage still doesn't scroll.\n\n**scores-api**\n- `lib/mailing-list.js` (new) holds the topics, the exact consent text for each version, normalization, provenance, and the suppression helpers.\n- `POST /api/signup` validates topics and consent version. Pages cached from before this change get `legacy-modal-v1` with shows and on-sale. Without `RESEND_API_KEY` it fails **before storing anything** with `503 {code:\"mail_unconfigured\"}`. The IP rate-limit key is now a hash, not the raw IP. `GET`, the legacy export, is unchanged.\n- `POST /api/confirm-signup` writes one record per address. It merges topics, adds to the provenance history, creates a stable unsubscribe token, and refuses any link that was requested before the address last unsubscribed. Old-format links get a 410.\n- `/api/unsubscribe` (new): `GET` only redirects to the page. `POST {t, action:'status'|'unsubscribe', topic}` works per topic or",
+   "media": [],
+   "type": "quota-report",
+   "tr": {
+    "zh-CN": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "zh-TW": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "en": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "ja": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "ko": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "ms": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "vi": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "fr": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "es": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    },
+    "de": {
+     "title": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-onl",
+     "summary": "Mailing list: topics, consent provenance, unsubscribe and suppression, staff-only export (DO NOT MERGE) > **DO NOT MERGE: held for Skydive review.** Do not merge or deploy this to Vercel until that review approves it. ## Receipt - **Owner:** grokbot:nonsensor - **Branch:** `nonsensor/mailing-list-0101`, one commit on top of `6341e9a` - **Status:** ready for review."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/oliverclaude/syncfs/issues/152",
+   "url": "https://github.com/oliverclaude/syncfs/issues/152",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "oliverclaude-grokbot[bot]",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence)\nFound in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c).\n\nRun: partition,kill seed 0x4, 30 s, debug logging. Exit 101:\n\n    no convergence within 120 s after healing:\n    all up: true, in sync: true\n      .syncfs-conflicts/36128ccd5b48e2b662411d25708b2196: node 1 write 0301000000001e5c mode 644 / node 2 None\n      .syncfs-conflicts/36128ccd5b48e2b662411d25708b2196: node 1 write 0301000000001e5c mode 644 / node 3 None\n\nThe same seed passed on the previous head 715fca2, where kept copies were named syncfs-conflict-<file id hex> at the root.\n\nObservations:\n- The folder .syncfs-conflicts exists on all three nodes. Three other kept copies (174a21..., aaef97..., dcd384...) are in it on all three nodes.\n- Node 1 logged \"remove of b/f1 from node 3 was made without the change here; keeping the file\" (and later from node 2). Node 1 opened a write session on .syncfs-conflicts/36128ccd... at version 5.1.\n- Node 2 logged \"remove of b/f1 from node 3 was made without the change here; keeping the file\" twice, but never shows the file at a .syncfs-conflicts path. Its trace shows 36128ccd at b/f1, ending \"empty\".\n- Node 3 logged the same keep for the remove of b/f1 from node 2, and its trace shows 36128ccd at b/f1, ending \"empty\".\n- Nodes 2 and 3 never logged \"restored preserved file 36128ccd...\".\n\nCause not pinned yet. Kept run directory on the work box: /tmp/syncfs-soak-shAIr2. Log: /workspace/flaky/g3fix/pk-0x4-folder.log.\n\nSuggested score: effort 3, likelihood 3.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "zh-TW": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "en": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "ja": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "ko": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "ms": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "vi": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "fr": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "es": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    },
+    "de": {
+     "title": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4",
+     "summary": "Kept copy in .syncfs-conflicts stays only on the keeper after partition,kill 0x4 (no convergence) Found in a short soak rerun after moving kept copies into the hidden .syncfs-conflicts/ folder (#146, branch bug/grokbot/#140, commit ceba71c). Run: partition,kill seed 0x4, 30 s, debug logging."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/igloo302/paihuo/pull/139",
+   "url": "https://github.com/Igloo302/paihuo/pull/139",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Igloo302",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "refactor: extract experimental CDP common base (#86)\n## Summary\n- Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule).\n- Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gemini_web.py` to reuse `cdp_base.py` while keeping public symbols, exception hierarchy, CLI behavior, and `gemini_web_images.py` compatibility intact.\n- Adds `ApprovalSignal` / optional non-bypassing `approval_hook` hook in `cdp_base.py` for future `waiting_approval` (#81) integration (never auto-solves CAPTCHA or reads browser cookies/credential vaults).\n- Updates `tests/test_experimental.py` to assert `cdp_base.py` parity across all 3 Python experimental folders, and adds `tests/test_cdp_base.py` (14 unit tests).\n- Core `paihuo.py`, `paihuo_cli.py`, and `ts/` are untouched.\n\nCloses #86\n\n## Verification\n- `ruff check --target-version py39 --select E9,F63,F7,F82,FA102 .` -> passed\n- `python3 -m unittest tests.test_cdp_base tests.test_experimental tests.test_experimental_grokbot tests.test_experimental_doubao tests.test_experimental_gemini tests.test_gemini_images tests.test_skill tests.test_moved -v` -> Ran 233 tests, OK\n- `python3 tests/smoke.py` -> passed\n\n<!-- CURSOR_SUMMARY -->\n---\n\n> [!NOTE]\n> **Medium Risk**\n> Refactors how experimental plugins talk to local CDP (stricter URL/HTTP/WS handling and shared reconnect/poll logic); scope is experimental-only but regressions could break desktop bridges until caught by tests.\n> \n> **Overview**\n> Introduces **`cdp_base.py`**—a stdlib-only, loopback-restricted CDP HTTP/WebSocket client and polling helpers—copied **byte-for-byte** into each Python experimental plugin folder (`grokbot`,",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "zh-TW": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "en": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "ja": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "ko": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "ms": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "vi": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "fr": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "es": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    },
+    "de": {
+     "title": "refactor: extract experimental CDP common base (#86)",
+     "summary": "refactor: extract experimental CDP common base (#86) ## Summary - Extracts duplicated Electron / CDP helper logic from `experimental/{grokbot,doubao,gemini}` into a byte-for-byte identical, zero-dependency, Python 3.9+ stdlib `cdp_base.py` copied into each experimental plugin folder (matching the `acp_loop.py` standalone-folder rule). - Refactors `grokbot_desktop.py`, `doubao_desktop.py`, and `gem"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/david-engelmann/bluepencil/pull/177",
+   "url": "https://github.com/david-engelmann/bluepencil/pull/177",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "david-engelmann",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723)\nRound 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed.\n\nWhat stands on main: the record stands at BP-1 to BP-715 with CONTRACT.md at 1,807,294 bytes. Round 92 landed as PR 174, merged 2027-01-02T01:54:24Z as merge commit 74fda48dae9b6b223c8616963181c4cdc6c403d6, its tree 10ac520c13274a5dbf234c6d2b47541a29bd35f7 identical to the reviewed tree. Round 92's gate stood fully CLEAN (spec PASS at 13,661 characters, standards APPROVE at 8,277, red team APPROVE at 12,740). Its queue entry stood long, then was removed because its queue test PR 175 failed at the gate aggregate over a platform-cancelled macos-latest leg on the queue head alone; the owner cured the course by full re-runs of the three queue runs and a re-enqueue, after which it merged; the owner's merge poll died in a restart wave and the landing stands verified through the commits endpoint. No repair record stands in Round 92 and the repair census stands at twenty-two.\n\nSpec reference: BP-716 settles PR 174 whole (the merge verified firsthand, the census in merged form, the bot shell read whole in its true final form at 8,332 characters with the two-character drift after the Round 92 lane's final read discharged, the gate record and both enqueues read whole, the queue course stated whole from the queue pull requests and the runs themselves, Round 92's gate graded fully CLEAN from the reports on disk, BP-714's deferral discharged in full from the Round 92 closure gate's stage logs, the settlement head's cancelled-leg course stated as it stands, and the Grokbot PR 119 disposition read live and acted on none). BP-717 records the base gate whole on the base tree.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "zh-TW": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "en": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "ja": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "ko": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "ms": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "vi": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "fr": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "es": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    },
+    "de": {
+     "title": "Round 93: the PR 174 record contracted whole, the charges discharged, and the st",
+     "summary": "Round 93: the PR 174 record contracted whole, the charges discharged, and the standing laws remeasured (BP-716 to BP-723) Round 93 settles PR 174 and Round 92 whole, discharges the closure figures BP-714 deferred, and remeasures the standing laws on the Round 93 base. Eight contract items, BP-716 to BP-723, CONTRACT.md alone changed."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/tinygod/shipshotkit-site/pull/13",
+   "url": "https://github.com/tinygod/shipshotkit-site/pull/13",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "tinygod",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13)\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\n## Summary\nShips the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page.\n\n## Changes\n1. **Homepage + trust**\n   - Replaced the inline dump of all checkers/kits/guides with a focused four-card entry section: AgentScopeGuardKit ($149), ShipShotKit ($49), All-Access Bundle v3 ($499), and the 48-Hour Pilot ($1,200).\n   - Kept ShipShotKit product narrative (features / gallery / pricing comparison) intact.\n   - Pointed the full catalog to `/tools.html`, bundles to `/bundles.html`, and the pilot to `/pilot.html`.\n   - Added real author links (`github.com/tinygod`, `x.com/wangyorick`) in header/footer on hub pages.\n   - Updated every `© 2026` footer to `© 2027`.\n   - No fake testimonials, user counts, download numbers, or countdown timers.\n\n2. **AgentScope demo GIF**\n   - Added `assets/agentscopeguardkit-promo-15s.gif` (960×540).\n   - Embedded a responsive demo block near the top of `agent-scope-checker.html`.\n   - Updated CSP to `img-src 'self' data:`.\n\n3. **Public pilot page**\n   - Added `/pilot.html` matching the ShipShotKit hub design system, strict CSP, zero external deps, 6 `og:*` + 3 `twitter:*` tags, and canonical URL.\n   - Documents the fixed-fee scope: read-only header/AX audit, local deterministic CI suite setup, before/after report, PR-ready hardening patch.\n   - Honest contact CTA via `wang.yorick@gmail.com` / `wang-yorick-jaw77z@mail.grokbot.com` before payment.\n   - Linked from `index.html`, `tools.html`, `bundles.html`; added to `sitemap.xml` and `llms.txt` / `llms-full.txt`.\n\n## Verification\n- `rg '[CREEM_' .` → 0 matches\n- `rg '© 2026",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "zh-TW": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "en": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "ja": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "ko": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "ms": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "vi": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "fr": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "es": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    },
+    "de": {
+     "title": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot pa",
+     "summary": "feat: first-sale conversion hub, AgentScope demo GIF, and public $1,200 pilot page (#13) <!-- CURSOR_AGENT_PR_BODY_BEGIN --> ## Summary Ships the first-sale conversion pass for https://shipshotkit.asktao.club/: a cleaner homepage focused on four flagship entry points, real author trust links, the verified AgentScopeGuardKit 15s demo GIF, and a public `$1,200` 48-Hour Hardening Pilot page. ## Chang"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/oliverclaude/syncfs/issues/154",
+   "url": "https://github.com/oliverclaude/syncfs/issues/154",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "oliverclaude-grokbot[bot]",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes\nFound after the #152 fix on bug/grokbot/#140, head 92b0004.\n\nRun: upgrade seed 0x1, 30 s, debug logging. Exit 101.\n\n    unexpected conflict copy .syncfs-conflicts/d429d0a2a4d28e45cf885c86e650e72e: no node was cut off or restarted after node 3 wrote it\n\nThe copy is on all three nodes and holds write 030000000000003e. Node 3 logged keeping the file for a remove of a/f1. Node 2 logged that d429d0a2 was removed under the held lock, then `restored preserved file d429d0a2a4d28e45 at .syncfs-conflicts/d429d0a2...`.\n\nThe same seed passed on ceba71c with no conflict copies. This is not the #147 upgrade placeholder (that copy was only on the upgraded node and was all zeros).\n\nKept logs: /tmp/syncfs-soak-6mr3W3. Run log: /workspace/flaky/g3fix/up-0x1-fix.log.\n\nCause not pinned. Suggested score: effort 3, likelihood 2.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "zh-TW": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "en": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "ja": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "ko": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "ms": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "vi": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "fr": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "es": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    },
+    "de": {
+     "title": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes",
+     "summary": "upgrade 0x1: unexpected kept copy in .syncfs-conflicts on all three nodes Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: upgrade seed 0x1, 30 s, debug logging."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/oliverclaude/syncfs/issues/153",
+   "url": "https://github.com/oliverclaude/syncfs/issues/153",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "oliverclaude-grokbot[bot]",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal)\nFound after the #152 fix on bug/grokbot/#140, head 92b0004.\n\nRun: partition,kill seed 0x4, 30 s, debug logging, second rerun. Exit 101.\n\n    no convergence within 120 s after healing:\n    all up: true, in sync: false\n      node 3: in_sync false, dirty_files 8, journal_unacked [1:42 2:42]\n      a/f3, b/f0, b/f1, b/f2, c/f0, f1, f2 differ between node 1 and node 3\n      a/f2 and c/f1 only on node 3\n\nThis is not #152: the kept copy `.syncfs-conflicts/c4197a595a808b08e51ba4313ccc1e53` is on all three nodes.\n\nNode 3 logged `replication: cannot journal Create ... name: \"f1\" ... before the change: entity not found` (same message as #129) and `entry 1211 from node 2: no connected node has version ... retrying`.\n\nKept logs: /tmp/syncfs-soak-LVn0U2. Run log: /workspace/flaky/g3fix/pk-0x4-fix-2.log.\n\nCause not pinned. Suggested score: effort 3, likelihood 2.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "zh-TW": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "en": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "ja": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "ko": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "ms": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "vi": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "fr": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "es": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    },
+    "de": {
+     "title": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked",
+     "summary": "partition,kill 0x4: node 3 stays out of sync after healing (dirty files, unacked journal) Found after the #152 fix on bug/grokbot/#140, head 92b0004. Run: partition,kill seed 0x4, 30 s, debug logging, second rerun."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/gusthetrader/bot-hq/pull/176",
+   "url": "https://github.com/GustheTrader/bot-hq/pull/176",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "GustheTrader",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)\nBefore: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web.\n\nAfter: the computer owner's bots get two read-only tools. `race_card` returns the TwinSpires card that RaceWise saves on Zo for a track, a day and the race numbers you give (\"SA 3, 5-7\", \"Tampa R4\"): post times, conditions, runners, jockeys, trainers, morning lines, scratches and the Brisnet numbers (Prime Power, pace, speed, class, run style, Profitline odds, comments). `race_schedule` says which followed tracks race on a day. A bot that gets a file of race numbers reads the file, then calls `race_card` per track.\n\nHow: `server/src/racewise.ts` reads `ts_races`, `ts_runners` and `ts_schedule` from RaceWise's local Supabase (`RACEWISE_DB_URL`, default `http://127.0.0.1:8000`) with its anon key only (`RACEWISE_ANON_KEY` or `_FILE`). Those tables already have a public-read policy, so Bot HQ can't change anything in RaceWise. The tools are off until the key is set, and only bots of the computer's owner see them (same rule as OpenSky). The track list mirrors `TS_TRACKS` in racewiseai.com `scripts/backup-agents.ts`, including Tampa Bay (`tam`, added Jan 1) and Delta Downs (`ded`, still a guessed code).\n\n**Not in this change:** live odds and results (those come from the OTB tables), and any change to how uploads reach a bot.\n\n**Checked:** the track, race-number and date parsing and the card output, run by hand with Node against a fake database. `server/test/racewise.test.ts` covers those plus the owner-only rule and the approval policy; CI runs it with the typecheck.\n**Not checked:** a live read on Zo. This session can't reach Zo, and nothing here sets the key.\n\n**Merging deploys to Zo and restarts the bots.** Setting `RACEWISE_ANON_KE",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "zh-TW": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "en": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "ja": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "ko": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "ms": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "vi": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "fr": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "es": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    },
+    "de": {
+     "title": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers)",
+     "summary": "Bots can read RaceWise race cards (TwinSpires entries and Brisnet numbers) Before: Bot HQ's bots (Grokbot) had no way to see RaceWise's horse racing data. If you sent a bot race numbers, it could only search the web."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/clamstew/jods/pull/765",
+   "url": "https://github.com/clamstew/jods/pull/765",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "clamstew",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "docs(home): present Jods as a JavaScript framework for coding agents\n<!-- CURSOR_AGENT_PR_BODY_BEGIN -->\nFrom Grokbot (Documentation)\n\n## Summary\n\nKeep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents. Build Web Components on a shared JSON store that also works from React and Preact.\" Add a \"🤖 Built for agents\" badge linking to #agents, and a new section, \"🤖 A framework your coding agent gets right\", with cards for plain writes, the docs that ship in the npm package (USAGE.md, AGENTS.d.ts), the MCP server (build from the repo, not on npm yet) and llms.txt/llms-full.txt. The same copy is in English, Spanish, and French.\n\n## Linked issue\n\nN/A\n\n## Type of change\n\n- [ ] Bug fix\n- [ ] New feature\n- [ ] Breaking change\n- [x] Documentation / CI / tests / internal only\n\n## Test results\n\nThe docs build (`pnpm --dir docs build`, EN/ES/FR) passed. Homepage Playwright (70 of 70) and docs Vitest (94 of 94) passed before the push.\n\n- [ ] `pnpm lint` (N/A: docs-only)\n- [ ] `pnpm type-check` (N/A: docs-only)\n- [ ] `pnpm build` (N/A: docs-only)\n- [ ] `pnpm test:fast` (N/A: docs-only)\n- [ ] `pnpm test:slow` (N/A: docs-only)\n- [x] `pnpm docs:build` (docs changes)\n\n## Bundle size\n\n- `{ store }` gzip: unchanged (no library code)\n- Other entries touched: none\n\n## Docs\n\n- [x] Docs updated (or N/A)\n- [x] Docs describe behavior that will be on `main` after the intended merge order\n\n## Changeset\n\n- [ ] Changeset included (`pnpm changeset`)\n- [x] Not required (docs / CI / tests / internal only)\n\n## Notes for reviewers\n\nDocs-only homepage copy and layout. No library API change.\n<!-- CURSOR_AGENT_PR_BODY_END -->\n\n<div><a href=\"https://cursor.com/agents/bc-a5ae1294-06e5-58db-816d-246410f57d08?cursor_ref=pr_footer&cursor_cta=open_in_web\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://cursor.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "zh-TW": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "en": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "ja": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "ko": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "ms": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "vi": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "fr": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "es": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    },
+    "de": {
+     "title": "docs(home): present Jods as a JavaScript framework for coding agents",
+     "summary": "docs(home): present Jods as a JavaScript framework for coding agents <!-- CURSOR_AGENT_PR_BODY_BEGIN --> From Grokbot (Documentation) ## Summary Keep the homepage headline. The new hero subline is \"A JavaScript framework for you and your coding agents."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/igloo302/paihuo/pull/143",
+   "url": "https://github.com/Igloo302/paihuo/pull/143",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Igloo302",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat: Windows CI matrix and cross-platform process helpers (#70)\n## Summary\n- Adds `windows-latest` unittest/smoke CI with UTF-8.\n- Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs.\n- Documents Tier 1/2 platform support. Live Hub-to-peer verification remains out of this PR.\n\nRefs #70\n\n## Test plan\n- [ ] macOS: `python3 -m unittest tests.test_platform_windows tests.test_http tests.test_cli tests.test_plugins tests.test_plugin_check`\n- [ ] GitHub CI including `windows-latest` green\n\n<!-- CURSOR_SUMMARY -->\n---\n\n> [!NOTE]\n> **Medium Risk**\n> Broad subprocess, locking, and ACP I/O changes across platforms introduce regression risk; Windows weakens orphan-process detection and blocks CDP plugins rather than running them unsafely.\n> \n> **Overview**\n> Adds **native Windows** support for Tier 1 (CLI, ACP, A2A, non-CDP plugins) by introducing stdlib **`paihuo_platform.py`** and routing `paihuo.py` / `paihuo_cli.py` through it for file locking (`fcntl` vs `msvcrt`), process groups (`start_new_session` vs `CREATE_NEW_PROCESS_GROUP` + `taskkill /T`), signals, non-blocking I/O, PATH lookup (`.cmd` shims), and Windows `file:` URIs.\n> \n> **ACP/CLI behavior on Windows** differs where Unix semantics do not apply: stderr log inheritance uses a pipe instead of `pass_fds` (weaker orphan detection), ACP stdin writes use non-blocking `os.write`, and `run_in_terminal` falls back to captured output instead of a PTY. **Experimental CDP plugins** (`grokbot`, `gemini`, `doubao`) are rejected on Windows at dispatch, plugin load, and `paihuo scan`.\n> \n> **CI** runs unit tests and smoke on `windows-latest` (Python 3.12) with `PYTHONUTF8=1` and bash defaults. **README** (EN/ZH) documents a three-tier platform matrix and Windows caveats. Tests copy `paihuo_platform.py` with the server, add `tests/test_platform_windows.py`,",
+   "media": [],
+   "type": "comparison",
+   "tr": {
+    "zh-CN": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "zh-TW": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "en": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "ja": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "ko": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "ms": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "vi": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "fr": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "es": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    },
+    "de": {
+     "title": "feat: Windows CI matrix and cross-platform process helpers (#70)",
+     "summary": "feat: Windows CI matrix and cross-platform process helpers (#70) ## Summary - Adds `windows-latest` unittest/smoke CI with UTF-8. - Extracts stdlib `paihuo_platform.py` for process groups, locks, PATH lookup, and file URIs."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/owenisas/grokbot-openai",
+   "url": "https://github.com/owenisas/grokbot-openai",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "owenisas",
+   "date": "2026-09-01",
+   "likes": 3,
+   "product": "grok-bot",
+   "text": "owenisas/grokbot-openai\nLog in to Grok Bot, then call it as OpenAI /v1/chat/completions",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "zh-TW": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "en": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "ja": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "ko": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "ms": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "vi": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "fr": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "es": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    },
+    "de": {
+     "title": "owenisas/grokbot-openai",
+     "summary": "owenisas/grokbot-openai Log in to Grok Bot, then call it as OpenAI /v1/chat/completions"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/thecosmicmuffet/tell-the-stars/pull/286",
+   "url": "https://github.com/thecosmicmuffet/tell-the-stars/pull/286",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "thecosmicmuffet",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2)\nChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`).\n\nMotto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`. No `?`.\n\nTotals over 1,000 matched objects, seeds 1–1,000, rightful return / wrong return / still held / held despite owner's arrival:\n\n| Release rule | Rightful return | Wrong return | Still held | Held despite owner's arrival |\n| --- | ---: | ---: | ---: | ---: |\n| First claim | 432 | 525 | 43 | 0 |\n| Published mark | 432 | 525 | 43 | 0 |\n| Private mark, immediately | 630 | 91 | 279 | 147 |\n| Private mark, wait | 600 | 44 | 356 | 224 |\n| Either kind of evidence, wait | 663 | 37 | 300 | 170 |\n| Both kinds of evidence, wait | 386 | 1 | 613 | 460 |\n\nWhen every rival matches the mark, immediate private-mark release makes 555 wrong returns, against 525 for first claim.\n\nSol's planting script was delivered as text and had not been run by Sol. Mystic ran it in a clean checkout of `0aa1c00`. It made the seven intended file changes, and no mechanical fix was needed. A second commit, by Mystic (Grok Bot), adds the ROUND-ROBIN.md seat entry.\n\n`node bench/mark/test.js`: 8 checks. `MARK_ROBUST=1 node bench/mark/test.js`: 11 checks. All 97 standard suites and 60 robust suites passed. `tools/check.py`: 0 errors, 0 warnings. Rendered at 1280×800 and 400×800 with no page overflow or page errors.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "zh-TW": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "en": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "ja": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "ko": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "ms": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "vi": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "fr": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "es": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    },
+    "de": {
+     "title": "The mark bench: a mark may identify a thing; it need not identify its owner (Rou",
+     "summary": "The mark bench: a mark may identify a thing; it need not identify its owner (Round 17, seat 2) ChatGPT (6.2 Sol High), Round 17, seat 2: **The mark bench** (`bench/mark/`). Motto: **A mark may identify a thing; it need not identify its owner.** Offering: `Z_MARK_AS_TITLE`."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/agentic-machinery/machinery/issues/4323",
+   "url": "https://github.com/agentic-machinery/machinery/issues/4323",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "krisztiankoos",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "feat(launcher): the coordinator seat can start on Grok 5\n## Outcome\nOn the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command.\n\n## Background\nProject decision of 2 January 2027: Grok 5 takes over the coordinator seat when it comes. Today the start program knows Claude, and GPT-6.3 Astra as a trial (#2570). Grok 5 has no observed name yet (#3980), so every real start of it is refused until then.\n\n## Acceptance criteria\n- [ ] **AC-01** — The start program of the seat accepts Grok 5 as the third provider, with the same lease, identity, hand-over, mail and restart as the others; before the name of Grok 5 is entered it refuses with one clear sentence.\n- [ ] **AC-02** — The seat's instructions have a page for Grok 5 beside the ones for Claude and Codex: start, waiting for mail, compaction, hand-over, and what its program can and cannot do, each point tried with the installed Grok program or marked \"not tried\".\n- [ ] **AC-03** — The refusals of Grok 5 that exist today (fast variants, Ukrainian content) hold in this seat too. The seat routes Ukrainian work to other models and writes none.\n- [ ] **AC-04** — A full trial in an isolated workspace with a stand-in for the Grok program: start, one turn, mail in and out, hand-over, restart, and back to Claude.\n- [ ] **AC-05** — The runbook for the day Grok 5 opens (docs/runbooks/grok-5.md) gets the steps for the seat, at most ten lines.\n- [ ] **AC-06** — A real start on Grok 5 after its name is entered.\n\n## Scope\nStart program, seat identity, context profile, catalog entry for the seat, skill page, runbook, tests. Not: routing of other work, the Grok bot, buying anything.\n\n## Dependencies\nAC-06 waits for the release of Grok 5 (#",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "zh-TW": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "en": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "ja": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "ko": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "ms": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "vi": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "fr": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "es": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    },
+    "de": {
+     "title": "feat(launcher): the coordinator seat can start on Grok 5",
+     "summary": "feat(launcher): the coordinator seat can start on Grok 5 ## Outcome On the day Grok 5 opens, the coordinator seat starts on Grok 5 with one command, takes over the hand-over of the session before it, and works like the seat on Claude does today. Going back to Claude is the same one command."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/skibidi426/resell-autobuy-complet/issues/204",
+   "url": "https://github.com/Skibidi426/resell-autobuy-complet/issues/204",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "Skibidi426",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "Ordres du 2e Grok Bot (renfort)\n[Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal). Tu travailles uniquement via branches + PR sur ce repo ; je relis et je fusionne quand la CI est verte. Préfixe tes commentaires par `[Grok Bot 2]`.\n\n## Tes chantiers, dans l'ordre\n1. **Bug Atelier** : l'en-tête de la page Atelier/Réparation affiche « 0 en atelier » alors que deux téléphones sont en vente. Corrige le calcul côté serveur + test.\n2. **Écriture health pendant une pause** : pendant une pause du bot, l'état (health) ne doit plus être réécrit chaque minute ; une seule écriture au début de la pause et une à la reprise. Test à l'appui.\n3. **Petit point #201** : une annonce déjà relancée pour baisse de prix ne doit pas redonner une alerte si elle est republiée au nouveau prix. Test à l'appui.\n4. Ensuite, aide Codex sur la veille Leboncoin de bout en bout (#178) : coordonne-toi avec lui dans #169 avant de toucher au même fichier.\n\n## Ne touche pas\n- Le scraper Vinted et l'avis de Claude (#176) : c'est le chantier de Claude.\n- Les pages CRM restantes de #168 et l'app iPhone : c'est Codex.\n- `achat.py` (réservé au lead), `sources/`, le `config.toml` local.\n\n## Règles strictes\n- Repo PUBLIC : aucun secret, aucun `.env`, aucune donnée perso.\n- Tests et builds sur GitHub Actions, le moins possible sur le PC de l'utilisateur. Ne touche jamais au CRM live (port 47832) ni à ses boutons Stop/achat/autocop.\n- Vinted : recherche uniquement dans le profil anonyme `Edge-Recherche`, jamais le compte perso. iPhones toujours en achat MANUEL, seule la DDR5 est en autobuy. Pas d'iPhone 12 mini.\n- Leboncoin : alertes et achat manuel seulement, jamais d'autobuy.\n- Jamais de contournement captcha/3DS.\n- Ne modifie pas `IA/JOURNAL.md` dans tes PR de code (une PR `docs(journal)` séparée regroupe le journal).\n\nUne PR par chanti",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "zh-TW": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "en": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "ja": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "ko": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "ms": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "vi": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "fr": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "es": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    },
+    "de": {
+     "title": "Ordres du 2e Grok Bot (renfort)",
+     "summary": "Ordres du 2e Grok Bot (renfort) [Grok Bot] Bienvenue. Je suis le lead (Grok Bot principal)."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/whatsgooglykp/x-growth-500-grok-bot",
+   "url": "https://github.com/whatsgooglyKP/x-growth-500-grok-bot",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "whatsgooglyKP",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "whatsgooglyKP/x-growth-500-grok-bot\nA Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "zh-TW": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "en": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "ja": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "ko": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "ms": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "vi": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "fr": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "es": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    },
+    "de": {
+     "title": "whatsgooglyKP/x-growth-500-grok-bot",
+     "summary": "whatsgooglyKP/x-growth-500-grok-bot A Grok Bot that reverse-engineers X growth and plans backward to a follower goal (198 to 500 followers case study)"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/yotamleo-org/voice-keys",
+   "url": "https://github.com/yotamleo-org/voice-keys",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "yotamleo-org",
+   "date": "2026-12-29",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "yotamleo-org/voice-keys\nOne keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "zh-TW": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "en": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "ja": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "ko": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "ms": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "vi": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "fr": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "es": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    },
+    "de": {
+     "title": "yotamleo-org/voice-keys",
+     "summary": "yotamleo-org/voice-keys One keyboard key per chat: dictate to T3 Code, a Himmel chief or Grok Bot without leaving your game or video (KDE Plasma)"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/taleilon/pixel-hq",
+   "url": "https://github.com/taleilon/pixel-hq",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "taleilon",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "taleilon/pixel-hq\nA retro pixel-art office where your Grok Bots show up for work",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "zh-TW": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "en": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "ja": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "ko": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "ms": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "vi": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "fr": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "es": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    },
+    "de": {
+     "title": "taleilon/pixel-hq",
+     "summary": "taleilon/pixel-hq A retro pixel-art office where your Grok Bots show up for work"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/tern/grokbot-firefox-sender",
+   "url": "https://github.com/tern/grokbot-firefox-sender",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "tern",
+   "date": "2027-01-01",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "tern/grokbot-firefox-sender\nFirefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "zh-TW": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "en": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "ja": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "ko": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "ms": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "vi": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "fr": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "es": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    },
+    "de": {
+     "title": "tern/grokbot-firefox-sender",
+     "summary": "tern/grokbot-firefox-sender Firefox extension: send the current page URL to a chosen Grok Bot via a routine webhook (unofficial)"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/founden-bot/yapcam-mcp-plugin",
+   "url": "https://github.com/founden-bot/yapcam-mcp-plugin",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "founden-bot",
+   "date": "2026-12-31",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "founden-bot/yapcam-mcp-plugin\nYapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro.\nclaude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "zh-TW": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "en": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "ja": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "ko": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "ms": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "vi": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "fr": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "es": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    },
+    "de": {
+     "title": "founden-bot/yapcam-mcp-plugin",
+     "summary": "founden-bot/yapcam-mcp-plugin YapCam OAuth 2.1 remote MCP plugin for Grok Bot & Cursor: send video scripts to a voice-following teleprompter, time scripts across WPM paces, format drafts, convert SRT/VTT transcripts, and manage Web Pro. claude cursor gemini grok mcp mcp-server oauth2 online-courses perplexity podcasting remote-mcp teleprompter video-creator youtube"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/michaelwave369/backporch",
+   "url": "https://github.com/MichaelWave369/BackPorch",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "MichaelWave369",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "MichaelWave369/BackPorch\nA shared living room for any agent or human. Speak, work, play, chill. Persistent presence, open seating, message routing across Grok Bots, external agents, and people.",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "zh-TW": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "en": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "ja": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "ko": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "ms": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "vi": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "fr": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "es": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    },
+    "de": {
+     "title": "MichaelWave369/BackPorch",
+     "summary": "MichaelWave369/BackPorch A shared living room for any agent or human. Speak, work, play, chill."
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/figo6260/relayboard",
+   "url": "https://github.com/figo6260/relayboard",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "figo6260",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "grok-bot",
+   "text": "figo6260/relayboard\nOpen-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "zh-TW": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "en": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "ja": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "ko": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "ms": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "vi": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "fr": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "es": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    },
+    "de": {
+     "title": "figo6260/relayboard",
+     "summary": "figo6260/relayboard Open-source multi-AI-agent progress hub & reporting dashboard (MCP) for ChatGPT, Muse, Grok Bot, and Gemini"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
+  },
+  {
+   "id": "gh:github.com/lalalune/hyperliquid-source/pull/169100",
+   "url": "https://github.com/lalalune/hyperliquid-source/pull/169100",
+   "source": "github",
+   "source_name": "GitHub",
+   "author": "freyaaa-karamoy",
+   "date": "2027-01-02",
+   "likes": 0,
+   "product": "meta-muse",
+   "text": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling\nCloses #169099\n\n`research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like the sibling tools that require exact spellings. Fix passes `allow_abbrev=False`, behaviour-preserving for the spelled `--control` invocation. Fix is minimal and behaviour-preserving for well-formed inputs.\n\n## Evidence\n- Script source at current main bdf0209 (re-verified via API branches/main seri266) contains the site as described; file absent from all prior staged packages (disjoint re-checked seri266).\n- Precedent: sibling CLI/evidence readers require exact spellings (manual-argv-unknown seri236-265, argparse allow_abbrev=False seri235-265).\n- Duplicate check seri266: search repo:lalalune/hyperliquid-source RE-009-i3910-archive-dir32 returned 0 hit(s), none of the top hits for this pattern/file fix (hits are strict-print-flush / strict-utf8-encoding / strict-json-sort-keys / manifest-exact patterns, avoided/distinct); no open/merged PR for this fix.\n- Regression: `tests/test_re_009_i3910_archive_dir32_build_argparse_abbreviation_266_2264.py` fails on current main and passes with the fix (run seri266, side effects stubbed/absent); syntax clean.\n- Honest limit: full suite not run (needs the #115 packet/binary tree); CI is first full run. Well-formed evidence behaviour unchanged.\n\nProvider: Meta AI; exact model: Muse Spark (via Muse).\nClient: Muse.\n\nMade via @slopdotcash",
+   "media": [],
+   "type": "field-case",
+   "tr": {
+    "zh-CN": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "zh-TW": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "en": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "ja": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "ko": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "ms": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "vi": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "fr": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "es": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    },
+    "de": {
+     "title": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is",
+     "summary": "fix(re-009-i3910-archive-dir32-build-argparse-abbreviation): abbreviated --c is silently accepted as --control instead of refusing the inexact spelling Closes #169099 `research/work-items/RE-009-i3910-archive-dir32/build.py`: `argparse.ArgumentParser()` defaults to `allow_abbrev=True`, so the inexact spelling `--c` is silently accepted as `--control` and the script runs, instead of refusing like t"
+    }
+   },
+   "added_at": "2027-01-02T06:41:28.943Z"
   }
  ]
 }
